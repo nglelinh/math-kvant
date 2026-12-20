@@ -1,0 +1,43 @@
+---
+layout: kvant_issue
+title: "Kvant 1970 — Số 11"
+issue_slug: "1970-11"
+issue: 11
+year: 1970
+label: "1970 № 11"
+date_label: "Tháng 11/1970"
+summary: "Số 11 năm 1970 (64 trang) với bài của L. G. Aslamazov (tĩnh điện qua đường sức), G. Ya. Myakishev (nguyên lý Fermat và quang hình học), A. P. Savin (bất đẳng thức trung bình) và loạt bài toán M51–M55, F61–F65."
+permalink: /kvant/1970-11/
+---
+
+Nguồn thông tin mục lục và siêu dữ liệu: [Архив журнала «Квант» — 1970, № 11](https://www.kvant.digital/issues/1970/11/) (64 trang, Viện Hàn lâm Khoa học Liên Xô và Viện Hàn lâm Khoa học Sư phạm Liên Xô).
+
+Dự án chỉ ghi lại mục lục, siêu dữ liệu bài viết, phần dẫn nhập và công thức toán học dưới dạng Markdown + MathJax; **không** lưu hành bản PDF hay bản quét gốc của tạp chí.
+
+## Mục lục đầy đủ trong bản gốc
+
+- **Bài viết chính (Основные статьи)**
+  - L. G. Aslamazov (Асламазов Л. Г.) — [*Электростатика на языке силовых линий*](https://www.kvant.digital/issues/1970/11/aslamazov-elektrostatika_na_yazyike_silovyih_liniy-5426871e/) — tr. 2
+  - A. N. Vilenkin (Виленкин А. Н.) — [*Сокращение алгебраических дробей*](https://www.kvant.digital/issues/1970/11/vilenkin-sokraschenie_algebraicheskih_drobey-fd28517d/) — tr. 11
+  - G. Ya. Myakishev (Мякишев Г. Я.) — [*Принцип Ферма и законы геометрической оптики*](https://www.kvant.digital/issues/1970/11/myakishev-printsip_ferma_i_zakonyi_geometricheskoy_optiki-8bba1c13/) — tr. 16
+  - A. P. Savin (Савин А. П.) — [*Максимум, минимум и теорема о средних*](https://www.kvant.digital/issues/1970/11/savin-maksimum_minimum_i_teorema_o_srednih-b9df3da7/) — tr. 24
+- **Bài tập Kvant (Задачник «Кванта»)**
+  - [Задачи М51—М55; Ф61—Ф65](https://www.kvant.digital/issues/1970/11/zadachi-daab4cc3/) — tr. 27
+  - [Решения задач М11—М15; Ф18—Ф23](https://www.kvant.digital/issues/1970/11/resheniya-ea9bff7c/) — tr. 29
+- **Phòng thí nghiệm Kvant (Лаборатория «Кванта»)**
+  - G. I. Kosourov (Косоуров Г. И.) — [*Оранжевое небо*](https://www.kvant.digital/issues/1970/11/kosourov-oranzhevoe_nebo-fa516cf9/) — tr. 44
+- **Thực hành thí sinh (Практикум абитуриента)**
+  - N. G. Fedin (Федин Н. Г.) — [*Развивайте пространственное воображение*](https://www.kvant.digital/issues/1970/11/fedin-razvivayte_prostranstvennoe_voobrazhenie-76b4b44a/) — tr. 54
+- **Đánh giá & thư mục (Рецензии, библиография)**
+  - A. F. Khrustalev (Хрусталев А. Ф.) — [*Такая ли помощь нужна поступающим?*](https://www.kvant.digital/issues/1970/11/hrustalev-takaya_li_pomosch_nuzhna_postupayuschim-52ba4489/) — tr. 59
+  - L. S. Khrenov (Хренов Л. С.) — [*История календаря и хронология*](https://www.kvant.digital/issues/1970/11/hrenov-istoriya_kalendarya_i_hronologiya-50d8662d/) — tr. 61
+- **Tạp văn (Смесь)**
+  - [*Наипростейшие простые числа*](https://www.kvant.digital/issues/1970/11/naiprosteyshie_prostyie_chisla-095d27cb/) — tr. 10
+  - [*Задача о линейке*](https://www.kvant.digital/issues/1970/11/zadacha_o_lineyke-a2cb14bb/) — tr. 10
+  - [*Из работы П. Ферма*](https://www.kvant.digital/issues/1970/11/iz_rabotyi_p_ferma-d1e94515/) — tr. 23
+  - [*Как найти ошибку*](https://www.kvant.digital/issues/1970/11/kak_nayti_oshibku-65f9e002/) — tr. 26
+  - B. P. Veynberg (Вейнберг Б. П.) — [*Скользкость льда*](https://www.kvant.digital/issues/1970/11/veynberg-skolzkost_lda-7ab02de2/) — tr. 48
+  - [*Кроссворд*](https://www.kvant.digital/issues/1970/11/krossvord-0198b5e6/) — Bìa 3
+- **Chuyên mục khác (Разное)**
+  - N. A. Mints (Минц Н. А.) — [*Сколько полюсов у магнита*](https://www.kvant.digital/issues/1970/11/mints-skolko_polyusov_u_magnita-74cdf9bc/) — tr. 49
+  - [*Всесоюзная заочная олимпиада*](https://www.kvant.digital/issues/1970/11/vsesoyuznaya_zaochnaya_olimpiada-c51b1910/) — tr. 51
