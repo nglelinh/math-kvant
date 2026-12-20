@@ -1,0 +1,7 @@
+{%- comment -%}
+  Compact link to the Math Community self-learning clan on Mezon, shown in the navbar.
+{%- endcomment -%}
+{%- assign clan_lang = page.lang | default: site.default_lang | default: 'vi' -%}
+<a class="mezon-clan-link" href="https://mezon.ai/invite/2129788545399787520" target="_blank" rel="noopener noreferrer"
+   title="{% if clan_lang == 'en' %}Join Math Community on Mezon{% else %}Tham gia cộng đồng tự học toán trên Mezon{% endif %}"
+   aria-label="{% if clan_lang == 'en' %}Join Math Community on Mezon{% else %}Tham gia cộng đồng tự học toán trên Mezon{% endif %}">Mezon</a>

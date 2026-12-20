@@ -4,7 +4,7 @@
 
 # Setup
 title:               "Tạp chí Kvant"
-description:         "Kho số hóa Tạp chí Toán – Lý Kvant (Квант) của Nga: các bài viết, chuyên đề và bài toán có công thức LaTeX và hình vẽ."
+description:         "Tạp chí Toán – Lý Kvant (Квант) của Nga: các bài viết, chuyên đề và bài toán."
 url:                 "https://math-kvant.pages.dev"
 baseurl:             ""
 imgurl:              /img
@@ -21,7 +21,7 @@ parallel_localization: true
 t:
   en:
     title: "Kvant Magazine"
-    description: "Digitized articles of Russia's Kvant (Квант) math & physics magazine, with LaTeX formulas and figures."
+    description: "Articles, feature columns and problems from Russia's Kvant (Квант) mathematics and physics magazine."
     home: "Home"
     chapters: "Chapters"
     language: "Language"
@@ -39,7 +39,7 @@ t:
     open_interactive: "Open the interactive in a new window"
   vi:
     title: "Tạp chí Kvant"
-    description: "Kho số hóa Tạp chí Toán – Lý Kvant (Квант) của Nga: các bài viết, chuyên đề và bài toán có công thức LaTeX và hình vẽ."
+    description: "Tạp chí Toán – Lý Kvant (Квант) của Nga: các bài viết, chuyên đề và bài toán."
     home: "Trang chủ"
     chapters: "Các chương"
     language: "Ngôn ngữ"
