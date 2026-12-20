@@ -1,1 +1,15 @@
-issues: []
+issues:
+  - slug: "1970-01"
+    year: 1970
+    issue: 1
+    label: "1970 № 1"
+    title: "Kvant 1970 — Số 1 (Số khai trương)"
+    pages: 64
+    url: /kvant/1970-01/
+    cover: /public/kvant/covers/1970-01.svg
+    articles:
+      - slug: zadachnik-kvanta
+        section: "Задачник «Кванта»"
+        title: "Bài tập Kvant (M1–M5; F1–F4)"
+        pages: "52–54"
+        url: /kvant/1970-01/zadachnik-kvanta/
