@@ -40,3 +40,5 @@ Các bài vật lý **F103–F107** hiện ghi chú «Текст задачи г
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1971. — № 7. — С. 22–40. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*
+
+![Hình 2 — Bài M95](/public/kvant/1971-07/figures/m95-fig2.png)
