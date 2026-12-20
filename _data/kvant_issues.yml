@@ -671,3 +671,171 @@ issues:
     title: Bài tập Kvant (M236–M240; F248–F252)
     pages: 29–30
     url: /kvant/1973-12/zadachnik-kvanta/
+- slug: 1974-01
+  year: 1974
+  issue: 1
+  label: 1974 № 1
+  title: Kvant 1974 № 1
+  pages: 80
+  url: /kvant/1974-01/
+  cover: /public/kvant/covers/1974-01.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M241–M245; F253–F257)
+    pages: 41–43
+    url: /kvant/1974-01/zadachnik-kvanta/
+- slug: 1974-02
+  year: 1974
+  issue: 2
+  label: 1974 № 2
+  title: Kvant 1974 № 2
+  pages: 64
+  url: /kvant/1974-02/
+  cover: /public/kvant/covers/1974-02.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M246–M250; F258–F262)
+    pages: 34–36
+    url: /kvant/1974-02/zadachnik-kvanta/
+- slug: 1974-03
+  year: 1974
+  issue: 3
+  label: 1974 № 3
+  title: Kvant 1974 № 3
+  pages: 80
+  url: /kvant/1974-03/
+  cover: /public/kvant/covers/1974-03.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M251–M255; F263–F267)
+    pages: 34–35
+    url: /kvant/1974-03/zadachnik-kvanta/
+- slug: 1974-04
+  year: 1974
+  issue: 4
+  label: 1974 № 4
+  title: Kvant 1974 № 4
+  pages: 64
+  url: /kvant/1974-04/
+  cover: /public/kvant/covers/1974-04.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M256–M260; F268–F272)
+    pages: 30–31
+    url: /kvant/1974-04/zadachnik-kvanta/
+- slug: 1974-05
+  year: 1974
+  issue: 5
+  label: 1974 № 5
+  title: Kvant 1974 № 5
+  pages: 80
+  url: /kvant/1974-05/
+  cover: /public/kvant/covers/1974-05.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M261–M265; F273–F277)
+    pages: 48–49
+    url: /kvant/1974-05/zadachnik-kvanta/
+- slug: 1974-06
+  year: 1974
+  issue: 6
+  label: 1974 № 6
+  title: Kvant 1974 № 6
+  pages: 64
+  url: /kvant/1974-06/
+  cover: /public/kvant/covers/1974-06.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M266–M270; F278–F282)
+    pages: 18–19
+    url: /kvant/1974-06/zadachnik-kvanta/
+- slug: 1974-07
+  year: 1974
+  issue: 7
+  label: 1974 № 7
+  title: Kvant 1974 № 7
+  pages: 80
+  url: /kvant/1974-07/
+  cover: /public/kvant/covers/1974-07.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M271–M275; F283–F287) — Olympic Liên Xô VIII (1974)
+    pages: 36–37
+    url: /kvant/1974-07/zadachnik-kvanta/
+- slug: 1974-08
+  year: 1974
+  issue: 8
+  label: 1974 № 8
+  title: Kvant 1974 № 8
+  pages: 64
+  url: /kvant/1974-08/
+  cover: /public/kvant/covers/1974-08.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M276–M280; F288–F292) — Olympic Liên Xô VIII (1974)
+    pages: 44–45
+    url: /kvant/1974-08/zadachnik-kvanta/
+- slug: 1974-09
+  year: 1974
+  issue: 9
+  label: 1974 № 9
+  title: Kvant 1974 № 9
+  pages: 80
+  url: /kvant/1974-09/
+  cover: /public/kvant/covers/1974-09.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M281–M285; F293–F297) — Olympic Moskva 1974
+    pages: 42–43
+    url: /kvant/1974-09/zadachnik-kvanta/
+- slug: 1974-10
+  year: 1974
+  issue: 10
+  label: 1974 № 10
+  title: Kvant 1974 № 10
+  pages: 64
+  url: /kvant/1974-10/
+  cover: /public/kvant/covers/1974-10.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M286–M290; F298–F302)
+    pages: 20–21
+    url: /kvant/1974-10/zadachnik-kvanta/
+- slug: 1974-11
+  year: 1974
+  issue: 11
+  label: 1974 № 11
+  title: Kvant 1974 № 11
+  pages: 80
+  url: /kvant/1974-11/
+  cover: /public/kvant/covers/1974-11.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M291–M295; F303–F307)
+    pages: 40–41
+    url: /kvant/1974-11/zadachnik-kvanta/
+- slug: 1974-12
+  year: 1974
+  issue: 12
+  label: 1974 № 12
+  title: Kvant 1974 № 12
+  pages: 80
+  url: /kvant/1974-12/
+  cover: /public/kvant/covers/1974-12.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M296–M300; F308–F312)
+    pages: 44–45
+    url: /kvant/1974-12/zadachnik-kvanta/
