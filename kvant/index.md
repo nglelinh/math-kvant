@@ -5,4 +5,3 @@ lang: vi
 permalink: /kvant/
 ---
 
-Các số **Tạp chí Toán – Lý Kvant (Квант)** sẽ được cập nhật lần lượt tại đây.
