@@ -335,3 +335,171 @@ issues:
     title: Bài tập Kvant (M116–M120; F128–F132)
     pages: 31–38
     url: /kvant/1971-12/zadachnik-kvanta/
+- slug: 1972-01
+  year: 1972
+  issue: 1
+  label: 1972 № 1
+  title: Kvant 1972 — Số 1
+  pages: 72
+  url: /kvant/1972-01/
+  cover: /public/kvant/covers/1972-01.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M121–M125; F133–F137)
+    pages: 36–38
+    url: /kvant/1972-01/zadachnik-kvanta/
+- slug: 1972-02
+  year: 1972
+  issue: 2
+  label: 1972 № 2
+  title: Kvant 1972 — Số 2
+  pages: 72
+  url: /kvant/1972-02/
+  cover: /public/kvant/covers/1972-02.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M126–M130; F138–F142)
+    pages: 42–43
+    url: /kvant/1972-02/zadachnik-kvanta/
+- slug: 1972-03
+  year: 1972
+  issue: 3
+  label: 1972 № 3
+  title: Kvant 1972 — Số 3
+  pages: 72
+  url: /kvant/1972-03/
+  cover: /public/kvant/covers/1972-03.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M131–M135; F143–F147)
+    pages: 38–39
+    url: /kvant/1972-03/zadachnik-kvanta/
+- slug: 1972-04
+  year: 1972
+  issue: 4
+  label: 1972 № 4
+  title: Kvant 1972 — Số 4
+  pages: 80
+  url: /kvant/1972-04/
+  cover: /public/kvant/covers/1972-04.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M136–M140; F148–F152)
+    pages: 40–41
+    url: /kvant/1972-04/zadachnik-kvanta/
+- slug: 1972-05
+  year: 1972
+  issue: 5
+  label: 1972 № 5
+  title: Kvant 1972 — Số 5
+  pages: 64
+  url: /kvant/1972-05/
+  cover: /public/kvant/covers/1972-05.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M141–M145; F153–F157)
+    pages: 25–26
+    url: /kvant/1972-05/zadachnik-kvanta/
+- slug: 1972-06
+  year: 1972
+  issue: 6
+  label: 1972 № 6
+  title: Kvant 1972 — Số 6
+  pages: 80
+  url: /kvant/1972-06/
+  cover: /public/kvant/covers/1972-06.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M146–M150; F158–F162)
+    pages: 36–37
+    url: /kvant/1972-06/zadachnik-kvanta/
+- slug: 1972-07
+  year: 1972
+  issue: 7
+  label: 1972 № 7
+  title: Kvant 1972 — Số 7
+  pages: 64
+  url: /kvant/1972-07/
+  cover: /public/kvant/covers/1972-07.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M151–M155; F163–F167)
+    pages: 33–34
+    url: /kvant/1972-07/zadachnik-kvanta/
+- slug: 1972-08
+  year: 1972
+  issue: 8
+  label: 1972 № 8
+  title: Kvant 1972 — Số 8
+  pages: 80
+  url: /kvant/1972-08/
+  cover: /public/kvant/covers/1972-08.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M156–M160; F168–F172)
+    pages: 56–57
+    url: /kvant/1972-08/zadachnik-kvanta/
+- slug: 1972-09
+  year: 1972
+  issue: 9
+  label: 1972 № 9
+  title: Kvant 1972 — Số 9
+  pages: 64
+  url: /kvant/1972-09/
+  cover: /public/kvant/covers/1972-09.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M161–M165; F173–F177)
+    pages: 37–38
+    url: /kvant/1972-09/zadachnik-kvanta/
+- slug: 1972-10
+  year: 1972
+  issue: 10
+  label: 1972 № 10
+  title: Kvant 1972 — Số 10
+  pages: 80
+  url: /kvant/1972-10/
+  cover: /public/kvant/covers/1972-10.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M166–M170; F178–F182)
+    pages: 38–39
+    url: /kvant/1972-10/zadachnik-kvanta/
+- slug: 1972-11
+  year: 1972
+  issue: 11
+  label: 1972 № 11
+  title: Kvant 1972 — Số 11
+  pages: 64
+  url: /kvant/1972-11/
+  cover: /public/kvant/covers/1972-11.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M171–M175; F183–F187)
+    pages: 40–41
+    url: /kvant/1972-11/zadachnik-kvanta/
+- slug: 1972-12
+  year: 1972
+  issue: 12
+  label: 1972 № 12
+  title: Kvant 1972 — Số 12
+  pages: 80
+  url: /kvant/1972-12/
+  cover: /public/kvant/covers/1972-12.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M176–M180; F188–F192)
+    pages: 34–35
+    url: /kvant/1972-12/zadachnik-kvanta/
