@@ -8,7 +8,7 @@
   <rect width="320" height="440" fill="url(#bg)"/>
   <polygon points="160,160 245,315 75,315" fill="none" stroke="#d8b4fe" stroke-width="2.2" opacity="0.7"/><polygon points="160,210 202,290 118,290" fill="none" stroke="#d8b4fe" stroke-width="1.8" opacity="0.5"/><circle cx="160" cy="160" r="6" fill="#fde047"/><circle cx="118" cy="290" r="5" fill="#d8b4fe"/><circle cx="202" cy="290" r="5" fill="#d8b4fe"/>
   <text x="160" y="72" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-weight="bold" fill="#f8fafc" letter-spacing="6">КВАНТ</text>
-  <text x="160" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#cbd5e1" letter-spacing="2">1973 &middot; № 5</text>
+  <text x="160" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#cbd5e1" letter-spacing="2">1973 &#183; № 5</text>
   <text x="160" y="385" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#e2e8f0">Toán học &amp; Vật lý</text>
-  <text x="160" y="408" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#94a3b8">Tháng 5/1973 &middot; 64 trang</text>
+  <text x="160" y="408" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#94a3b8">Tháng 5/1973 &#183; 64 trang</text>
 </svg>
