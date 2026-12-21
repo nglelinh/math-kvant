@@ -1007,3 +1007,171 @@ issues:
     title: Bài tập Kvant (M356–M360; F368–F372)
     pages: 36–37
     url: /kvant/1975-12/zadachnik-kvanta/
+- slug: 1976-01
+  year: 1976
+  issue: 1
+  label: 1976 № 1
+  title: Kvant 1976 № 1
+  pages: 80
+  url: /kvant/1976-01/
+  cover: /public/kvant/covers/1976-01.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M361–M365; F373–F377)
+    pages: 50–51
+    url: /kvant/1976-01/zadachnik-kvanta/
+- slug: 1976-02
+  year: 1976
+  issue: 2
+  label: 1976 № 2
+  title: Kvant 1976 № 2
+  pages: 64
+  url: /kvant/1976-02/
+  cover: /public/kvant/covers/1976-02.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M366–M370; F378–F382)
+    pages: 36–37
+    url: /kvant/1976-02/zadachnik-kvanta/
+- slug: 1976-03
+  year: 1976
+  issue: 3
+  label: 1976 № 3
+  title: Kvant 1976 № 3
+  pages: 80
+  url: /kvant/1976-03/
+  cover: /public/kvant/covers/1976-03.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M371–M375; F383–F387)
+    pages: 38–39
+    url: /kvant/1976-03/zadachnik-kvanta/
+- slug: 1976-04
+  year: 1976
+  issue: 4
+  label: 1976 № 4
+  title: Kvant 1976 № 4
+  pages: 64
+  url: /kvant/1976-04/
+  cover: /public/kvant/covers/1976-04.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M376–M380; F388–F392)
+    pages: 30–32
+    url: /kvant/1976-04/zadachnik-kvanta/
+- slug: 1976-05
+  year: 1976
+  issue: 5
+  label: 1976 № 5
+  title: Kvant 1976 № 5
+  pages: 80
+  url: /kvant/1976-05/
+  cover: /public/kvant/covers/1976-05.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M381–M385; F393–F397)
+    pages: 48–50
+    url: /kvant/1976-05/zadachnik-kvanta/
+- slug: 1976-06
+  year: 1976
+  issue: 6
+  label: 1976 № 6
+  title: Kvant 1976 № 6
+  pages: 80
+  url: /kvant/1976-06/
+  cover: /public/kvant/covers/1976-06.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M386–M390; F398–F402)
+    pages: 28–29
+    url: /kvant/1976-06/zadachnik-kvanta/
+- slug: 1976-07
+  year: 1976
+  issue: 7
+  label: 1976 № 7
+  title: Kvant 1976 № 7
+  pages: 64
+  url: /kvant/1976-07/
+  cover: /public/kvant/covers/1976-07.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M391–M395; F403–F407)
+    pages: 28–30
+    url: /kvant/1976-07/zadachnik-kvanta/
+- slug: 1976-08
+  year: 1976
+  issue: 8
+  label: 1976 № 8
+  title: Kvant 1976 № 8
+  pages: 64
+  url: /kvant/1976-08/
+  cover: /public/kvant/covers/1976-08.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M396–M400; F408–F412)
+    pages: 36–38
+    url: /kvant/1976-08/zadachnik-kvanta/
+- slug: 1976-09
+  year: 1976
+  issue: 9
+  label: 1976 № 9
+  title: Kvant 1976 № 9
+  pages: 80
+  url: /kvant/1976-09/
+  cover: /public/kvant/covers/1976-09.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M401–M405; F413–F417)
+    pages: 47–48
+    url: /kvant/1976-09/zadachnik-kvanta/
+- slug: 1976-10
+  year: 1976
+  issue: 10
+  label: 1976 № 10
+  title: Kvant 1976 № 10
+  pages: 64
+  url: /kvant/1976-10/
+  cover: /public/kvant/covers/1976-10.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M406–M410; F418–F422)
+    pages: 32–33
+    url: /kvant/1976-10/zadachnik-kvanta/
+- slug: 1976-11
+  year: 1976
+  issue: 11
+  label: 1976 № 11
+  title: Kvant 1976 № 11
+  pages: 80
+  url: /kvant/1976-11/
+  cover: /public/kvant/covers/1976-11.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M411–M415; F423–F427)
+    pages: 32–34
+    url: /kvant/1976-11/zadachnik-kvanta/
+- slug: 1976-12
+  year: 1976
+  issue: 12
+  label: 1976 № 12
+  title: Kvant 1976 № 12
+  pages: 80
+  url: /kvant/1976-12/
+  cover: /public/kvant/covers/1976-12.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M416–M420; F428–F432)
+    pages: 26–28
+    url: /kvant/1976-12/zadachnik-kvanta/
