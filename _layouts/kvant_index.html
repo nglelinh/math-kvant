@@ -16,7 +16,7 @@ layout: default
     <div class="thtt-issue-card-body">
       <span class="thtt-issue-badge">{{ item.label }} &middot; {{ item.year }}</span>
       <h3 class="thtt-issue-card-title">{{ item.title }}</h3>
-      <p class="thtt-issue-card-meta">{{ item.pages }} trang &middot; {{ item.articles.size }} chuyên mục</p>
+      <p class="thtt-issue-card-meta">{{ item.pages }} trang{% if item.articles and item.articles.size > 0 %} &middot; {{ item.articles.size }} chuyên mục{% endif %}</p>
     </div>
   </a>
   {% endfor %}

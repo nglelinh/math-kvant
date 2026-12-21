@@ -37,3 +37,18 @@ Nguồn thông tin mục lục và siêu dữ liệu: [Архив журнала
   - S. T. Berkolayko, S. B. Katok (Берколайко С. Т., Каток С. Б.) — *Об одном индуктивном методе доказательства неравенств* — tr. 33
   - *У нас в гостях журнал «Математика»* — tr. 54
   - K. Chimev (Чимев К.) — *О двух действиях с действительными числами* — tr. 55
+
+Mục **Задачник «Кванта»** trong số 8 năm 1970 đăng các bài **F42–F47; M36–M40** (tr. 40) và lời giải **M3–M5** (tr. 42). Xem thông tin số báo tại [kvant.digital — 1970, № 8](https://www.kvant.digital/issues/1970/8/).
+
+## Các bài Toán
+
+### Bài M36–M40 *(tr. 40)*
+
+Nội dung đề bài **M36–M40** hiện chưa được lập chỉ mục đầy đủ để đọc tự động trên trang `kvant.digital` trong đợt trích xuất này. Xem bản gốc tại [kvant.digital — 1970, № 8](https://www.kvant.digital/issues/1970/8/).
+
+## Các bài Vật lý
+
+Các bài vật lý **F42–F47** (tr. 40) và lời giải **M3–M5** (tr. 42) xem tại [kvant.digital — 1970, № 8](https://www.kvant.digital/issues/1970/8/).
+
+---
+*Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1970. — № 8. — С. 40–42. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*
