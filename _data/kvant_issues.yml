@@ -1343,3 +1343,171 @@ issues:
     title: Bài tập Kvant (M476–M480; F488–F492)
     pages: 34–35
     url: /kvant/1977-12/zadachnik-kvanta/
+- slug: 1978-01
+  year: 1978
+  issue: 1
+  label: 1978 № 1
+  title: Kvant 1978 № 1
+  pages: 64
+  url: /kvant/1978-01/
+  cover: /public/kvant/covers/1978-01.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M481–M485; F493–F497)
+    pages: 28–29
+    url: /kvant/1978-01/zadachnik-kvanta/
+- slug: 1978-02
+  year: 1978
+  issue: 2
+  label: 1978 № 2
+  title: Kvant 1978 № 2
+  pages: 64
+  url: /kvant/1978-02/
+  cover: /public/kvant/covers/1978-02.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M486–M490; F498–F502)
+    pages: 26–27
+    url: /kvant/1978-02/zadachnik-kvanta/
+- slug: 1978-03
+  year: 1978
+  issue: 3
+  label: 1978 № 3
+  title: Kvant 1978 № 3
+  pages: 64
+  url: /kvant/1978-03/
+  cover: /public/kvant/covers/1978-03.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M491–M495; F503–F507)
+    pages: 30–31
+    url: /kvant/1978-03/zadachnik-kvanta/
+- slug: 1978-04
+  year: 1978
+  issue: 4
+  label: 1978 № 4
+  title: Kvant 1978 № 4
+  pages: 64
+  url: /kvant/1978-04/
+  cover: /public/kvant/covers/1978-04.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M496–M500; F508–F512)
+    pages: 26–27
+    url: /kvant/1978-04/zadachnik-kvanta/
+- slug: 1978-05
+  year: 1978
+  issue: 5
+  label: 1978 № 5
+  title: Kvant 1978 № 5
+  pages: 64
+  url: /kvant/1978-05/
+  cover: /public/kvant/covers/1978-05.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M501–M505; F513–F517)
+    pages: 22–24
+    url: /kvant/1978-05/zadachnik-kvanta/
+- slug: 1978-06
+  year: 1978
+  issue: 6
+  label: 1978 № 6
+  title: Kvant 1978 № 6
+  pages: 96
+  url: /kvant/1978-06/
+  cover: /public/kvant/covers/1978-06.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M506–M510; F518–F522)
+    pages: 42–43
+    url: /kvant/1978-06/zadachnik-kvanta/
+- slug: 1978-07
+  year: 1978
+  issue: 7
+  label: 1978 № 7
+  title: Kvant 1978 № 7
+  pages: 64
+  url: /kvant/1978-07/
+  cover: /public/kvant/covers/1978-07.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M511–M515; F523–F527)
+    pages: 33–35
+    url: /kvant/1978-07/zadachnik-kvanta/
+- slug: 1978-08
+  year: 1978
+  issue: 8
+  label: 1978 № 8
+  title: Kvant 1978 № 8
+  pages: 64
+  url: /kvant/1978-08/
+  cover: /public/kvant/covers/1978-08.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M516–M520; F528–F532)
+    pages: 33–36
+    url: /kvant/1978-08/zadachnik-kvanta/
+- slug: 1978-09
+  year: 1978
+  issue: 9
+  label: 1978 № 9
+  title: Kvant 1978 № 9
+  pages: 64
+  url: /kvant/1978-09/
+  cover: /public/kvant/covers/1978-09.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M521–M525; F533–F537)
+    pages: 36–38
+    url: /kvant/1978-09/zadachnik-kvanta/
+- slug: 1978-10
+  year: 1978
+  issue: 10
+  label: 1978 № 10
+  title: Kvant 1978 № 10
+  pages: 96
+  url: /kvant/1978-10/
+  cover: /public/kvant/covers/1978-10.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M526–M530; F538–F542)
+    pages: 38–39
+    url: /kvant/1978-10/zadachnik-kvanta/
+- slug: 1978-11
+  year: 1978
+  issue: 11
+  label: 1978 № 11
+  title: Kvant 1978 № 11
+  pages: 64
+  url: /kvant/1978-11/
+  cover: /public/kvant/covers/1978-11.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M531–M535; F543–F547)
+    pages: 18–19
+    url: /kvant/1978-11/zadachnik-kvanta/
+- slug: 1978-12
+  year: 1978
+  issue: 12
+  label: 1978 № 12
+  title: Kvant 1978 № 12
+  pages: 64
+  url: /kvant/1978-12/
+  cover: /public/kvant/covers/1978-12.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M536–M540; F548–F552)
+    pages: 22–23
+    url: /kvant/1978-12/zadachnik-kvanta/
