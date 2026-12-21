@@ -58,7 +58,7 @@ Tất cả các «khoảng cách» mà ta vừa nói đến, cùng với khoản
 
 ### Các tiên đề và những ví dụ đầu tiên
 
-![Ba hình minh họa kiểm tra tiên đề tam giác cho «khoảng cách» được gán trên các cạnh](public/kvant/1970-10/figures/scan-0011.jpg)
+![Ba hình minh họa kiểm tra tiên đề tam giác cho «khoảng cách» được gán trên các cạnh](/public/kvant/1970-10/figures/scan-0011.jpg)
 
 Giả sử ta có một tập hợp $$X$$ nào đó. Ta nói rằng trên $$X$$ đã xác định một *khoảng cách* nếu với mỗi cặp hai phần tử $$a$$ và $$b$$ của $$X$$ ta cho tương ứng một số không âm $$\rho(a, b)$$ — gọi là «khoảng cách từ $$a$$ đến $$b$$» — sao cho ba điều kiện sau đây được thỏa mãn (xem hình 1, a, b, v):
 
@@ -84,7 +84,7 @@ Hãy đọc lại một lần nữa phát biểu của các tiên đề mà hàm
 
 Hãy bắt đầu bằng những ví dụ đơn giản nhất về không gian mêtric.
 
-![Minh họa khoảng cách trên trục số và các trường hợp của bất đẳng thức tam giác](public/kvant/1970-10/figures/scan-0012.jpg)
+![Minh họa khoảng cách trên trục số và các trường hợp của bất đẳng thức tam giác](/public/kvant/1970-10/figures/scan-0012.jpg)
 
 **Ví dụ 1.** $$X$$ là đường thẳng số, tức là tập hợp tất cả các số thực *). Khoảng cách $$\rho$$ được xác định theo công thức
 
@@ -126,7 +126,7 @@ Một ví dụ nữa về khoảng cách không đo bằng kilômét:
 
 ### Các mêtric trên mặt phẳng
 
-![Khoảng cách Euclid giữa hai điểm trên mặt phẳng tọa độ Oxy](public/kvant/1970-10/figures/scan-0013.jpg)
+![Khoảng cách Euclid giữa hai điểm trên mặt phẳng tọa độ Oxy](/public/kvant/1970-10/figures/scan-0013.jpg)
 
 Mải mê với vài ví dụ hơi «lạ» về không gian mêtric, chúng ta đã bỏ qua ví dụ tự nhiên nhất.
 
@@ -194,7 +194,7 @@ Trong trường hợp (4′) ta thu được không gian ba chiều thông thư�
 
 ### Lân cận
 
-![Các r-lân cận của gốc tọa độ O(0, 0) ứng với ba mêtric (4), (5) và (6)](public/kvant/1970-10/figures/scan-0015.jpg)
+![Các r-lân cận của gốc tọa độ O(0, 0) ứng với ba mêtric (4), (5) và (6)](/public/kvant/1970-10/figures/scan-0015.jpg)
 
 Bây giờ hãy trở lại không gian hai chiều trên mặt phẳng $$\mathbb{R}^2$$ và bàn về một cách trực quan để so sánh các khoảng cách khác nhau (4)–(6). Giả sử điểm $$O = (0, 0)$$ là gốc tọa độ. Hãy tìm tập hợp các điểm nằm cách điểm $$O$$ một khoảng nhỏ hơn một số $$r$$ cho trước. Ai cũng biết đó là phần trong của hình tròn tâm $$O$$ bán kính $$r$$ (hình 4, a); dĩ nhiên đang nói đến khoảng cách (4), tức là tập hợp các điểm $$(x, y)$$ sao cho $$x^2 + y^2 < r^2$$. Còn các «hình tròn bán kính $$r$$» sẽ như thế nào nếu xác định khoảng cách theo công thức (5) hoặc (6)? Tập hợp các điểm $$(x, y)$$ thỏa mãn $$\lvert x \rvert + \lvert y \rvert < r$$ là phần trong của hình vuông có các đỉnh $$(0, r)$$, $$(-r, 0)$$, $$(0, -r)$$ và $$(r, 0)$$ (hình 4, b); còn tập hợp các điểm thỏa mãn $$\max\{\lvert x \rvert, \lvert y \rvert\} < r$$ — nói cách khác, đồng thời thỏa mãn $$\lvert x \rvert < r$$ và $$\lvert y \rvert < r$$ — hiển nhiên là phần trong của hình vuông có các đỉnh $$(-r, r)$$, $$(-r, -r)$$, $$(r, -r)$$ và $$(r, r)$$ (hình 4, v).
 
@@ -204,15 +204,15 @@ Thường thì khi nói về không gian mêtric, thay vì dùng cụm từ «h�
 
 Như vậy, trên các hình 4, a, b, v lần lượt vẽ các $$r$$-lân cận của điểm $$(0, 0)$$ khi khoảng cách trên mặt phẳng được cho bởi công thức (4), (5) và (6); không khó hình dung rằng $$r$$-lân cận của bất kỳ điểm $$(x_0, y_0)$$ nào khác trong các không gian mêtric này trông hệt như lân cận của $$(0, 0)$$ — chỉ cần dịch tâm hình tròn hoặc hình vuông đến điểm $$(x_0, y_0)$$.
 
-![r-lân cận trên trục số là đoạn mở độ dài 2r có tâm tại a](public/kvant/1970-10/figures/scan-0015.jpg)
+![r-lân cận trên trục số là đoạn mở độ dài 2r có tâm tại a](/public/kvant/1970-10/figures/scan-0015.jpg)
 
 Hãy xem các $$r$$-lân cận trông ra sao trong những không gian mêtric ta đã nói trước đó. Trong ví dụ 1, $$r$$-lân cận của điểm $$a$$ trên trục số, $$\{x : \lvert x - a \rvert < r\}$$, là đoạn mở độ dài $$2r$$ có trung điểm tại $$a$$ (hình 5). Trong ví dụ 3′, $$20$$-lân cận của Moskva là tập hợp các thành phố có thể bay tới với giá không quá 20 rúp; trong ví dụ 2, $$r$$-lân cận chỉ gồm đúng một điểm nếu $$r \le 1$$, và chứa toàn bộ tập hợp $$X$$ nếu $$r > 1$$.
 
 ### Khoảng cách giữa các hàm
 
-![Lân cận của một đường thẳng qua điểm O theo góc giữa hai đường thẳng](public/kvant/1970-10/figures/scan-0016.jpg)
+![Lân cận của một đường thẳng qua điểm O theo góc giữa hai đường thẳng](/public/kvant/1970-10/figures/scan-0016.jpg)
 
-![Lân cận của một đa giác lồi M_0 trong mêtric Hausdorff rời rạc theo đỉnh](public/kvant/1970-10/figures/scan-0016.jpg)
+![Lân cận của một đa giác lồi M_0 trong mêtric Hausdorff rời rạc theo đỉnh](/public/kvant/1970-10/figures/scan-0016.jpg)
 
 Khoảng cách không chỉ được xác định thuận tiện cho các số hay điểm của mặt phẳng và không gian, mà còn cho nhiều đối tượng toán học khác. Dưới đây là hai ví dụ từ hình học. Trên tập hợp tất cả các đường thẳng đi qua một điểm $$O$$ cho trước, ta có thể lấy số đo góc nhỏ hơn trong các góc tạo bởi hai đường thẳng làm khoảng cách giữa chúng (trên hình 6 minh họa lân cận của một trong các đường thẳng đó). Khoảng cách giữa hai đa giác lồi $$M_1$$ và $$M_2$$ trên mặt phẳng có thể định nghĩa như sau: với mỗi đỉnh của đa giác $$M_1$$ và $$M_2$$, ta tìm khoảng cách *) đến đỉnh gần nhất của đa giác kia, rồi lấy số lớn nhất trong tất cả các số thu được; như vậy, vào trong $$r$$-lân cận của đa giác $$M_0$$ cho trước (hình 7) sẽ gồm các đa giác $$M$$ có mọi đỉnh nằm trong các hình tròn bán kính $$r$$ tâm tại các đỉnh của $$M_0$$, sao cho trong mỗi hình tròn có ít nhất một đỉnh của $$M$$; hãy kiểm tra rằng tập hợp các đa giác lồi với khoảng cách như thế là một không gian mêtric.
 
@@ -226,9 +226,9 @@ Giả sử chẳng hạn $$x$$ biến thiên trên đoạn $$0 \le x \le \frac{\
 
 *) Ở đây hiểu là khoảng cách «thông thường» (4).
 
-![Dải rộng 2r quanh đồ thị hàm f biểu diễn r-lân cận theo khoảng cách (7)](public/kvant/1970-10/figures/scan-0017.jpg)
+![Dải rộng 2r quanh đồ thị hàm f biểu diễn r-lân cận theo khoảng cách (7)](/public/kvant/1970-10/figures/scan-0017.jpg)
 
-![Diện tích giữa hai đồ thị hàm f_1 và f_2 biểu diễn khoảng cách (8)](public/kvant/1970-10/figures/scan-0017.jpg)
+![Diện tích giữa hai đồ thị hàm f_1 và f_2 biểu diễn khoảng cách (8)](/public/kvant/1970-10/figures/scan-0017.jpg)
 
 Đối với hai hàm cụ thể của chúng ta,
 
@@ -278,7 +278,7 @@ Các khái niệm giới hạn và hàm liên tục chắc chắn sẽ còn đư
 
 *) Tức là một hàm số có miền xác định $$X$$ và nhận giá trị trong $$Y$$ (xem bài báo của A. N. Kolmogorov «Hàm số là gì», *Kvant*, № 1).
 
-![Minh họa hai lân cận rời nhau trong không gian mêtric với mêtric (4) và (6)](public/kvant/1970-10/figures/scan-0019.jpg)
+![Minh họa hai lân cận rời nhau trong không gian mêtric với mêtric (4) và (6)](/public/kvant/1970-10/figures/scan-0019.jpg)
 
 Lý thuyết không gian mêtric, ra đời vào đầu thế kỷ XX trong các công trình của Fréchet và Hausdorff (cuốn sách tuyệt vời *Mengenlehre* của ông đã được dịch sang tiếng Nga *)), hiện được trình bày trong những chương đầu của các giáo trình mang các nhan đề đại loại như «Các yếu tố giải tích hàm», «Nhập môn lý thuyết tập hợp và hàm số», «Cơ sở giải tích hiện đại», «Không gian tôpô». Dĩ nhiên, phần lớn lý thuyết này gắn với khái niệm giới hạn chỉ thực sự có nội dung phong phú đối với những không gian có vô số điểm. Nhưng đồng thời khái niệm tổng quát về «khoảng cách» cũng hữu ích cho một số bài toán về tập hữu hạn; đặc biệt, «khoảng cách giữa các từ» mà ta nhắc tới ở đầu bài viết đã trở thành một công cụ cực kỳ thuận tiện trong lý thuyết mã sửa lỗi đang phát triển mạnh mẽ hiện nay. Với những ai muốn tìm hiểu kỹ hơn về lý thuyết không gian mêtric, chúng tôi giới thiệu cuốn sách nhỏ của Yu. A. Shreider **) *«Khoảng cách là gì?»*.
 
@@ -308,7 +308,7 @@ b) Chứng minh rằng nếu $$\rho(M_1, M_2) \le r_1 - r_2$$ thì $$r_2$$-lân 
 
 Chẳng hạn, tập hợp các điểm đen trên hình 11, a là một $$\frac{1}{10}$$-lưới đối với đoạn thẳng $$[0, 1]$$ trên trục số với khoảng cách thông thường (1). Dĩ nhiên nó cũng là một $$\varepsilon$$-lưới với mọi $$\varepsilon \ge \frac{1}{10}$$.
 
-![Minh họa lưới 1/10 trên đoạn [0, 1] và trên hình vuông đơn vị](public/kvant/1970-10/figures/p1-fig11.png)
+![Minh họa lưới 1/10 trên đoạn [0, 1] và trên hình vuông đơn vị](/public/kvant/1970-10/figures/p1-fig11.png)
 
 Trên hình 11, b, tập hợp các điểm đen là một $$\frac{1}{10}$$-lưới đối với hình vuông $$[0, 1] \times [0, 1]$$ trên mặt phẳng $$Oxy$$ với khoảng cách (6). Với những giá trị $$\varepsilon$$ nào thì chính tập hợp này là một $$\varepsilon$$-lưới theo các khoảng cách (4) và (5) trên cùng hình vuông đó?
 
@@ -356,7 +356,7 @@ Trong những điều kiện khác thường, khi đôi mắt nhận được th
 
 Hãy phân tích kỹ hơn sơ đồ quang học của thí nghiệm này. Khi chưa có tấm bưu thiếp đục lỗ trước mắt, mọi điểm của thị trường đều gửi tia sáng vào mắt qua toàn bộ đồng tử (hình 1, a), và từ mỗi điểm của đồng tử ánh sáng phân bố khắp toàn bộ võng mạc (hình 1, b). Nếu đặt tấm bưu thiếp có lỗ trước mắt, mỗi điểm của thị trường sẽ được tạo ảnh bởi các tia đi qua một phần nhỏ của đồng tử. Các điểm ở phía trên của thị trường tạo ảnh qua các tia đi qua phần dưới của đồng tử, còn các điểm ở phía dưới — qua phần trên. Khi dùng cạnh tấm bưu thiếp che phần dưới đồng tử, ta làm tối phần trên của thị trường và thấy cạnh tấm bìa hạ xuống từ phía trên. Dễ dàng hiểu rằng thí nghiệm đầy hiệu ứng này chẳng hề phụ thuộc vào đường đi của tia sáng bên trong mắt và không thể làm bằng chứng cho việc ảnh trên võng mạc bị lộn ngược. Thị trường đã được hình thành *trước* đồng tử rồi. Có thể dễ dàng kiểm chứng điều này bằng cách đặt một tấm kính mờ vào vị trí của mắt.
 
-![Sơ đồ quang học thí nghiệm với tấm bưu thiếp đục lỗ: (a) không có lỗ, (b) có lỗ nhỏ trước mắt](public/kvant/1970-10/figures/scan-0029.jpg)
+![Sơ đồ quang học thí nghiệm với tấm bưu thiếp đục lỗ: (a) không có lỗ, (b) có lỗ nhỏ trước mắt](/public/kvant/1970-10/figures/scan-0029.jpg)
 
 Thí nghiệm thứ hai cho thấy thị giác xử lý thông tin mâu thuẫn như thế nào. Hãy cuộn một tờ giấy thành ống đường kính khoảng 2 cm và dùng một mắt nhìn qua ống vào các vật ở phía trước. Trước mắt kia, đặt lòng bàn tay ở khoảng cách 10–15 cm trước mặt, áp sát vào thành ống. Bạn sẽ nhìn thấy rõ rệt một lỗ thủng xuyên qua lòng bàn tay mình, qua đó hiện ra các vật xung quanh. Hình ảnh phần giữa lòng bàn tay đã bị hình ảnh mà mắt nhìn thấy qua ống lấn át hoàn toàn.
 
@@ -364,11 +364,11 @@ Một thí nghiệm tinh tế hơn với thông tin khác nhau cho mắt phải 
 
 Thí nghiệm tiếp theo được thể hiện trên hình 2, a và hình 2, b. Trên hình 2, a là ảo giác quen thuộc về một đường thẳng bị gãy khúc khi cắt qua một dải đen. Nhưng ít ai biết rằng chỉ cần vẽ thêm một cái tời và vật nặng đang được kéo lên (hình 2, b), qua đó gợi ý cho ý thức rằng đường thẳng ấy là một sợi cáp căng, thì ảo giác gãy khúc lập tức biến mất.
 
-![Ảo giác đường thẳng bị gãy qua dải đen (a) và khi bổ sung hình cái tời kéo vật nặng (b)](public/kvant/1970-10/figures/scan-0030.jpg)
+![Ảo giác đường thẳng bị gãy qua dải đen (a) và khi bổ sung hình cái tời kéo vật nặng (b)](/public/kvant/1970-10/figures/scan-0030.jpg)
 
 Thí nghiệm cuối cùng liên quan đến tình huống khi ý thức được phép lựa chọn khi diễn giải hình ảnh. Trên hình 3 là hai bức ảnh chụp một phần cảnh quan Mặt Trăng ở vùng Biển Mưa và dãy núi Apennine. Trên một bức ảnh bạn thấy các núi vòng Mặt Trăng, còn trên bức kia lại thấy các hố trũng vòng, địa hình bị lộn trái ra ngoài. Hãy xoay ngược tạp chí lại, hiện tượng đảo ngược địa hình sẽ xảy ra trên bức ảnh còn lại. Hãy để ý rằng hai bức ảnh này hoàn toàn giống hệt nhau, chỉ có một bức bị đặt ngược.
 
-![Hai bức ảnh giống hệt nhau của vùng Biển Mưa và dãy Apennine trên Mặt Trăng nhưng đặt ngược chiều nhau gây ảo giác đảo ngược địa hình](public/kvant/1970-10/figures/scan-0031.jpg)
+![Hai bức ảnh giống hệt nhau của vùng Biển Mưa và dãy Apennine trên Mặt Trăng nhưng đặt ngược chiều nhau gây ảo giác đảo ngược địa hình](/public/kvant/1970-10/figures/scan-0031.jpg)
 
 Hiệu ứng đảo ngược địa hình thường xảy ra khi quan sát Mặt Trăng qua kính thiên văn. Các phi hành gia từng đặt chân lên Mặt Trăng cũng gặp khó khăn thực sự trong việc cảm nhận đúng địa hình thiếu phối cảnh không gian (phối cảnh khí quyển) trong điều kiện độ tương phản của cảnh quan rất cao. Hiệu ứng đảo ngược chiều chuyển động có thể quan sát khi nhìn bóng (hình chiếu) của một ăng-ten radar đang quay: bạn sẽ có cảm giác vào vài thời điểm ăng-ten đột ngột đổi chiều quay. Trước đây người ta từng khuyến nghị quan sát hiện tượng này trên bóng của một cối xay gió.
 
@@ -415,7 +415,7 @@ $$\frac{2}{5} \leqslant \frac{m}{n} \leqslant \frac{3}{5}.$$
 
 **Ф58.** Trong một từ trường, một chiếc vòng có đường kính $$d$$ và điện trở $$r$$ rơi từ độ cao lớn. Mặt phẳng của vòng luôn nằm ngang. Tìm vận tốc rơi ổn định của vòng, biết rằng cảm ứng từ của từ trường biến thiên theo độ cao theo quy luật $$B = B_0(1 + \alpha h)$$. (Lớp X)
 
-![Hình 1. Khung lập phương bằng dây dẫn với hai đỉnh đối diện A và B (cho bài toán Ф59)](public/kvant/1970-10/figures/scan-0037.jpg)
+![Hình 1. Khung lập phương bằng dây dẫn với hai đỉnh đối diện A và B (cho bài toán Ф59)](/public/kvant/1970-10/figures/scan-0037.jpg)
 
 **Ф59.** Cần cắt bỏ cạnh nào của một khung lập phương bằng dây dẫn để điện trở giữa hai điểm $$A$$ và $$B$$ (xem hình vẽ) thay đổi nhiều nhất? Điện trở của mọi cạnh hình lập phương đều bằng nhau. (Lớp VIII)
 
@@ -461,7 +461,7 @@ Trong các bảng ở các hình 1—4:
 - Cột IV — *tôi* có số que diêm *lẻ*, *đến lượt tôi*.
 - Cột V — *tôi* có số que diêm *lẻ*, *đến lượt anh ta*.
 
-![Hình 1. Bảng các trạng thái và nước đi có thể của trò chơi với m = 2](public/kvant/1970-10/figures/scan-0039.jpg)
+![Hình 1. Bảng các trạng thái và nước đi có thể của trò chơi với m = 2](/public/kvant/1970-10/figures/scan-0039.jpg)
 
 Các mũi tên màu chỉ cách người chơi có thể đi: người đến lượt ở ô nào thì có thể đi theo bất kỳ mũi tên nào xuất phát từ ô đó. Chẳng hạn, ô ngoài cùng bên trái ở hàng số 5 (ô xám) tương ứng với trạng thái khi *trên bàn còn 5 que diêm, tôi có số que diêm chẵn và đến lượt tôi*, và hai mũi tên đi ra từ ô đó chỉ ra những trạng thái mà *tôi* có thể chuyển trò chơi tới bằng một nước đi.
 
@@ -485,7 +485,7 @@ Vì mọi mũi tên trong bảng đều hướng từ dưới lên trên, quy lu
 
 Trong trường hợp của ta ($$m = 2$$), để điền các ô của hàng thứ $$n$$, chỉ cần biết các ô của hàng thứ $$(n - 1)$$ và hàng thứ $$(n - 2)$$ được điền như thế nào. Thực ra hoàn toàn không cần vẽ hết mọi mũi tên như trên hình 1. Chỉ cần vẽ riêng (trên một mảnh giấy can) một «mẫu dò» (шаблон) — tập hợp các mũi tên xuất phát từ các ô của một hàng — rồi đặt mẫu dò đó lần lượt lên từng hàng của bảng và điền các chữ **В**, **П** theo quy tắc đóng khung ở trên. Trên hình 2 trình bày thời điểm khi ta đã điền xong toàn bộ bảng đến hàng thứ 5 và sẵn sàng điền hàng thứ 6. Bằng cách đó, có thể điền bảng đến bất kỳ vị trí nào, chẳng hạn đến hàng thứ 25, rồi xem chữ nào đứng ở vị trí đầu tiên của hàng thứ 25. Nếu đó là **В**, thì ở trò chơi bắt đầu với $$25$$ que diêm, người đi trước thắng; còn nếu là **П**, thì người đi trước thua.
 
-![Hình 2. Bảng các trạng thái thắng và thua của trò chơi với m = 2 và mẫu dò](public/kvant/1970-10/figures/scan-0040.jpg)
+![Hình 2. Bảng các trạng thái thắng và thua của trò chơi với m = 2 và mẫu dò](/public/kvant/1970-10/figures/scan-0040.jpg)
 
 Trên thực tế, không cần điền bảng quá hàng thứ năm. Lý do là hàng thứ 4 trùng với hàng số 0, và hàng thứ 5 trùng với hàng thứ nhất. Do đó hàng thứ 6 chắc chắn phải trùng với hàng thứ 2 (vì mỗi hàng hoàn toàn được xác định bởi hai hàng đứng ngay trước nó). Khi đó hàng thứ 7 trùng với hàng thứ 3, hàng thứ 8 trùng với hàng thứ 4, hàng thứ 9 trùng với hàng thứ 5, v.v. Các hàng lặp lại với chu kỳ $$4$$, suy ra mọi hàng có số thứ tự:
 - $$4k$$ là **ВВПП**;
@@ -509,7 +509,7 @@ Cũng để ý rằng mẫu dò không đổi nếu ta hoán vị cột II với
 
 Bây giờ cho $$m = 3$$. Bảng vẫn gồm bốn cột như trước. Mẫu dò thay đổi (xem hình 3). Bây giờ mỗi hàng phụ thuộc vào ba hàng đứng trước nó. Quy tắc điền các chữ **В** và **П** vẫn áp dụng đúng như trang 39. Khi điền các chữ, ta thấy chu kỳ gồm tám hàng. Đặc biệt, hàng thứ 25 trùng với hàng thứ nhất: **ПВВП**.
 
-![Hình 3. Bảng cho trò chơi với m = 3](public/kvant/1970-10/figures/scan-0041.jpg)
+![Hình 3. Bảng cho trò chơi với m = 3](/public/kvant/1970-10/figures/scan-0041.jpg)
 
 Như vậy, trong trường hợp $$m = 3$$ và $$N = 25$$, ta được đáp số sau:
 
@@ -517,9 +517,9 @@ Như vậy, trong trường hợp $$m = 3$$ và $$N = 25$$, ta được đáp s�
 
 Trường hợp tổng quát được khảo sát tương tự. Độ dài chu kỳ hóa ra bằng $$m + 2$$ nếu $$m$$ chẵn, và bằng $$2m + 2$$ nếu $$m$$ lẻ. Các chu kỳ này được biểu diễn trên các hình 4a và 4b. Các mẫu dò cho $$m = 8$$ và $$m = 9$$ giúp hiểu rõ mẫu dò sẽ như thế nào trong trường hợp tổng quát. Vẽ mũi tên ở đây không tiện. Các ô được tô cùng một màu biểu thị những trạng thái mà người chơi có thể đi tới từ ô chứa chấm tròn cùng màu. Quy tắc điền các chữ **В** và **П** vẫn giống hệt như ở trang 39. Việc kiểm tra rằng các chu kỳ quả thực đúng như vậy xin dành lại cho bạn đọc. Chỉ lưu ý thêm: để chắc chắn chu kỳ sẽ lặp lại, cần kiểm tra việc điền chữ ở tất cả các hàng của chu kỳ thứ nhất và ở $$m$$ hàng đầu tiên của chu kỳ thứ hai.
 
-![Hình 4a. Bảng cho trò chơi với m chẵn và mẫu dò cho m = 8](public/kvant/1970-10/figures/scan-0041.jpg)
+![Hình 4a. Bảng cho trò chơi với m chẵn và mẫu dò cho m = 8](/public/kvant/1970-10/figures/scan-0041.jpg)
 
-![Hình 4b. Bảng cho trò chơi với m lẻ và mẫu dò cho m = 9](public/kvant/1970-10/figures/scan-0042.jpg)
+![Hình 4b. Bảng cho trò chơi với m lẻ và mẫu dò cho m = 9](/public/kvant/1970-10/figures/scan-0042.jpg)
 
 Như ta thấy, khi $$m$$ lớn, trong phần lớn trường hợp *ai đi trước thì người đó thắng*. Tất cả các chữ vi phạm quy luật này trên các hình 4a và 4b đều được khoanh tròn. Vậy, *người đi trước chỉ thua trong các trường hợp sau:*
 
@@ -551,11 +551,11 @@ Sẽ thuận tiện nếu ta bổ sung thêm các tính chất sau của tứ di
 
 và chứng minh các tính chất (1)—(9) tương đương theo thứ tự như trên sơ đồ (hình trang 43).
 
-![Hình 5. Hình trải của tứ diện là một tam giác nhọn với các đường trung bình](public/kvant/1970-10/figures/scan-0043.jpg)
+![Hình 5. Hình trải của tứ diện là một tam giác nhọn với các đường trung bình](/public/kvant/1970-10/figures/scan-0043.jpg)
 
-![Hình 6. Hình trải của tứ diện ABCD thành lục giác D1AD2BD3C](public/kvant/1970-10/figures/scan-0043.jpg)
+![Hình 6. Hình trải của tứ diện ABCD thành lục giác D1AD2BD3C](/public/kvant/1970-10/figures/scan-0043.jpg)
 
-![Sơ đồ suy luận tương đương giữa các tính chất (1)–(9) của tứ diện](public/kvant/1970-10/figures/scan-0043.jpg)
+![Sơ đồ suy luận tương đương giữa các tính chất (1)–(9) của tứ diện](/public/kvant/1970-10/figures/scan-0043.jpg)
 
 Đa số trong mười hai định lý được biểu thị bằng các mũi tên ở đây gần như hiển nhiên. Ta sẽ chứng minh lần lượt.
 
@@ -581,11 +581,11 @@ Chỉ còn phải chứng minh $$(1) \Rightarrow (9)$$. Chỗ này hóa ra là p
 
 $$(1) \Rightarrow (9)$$. Để ý rằng nếu $$p_1$$ và $$p_2$$ là hai mặt phẳng song song, $$AK$$ và $$BH$$ là hai đoạn thẳng có hai đầu mút $$A, B$$ nằm trong $$p_1$$ và hai đầu mút $$K, H$$ nằm trong $$p_2$$, thì $$AK$$ và $$BH$$ bằng nhau khi và chỉ khi các hình chiếu của chúng lên mặt phẳng $$p_1$$ (hoặc $$p_2$$) bằng nhau. Điều này dễ dàng chứng minh bằng định lý Pythagoras (hình 7).
 
-![Hình 7. Hai đoạn thẳng AK và BH giữa hai mặt phẳng song song p1 và p2](public/kvant/1970-10/figures/scan-0044.jpg)
+![Hình 7. Hai đoạn thẳng AK và BH giữa hai mặt phẳng song song p1 và p2](/public/kvant/1970-10/figures/scan-0044.jpg)
 
-![Hình 8a. Tứ diện trong không gian](public/kvant/1970-10/figures/scan-0044.jpg)
+![Hình 8a. Tứ diện trong không gian](/public/kvant/1970-10/figures/scan-0044.jpg)
 
-![Hình 8b. Hình chiếu của tứ diện lên mặt phẳng p1](public/kvant/1970-10/figures/scan-0044.jpg)
+![Hình 8b. Hình chiếu của tứ diện lên mặt phẳng p1](/public/kvant/1970-10/figures/scan-0044.jpg)
 
 Kẻ hai mặt phẳng song song $$p_1$$ và $$p_2$$ lần lượt đi qua hai cạnh $$AB$$ và $$CD$$ của tứ diện. Gọi $$C_1$$ và $$D_1$$ là hình chiếu của $$C$$ và $$D$$ lên mặt phẳng $$p_1$$ (hình 8a), $$O$$ là giao điểm của $$C_1 D_1$$ và $$AB$$. Nếu diện tích $$\triangle CAD$$ và $$\triangle CBD$$ bằng nhau, thì các đường cao $$AK$$ và $$BH$$ của hai tam giác đó bằng nhau, suy ra các hình chiếu của các đường cao này lên $$p_1$$ cũng bằng nhau: $$AK_1 = BH_1$$, do đó $$AO = OB$$ (hình 8b); từ đó đặc biệt suy ra hai điểm $$A$$ và $$B$$ nằm về hai phía khác nhau đối với đường thẳng $$C_1 D_1$$. Hoàn toàn tương tự, vì diện tích $$\triangle ACB$$ và $$\triangle ADB$$ bằng nhau nên $$C_1 O = D_1 O$$. Suy ra $$AC_1 BD_1$$ là một hình bình hành, tức là $$AC_1 = BD_1$$ và $$C_1 B = D_1 A$$, từ đó $$AC = BD$$ và $$BC = AD$$. Chứng minh tương tự được $$AB = CD$$, do đó $$AC_1 BD_1$$ là một hình chữ nhật.
 
@@ -597,13 +597,13 @@ Kẻ hai mặt phẳng song song $$p_1$$ và $$p_2$$ lần lượt đi qua hai c
 
 Ký hiệu các hình tròn tâm $$A, B, C, D$$ tại các đỉnh của tứ giác đã cho $$ABCD$$ là $$K_A, K_B, K_C, K_D$$, với bán kính tương ứng là $$r_A, r_B, r_C, r_D$$. Giả sử khẳng định của bài toán là sai. Khi đó *mỗi hình tròn đều phải có điểm chung với phần tam giác đối diện với nó mà không bị ba hình tròn kia che phủ*: chẳng hạn, $$K_A$$ phải chứa những điểm của $$\triangle BCD$$ không bị bất kỳ hình tròn nào trong $$K_B, K_C, K_D$$ che phủ. Gọi $$O$$ là giao điểm hai đường chéo. Theo giả thiết phản chứng, ta sẽ chứng minh rằng $$r_A \geqslant OA$$, tức là hình tròn $$K_A$$ chứa điểm $$O$$. Phần còn lại đã rõ ràng: hoàn toàn tương tự có thể chứng minh điểm $$O$$ cũng thuộc $$K_B$$ và $$K_C$$, và từ đó dễ thấy ba hình tròn này phủ kín $$\triangle ABC$$. Hãy xem các hình 9 và 10: nếu $$OL$$ và $$ON$$ là các đường vuông góc hạ xuống các đường thẳng $$AB$$ và $$BC$$, thì $$K_A$$ phủ $$\triangle OAL$$, $$K_C$$ phủ $$\triangle OCN$$, $$K_B$$ phủ $$\triangle OBL$$ và $$\triangle OBN$$, mà bốn tam giác vuông này chắc chắn phủ kín $$\triangle ABC$$, ngay cả khi một trong hai tam giác $$AOB$$ hoặc $$OBC$$ là tam giác tù (như trên hình 10). Ta đi đến mâu thuẫn với giả thiết phản chứng, vậy khẳng định của bài toán đúng.
 
-![Hình 9. Phủ tam giác ABC bằng ba hình tròn KA, KB, KC](public/kvant/1970-10/figures/scan-0045.jpg)
+![Hình 9. Phủ tam giác ABC bằng ba hình tròn KA, KB, KC](/public/kvant/1970-10/figures/scan-0045.jpg)
 
-![Hình 10. Trường hợp một trong hai tam giác AOB hoặc OBC tù](public/kvant/1970-10/figures/scan-0045.jpg)
+![Hình 10. Trường hợp một trong hai tam giác AOB hoặc OBC tù](/public/kvant/1970-10/figures/scan-0045.jpg)
 
-![Hình 11a. Bổ đề — điểm F nằm ngoài hình tròn KR](public/kvant/1970-10/figures/scan-0045.jpg)
+![Hình 11a. Bổ đề — điểm F nằm ngoài hình tròn KR](/public/kvant/1970-10/figures/scan-0045.jpg)
 
-![Hình 11b. Bổ đề — điểm F nằm trong hình tròn KR](public/kvant/1970-10/figures/scan-0045.jpg)
+![Hình 11b. Bổ đề — điểm F nằm trong hình tròn KR](/public/kvant/1970-10/figures/scan-0045.jpg)
 
 Vậy chỉ còn phải chứng minh $$r_A \geqslant OA$$. Ta sẽ cần bổ đề gần như hiển nhiên sau đây.
 
@@ -611,7 +611,7 @@ Vậy chỉ còn phải chứng minh $$r_A \geqslant OA$$. Ta sẽ cần bổ đ
 a) chân $$F$$ của đường vuông góc $$SF$$ hạ từ $$S$$ xuống đường thẳng $$PR$$, nếu điểm $$F$$ nằm ngoài hình tròn $$K_R$$ (hình 11a);
 b) giao điểm $$E$$ của đường tròn $$K_R$$ với đoạn thẳng $$PR$$, nếu điểm $$F$$ nằm trong hình tròn $$K_R$$ (hình 11b). (Ở đây điều quan trọng là góc $$QRS$$ của tứ giác nhỏ hơn $$180^\circ$$; việc chứng minh bổ đề xin dành cho bạn đọc.)
 
-![Hình 12. Dựng hình cho chứng minh rA >= OA trong bài toán M10](public/kvant/1970-10/figures/scan-0046.jpg)
+![Hình 12. Dựng hình cho chứng minh rA >= OA trong bài toán M10](/public/kvant/1970-10/figures/scan-0046.jpg)
 
 Có thể giả sử $$\angle AOB \leqslant 90^\circ$$ (nếu không ta xét $$D$$ thay cho $$B$$). Kẻ $$BB_1 \perp AC$$, $$AA_1 \perp BD$$, $$B_1 A_2 \perp BD$$ (hình 12). Giả sử $$r_A < OA$$ và $$E$$ là điểm của $$K_A$$ gần $$O$$ nhất (nó nằm trên đoạn $$OA$$ với $$AE = r_A$$), $$EM$$ là đường vuông góc hạ từ $$E$$ xuống $$BD$$. Rõ ràng khi đó $$AM > AE$$. Ta sẽ chứng minh rằng tuy nhiên $$r_A > AM$$, từ đó suy ra giả thiết ($$r_A < OA$$) là sai.
 
@@ -631,7 +631,7 @@ $$t_1 = \frac{\pi \cdot 2l}{2v} = \frac{\pi l}{v}.$$
 
 Sau va chạm, quả cầu bên trái có vận tốc $$2v$$, còn quả cầu bên phải có vận tốc $$v$$.
 
-![Hình 13. Hai quả cầu quay quanh O và O1 với bán kính l và 2l](public/kvant/1970-10/figures/scan-0047.jpg)
+![Hình 13. Hai quả cầu quay quanh O và O1 với bán kính l và 2l](/public/kvant/1970-10/figures/scan-0047.jpg)
 
 Lần va chạm thứ hai xảy ra sau lần thứ nhất một khoảng thời gian
 
@@ -673,7 +673,7 @@ $$N = \left[\frac{t - t_1}{t_0}\right] + 1 + \left[\frac{t - t_1}{t_0}\right] + 
 
 *(Chú thích của người dịch: Trong công thức giữa của bản in gốc xuất hiện $$(t_1 + t_2)$$ thay cho $$t_0 = t' + t'' = \frac{6\pi l}{v}$$, còn biểu thức cuối cùng tính đúng với $$6\pi l$$.)*
 
-![Hình 14. Hai bình trụ giống nhau có pít-tông nối nhau](public/kvant/1970-10/figures/scan-0048.jpg)
+![Hình 14. Hai bình trụ giống nhau có pít-tông nối nhau](/public/kvant/1970-10/figures/scan-0048.jpg)
 
 **Ф13.** Hai bình trụ giống nhau có pít-tông được nối với nhau bằng một ống (hình 14). Trong các bình trụ có nước. Lên trên hai pít-tông, người ta đặt hai chiếc cốc hình trụ giống hệt nhau chứa lượng nước bằng nhau. Sau đó thả vào một cốc vật có khối lượng $$m$$, vào cốc kia vật có khối lượng $$M$$, cả hai đều không chìm.
 
@@ -701,7 +701,7 @@ $$x = y + \Delta x_2 - \Delta x_1 = \frac{(M - m)(S_1 - S_2)}{\rho S_1 S_2}.$$
 
 **Ф14.** Hai ống có tiết diện $$S_1$$ và $$S_2$$ được nối với nhau và bịt kín bằng hai pít-tông có khối lượng $$m_1$$ và $$m_2$$ (hình 15). Sau một vụ nổ trong khoảng không gian giữa hai pít-tông, chúng bắn văng ra khỏi ống. Một pít-tông văng ra với vận tốc $$v$$. Hỏi pít-tông thứ hai văng ra với vận tốc bao nhiêu nếu: a) hai ống được gắn chặt không chuyển động được; b) hai ống không gắn chặt và tổng khối lượng của chúng bằng $$M$$? Bỏ qua ma sát giữa pít-tông và thành ống.
 
-![Hình 15. Hai ống nối nhau bịt bởi hai pít-tông m1 và m2](public/kvant/1970-10/figures/scan-0049.jpg)
+![Hình 15. Hai ống nối nhau bịt bởi hai pít-tông m1 và m2](/public/kvant/1970-10/figures/scan-0049.jpg)
 
 *Lời giải.* Trước hết xét trường hợp ống được gắn chặt. Áp suất khí tác dụng lên hai pít-tông là như nhau, do đó các áp lực tỷ lệ với diện tích hai pít-tông. Vì các lực này tác dụng lên hai pít-tông trong cùng một khoảng thời gian (ta giả thiết rằng sau khi một pít-tông văng ra khỏi ống, áp suất lên pít-tông thứ hai giảm đột ngột xuống bằng áp suất bên ngoài), tỷ số các lực trung bình tác dụng lên hai pít-tông bằng tỷ số diện tích của chúng. Điều này cho phép tìm tỷ số động lượng của hai pít-tông sau khi văng ra. Động lượng ban đầu của hai pít-tông bằng không, còn độ biến thiên động lượng bằng lực trung bình nhân với thời gian vụ nổ. Vì vậy, tỷ số động lượng của hai pít-tông sau khi văng ra bằng tỷ số lực trung bình tác dụng lên chúng, tức là bằng tỷ số diện tích hai pít-tông.
 
@@ -771,13 +771,13 @@ $$v = \sqrt{\frac{2Wg}{p}\left(t - \frac{W}{2k^2 g p}\right)}.$$
 
 Vận tốc ô tô tăng vô hạn theo thời gian. Đồ thị phụ thuộc $$v(t)$$ được vẽ trên hình 16.
 
-![Hình 16. Đồ thị vận tốc v(t) của ô tô theo thời gian](public/kvant/1970-10/figures/scan-0051.jpg)
+![Hình 16. Đồ thị vận tốc v(t) của ô tô theo thời gian](/public/kvant/1970-10/figures/scan-0051.jpg)
 
 Thế còn các ô tô ngoài thực tế? Chúng không thể đạt tới vận tốc quá lớn như vậy. Ta đã bỏ qua điều gì? Thứ nhất, công suất động cơ ô tô thường không phải là hằng số, nên lúc mới khởi hành khi công suất chưa lớn, bánh xe không bị trượt. Thứ hai, ta đã bỏ qua lực cản không khí có thể rất lớn khi xe chạy nhanh, cũng như tổn hao công suất trong các cơ cấu truyền động và ma sát lăn giữa bánh xe và mặt đường. Hãy thử nghĩ xem việc tính đến các yếu tố đó sẽ làm thay đổi các phương trình (1) và (2) như thế nào.
 
 **Ф17.** Giữa hai bản của một tụ điện phẳng đã nối tắt, người ta đặt một tấm kim loại mang điện tích $$q$$. Tấm được dịch chuyển song song với chính nó một đoạn $$x$$ (hình 17). Hỏi có bao nhiêu điện tích chạy qua mạch ngoài của tụ điện nếu khoảng cách giữa hai bản tụ là $$d$$?
 
-![Hình 17. Tụ điện phẳng nối tắt có tấm mang điện q ở giữa](public/kvant/1970-10/figures/scan-0051.jpg)
+![Hình 17. Tụ điện phẳng nối tắt có tấm mang điện q ở giữa](/public/kvant/1970-10/figures/scan-0051.jpg)
 
 *Lời giải.* Để giải bài toán, cần biết một tấm phẳng lớn tích điện đều tạo ra điện trường như thế nào (lớn so với khoảng cách từ tấm đến điểm đang xét). Ta xuất phát từ việc điện trường trong tụ điện phẳng bằng $$\frac{u}{d} = \frac{Q}{C d} = \frac{Q}{\varepsilon_0 S}$$, trong đó $$C$$ là điện dung tụ điện, $$u$$ là hiệu điện thế giữa hai bản, $$Q$$ là điện tích tụ điện, $$S$$ là diện tích mỗi bản, $$d$$ là khoảng cách giữa hai bản và $$\varepsilon_0$$ là hằng số điện. Nhưng điện trường trong tụ điện bằng tổng các điện trường do từng bản tạo ra. Điều đó nghĩa là mỗi bản tụ tạo ra điện trường bằng $$\frac{1}{2}\frac{Q}{\varepsilon_0 S}$$. Một tấm phẳng lớn tích điện đều đơn lẻ cũng phải tạo ra điện trường như vậy.
 
@@ -791,7 +791,7 @@ $$E_2 = \frac{Q}{\varepsilon_0 S} - \frac{1}{2}\frac{q}{\varepsilon_0 S} = \frac
 
 [^1]: Không khó để tổng quát hóa bài toán cho trường hợp tổng điện tích trên hai bản tụ khác không. Đáp số trong trường hợp này vẫn không đổi.
 
-![Hình 18. Phân bố điện trường trong tụ điện phẳng nối tắt khi đặt bản mang điện q](public/kvant/1970-10/figures/scan-0052.jpg)
+![Hình 18. Phân bố điện trường trong tụ điện phẳng nối tắt khi đặt bản mang điện q](/public/kvant/1970-10/figures/scan-0052.jpg)
 
 Công cần thiết để dịch chuyển một điện tích dương đơn vị từ bản này sang bản kia của tụ điện bằng $$A = E_1 d_1 + E_2 d_2$$. Nhưng vì tụ điện đã nối tắt nên hiệu điện thế giữa hai bản bằng không. Do đó $$E_1 d_1 + E_2 d_2 = 0$$, hay
 
@@ -887,7 +887,7 @@ Sử dụng hình 1, hãy giải bất phương trình $$\cos x \geqslant a$$ v�
 - nếu $$a = 1$$, thì $$x = 2k\pi$$;
 - nếu $$a > 1$$, thì vô nghiệm. ($$k = 0, \pm 1, \dots$$)
 
-![Hình 1. Đường tròn lượng giác minh họa nghiệm của bất phương trình cos x >= a](public/kvant/1970-10/figures/scan-0054.jpg)
+![Hình 1. Đường tròn lượng giác minh họa nghiệm của bất phương trình cos x >= a](/public/kvant/1970-10/figures/scan-0054.jpg)
 
 ### 2. Đừng vội kết luận
 
@@ -1068,7 +1068,7 @@ $$2\sqrt{x + a} > x + 1. \tag{9}$$
 1. $$x + 1 < 0$$ hay $$x < -1$$ — bất phương trình (9) tự động được thỏa mãn. Trên hình 2, phần tương ứng của tập xác định được tô màu cam và ký hiệu là I.
 2. $$x + 1 \geqslant 0$$ hay $$x \geqslant -1$$. Trong trường hợp này có thể bình phương hai vế của (9). Ta thu được $$4(x + a) > x^2 + 2x + 1$$, từ đó $$a > \frac{1}{4}(x - 1)^2$$. Trên hình 2, parabol $$a = \frac{1}{4}(x - 1)^2$$ được vẽ nét đứt và chỉ với $$x \geqslant -1$$ (ứng với điều kiện trường hợp 2). Miền mà $$a > \frac{1}{4}(x - 1)^2$$ trên hình 2 cũng được tô màu cam và ký hiệu là II.
 
-![Hình 2. Minh họa phương pháp đồ thị trên mặt phẳng (x; a) cho Ví dụ 5](public/kvant/1970-10/figures/scan-0058.jpg)
+![Hình 2. Minh họa phương pháp đồ thị trên mặt phẳng (x; a) cho Ví dụ 5](/public/kvant/1970-10/figures/scan-0058.jpg)
 
 Như vậy, miền tô màu cam trên hình 2 chính là tập hợp tất cả các cặp $$(x; a)$$ thỏa mãn bất phương trình (9). Để thu được nghiệm của (9) tại một giá trị $$a$$ xác định, ta kẻ qua điểm tương ứng trên trục $$Oa$$ một đường thẳng song song với trục $$Ox$$. Hoành độ các điểm thuộc đoạn thẳng đó nằm trong «miền màu cam» chính là nghiệm của bất phương trình (9) ứng với giá trị tham số đã chọn. Để viết đáp số, ta cần viết lại phương trình các đường biên của «miền màu cam» dưới dạng: $$x = -a$$; $$x = 1 - 2\sqrt{a}$$ (phương trình nhánh parabol trên đoạn $$-1 \leqslant x \leqslant 1$$); $$x = 1 + 2\sqrt{a}$$ (phương trình nhánh parabol khi $$x \geqslant 1$$). Hai phương trình $$x = 1 - 2\sqrt{a}$$ và $$x = 1 + 2\sqrt{a}$$ thu được từ $$a = \frac{1}{4}(x - 1)^2$$.
 
@@ -1089,7 +1089,7 @@ $$\log_{\sqrt{2a}}(a + 2x - x^2) < 2. \tag{10}$$
 
 $$a > 0, \quad a \ne \frac{1}{2}, \quad a > x^2 - 2x.$$
 
-![Hình 3. Minh họa phương pháp đồ thị trên mặt phẳng (x; a) cho Ví dụ 6](public/kvant/1970-10/figures/scan-0059.jpg)
+![Hình 3. Minh họa phương pháp đồ thị trên mặt phẳng (x; a) cho Ví dụ 6](/public/kvant/1970-10/figures/scan-0059.jpg)
 
 Tương ứng, trên hình 3, những miền được tô màu xanh và những đường vẽ nét đứt chứa các điểm không thuộc tập xác định, do đó không thể là nghiệm của (10).
 
@@ -1131,7 +1131,7 @@ Giải các bất phương trình sau theo ẩn $$x$$:
 ## Góc nhà sưu tập: Trung tâm khoa học trong nước {#bai-11}
 *Tác giả: A. V. Altykis · Chuyên mục: Уголок коллекционера · Kvant 1970, № 10 · Tr. 60—61*
 
-![Bộ sưu tập tem bưu chính Liên Xô kỷ niệm Viện Hàn lâm Khoa học, L. Euler và M. V. Lomonosov](public/kvant/1970-10/figures/scan-0060.jpg)
+![Bộ sưu tập tem bưu chính Liên Xô kỷ niệm Viện Hàn lâm Khoa học, L. Euler và M. V. Lomonosov](/public/kvant/1970-10/figures/scan-0060.jpg)
 
 Viện Hàn lâm Khoa học — cơ quan khoa học tối cao của đất nước — được thành lập tại Sankt-Peterburg theo sắc lệnh của Piotr I (năm 1724) và khai trương sau khi ông mất, vào ngày 12 tháng 11 năm 1725. Các viện sĩ đầu tiên hoàn toàn là người nước ngoài, trong số đó có những nhà khoa học châu Âu nổi tiếng như các nhà toán học Bernoulli và Euler. Chân dung Leonhard Euler trên nền tòa nhà Viện Hàn lâm Khoa học tại Leningrad có thể thấy trên con tem do họa sĩ A. Zavyalov thiết kế, phát hành năm 1957 nhân dịp kỷ niệm 250 năm ngày sinh nhà toán học vĩ đại.
 
@@ -1156,13 +1156,13 @@ Trên con tem mệnh giá 6 kopeck là chân dung M. V. Lomonosov — theo tranh
 
 **1.** Để khởi động, mời bạn giải thích nghịch lý Zeno: chàng Achilles chân nhanh không thể đuổi kịp con rùa. Vì trước tiên chàng phải chạy đến điểm nơi con rùa đứng lúc ban đầu, nhưng trong thời gian đó con rùa đã bò tới một điểm khác. Khi Achilles đến điểm thứ hai, con rùa lại bò xa hơn nữa và cứ thế mãi đến vô hạn. Mâu thuẫn nằm ở đâu?
 
-![Hình 1. Quả bóng celluloid nảy trên tấm gang (bài toán 2)](public/kvant/1970-10/figures/scan-0061.jpg)
+![Hình 1. Quả bóng celluloid nảy trên tấm gang (bài toán 2)](/public/kvant/1970-10/figures/scan-0061.jpg)
 
 **2.** Người ta thả một quả bóng celluloid từ một độ cao nào đó xuống một tấm gang. Sau mỗi lần nảy lên, động năng của quả bóng giảm đi bốn lần.
 
 Liệu có đến lúc quả bóng nằm bất động trên tấm gang hay không (hình 1)?
 
-![Hình 2. Chú thỏ trong chiếc hộp hai lỗ giữa cáo và sói (bài toán 3)](public/kvant/1970-10/figures/scan-0061.jpg)
+![Hình 2. Chú thỏ trong chiếc hộp hai lỗ giữa cáo và sói (bài toán 3)](/public/kvant/1970-10/figures/scan-0061.jpg)
 
 **3.** Trong một chiếc hộp có hai lỗ, có một chú thỏ đang ngồi. Từ một phía có con cáo rón rén tiến lại, phía kia có con sói.
 
@@ -1308,7 +1308,7 @@ Giá mỗi số: 30 kopeck. Giá đặt mua cả năm: 3 rúp 60 kopeck. Mã s�
 ## Ô chữ {#bai-16}
 *Chuyên mục: Кроссворд · Kvant 1970, № 10 · Bìa trang 3*
 
-![Lưới ô chữ đăng trên bìa trang 3 của Kvant 1970 № 10](public/kvant/1970-10/figures/scan-0064_a.jpg)
+![Lưới ô chữ đăng trên bìa trang 3 của Kvant 1970 № 10](/public/kvant/1970-10/figures/scan-0064_a.jpg)
 
 **Hàng ngang:**
 2. Liên từ nối hai mệnh đề.

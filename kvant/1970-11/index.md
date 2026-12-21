@@ -51,23 +51,23 @@ Ta xét một điện tích điểm $$q$$. Điện tích này tạo ra trong kh�
 
 Faraday đã đề xuất biểu diễn điện trường bằng các đường sức. Đó là những đường mà hướng tại mỗi điểm của chúng trùng với hướng của cường độ điện trường tại điểm đó. Với điện tích điểm, việc vẽ các đường sức hết sức đơn giản. Chúng là những đường thẳng (tia) đi qua điểm đặt điện tích. Nếu điện tích là dương thì các đường sức hướng ra xa điện tích (hình 1); còn các đường sức của trường do điện tích âm tạo ra (về sau để cho gọn ta sẽ nói «trường của điện tích») hướng về phía điện tích.
 
-![Hình 1. Các đường sức của điện trường do một điện tích điểm dương tạo ra.](public/kvant/1970-11/figures/scan-0002.jpg)
+![Hình 1. Các đường sức của điện trường do một điện tích điểm dương tạo ra.](/public/kvant/1970-11/figures/scan-0002.jpg)
 
 Bây giờ ta thử vẽ bức tranh đường sức điện trường trong một trường hợp phức tạp hơn — đối với hai điện tích điểm bằng nhau về độ lớn nhưng trái dấu: một dương và một âm (cặp điện tích này gọi là «lưỡng cực»). Hãy nhớ lại nguyên lý chồng chất: cường độ điện trường của một hệ điện tích bằng tổng cường độ các trường do từng điện tích riêng lẻ tạo ra (hình 2). Liệu có thể thu được bức tranh đường sức của lưỡng cực bằng cách cộng các bức tranh đường sức của từng điện tích, hay nói đúng hơn là đặt chồng chúng lên nhau không? Đáng tiếc là không. Khi đó các đường sức sẽ phải cắt nhau. Điều này hiển nhiên không thể xảy ra, vì tại giao điểm của các đường sức, cường độ điện trường sẽ có hai giá trị! Vậy là không thể vẽ bức tranh đường sức của một hệ điện tích bằng cách chồng đơn thuần các bức tranh đường sức của các điện tích điểm.
 
-![Hình 2. Cách dựng vectơ cường độ điện trường của lưỡng cực theo nguyên lý chồng chất tại các điểm A, B, C.](public/kvant/1970-11/figures/scan-0003.jpg)
+![Hình 2. Cách dựng vectơ cường độ điện trường của lưỡng cực theo nguyên lý chồng chất tại các điểm A, B, C.](/public/kvant/1970-11/figures/scan-0003.jpg)
 
 Có thể thu được bức tranh định tính về các đường sức nếu đặt vào điện trường một chất lỏng cách điện có chứa các hạt rắn lơ lửng. Trong điện trường, ở hai đầu mỗi hạt sẽ xuất hiện các điện tích cảm ứng trái dấu bằng nhau. Nhờ đó, chúng định hướng dọc theo các đường sức của trường. Đối với trường của lưỡng cực, ta thu được hình ảnh như ở hình 3, a. Các đường sức đi từ điện tích dương sang điện tích âm (hình 3, b). Nếu lấy hai điện tích giống nhau cùng dấu, bức tranh đường sức sẽ giống như ở các hình 4, a và 4, b.
 
-![Hình 3, a. Hình ảnh đường sức của lưỡng cực thu được bằng các hạt rắn lơ lửng trong điện môi lỏng.](public/kvant/1970-11/figures/scan-0003.jpg)
+![Hình 3, a. Hình ảnh đường sức của lưỡng cực thu được bằng các hạt rắn lơ lửng trong điện môi lỏng.](/public/kvant/1970-11/figures/scan-0003.jpg)
 
-![Hình 3, b. Sơ đồ các đường sức của điện trường lưỡng cực đi từ điện tích dương đến điện tích âm.](public/kvant/1970-11/figures/scan-0003.jpg)
+![Hình 3, b. Sơ đồ các đường sức của điện trường lưỡng cực đi từ điện tích dương đến điện tích âm.](/public/kvant/1970-11/figures/scan-0003.jpg)
 
 Ta cũng sẽ thu được những bức tranh hệt như vậy nếu cẩn thận tìm các vectơ cường độ điện trường tại nhiều điểm khác nhau rồi dựa vào đó mà dựng các đường sức (hình 2).
 
-![Hình 4, a. Hình ảnh đường sức của hai điện tích điểm bằng nhau cùng dấu thu được bằng thực nghiệm.](public/kvant/1970-11/figures/scan-0004.jpg)
+![Hình 4, a. Hình ảnh đường sức của hai điện tích điểm bằng nhau cùng dấu thu được bằng thực nghiệm.](/public/kvant/1970-11/figures/scan-0004.jpg)
 
-![Hình 4, b. Sơ đồ các đường sức của hai điện tích điểm dương bằng nhau.](public/kvant/1970-11/figures/scan-0004.jpg)
+![Hình 4, b. Sơ đồ các đường sức của hai điện tích điểm dương bằng nhau.](/public/kvant/1970-11/figures/scan-0004.jpg)
 
 Khi quan sát hình 3 và hình 4, có thể nhận thấy rằng với hai điện tích trái dấu, các đường sức dường như nối liền hai điện tích với nhau, còn trong trường hợp hai điện tích cùng dấu, các đường sức như thể đẩy nhau ra. Nếu gán cho các đường sức tính chất có xu hướng co ngắn lại dọc theo chiều dài và đẩy nhau theo phương ngang, ta có thể nói rằng các đường sức nối hai điện tích trái dấu sẽ kéo chúng lại gần nhau, còn các đường sức của hai điện tích cùng dấu [nguyên văn in nhầm là «khác dấu»] khi đẩy nhau sẽ đẩy luôn cả chính các điện tích ra xa nhau. Dĩ nhiên không thể cho rằng các đường sức điện trường tồn tại một cách thực thể, song với cách hình dung ấy, nhiều khi chỉ cần nhìn thoáng qua bức tranh đường sức cũng đủ để dự đoán kết quả tương tác giữa các điện tích. Và cũng dễ thấy, chính những «tính chất» này của đường sức còn giúp ta vẽ đúng bức tranh đường sức.
 
@@ -81,7 +81,7 @@ $$\frac{S_2}{S_1} = \left(\frac{r_2}{r_1}\right)^2.$$
 
 Điều đó có nghĩa là mật độ đường sức $$n = \dfrac{N}{S}$$ (số đường sức đi qua một đơn vị diện tích) tỷ lệ nghịch với bình phương khoảng cách tới điện tích. Vì $$\dfrac{n_1}{n_2} = \dfrac{r_2^2}{r_1^2}$$ nên $$n \sim \dfrac{1}{r^2}$$.
 
-![Hình 5. Các đường sức đi qua hai tiết diện S_1 và S_2 của một hình nón có đỉnh tại điện tích điểm.](public/kvant/1970-11/figures/scan-0004.jpg)
+![Hình 5. Các đường sức đi qua hai tiết diện S_1 và S_2 của một hình nón có đỉnh tại điện tích điểm.](/public/kvant/1970-11/figures/scan-0004.jpg)
 
 Cường độ điện trường của điện tích điểm cũng biến thiên đúng như vậy: $$E = \dfrac{q}{r^2}$$. Vì thế, mật độ đường sức tỷ lệ với cường độ điện trường: $$n \sim E$$. Điều kiện duy nhất là các đường sức không được đứt quãng ở đâu cả. Đối với điện tích điểm dương, các đường sức phải bắt đầu từ điện tích và đi ra vô cực. Trong trường hợp điện tích âm, các đường sức phải đi từ vô cực tới và kết thúc tại điện tích.
 
@@ -129,15 +129,15 @@ $$E = \frac{Q}{R^2}.$$
 
 Cường độ điện trường bên ngoài mặt cầu giống hệt như của một điện tích điểm đặt tại tâm mặt cầu. Rõ ràng điện thế tại mọi điểm bên ngoài mặt cầu cũng giống như điện thế của điện tích điểm ấy. Điện thế tại mọi điểm trên mặt cầu đều như nhau và bằng $$\dfrac{Q}{r}$$, trong đó $$r$$ là bán kính mặt cầu. Điện thế tại mọi điểm bên trong mặt cầu cũng đúng bằng giá trị đó: khi dịch chuyển một điện tích từ mặt cầu vào điểm ấy, ta không thực hiện công nào (vì bên trong mặt cầu, cường độ điện trường và do đó lực tác dụng lên điện tích đều bằng không). Sự phụ thuộc của cường độ điện trường của mặt cầu tích điện đều vào khoảng cách tới tâm được biểu diễn trên hình 6, b.
 
-![Hình 6, a. Các đường sức và các mặt đẳng thế của mặt cầu rỗng tích điện đều.](public/kvant/1970-11/figures/scan-0007.jpg)
+![Hình 6, a. Các đường sức và các mặt đẳng thế của mặt cầu rỗng tích điện đều.](/public/kvant/1970-11/figures/scan-0007.jpg)
 
-![Hình 6, b. Đồ thị phụ thuộc của cường độ điện trường E vào khoảng cách r đến tâm mặt cầu bán kính R.](public/kvant/1970-11/figures/scan-0007.jpg)
+![Hình 6, b. Đồ thị phụ thuộc của cường độ điện trường E vào khoảng cách r đến tâm mặt cầu bán kính R.](/public/kvant/1970-11/figures/scan-0007.jpg)
 
 Sự vắng mặt của điện trường bên trong mặt cầu tích điện dĩ nhiên cũng có thể chứng minh trực tiếp từ định luật Coulomb. Lấy một điểm $$A$$ tùy ý bên trong mặt cầu (hình 7). Hãy hình dung một hình nón hẹp xuất phát từ điểm $$A$$, cắt trên mặt cầu hai diện tích nhỏ $$\Delta S_1$$ và $$\Delta S_2$$. Nếu $$r_1$$ và $$r_2$$ là khoảng cách từ điểm $$A$$ tới hai mảnh diện tích đó thì
 
 $$\frac{\Delta S_1}{\Delta S_2} = \frac{r_1^2}{r_2^2}.$$
 
-![Hình 7. Chứng minh điện trường bên trong mặt cầu tích điện đều bằng không nhờ định luật Coulomb.](public/kvant/1970-11/figures/scan-0007.jpg)
+![Hình 7. Chứng minh điện trường bên trong mặt cầu tích điện đều bằng không nhờ định luật Coulomb.](/public/kvant/1970-11/figures/scan-0007.jpg)
 
 Vì mặt cầu tích điện đều nên điện tích trên mỗi mảnh tỷ lệ với diện tích của nó. Do đó $$\dfrac{q_1}{q_2} = \dfrac{r_1^2}{r_2^2}$$, và hai điện trường do hai mảnh này tạo ra tại điểm $$A$$ triệt tiêu lẫn nhau:
 
@@ -153,7 +153,7 @@ Bây giờ ta xét điện trường của một mặt phẳng vô hạn (nói c
 
 Rõ ràng các đường sức của trường do mặt phẳng tạo ra phải vuông góc với mặt phẳng và có mật độ giống nhau ở mọi nơi (hình 8): nếu các đường sức bị nghiêng về một phía, điều đó có nghĩa là một hướng dọc theo mặt phẳng khác biệt với các hướng khác; còn nếu mật độ đường sức khác nhau tại các điểm khác nhau gần mặt phẳng, điều đó có nghĩa là có những điểm khác biệt với những điểm còn lại — cả hai điều đều hiển nhiên không thể xảy ra.
 
-![Hình 8. Đường sức điện trường của mặt phẳng tích điện đều và mặt trụ Gauss có đáy đơn vị.](public/kvant/1970-11/figures/scan-0008.jpg)
+![Hình 8. Đường sức điện trường của mặt phẳng tích điện đều và mặt trụ Gauss có đáy đơn vị.](/public/kvant/1970-11/figures/scan-0008.jpg)
 
 Ta vẽ một mặt trụ có hai đáy song song với mặt phẳng và đều có diện tích bằng đơn vị. Các đường sức không cắt mặt bên của hình trụ, còn số đường sức đi qua hai đáy hình trụ theo định lý Gauss bằng $$4\pi\sigma$$. Điều này có nghĩa là về mỗi phía của mặt phẳng (bên trái và bên phải), có $$2\pi\sigma$$ đường sức đi qua một đơn vị diện tích (hình 8). Như vậy, cường độ điện trường của một bản phẳng vô hạn tích điện đều ở mọi nơi đều giống nhau, không phụ thuộc vào khoảng cách tới bản phẳng và bằng
 
@@ -163,7 +163,7 @@ Bây giờ nếu ta lấy hai mặt phẳng tích điện trái dấu (hình 9),
 
 $$E = 4\pi\sigma.$$
 
-![Hình 9. Đường sức điện trường của tụ điện phẳng.](public/kvant/1970-11/figures/scan-0008.jpg)
+![Hình 9. Đường sức điện trường của tụ điện phẳng.](/public/kvant/1970-11/figures/scan-0008.jpg)
 
 Tuy điện trường ở gần các mép tụ điện bị méo, nhưng ở phần giữa ta có thể coi nó như nhau cả về độ lớn lẫn hướng. Một điện trường như vậy được gọi là điện trường đều.
 
@@ -171,7 +171,7 @@ Tuy điện trường ở gần các mép tụ điện bị méo, nhưng ở ph�
 
 Cho tới nay ta vẫn coi vị trí các điện tích là đã cho, và việc duy nhất là tìm điện trường do các điện tích đó tạo ra. Bài toán trở nên phức tạp hơn khi có các vật dẫn, trong đó các điện tích có thể dịch chuyển tự do. Chẳng hạn, nếu đưa một điện tích lại gần một vật dẫn (hình 10), thì các electron trong vật dẫn sẽ bắt đầu chuyển động dưới tác dụng của trường điện tích ấy. Trên bề mặt vật dẫn sẽ xuất hiện các điện tích cảm ứng mà điện trường của chúng bên trong vật dẫn ngược chiều với trường ngoài. Quá trình này tiếp diễn cho tới khi điện trường bên trong vật dẫn trở nên bằng không. Đồng thời, các điện tích xuất hiện trên bề mặt vật dẫn dĩ nhiên cũng làm thay đổi cả điện trường bên ngoài vật dẫn.
 
-![Hình 10. Đường sức (màu đỏ) và các mặt đẳng thế (màu xanh) khi đưa một điện tích dương lại gần một vật dẫn.](public/kvant/1970-11/figures/scan-0008.jpg)
+![Hình 10. Đường sức (màu đỏ) và các mặt đẳng thế (màu xanh) khi đưa một điện tích dương lại gần một vật dẫn.](/public/kvant/1970-11/figures/scan-0008.jpg)
 
 Điện trường bên trong vật dẫn bao giờ cũng bằng không. Nếu không, trường này sẽ làm cho các electron tự do trong vật dẫn chuyển động. Cũng vì lý do đó, tại sát bề mặt vật dẫn, cường độ điện trường nhất thiết phải vuông góc với bề mặt. Điện thế tại mọi điểm trong vật dẫn đều như nhau (khi dịch chuyển điện tích bên trong vật dẫn không tốn công nào). Đặc biệt, bề mặt vật dẫn là một mặt đẳng thế.
 
@@ -220,7 +220,7 @@ Không tồn tại số nguyên tố «đơn giản nhất» nào có chín ch�
 
 *Mục Hỗn tạp (Смесь) · Kvant, số 11/1970 · Tr. 10*
 
-![Chiếc thước dài 13 cm chỉ có các vạch chia tại 0, 1, 2, 6, 13.](public/kvant/1970-11/figures/p1-fig14.png)
+![Chiếc thước dài 13 cm chỉ có các vạch chia tại 0, 1, 2, 6, 13.](/public/kvant/1970-11/figures/p1-fig14.png)
 
 Mặc dù trên chiếc thước này chỉ khắc 4 vạch chia, nhưng nhờ nó có thể đo được mọi khoảng cách nguyên từ 1 đến 13 cm.
 
@@ -423,7 +423,7 @@ Sự truyền sóng ánh sáng là một quá trình khá phức tạp. Tuy nhi�
 1. Trong môi trường đồng tính, ánh sáng truyền theo đường thẳng.
 2. *Định luật phản xạ.* Tia tới, tia phản xạ và đường pháp tuyến với mặt phản xạ nằm trong cùng một mặt phẳng, đồng thời góc phản xạ $$\beta$$ bằng góc tới $$\alpha$$ (hình 1).
 
-![Hình 1. Phản xạ ánh sáng: góc tới α bằng góc phản xạ β.](public/kvant/1970-11/figures/scan-0016.jpg)
+![Hình 1. Phản xạ ánh sáng: góc tới α bằng góc phản xạ β.](/public/kvant/1970-11/figures/scan-0016.jpg)
 
 3. *Định luật khúc xạ.* Tia tới, tia khúc xạ và đường pháp tuyến với mặt phân cách nằm trong cùng một mặt phẳng, đồng thời tỷ số giữa sin góc tới $$i$$ và sin góc khúc xạ $$r$$ (hình 2) là một đại lượng không đổi, không phụ thuộc vào góc tới:
 
@@ -431,7 +431,7 @@ $$\frac{\sin i}{\sin r} = n.$$
 
 Đại lượng $$n$$ được gọi là chiết suất của môi trường thứ hai đối với môi trường thứ nhất.
 
-![Hình 2. Khúc xạ ánh sáng qua mặt phân cách giữa hai môi trường.](public/kvant/1970-11/figures/scan-0016.jpg)
+![Hình 2. Khúc xạ ánh sáng qua mặt phân cách giữa hai môi trường.](/public/kvant/1970-11/figures/scan-0016.jpg)
 
 4. *Sự độc lập của các chùm sáng.* Khi giao nhau trong không gian, các chùm sáng không tác động gì lên nhau. Chẳng hạn, khi bạn đọc sách, luồng ánh sáng từ cửa sổ chiếu qua khoảng không gian giữa trang sách và mắt bạn hoàn toàn không gây cản trở gì cho việc nhìn thấy các con chữ.
 
@@ -445,13 +445,13 @@ Hãy cùng suy ra các định luật quang hình học theo đúng cách Fermat
 
 2. *Định luật phản xạ.* Làm thế nào để đi từ điểm $$A$$ đến điểm $$B$$ trong thời gian ngắn nhất (hình 3)? Dĩ nhiên là đi theo đường thẳng $$AB$$, vì ánh sáng truyền trong môi trường đồng tính. Nhưng nếu ánh sáng trước đó phải phản xạ trên gương rồi mới tới điểm $$B$$, thì thoạt nhìn chưa rõ con đường nào ứng với thời gian ngắn nhất. Ta vẽ một vài đường đi khả dĩ là $$AC_1B$$, $$AC_2B$$ và $$AC_3B$$. Nhờ ánh sáng cả trước và sau khi phản xạ đều truyền trong cùng một môi trường đồng tính, nên thời gian nhỏ nhất ứng với con đường có độ dài nhỏ nhất.
 
-![Hình 3. Các đường đi khả dĩ của tia sáng phản xạ trên gương MN từ A tới B và điểm ảnh A_1.](public/kvant/1970-11/figures/scan-0017.jpg)
+![Hình 3. Các đường đi khả dĩ của tia sáng phản xạ trên gương MN từ A tới B và điểm ảnh A_1.](/public/kvant/1970-11/figures/scan-0017.jpg)
 
 Con đường nào là ngắn nhất? Một thủ thuật đơn giản sẽ giúp ta tìm ra nó. Hãy dựng điểm $$A_1$$ — ảnh của điểm $$A$$ qua gương. Điểm này nằm trên đường kéo dài của đường vuông góc $$AC_0$$ hạ từ $$A$$ xuống gương, ở khoảng cách $$A_1C_0 = AC_0$$. Nối các điểm $$C_1, C_2, C_3$$ với $$A_1$$, ta dễ dàng thấy rằng $$AC_1 = A_1C_1$$, $$AC_2 = A_1C_2$$ và $$AC_3 = A_1C_3$$. Do đó, khi tính quãng đường từ $$A$$ đến $$B$$, ta có thể thay đoạn $$AC_1$$ bằng $$A_1C_1$$, đoạn $$AC_2$$ bằng $$A_1C_2$$ và đoạn $$AC_3$$ bằng $$A_1C_3$$. Rõ ràng con đường ngắn nhất là con đường ứng với tia sáng đập vào gương tại điểm $$C_2$$ nằm trên đường thẳng $$A_1B$$: vì đường thẳng $$A_1B$$ ngắn hơn bất kỳ đường gấp khúc nào nối hai điểm $$A_1$$ và $$B$$.
 
 Bây giờ chỉ còn phải chứng minh rằng khi tia sáng phản xạ trên gương tại điểm $$C_2$$ thì định luật phản xạ được thỏa mãn, tức là góc tới $$\alpha$$ bằng góc phản xạ $$\beta$$ (hình 4). Vì hai tam giác $$AC_2C_0$$ và $$A_1C_2C_0$$ bằng nhau nên $$\angle AC_2C_0 = \angle A_1C_2C_0$$. Mặt khác, $$\angle C_0C_2A_1 = \angle BC_2N$$. Do đó $$\angle AC_2C_0 = \angle BC_2N$$, suy ra $$\alpha = \beta$$.
 
-![Hình 4. Chứng minh định luật phản xạ α = β tại điểm phản xạ C_2.](public/kvant/1970-11/figures/scan-0017.jpg)
+![Hình 4. Chứng minh định luật phản xạ α = β tại điểm phản xạ C_2.](/public/kvant/1970-11/figures/scan-0017.jpg)
 
 Không khó để nhận ra rằng nếu tia $$AC_2$$, tia $$BC_2$$ và đường pháp tuyến $$DC_2$$ không nằm trong cùng một mặt phẳng thì quãng đường từ $$A$$ tới gương rồi từ gương tới $$B$$ sẽ dài hơn.
 
@@ -461,11 +461,11 @@ Như vậy, định luật phản xạ hoàn toàn suy ra từ nguyên lý Ferma
 
 3. *Định luật khúc xạ.* Ánh sáng từ điểm $$A$$ chiếu tới mặt phân cách phẳng giữa hai môi trường và bị khúc xạ, sau đó đi tới điểm $$B$$ (hình 5). Nếu tốc độ ánh sáng trong môi trường thứ nhất (ở trên) và thứ hai (ở dưới) khác nhau (để cho cụ thể, ta giả sử $$v_1 > v_2$$), thì rõ ràng con đường thẳng $$AB$$ hoàn toàn không đòi hỏi thời gian ngắn nhất. Thời gian sẽ nhỏ hơn nếu ánh sáng đi một quãng hơi dài hơn trong môi trường thứ nhất — nơi nó truyền nhanh hơn — nhưng bù lại là một quãng hơi ngắn hơn trong môi trường thứ hai.
 
-![Hình 5. Chứng minh định luật khúc xạ bằng nguyên lý Fermat.](public/kvant/1970-11/figures/scan-0018.jpg)
+![Hình 5. Chứng minh định luật khúc xạ bằng nguyên lý Fermat.](/public/kvant/1970-11/figures/scan-0018.jpg)
 
 Giả sử ánh sáng tốn ít thời gian nhất nếu đường đi của nó đi qua điểm $$C$$. Khi đó mọi đường đi khác nằm bên trái hoặc bên phải điểm $$C$$ đều mất nhiều thời gian hơn. Ta có thể xác định một quỹ đạo bất kỳ $$AFB$$ của tia sáng bằng biến $$x$$ — khoảng cách giữa điểm $$C$$ và điểm $$F$$ trên mặt phân cách. Đồ thị phụ thuộc của thời gian truyền sáng vào $$x$$ phải có cực tiểu tại điểm $$C$$, tức tại $$x = 0$$ (hình 6). Ở lân cận cực tiểu, thời gian thay đổi rất ít khi $$x$$ thay đổi. Gần đúng, với những giá trị $$x$$ rất nhỏ, ta có thể coi thời gian này là không đổi: trên một đoạn rất ngắn quanh $$x = 0$$, đường cong có thể được thay bằng một đoạn thẳng nhỏ song song với trục $$x$$.
 
-![Hình 6. Đồ thị thời gian truyền sáng t theo vị trí x của điểm tới trên mặt phân cách.](public/kvant/1970-11/figures/scan-0018.jpg)
+![Hình 6. Đồ thị thời gian truyền sáng t theo vị trí x của điểm tới trên mặt phân cách.](/public/kvant/1970-11/figures/scan-0018.jpg)
 
 Ta so sánh thời gian truyền sáng trên hai đường $$ACB$$ và $$AFB$$, coi $$x = FC$$ rất nhỏ. Trên đường $$ACB$$, ánh sáng đi trong môi trường thứ nhất một quãng phụ thêm là $$MC$$ ($$FM$$ vuông góc với $$AC$$; vì $$FC$$ rất nhỏ nên $$AF = AM$$). Còn trong môi trường thứ hai, chính tia sáng đi theo đường $$AFB$$ lại phải đi thêm một quãng phụ là $$FN$$ ($$CN$$ vuông góc với $$FB$$). Vì thời gian truyền sáng từ $$A$$ đến $$B$$ không thay đổi khi $$x$$ rất nhỏ, nên thời gian ánh sáng đi qua đoạn $$MC$$ và đoạn $$FN$$ phải bằng nhau. Do đó:
 
@@ -495,13 +495,13 @@ Không khí sát mặt cát hoặc mặt nhựa nóng bỏng trong ngày hè b�
 
 Đôi khi ta còn quan sát được ảo ảnh phía trên mặt biển lạnh (hình 7), khi nhiệt độ các lớp không khí phía trên tăng nhanh theo độ cao. Trong trường hợp này, các tia sáng uốn cong lên trên, hướng vào các lớp khí quyển ấm hơn.
 
-![Hình 7. Sự hình thành ảo ảnh phía trên mặt biển lạnh.](public/kvant/1970-11/figures/scan-0019.jpg)
+![Hình 7. Sự hình thành ảo ảnh phía trên mặt biển lạnh.](/public/kvant/1970-11/figures/scan-0019.jpg)
 
 Một hệ quả thú vị khác của nguyên lý Fermat là *nguyên lý thuận nghịch của tia sáng*. Nếu ánh sáng đi từ điểm $$A$$ đến điểm $$B$$ theo quỹ đạo cho thời gian ngắn nhất, thì hiển nhiên trên chiều ngược lại từ $$B$$ đến $$A$$ (tức khi đặt nguồn sáng ở $$B$$), chuyển động theo chính quỹ đạo đó cũng cần thời gian ngắn nhất.
 
 Thêm một ví dụ nữa. Ai cũng biết tính chất hội tụ của thấu kính. Ánh sáng xuất phát từ điểm $$A$$ (hình 8) đi theo đủ mọi con đường khác nhau, bị khúc xạ trong thủy tinh rồi hội tụ lại tại điểm $$E$$. Có vẻ mâu thuẫn! Vì ánh sáng bao giờ cũng đi theo con đường đòi hỏi thời gian ngắn nhất cơ mà! Sao dù xuất phát theo hướng nào, tia sáng vẫn cùng tới một điểm $$E$$? Thật ra chẳng có mâu thuẫn nào cả. Đường $$ADE$$ ngắn hơn đường $$ACE$$, nhưng quãng đường đi trong môi trường chiết quang hơn — thủy tinh — ở trường hợp thứ nhất lại dài hơn. Vì thế thời gian truyền sáng trên cả hai con đường đều bằng nhau và cả hai tia sáng cùng tới $$E$$ một lúc. Đối với ánh sáng, hai con đường $$ADE$$ và $$ACE$$ là hoàn toàn tương đương! Nếu không như vậy, ta đã không thể chế tạo được các hệ quang học hội tụ.
 
-![Hình 8. Các tia sáng từ A đi qua thấu kính theo những đường khác nhau cùng hội tụ tại E với thời gian truyền bằng nhau.](public/kvant/1970-11/figures/scan-0020.jpg)
+![Hình 8. Các tia sáng từ A đi qua thấu kính theo những đường khác nhau cùng hội tụ tại E với thời gian truyền bằng nhau.](/public/kvant/1970-11/figures/scan-0020.jpg)
 
 Chính nhờ các tia sáng xuất phát từ $$A$$ theo nhiều hướng khác nhau rồi đi qua thấu kính đều ứng với cùng một thời gian truyền ngắn nhất khi tới $$E$$, mà thấu kính mới hội tụ được ánh sáng chiếu tới nó.
 
@@ -513,7 +513,7 @@ Hãy xét một ví dụ về tính toán hệ quang học: suy ra công thức 
 
 Giả sử nguồn sáng điểm $$S$$ đặt cách mặt cầu bán kính $$R$$ một khoảng $$a$$ (hình 9). Ta coi chiết suất của không khí bằng $$1$$, còn chiết suất của khối cầu thủy tinh bằng $$n$$, tức là tốc độ ánh sáng trong không khí lớn gấp $$n$$ lần tốc độ ánh sáng trong thủy tinh. Hãy tìm xem chùm tia hẹp xuất phát từ nguồn $$S$$ sẽ hội tụ ở khoảng cách $$b$$ bằng bao nhiêu tính từ mặt cầu. Theo nguyên lý Fermat, khoảng cách đó được xác định bởi điều kiện thời gian truyền sáng theo đường thẳng $$SDS_1$$ bằng (gần đúng) thời gian truyền sáng theo đường $$SAS_1$$ được chọn tùy ý, miễn là điểm $$A$$ ở gần đường thẳng $$SDS_1$$ vuông góc với mặt cầu.
 
-![Hình 9. Sự khúc xạ của chùm tia hẹp từ nguồn S qua mặt cầu bán kính R tạo ảnh S_1.](public/kvant/1970-11/figures/scan-0021.jpg)
+![Hình 9. Sự khúc xạ của chùm tia hẹp từ nguồn S qua mặt cầu bán kính R tạo ảnh S_1.](/public/kvant/1970-11/figures/scan-0021.jpg)
 
 Từ $$A$$ hạ đường vuông góc $$AB$$ xuống đường thẳng $$SS_1$$. Ký hiệu độ dài của nó là $$h$$. Vì ta xét chùm tia cận trục nên $$h \ll a$$, $$h \ll b$$ và $$h \ll R$$. Ký hiệu khoảng cách $$DB$$ là $$x$$. Trên tia $$SA$$ ta lấy đoạn $$SD_1 = a + x$$, và trên tia $$AS_1$$ lấy đoạn $$S_1B_1 = b - x$$. Khi đó, nếu đi theo quỹ đạo $$SAS_1$$, ánh sáng sẽ đi thêm một quãng phụ $$\Delta_1 = D_1A$$ trong không khí và $$\Delta_2 = AB_1$$ trong thủy tinh so với quỹ đạo dọc theo đường thẳng $$SS_1$$. Nhưng bù lại, trên quỹ đạo thẳng, ánh sáng phải đi trong thủy tinh một quãng dài hơn là $$x$$ (so với điểm $$B$$) [nguyên văn ghi $$x - \Delta_2$$]. Do đó, sự trễ của ánh sáng trong thủy tinh trên quãng $$x$$ [nguyên văn ghi $$x - \Delta_2$$] phải bằng sự trễ trong không khí trên quãng $$\Delta_1$$ cộng với sự trễ trong thủy tinh trên quãng $$\Delta_2$$. (Khi $$x \le \Delta_2$$ thì sự bù trừ như vậy hiển nhiên không thể xảy ra.)
 
@@ -563,7 +563,7 @@ $$f = \frac{Rn}{n - 1}.$$
 
 Bây giờ hãy xem điều gì xảy ra khi $$a < \dfrac{R}{n - 1}$$ [chính xác theo (1) là khi $$a < \dfrac{R}{n - 1}$$ thì $$\dfrac{n}{b} < 0$$]. Từ công thức (1) suy ra khi đó $$b < 0$$. Điều này có nghĩa là điểm $$S_1$$ không nằm bên phải mặt cầu mà nằm bên trái nó. Nhưng các tia sáng chiếu tới mặt cầu rõ ràng không thể cắt nhau ở phía trước mặt cầu; chỉ có đường kéo dài của chúng mới cắt nhau ở phía trước mặt cầu (hình 10). Trong những trường hợp như vậy, người ta nói ảnh của điểm là ảnh ảo. Ảnh ảo của nguồn sáng ứng với giá trị âm của khoảng cách $$b$$.
 
-![Hình 10. Trường hợp tạo ảnh ảo trước mặt cầu khi b < 0.](public/kvant/1970-11/figures/scan-0022.jpg)
+![Hình 10. Trường hợp tạo ảnh ảo trước mặt cầu khi b < 0.](/public/kvant/1970-11/figures/scan-0022.jpg)
 
 ### Tiêu cự và công thức thấu kính
 
@@ -571,7 +571,7 @@ Sử dụng công thức (1) vừa thu được nhờ nguyên lý Fermat, ta có
 
 Thấu kính là một vật trong suốt được giới hạn bởi hai mặt cầu. Hình 11 vẽ một thấu kính hai mặt lồi có bán kính cong của hai mặt là $$R_1$$ và $$R_2$$. Đường thẳng nối tâm $$O_1$$ và $$O_2$$ của hai mặt cầu gọi là trục chính của thấu kính.
 
-![Hình 11. Thấu kính mỏng hai mặt lồi với bán kính cong R_1 và R_2.](public/kvant/1970-11/figures/scan-0022.jpg)
+![Hình 11. Thấu kính mỏng hai mặt lồi với bán kính cong R_1 và R_2.](/public/kvant/1970-11/figures/scan-0022.jpg)
 
 Ta coi thấu kính là mỏng, tức là các khoảng cách $$a, b$$ cũng như các bán kính cong $$R_1, R_2$$ đều lớn hơn rất nhiều so với bề dày của thấu kính. Khi đó trong tính toán có thể hoàn toàn bỏ qua bề dày thấu kính.
 
@@ -697,13 +697,13 @@ Hãy xét thêm một ví dụ nữa.
 
 **Ví dụ 4.** *Từ một tấm tôn hình vuông cạnh $$a$$, cần làm một chiếc hộp không nắp có thể tích lớn nhất bằng cách cắt bỏ bốn hình vuông bằng nhau ở bốn góc rồi gập phần tôn còn lại thành các mặt bên của hộp (xem hình 1).*
 
-![Hình 1. Chiếc hộp không nắp được gập từ tấm tôn hình vuông.](public/kvant/1970-11/figures/scan-0025.jpg)
+![Hình 1. Chiếc hộp không nắp được gập từ tấm tôn hình vuông.](/public/kvant/1970-11/figures/scan-0025.jpg)
 
 *Lời giải.* Gọi cạnh của mỗi hình vuông bị cắt đi là $$x$$ (xem hình 2). Ta tìm thể tích $$V$$ của chiếc hộp: $$V = (a - 2x)^2 x$$. Áp dụng định lý về trung bình cộng và trung bình nhân, ta nhận được
 
 $$4V = (a - 2x)(a - 2x)4x \le \left(\frac{a - 2x + a - 2x + 4x}{3}\right)^3 = \left(\frac{2a}{3}\right)^3.$$
 
-![Hình 2. Cách cắt bỏ bốn hình vuông cạnh x ở bốn góc tấm tôn hình vuông cạnh a.](public/kvant/1970-11/figures/scan-0025.jpg)
+![Hình 2. Cách cắt bỏ bốn hình vuông cạnh x ở bốn góc tấm tôn hình vuông cạnh a.](/public/kvant/1970-11/figures/scan-0025.jpg)
 
 Do đó $$V \le \dfrac{1}{4}\left(\dfrac{2a}{3}\right)^3 = \dfrac{2a^3}{27}$$.
 
@@ -777,13 +777,13 @@ Trong số này, chúng tôi kết thúc việc đăng tải các bài toán c�
 
 *V. D. Egorov*
 
-![Hình 1: Vòng nhẹ bán kính R quấn bởi sợi dây gồm hai phần có mật độ khối lượng dài khác nhau, lăn từ phần thứ nhất sang phần thứ hai.](public/kvant/1970-11/figures/scan-0028.jpg)
+![Hình 1: Vòng nhẹ bán kính R quấn bởi sợi dây gồm hai phần có mật độ khối lượng dài khác nhau, lăn từ phần thứ nhất sang phần thứ hai.](/public/kvant/1970-11/figures/scan-0028.jpg)
 
 **Bài F63.** Để khỏi bị trượt ngã trên một con dốc đóng băng, người ta thường chạy nhanh xuống dốc. Vì sao việc làm này lại hợp lý?
 
 **Bài F64.** Người ta tiến hành bốn thí nghiệm với một quả cầu gỗ và một bình cao đựng nước: ở thí nghiệm thứ nhất, quả cầu được cân khi đang nổi trong bình (Hình 2, a); ở thí nghiệm thứ hai, quả cầu được cân khi được buộc vào đáy bình (Hình 2, b); ở thí nghiệm thứ ba, quả cầu được giữ chìm dưới nước bằng một thanh mảnh (Hình 2, c); và cuối cùng, ở thí nghiệm thứ tư, quả cầu đang nổi dần lên trong lúc cân (Hình 2, d). Trong trường hợp nào khối lượng của quả cân giữ thăng bằng với bình nước và quả cầu sẽ lớn hơn?
 
-![Hình 2: Bốn thí nghiệm cân bình nước có quả cầu gỗ: (a) nổi tự do; (b) buộc vào đáy bình; (c) giữ chìm bằng thanh mảnh từ bên ngoài; (d) đang nổi lên trong khi cân.](public/kvant/1970-11/figures/scan-0028.jpg)
+![Hình 2: Bốn thí nghiệm cân bình nước có quả cầu gỗ: (a) nổi tự do; (b) buộc vào đáy bình; (c) giữ chìm bằng thanh mảnh từ bên ngoài; (d) đang nổi lên trong khi cân.](/public/kvant/1970-11/figures/scan-0028.jpg)
 
 **Bài F65.** Hai bản của một tụ điện phẳng được tích điện tới các điện thế $$+\varphi$$ và $$-\varphi$$ so với đất. Điện dung của tụ điện tạo bởi hai bản là $$C$$, còn điện dung của tụ điện mà mỗi bản tạo với đất là $$C_1$$. Cường độ điện trường giữa hai bản tụ sẽ thay đổi bao nhiêu lần nếu ta nối đất một trong hai bản?
 
@@ -799,7 +799,7 @@ Trong số này, chúng tôi kết thúc việc đăng tải các bài toán c�
 
 $$S = 1 \cdot a_1 + 2 \cdot a_2 + \ldots + k a_k + \ldots + n a_n.$$
 
-![Hình 1: 44 cái cây được đánh số theo chiều kim đồng hồ trên một đường tròn.](public/kvant/1970-11/figures/scan-0029.jpg)
+![Hình 1: 44 cái cây được đánh số theo chiều kim đồng hồ trên một đường tròn.](/public/kvant/1970-11/figures/scan-0029.jpg)
 
 Ta chứng minh rằng khi hai chú chim bay sang hai cây kề bên theo hai chiều ngược nhau thì $$S$$ hoặc không đổi, hoặc thay đổi một lượng bằng $$n$$.
 
@@ -839,7 +839,7 @@ Với những ai đã giải được bài này, sẽ rất thú vị nếu tìm
 
 Giả sử tứ giác $$ABCD$$ bị một đường thẳng cắt thành hai tứ giác đồng dạng. Rõ ràng đường thẳng đó cắt hai cạnh đối diện của tứ giác. Giả sử nó cắt cạnh $$AD$$ tại $$K$$ và cạnh $$BC$$ tại $$L$$ (Hình 2). Sau đây ta sẽ nhiều lần dùng nhận xét hiển nhiên sau: nếu hai tứ giác $$EFGH$$ và $$PQRS$$ đồng dạng với nhau sao cho đỉnh $$E$$ tương ứng với đỉnh $$P$$, thì $$\angle E = \angle P$$, $$\angle G = \angle R$$, và ngoài ra, hoặc $$\angle F = \angle Q$$ và $$\angle H = \angle S$$, hoặc $$\angle F = \angle S$$ và $$\angle Q = \angle H$$.
 
-![Hình 2: Tứ giác ABCD được cắt bởi đoạn thẳng KL thành hai tứ giác ABLK và CDKL với các góc α, β, γ, δ tại K và L.](public/kvant/1970-11/figures/scan-0031.jpg)
+![Hình 2: Tứ giác ABCD được cắt bởi đoạn thẳng KL thành hai tứ giác ABLK và CDKL với các góc α, β, γ, δ tại K và L.](/public/kvant/1970-11/figures/scan-0031.jpg)
 
 Như vậy, giả sử hai tứ giác $$ABLK$$ và $$CDKL$$ đồng dạng (ta chỉ cần sử dụng việc các góc tương ứng của chúng bằng nhau), và ta sẽ chứng minh rằng tứ giác $$ABCD$$ có hai cạnh nào đó song song. Góc $$\alpha$$ của tứ giác $$ABLK$$ ($$\angle \alpha = \angle AKL$$) có thể tương ứng với một trong các góc của tứ giác $$CDKL$$:
 
@@ -853,11 +853,11 @@ Như vậy, giả sử hai tứ giác $$ABLK$$ và $$CDKL$$ đồng dạng (ta c
 
 Ta đã chứng minh được $$ABCD$$ là hình bình hành hoặc hình thang. Ngược lại, dễ dàng nhận thấy bất kỳ hình bình hành hay hình thang nào cũng có thể chia thành hai tứ giác đồng dạng. Mọi hình bình hành đều bị bất kỳ đường thẳng nào đi qua tâm của nó chia thành hai tứ giác bằng nhau (tất nhiên miễn là đường thẳng không trùng với đường chéo). Với hình thang có hai đáy $$a < b$$, đường thẳng song song với hai đáy chia chiều cao theo tỉ lệ $$\sqrt{b} : \sqrt{a}$$ sẽ cắt nó thành hai hình thang đồng dạng; dĩ nhiên cần kiểm tra các cạnh tương ứng tỉ lệ (Hình 3): $$AK/KD = BL/LC = AB/KL = KL/DC = \sqrt{b}/\sqrt{a}$$.
 
-![Hình 3: Hình thang được chia thành hai hình thang đồng dạng bởi đoạn thẳng KL song song với hai đáy.](public/kvant/1970-11/figures/scan-0031.jpg)
+![Hình 3: Hình thang được chia thành hai hình thang đồng dạng bởi đoạn thẳng KL song song với hai đáy.](/public/kvant/1970-11/figures/scan-0031.jpg)
 
 Các bạn hãy thử tìm hiểu khi nào có thể chia hình thang thành hai tứ giác đồng dạng theo cách khéo léo hơn, ứng với trường hợp 2), như minh họa trên Hình 4 (đáp số: khi và chỉ khi $$\sqrt{a}/\sqrt{b} < \sin \alpha / \sin \beta$$, trong đó $$\alpha < \beta$$ là hai góc kề đáy lớn $$b$$ của hình thang).
 
-![Hình 4: Cách chia hình thang thành hai tứ giác đồng dạng ứng với trường hợp 2.](public/kvant/1970-11/figures/scan-0031.jpg)
+![Hình 4: Cách chia hình thang thành hai tứ giác đồng dạng ứng với trường hợp 2.](/public/kvant/1970-11/figures/scan-0031.jpg)
 
 **Bài M13.** Chứng minh rằng nếu hiệu giữa số lớn nhất và số nhỏ nhất trong $$n$$ số thực $$a_1, a_2, \ldots, a_n$$ bằng $$d$$, và tổng giá trị tuyệt đối của tất cả $$\frac{n(n-1)}{2}$$ hiệu từng cặp trong các số đó, tức là $$s = \sum_{i < j} \lvert a_i - a_j \rvert$$, thì
 
@@ -865,7 +865,7 @@ $$(n - 1) d \le s \le \frac{n^2}{4} d.$$
 
 **Lời giải.** Biểu diễn các điểm $$a_1, a_2, \ldots, a_n$$ lên trục số. Khi đó $$d$$ là khoảng cách giữa hai điểm ngoài cùng (bên trái nhất và bên phải nhất), còn $$s = \sum_{i < j} \lvert a_i - a_j \rvert$$ là tổng tất cả các khoảng cách giữa từng cặp điểm. Rõ ràng có thể giả sử các điểm được đánh số theo thứ tự tăng dần: $$a_1 \le a_2 \le \ldots \le a_n$$ (Hình 5). Ký hiệu khoảng cách giữa hai điểm kề nhau $$a_k$$ và $$a_{k+1}$$ là $$d_k$$ ($$k = 1, 2, \ldots, n - 1$$). Hiển nhiên $$d = d_1 + d_2 + \ldots + d_{n-1}$$.
 
-![Hình 5: Các điểm a_1, a_2, ..., a_n và khoảng cách d_k giữa các điểm kề nhau trên trục số.](public/kvant/1970-11/figures/scan-0032.jpg)
+![Hình 5: Các điểm a_1, a_2, ..., a_n và khoảng cách d_k giữa các điểm kề nhau trên trục số.](/public/kvant/1970-11/figures/scan-0032.jpg)
 
 Bây giờ ta biểu diễn $$s$$ qua các đại lượng $$d_k$$. Để làm vậy, trong tổng $$s$$ ta thay độ dài mỗi đoạn $$\lvert a_i - a_j \rvert$$ bằng tổng các đoạn $$d_k$$ cấu thành nên nó: $$\lvert a_i - a_j \rvert = d_i + d_{i+1} + \ldots + d_{j-1}$$. Rõ ràng $$d_k$$ xuất hiện trong những đoạn có đầu mút trái là một trong các điểm $$a_1, \ldots, a_k$$ và đầu mút phải là một trong các điểm $$a_{k+1}, \ldots, a_n$$, tức là $$d_k$$ xuất hiện tổng cộng $$k(n - k)$$ lần. Do đó
 
@@ -897,7 +897,7 @@ Câu a) cũng được giải hoàn toàn tương tự, và từng được đ�
 
 Chính xác hơn, với mỗi đa diện lồi nội tiếp trong mặt cầu, có thể cho tương ứng một đa diện ngoại tiếp sao cho mỗi đỉnh, cạnh, mặt của đa diện nội tiếp tương ứng với một mặt, cạnh, đỉnh của đa diện ngoại tiếp. Cách dựng như sau: tại mỗi đỉnh của đa diện nội tiếp mặt cầu, ta kẻ mặt phẳng tiếp diện với mặt cầu. Nhận xét rằng nếu các đỉnh cùng thuộc một mặt, thì các mặt phẳng tiếp diện tương ứng sẽ giao nhau tại một điểm duy nhất — đỉnh của đa diện mới tương ứng với mặt của đa diện ban đầu. Nếu hai đỉnh của đa diện nội tiếp được nối bằng một cạnh, thì hai mặt phẳng tiếp diện tương ứng sẽ cắt nhau theo một cạnh của đa diện ngoại tiếp. Như vậy ta đã xây dựng một ánh xạ từ tập hợp các đa diện nội tiếp lên toàn bộ tập hợp các đa diện ngoại tiếp, và ánh xạ này có ánh xạ ngược (theo thuật ngữ trong bài «Hàm số là gì?» của A. N. Kolmogorov ở «Kvant» số 1): nghĩa là với mỗi đa diện ngoại tiếp, có thể dựng một đa diện nội tiếp mà từ đó nó sinh ra theo cách trên. Chỉ cần đánh dấu tiếp điểm trên mỗi mặt — làm đỉnh của đa diện nội tiếp tương lai — và chứng minh rằng mọi tiếp điểm của các mặt chung một đỉnh đều cùng nằm trên một mặt phẳng (Hình 6). Hai ánh xạ liên kết tập các đa diện lồi nội tiếp và ngoại tiếp này là một ví dụ tuyệt đẹp về tình huống mà các nhà toán học thường gọi là *tính đối ngẫu*. Hãy suy nghĩ xem những đa diện ngoại tiếp nào sẽ đối ngẫu với các đa diện nội tiếp sau: hình lập phương, lăng trụ đều $$n$$-giác, chóp đều $$n$$-giác, chóp cụt đều $$n$$-giác, thập nhị diện đều.
 
-![Hình 6: Tương ứng đối ngẫu giữa hình lập phương ngoại tiếp và hình bát diện nội tiếp mặt cầu.](public/kvant/1970-11/figures/scan-0034.jpg)
+![Hình 6: Tương ứng đối ngẫu giữa hình lập phương ngoại tiếp và hình bát diện nội tiếp mặt cầu.](/public/kvant/1970-11/figures/scan-0034.jpg)
 
 Chúng tôi rất khuyến khích bạn đọc xem lại bài «Đa diện không nội tiếp được» và nhờ tính đối ngẫu vừa nêu, chuyển toàn bộ nội dung sang các «đa diện không ngoại tiếp được».
 
@@ -905,7 +905,7 @@ Chúng tôi rất khuyến khích bạn đọc xem lại bài «Đa diện khôn
 
 **Lời giải.** Trước hết nhận xét rằng nếu ta hoán vị các hàng (hoặc các cột) của bảng thì cả giả thiết lẫn kết luận của bài toán đều không đổi. Giả sử bằng cách hoán vị các hàng và các cột, ta gom được vào góc trên bên phải kích thước $$m \times k$$ toàn các số $$0$$ (Hình 7). Ta chứng minh rằng $$m + k$$ luôn không lớn hơn $$n$$. Hãy tính tổng các số nằm trong phần ký hiệu là $$C$$ trên hình vẽ. Rõ ràng tổng các số ở phần $$B$$ bằng $$m$$ (gồm $$m$$ cột mà mỗi cột có tổng bằng 1). Tổng các số ở phần $$A$$ bằng $$k$$ (gồm $$k$$ hàng mà mỗi hàng có tổng bằng 1). Vì tổng tất cả các số trong bảng bằng $$n$$, nên phần $$C$$ còn lại tổng bằng $$n - m - k$$. Số này không âm vì mọi số trong bảng đều không âm. Vậy $$n - m - k \ge 0$$, tức là $$m + k \le n$$ — điều ta khẳng định.
 
-![Hình 7: Bảng vuông n × n sau khi hoán vị hàng và cột để gom các số 0 vào góc trên bên phải kích thước m × k.](public/kvant/1970-11/figures/scan-0034.jpg)
+![Hình 7: Bảng vuông n × n sau khi hoán vị hàng và cột để gom các số 0 vào góc trên bên phải kích thước m × k.](/public/kvant/1970-11/figures/scan-0034.jpg)
 
 Bây giờ ta có thể phát biểu lại bài toán như sau: trong bảng $$n \times n$$ có các số sao cho không có phép hoán vị hàng và cột nào tách ra được một góc toàn số $$0$$ kích thước $$m \times k$$ với $$m + k > n$$; chứng minh rằng có thể chọn $$n$$ số khác $$0$$ sao cho không có hai số nào cùng hàng hay cùng cột. (Từ đây trở đi không còn cần quan tâm các số dương hay tổng hàng/cột bằng 1 nữa — ta chỉ phân biệt «số 0» và «số khác 0».)
 
@@ -913,7 +913,7 @@ Nếu bạn đọc đã xem bài «Cặp ghép và mạng vận tải» của M.
 
 Xét một nhóm tùy ý gồm $$k$$ chàng trai. Đặt $$k$$ hàng tương ứng với họ lên đầu tiên. Nếu có một cô gái nào đó không quen bất kỳ chàng trai nào trong nhóm này, thì cột tương ứng với cô ta ở $$k$$ hàng đầu toàn là số 0. Nếu ta dồn tất cả các cột tương ứng với những cô gái như vậy về cuối cùng (giả sử có $$m$$ cột), ta sẽ thu được một góc toàn số 0 kích thước $$m \times k$$ (Hình 8). Trong mỗi cột trong số $$n - m$$ cột đầu tiên đều có ít nhất một dấu sao ở $$k$$ hàng đầu, vì cô gái tương ứng có người quen trong nhóm $$k$$ chàng trai. Do $$m + k \le n$$ nên $$n - m \ge k$$, tức là số cô gái như vậy không ít hơn $$k$$. (Lưu ý: bản gốc tiếng Nga in nhầm thành $$m - n \ge k$$, nhưng đúng về mặt toán học là $$n - m \ge k$$.) Ta thấy các dữ kiện của bài toán hoàn toàn trùng khớp với giả thiết của «định lý mai mối». Việc chọn $$n$$ cô dâu cho tất cả $$n$$ chàng trai chính là chọn $$n$$ phần tử «khác 0» ở các hàng và cột khác nhau.
 
-![Hình 8: Bảng làm quen minh họa định lý mai mối và góc số 0 kích thước m × k.](public/kvant/1970-11/figures/scan-0035.jpg)
+![Hình 8: Bảng làm quen minh họa định lý mai mối và góc số 0 kích thước m × k.](/public/kvant/1970-11/figures/scan-0035.jpg)
 
 Bây giờ các bạn có thể đọc chứng minh đơn giản (bằng quy nạp) của «định lý mai mối», từ đó có ngay lời giải hoàn chỉnh. Tất nhiên, không nhất thiết phải quy về định lý đó; phép quy nạp có thể tiến hành trực tiếp bằng cách hoán vị hàng và cột (như cách làm của bạn đọc D. Grigoryev ở Leningrad), qua đó cũng thu được một chứng minh mới cho định lý mai mối (chú thích: nhưng dĩ nhiên không thể «thô bạo» gạch bỏ hàng cuối và cột cuối của một bảng thỏa mãn đề bài, vì bảng mới có thể không còn thỏa mãn điều kiện đó nữa).
 
@@ -921,21 +921,21 @@ Bây giờ các bạn có thể đọc chứng minh đơn giản (bằng quy n�
 
 **Lời giải.** Ta đặt chồng khít hai chiếc răng nào đó của hai lược lên nhau (Hình 9). Khi đó hai răng kế tiếp sẽ cách nhau một khoảng $$\frac{1}{5}\text{ cm} - \frac{1}{6}\text{ cm} = \frac{1}{30}\text{ cm}$$. Bây giờ dịch chuyển lược đi đúng khoảng đó. Khi ấy bức tranh các sọc sáng tối sẽ dịch đi một đoạn $$\frac{1}{5}\text{ cm}$$ — đúng khoảng cách giữa hai răng của chiếc lược đứng yên. Nếu dịch lược đi $$1\text{ cm}$$, thì bức tranh các sọc sáng tối sẽ dịch đi $$\frac{1}{5}\text{ cm} \cdot 30 = 6\text{ cm}$$.
 
-![Hình 9: Hai chiếc lược có tần số răng khác nhau chồng lên nhau để tạo vân giao thoa.](public/kvant/1970-11/figures/scan-0036.jpg)
+![Hình 9: Hai chiếc lược có tần số răng khác nhau chồng lên nhau để tạo vân giao thoa.](/public/kvant/1970-11/figures/scan-0036.jpg)
 
 Điều đó có nghĩa là khi chiếc lược có mật độ răng lớn hơn chuyển động với vận tốc $$1\text{ cm/s}$$, các sọc sáng và tối sẽ di chuyển với vận tốc $$v = 6\text{ cm/s}$$ cùng chiều với chiều dịch chuyển của chiếc lược động.
 
 Hình ảnh các sọc sáng và tối xen kẽ chuyển động với vận tốc không đổi là một mô hình rất tiện lợi để minh họa sự truyền sóng có bản chất vật lý bất kỳ. Nếu nhìn các sọc chuyển động qua một khe hở (Hình 10), khe hở sẽ lần lượt bị che bởi các sọc vàng rồi sọc đen: ta sẽ thấy dao động. Màu đen và màu vàng tương ứng với hai pha đối lập của dao động (Hình 11). Bước sóng bằng tổng chiều rộng của một sọc sáng và một sọc tối. Đếm số sọc đen hoặc vàng đi qua khe trong một giây, ta xác định được tần số dao động và chu kỳ của chúng.
 
-![Hình 10: Nhìn các dải sọc chuyển động qua một khe hở đứng yên.](public/kvant/1970-11/figures/scan-0036.jpg)
+![Hình 10: Nhìn các dải sọc chuyển động qua một khe hở đứng yên.](/public/kvant/1970-11/figures/scan-0036.jpg)
 
-![Hình 11: Liên hệ giữa các dải sáng/tối và đồ thị hai pha dao động ngược nhau.](public/kvant/1970-11/figures/scan-0036.jpg)
+![Hình 11: Liên hệ giữa các dải sáng/tối và đồ thị hai pha dao động ngược nhau.](/public/kvant/1970-11/figures/scan-0036.jpg)
 
 Mô hình đơn giản này giúp ta hiểu nhiều hiện tượng vật lý và làm nhiều thí nghiệm thú vị. Không chỉ sóng phẳng tuyến tính, ta còn có thể mô phỏng cả các loại sóng khác, như sóng vòng đồng tâm (Hình 12). Chuyển động của sóng vòng có thể biểu diễn bằng cách vẽ một đường xoắn ốc Archimedes hai màu đen vàng (Hình 13). Khi quay đường xoắn ốc và nhìn qua khe hở, ta sẽ thấy sóng chạy vào tâm hay ra xa tâm tùy theo chiều quay.
 
-![Hình 12: Mô hình sóng vòng đồng tâm.](public/kvant/1970-11/figures/scan-0037.jpg)
+![Hình 12: Mô hình sóng vòng đồng tâm.](/public/kvant/1970-11/figures/scan-0037.jpg)
 
-![Hình 13: Đường xoắn ốc Archimedes dùng để mô phỏng sóng vòng chuyển động.](public/kvant/1970-11/figures/scan-0037.jpg)
+![Hình 13: Đường xoắn ốc Archimedes dùng để mô phỏng sóng vòng chuyển động.](/public/kvant/1970-11/figures/scan-0037.jpg)
 
 Nếu các sọc không di chuyển, ta thu được hình ảnh sóng đứng yên — gọi là *mạng lưới* (raster). Không nên nhầm sóng-raster đứng yên với *sóng dừng*. Mô hình sóng dừng là các sọc đen vàng xen kẽ thay đổi màu sắc định kỳ thành màu đối lập.
 
@@ -943,7 +943,7 @@ Khi nhiều sóng hình sin chồng chập lên nhau, sẽ sinh ra những sóng
 
 Để dựng mô hình sóng nhóm, cần chồng hai hệ sọc lên nhau. Nếu hai hệ giống hệt nhau, ta có thể đặt cho chúng trùng khít — những sóng đó gọi là *kết hợp*. Nếu hai hệ có khoảng cách giữa các sọc hơi khác nhau, ta sẽ thu được bức tranh sóng phách (Hình 14), tương tự như trong thí nghiệm với hai chiếc lược.
 
-![Hình 14: Hình ảnh sóng phách do chồng chập hai hệ sọc có khoảng cách gần nhau.](public/kvant/1970-11/figures/scan-0038.jpg)
+![Hình 14: Hình ảnh sóng phách do chồng chập hai hệ sọc có khoảng cách gần nhau.](/public/kvant/1970-11/figures/scan-0038.jpg)
 
 Không khó để tìm bước sóng phách tạo bởi hai sóng có bước sóng $$\lambda_1$$ và $$\lambda_2$$ ($$\lambda_1 > \lambda_2$$). Nếu hai sọc đen trùng nhau, thì hai vạch trùng nhau tiếp theo sẽ là vạch thứ $$n$$ của hệ sóng $$\lambda_1$$ và vạch thứ $$(n+1)$$ của hệ sóng $$\lambda_2$$. Điều đó có nghĩa là bước sóng phách bằng
 
@@ -965,11 +965,11 @@ Các bạn Vyacheslav Mileshin (Beltsy, Moldova) và Aleksandr Karpenko (Lisicha
 
 **Bài F19.** Hình dạng của hai bình thông nhau được cho trên Hình 15. Nước sẽ chảy về phía nào qua ống nối hai bình nếu ta đun nóng nước ở một trong hai bình?
 
-![Hình 15: Hai bình thông nhau có dạng hình nón loe lên trên (trái) và loe xuống dưới (phải).](public/kvant/1970-11/figures/scan-0038.jpg)
+![Hình 15: Hai bình thông nhau có dạng hình nón loe lên trên (trái) và loe xuống dưới (phải).](/public/kvant/1970-11/figures/scan-0038.jpg)
 
 **Lời giải.** Bất kể đun nóng bình nào, nước đều chảy sang bên phải. Giả sử ta đun nóng chất lỏng trong bình bên phải. Khi đó nó giãn nở và chiếm thể tích lớn hơn. Nếu bình có dạng hình trụ (Hình 16), thì áp suất chất lỏng lên đáy bình sẽ không đổi: sự giảm khối lượng riêng của nước được bù trừ chính xác bởi sự tăng chiều cao cột nước. Điều này suy ra vì lực ép lên đáy bình trụ một mặt bằng trọng lượng của nước trong bình, mặt khác bằng áp suất nhân với diện tích đáy: $$P = pS$$. Vì cả trọng lượng lẫn diện tích đáy đều không đổi, nên áp suất lên đáy bình trụ giữ nguyên.
 
-![Hình 16: So sánh sự dâng mực nước khi đun nóng trong bình trụ và bình nón.](public/kvant/1970-11/figures/scan-0038.jpg)
+![Hình 16: So sánh sự dâng mực nước khi đun nóng trong bình trụ và bình nón.](/public/kvant/1970-11/figures/scan-0038.jpg)
 
 Trong bình hình nón mở rộng dần lên trên, với cùng một mức giảm khối lượng riêng, chiều cao cột nước tăng lên ít hơn so với bình trụ. Điều này do hai nguyên nhân: thứ nhất, lượng chất lỏng giãn nở ít hơn nên độ tăng thể tích nhỏ hơn; thứ hai, khi giãn nở nước phải điền đầy phần thể tích gạch chéo trên hình vẽ. Vì vậy, áp suất lên đáy bình phải giảm đi khi đun nóng. Do khi cân bằng, áp suất ở hai đầu ống nối trong hai bình phải bằng nhau, nên chất lỏng sẽ chảy từ bình trái sang bình phải.
 
@@ -979,7 +979,7 @@ Các bạn Vladimir Metlitsky (Angarsk, vùng Irkutsk) và Aleksandr Karpenko đ
 
 **Bài F20.** Song song với trục của một hình trụ bán kính $$R$$, cách tâm nó một khoảng $$\frac{R}{2}$$, người ta khoan một lỗ tròn bán kính $$\frac{R}{2}$$. Hình trụ nằm trên một tấm ván được nâng dần một đầu lên (Hình 17). Tìm góc nghiêng giới hạn của tấm ván mà tại đó hình trụ vẫn còn cân bằng. Hệ số ma sát giữa hình trụ và tấm ván là $$0{,}2$$.
 
-![Hình 17: Hình trụ bán kính R có lỗ khoan tròn bán kính R/2 nằm trên tấm ván nghiêng.](public/kvant/1970-11/figures/scan-0039.jpg)
+![Hình 17: Hình trụ bán kính R có lỗ khoan tròn bán kính R/2 nằm trên tấm ván nghiêng.](/public/kvant/1970-11/figures/scan-0039.jpg)
 
 **Lời giải.** Trước hết tìm vị trí trọng tâm của hình trụ có lỗ khoan. Rõ ràng nó nằm trên đường thẳng đi qua tâm hình trụ và tâm lỗ khoan. Trọng tâm của hình trụ nguyên nằm trên trục của nó, còn trọng tâm của phần «lõi» lấp đầy lỗ khoan nằm trên trục của lỗ. Xem hình trụ nguyên gồm hai vật — hình trụ khoét lỗ và phần «lõi» lấp lỗ — và gọi $$x$$ là khoảng cách từ trục hình trụ đến trọng tâm của hình trụ khoét lỗ (Hình 18), ta có
 
@@ -987,13 +987,13 @@ $$x \cdot \left( Mg - Mg \frac{\pi (R/2)^2}{\pi R^2} \right) = \frac{R}{2} Mg \f
 
 ($$M$$ là khối lượng hình trụ nguyên, $$M \frac{\pi (R/2)^2}{\pi R^2}$$ là khối lượng phần «lõi»). Từ đó $$\frac{3}{4} x = \frac{1}{8} R$$, tức là trọng tâm hình trụ khoét lỗ cách trục của nó một khoảng $$\frac{1}{6} R$$.
 
-![Hình 18: Sơ đồ xác định khoảng cách x từ trục hình trụ đến trọng tâm của hình trụ khoét lỗ.](public/kvant/1970-11/figures/scan-0039.jpg)
+![Hình 18: Sơ đồ xác định khoảng cách x từ trục hình trụ đến trọng tâm của hình trụ khoét lỗ.](/public/kvant/1970-11/figures/scan-0039.jpg)
 
 Nếu nâng dần một đầu ván lên, hình trụ sẽ xoay để chiếm vị trí cân bằng bền sao cho trọng tâm của nó nằm trên đường thẳng đứng đi qua điểm tiếp xúc với tấm ván. Quỹ tích các vị trí có thể của trọng tâm là đường tròn bán kính $$\frac{1}{6} R$$ có tâm tại trục hình trụ. Rõ ràng cân bằng bền không thể tồn tại và hình trụ sẽ bắt đầu lăn xuống không trượt nếu đường thẳng đứng đi qua điểm tiếp xúc không còn cắt đường tròn đó (Hình 19). Khi ấy mô-men trọng lực đối với điểm tiếp xúc không thể triệt tiêu ở bất kỳ vị trí nào của hình trụ. Như vậy, góc nghiêng khi hình trụ bắt đầu lăn là
 
 $$\alpha_1 = \arcsin \frac{\frac{1}{6} R}{R} = \arcsin \frac{1}{6}.$$
 
-![Hình 19: Điều kiện mất cân bằng lăn khi đường thẳng đứng qua điểm tiếp xúc tiếp tuyến với quỹ tích trọng tâm.](public/kvant/1970-11/figures/scan-0040.jpg)
+![Hình 19: Điều kiện mất cân bằng lăn khi đường thẳng đứng qua điểm tiếp xúc tiếp tuyến với quỹ tích trọng tâm.](/public/kvant/1970-11/figures/scan-0040.jpg)
 
 Nhưng ta còn phải kiểm tra xem hình trụ có bị trượt xuống ván ở một góc nhỏ hơn hay không. Hiện tượng trượt xảy ra khi thành phần trọng lực dọc theo ván bằng lực ma sát cực đại: $$M_1 g \sin \alpha_2 = k M_1 g \cos \alpha_2$$ ($$M_1$$ là khối lượng hình trụ khoét lỗ), suy ra
 
@@ -1063,13 +1063,13 @@ $$u_1 = \frac{v_0}{2} \quad \text{và} \quad \omega_1 = \frac{v_0}{2R}.$$
 
 *(Lưu ý: bản in gốc ghi nhầm $$\omega_1 = \frac{v_0}{2}$$, đúng về mặt thứ nguyên là $$\frac{v_0}{2R}$$.)*
 
-![Hình 20: Lực ma sát F_mp tác dụng lên ống thành mỏng đang quay tại chỗ sau va chạm.](public/kvant/1970-11/figures/scan-0042.jpg)
+![Hình 20: Lực ma sát F_mp tác dụng lên ống thành mỏng đang quay tại chỗ sau va chạm.](/public/kvant/1970-11/figures/scan-0042.jpg)
 
 Xét tương tự chuyển động của ống thứ hai, ta thấy lực ma sát làm giảm vận tốc tịnh tiến của nó, $$u_2 = v_0 - kgt$$, và làm tăng vận tốc góc quay, $$\omega_2 = \frac{kgt}{R}$$. Đến thời điểm $$t_0 = \frac{v_0}{2kg}$$, sự trượt chấm dứt. Kể từ đó ống giữ nguyên vận tốc tịnh tiến $$u_2 = \frac{v_0}{2}$$ và vận tốc góc $$\omega_2 = \frac{v_0}{2R}$$.
 
 Đồ thị phụ thuộc thời gian của vận tốc tịnh tiến và vận tốc góc của hai ống được biểu diễn trên Hình 21.
 
-![Hình 21: Đồ thị vận tốc tịnh tiến v(t) và vận tốc góc ω(t) của hai ống sau va chạm.](public/kvant/1970-11/figures/scan-0043.jpg)
+![Hình 21: Đồ thị vận tốc tịnh tiến v(t) và vận tốc góc ω(t) của hai ống sau va chạm.](/public/kvant/1970-11/figures/scan-0043.jpg)
 
 Các bạn Mikhail Kuznetsov và Sergey Yushmanov đã gửi lời giải đúng bài toán này.
 
@@ -1085,7 +1085,7 @@ Việc tái tạo màu sắc trong điện ảnh, truyền hình, nhiếp ảnh 
 
 Tuy nhiên, cảm giác màu sắc không chỉ do thuốc nhuộm gây ra mà còn có thể tạo ra, chẳng hạn, bằng ánh sáng nhấp nháy gián đoạn. Hãy dùng mực tàu vẽ lại lên giấy vẽ các đĩa đen trắng như trên Hình 1 (a, b, c, d). Đường kính đĩa chỉ cần khoảng $$8\text{–}12\text{ cm}$$. Cắt các đĩa ra và quay chúng không quá nhanh, khoảng $$1\text{–}3$$ vòng mỗi giây. Để làm vậy, có thể gắn chúng lên trục cuộn phim máy chiếu, mâm đĩa hát, máy ghi âm hoặc đơn giản làm thành con quay. Thay vì các cung màu đen, bạn sẽ nhìn thấy các vòng tròn màu. Màu sắc phụ thuộc vào tốc độ quay, độ chiếu sáng và kiểu hình vẽ. Chẳng hạn, ở đĩa Hình 1a, các cung nối tiếp ngay sau phần hình quạt đen (theo chiều quay) trông có màu đỏ khi ánh sáng yếu và màu vàng khi ánh sáng mạnh. Ở một số tốc độ quay và độ sáng mạnh, các hình quạt đen lại trông có màu xanh lam. Hiện nay vẫn chưa có lời giải thích đầy đủ cho hiện tượng này.
 
-![Hình 1: Khi quay các đĩa đen trắng vẽ trên đây, trên đó xuất hiện các vòng tròn màu. Màu sắc phụ thuộc vào độ sáng và tốc độ quay.](public/kvant/1970-11/figures/scan-0045.jpg)
+![Hình 1: Khi quay các đĩa đen trắng vẽ trên đây, trên đó xuất hiện các vòng tròn màu. Màu sắc phụ thuộc vào độ sáng và tốc độ quay.](/public/kvant/1970-11/figures/scan-0045.jpg)
 
 Các màu sắc không chỉ khác nhau về sắc độ mà còn về độ bão hòa. Nếu dần dần pha thêm phấn trắng vào màu đỏ, màu sẽ càng ngày càng hồng hơn. Trên tranh vẽ và càng rõ hơn trên bản in sao chép tranh, rất khó đạt được các tông màu bão hòa và dải độ sáng lớn. Tỉ lệ độ sáng giữa màu trắng nhất và màu đen nhất hầu như chỉ đạt tới khoảng một trăm lần, trong khi trong tự nhiên ta gặp sự chênh lệch độ sáng lên đến hàng nghìn lần. Vì vậy bản sao tranh thường trông quá nhợt nhạt hoặc ngược lại quá tối. Điều đó phá vỡ một yếu tố của nhận thức không gian ba chiều — phối cảnh không khí — khiến bức tranh phong cảnh hay sinh hoạt trông phẳng lì. Dải độ sáng truyền tải được rộng hơn nhiều khi chiếu phim dương bản (slide) lên màn ảnh. Chính vì thế mà ảnh chụp trên phim màu đảo chiều (slide) lại sinh động và có chiều sâu đến vậy.
 
@@ -1093,17 +1093,17 @@ Ta có thể cải thiện đáng kể cảm nhận về một bức tranh nếu
 
 Các thí nghiệm tiếp theo liên quan đến hiện tượng gọi là *ảnh nối tiếp màu* (hậu ảnh màu). Hiện tượng này bắt nguồn từ việc quá trình phục hồi hoàn toàn sắc tố cảm màu diễn ra tương đối chậm. Nếu nhìn lâu vào một hình đơn sắc rồi chuyển ánh mắt sang tờ giấy trắng, bức tường hay trần nhà, màu trắng sẽ được cảm nhận như thể thiếu đi đúng màu đã làm mỏi mắt. Trên nền trắng sẽ hiện ra đúng hình ảnh đó nhưng mang một màu khác, gọi là *màu bổ sung*. Hãy cắt từ giấy màu các hình vuông màu đỏ, cam, vàng, lục, lam và tím kích thước $$2 \times 2\text{ cm}$$. Đặt một trong các hình vuông màu lên tờ giấy trắng trước mặt và nhìn vào nó một cách thoải mái trong khoảng ba mươi giây. Cần nhìn cố định vào một điểm để ảnh của hình vuông không di chuyển trên võng mạc. Chuyển ánh mắt sang khoảng giấy trắng, và sau một hai giây bạn sẽ thấy trên giấy hình ảnh rõ nét của hình vuông mang màu bổ sung. Nhờ đó bạn sẽ biết màu bổ sung của màu đỏ là lục, của lam là cam và của vàng là tím (Hình 2). Mỗi cặp màu bổ sung khi trộn với nhau phải tạo ra màu trắng hoặc xám vô sắc.
 
-![Hình 2: Màu của các hình vuông ở hàng này là màu bổ sung cho màu của các hình vuông ở hàng kia.](public/kvant/1970-11/figures/scan-0046.jpg)
+![Hình 2: Màu của các hình vuông ở hàng này là màu bổ sung cho màu của các hình vuông ở hàng kia.](/public/kvant/1970-11/figures/scan-0046.jpg)
 
 Để trộn hai màu bổ sung, hãy đặt cạnh nhau hai hình vuông màu bổ sung và dựng một tấm kính phẳng ở giữa chúng (Hình 3). Đặt mắt sao cho nhìn thấy một hình vuông xuyên qua tấm kính và hình kia phản xạ trên mặt kính. Thay đổi góc nghiêng của tấm kính để điều chỉnh tỉ lệ quang thông từ hai hình vuông, bạn có thể làm cho màu sắc ở vùng chồng ảnh gần như biến mất. Để đạt được sự vô sắc hoàn toàn cần chọn màu thật chính xác; thông thường ta sẽ thu được màu nâu xám. Nhưng nếu lấy hai màu rõ ràng không phải màu bổ sung, như lục và vàng hay đỏ và tím, thì mọi hỗn hợp của chúng đều cho màu rực rỡ. Những hậu ảnh màu càng rõ rệt hơn nữa nếu đặt các hình vuông không phải trên giấy trắng mà trên nền màu bổ sung của chúng.
 
-![Hình 3: Bố trí thí nghiệm trộn hai màu bổ sung bằng một tấm kính phẳng.](public/kvant/1970-11/figures/scan-0046.jpg)
+![Hình 3: Bố trí thí nghiệm trộn hai màu bổ sung bằng một tấm kính phẳng.](/public/kvant/1970-11/figures/scan-0046.jpg)
 
 Sau khi đã có kinh nghiệm quan sát các hình đơn giản, hãy thử cắt dán giấy màu thành một bức tranh giống như hình minh họa ở đầu bài viết, tức là thay tất cả màu sắc trong bức phong cảnh bằng màu bổ sung của chúng. Nhìn chăm chú vào bức tranh theo đúng cách bạn nhìn các hình vuông màu, bạn sẽ rất nhanh chóng nhìn thấy trên nền trắng một phong cảnh với màu sắc tự nhiên. Để thành công, chỉ cần độ chiếu sáng đủ mạnh. Ảo ảnh màu sắc đáng kinh ngạc và khó hiểu nhất lại đến từ thí nghiệm cuối cùng của chúng tôi. Ta đã biết việc tái tạo màu dựa trên hệ thống ba màu. Nếu chụp cùng một cảnh ba lần qua ba kính lọc đỏ, lục, lam rồi in bản dương bản và dùng ba máy chiếu chiếu chồng lên cùng một chỗ trên màn ảnh qua đúng ba kính lọc ấy, trên màn sẽ hiện ra ảnh màu trung thực. Khi đó ba kính lọc phải được chọn sao cho tổng của chúng cho ánh sáng trắng. Cũng có thể chỉ dùng hai ảnh chụp qua hai kính lọc bổ sung, chẳng hạn đỏ và lục; khi đó vẫn có sự tái tạo màu tốt dù không hoàn hảo bằng ba màu. Nhưng hóa ra khi chiếu, người ta còn có thể chỉ dùng *một* kính lọc màu duy nhất! Hãy giữ nguyên vị trí máy ảnh, chụp hai lần cùng một cảnh màu lên phim toàn sắc (panchromatic) qua kính lọc đỏ và kính lọc lục.
 
 Không cần chọn kính lọc quá chính xác; hoàn toàn có thể dùng kính lọc từ bộ thí nghiệm nhà trường. In tiếp xúc hai bản dương bản lên phim. Đặt chúng vào hai máy chiếu và chiếu lên màn ảnh sao cho đường nét hai ảnh trùng khít nhau. Trước ống kính máy chiếu chứa tấm ảnh chụp qua kính lọc đỏ, đặt một kính lọc đỏ, còn tấm ảnh thứ hai cứ để nguyên đen trắng (Hình 4). Bạn sẽ nhìn thấy một bức ảnh màu đầy đủ sắc thái rực rỡ, mặc dù thực tế bạn chỉ đang chiếu chồng một ảnh màu đỏ và một ảnh đen trắng có phân bố sáng tối khác nhau. Mọi phép đo khách quan ánh sáng phản xạ từ các vị trí trên màn đều chỉ cho màu đỏ với các độ tinh khiết hay bão hòa khác nhau. Cảm giác đa sắc trong trường hợp này hoàn toàn mang tính chủ quan. Tốt nhất nên cấp điện cho hai máy chiếu qua biến áp tự ngẫu (Hình 4) để có thể điều chỉnh độc lập độ sáng của từng máy. Thông thường, cảm giác tái tạo màu chính xác nhất xuất hiện khi độ sáng màn ảnh không quá lớn.
 
-![Hình 4: Sơ đồ chiếu chồng ảnh dương bản qua kính lọc đỏ và ảnh dương bản đen trắng bằng hai máy chiếu nối qua biến áp tự ngẫu.](public/kvant/1970-11/figures/scan-0047.jpg)
+![Hình 4: Sơ đồ chiếu chồng ảnh dương bản qua kính lọc đỏ và ảnh dương bản đen trắng bằng hai máy chiếu nối qua biến áp tự ngẫu.](/public/kvant/1970-11/figures/scan-0047.jpg)
 
 Như vậy, những điều tưởng chừng đơn giản và hiển nhiên lại ẩn chứa biết bao điều bí ẩn và câu đố thú vị.
 
@@ -1131,11 +1131,11 @@ Tất nhiên ai cũng biết một thanh nam châm có hai cực — cực bắc
 
 Học sinh lớp 8 (nay đã lên lớp 9) Igor Gofman đến từ thành phố Artemovsk, tỉnh Donetsk, đã làm thí nghiệm nhiễm từ một thanh sắt, nhưng kết quả cậu thu được lại là một nam châm có những tính chất đáng kinh ngạc. Cậu viết: «Làm nam châm thanh, em dùng một chiếc thước thép đã nhiễm từ, và để xác định đường sức từ em dùng mạt sắt. Kết quả thu được hình ảnh cho thấy rõ 5 cực (Hình 1). Khi đưa la bàn dọc theo thanh thước, em nhận thấy kim la bàn lúc thì quay đầu này, lúc thì quay đầu kia về phía thước, điều đó chứng tỏ có các cực khác tên xen kẽ.»
 
-![Hình 1: Phổ mạt sắt của chiếc thước thép nhiễm từ cho thấy sự xuất hiện của 5 cực từ.](public/kvant/1970-11/figures/scan-0049.jpg)
+![Hình 1: Phổ mạt sắt của chiếc thước thép nhiễm từ cho thấy sự xuất hiện của 5 cực từ.](/public/kvant/1970-11/figures/scan-0049.jpg)
 
 Chuyện gì đã xảy ra vậy? Vừa nãy ta còn khẳng định chắc chắn rằng nam châm luôn có hai cực, thế mà nam châm Igor tạo ra lại có nhiều cực. Bức tranh các đường sức từ trông giống như thể có nhiều thanh nam châm được đặt nối tiếp nhau với các cực cùng tên áp sát vào nhau (Hình 2). Dĩ nhiên nam châm vẽ trên hình chúng ta có bốn cực — hai cực bắc và hai cực nam — nhưng nếu ta kiểm tra bằng la bàn thì sẽ có cảm giác nó có ba cực: hai cực bắc ở hai đầu và một cực nam ở giữa.
 
-![Hình 2: Hình ảnh đường sức từ giống như nhiều nam châm xếp nối tiếp với các cực cùng tên chạm nhau.](public/kvant/1970-11/figures/scan-0049.jpg)
+![Hình 2: Hình ảnh đường sức từ giống như nhiều nam châm xếp nối tiếp với các cực cùng tên chạm nhau.](/public/kvant/1970-11/figures/scan-0049.jpg)
 
 Igor không nói rõ cậu đã làm cách nào để tạo ra nam châm nhiều cực. Ta có thể thực hiện như sau: lấy một chiếc kim đan và dùng cùng lúc hai cực cùng tên của hai nam châm quẹt từ chính giữa sang hai phía trái và phải. Ta sẽ thu được một nam châm có ba cực. Muốn tạo ra nhiều cực hơn nữa, có thể chỉ nhiễm từ hai đầu kim đan, hoặc dùng các cuộn dây. Ta đấu nối nhiều cuộn dây sao cho từ trường của hai cuộn liền kề ngược chiều nhau. Đưa một thanh thép từ chất lượng cao vào trong các cuộn dây rồi ngắt dòng điện, thanh thép sẽ có nhiều cực từ. Để làm được điều này, các cuộn dây phải đủ dài, vì những nam châm ngắn rất dễ bị khử từ. Nguyên nhân là bất kỳ nam châm nào cũng có thể bị khử từ nếu đặt trong từ trường ngoài ngược chiều với từ trường bên trong chính nó. Nhưng từ trường do chính nam châm tạo ra ở bên trong và bên ngoài lại ngược chiều nhau (Hình 3). Từ trường ngoài do chính nam châm sinh ra có xu hướng tự khử từ nó. Nam châm càng ngắn thì từ trường khử từ bên ngoài càng mạnh đối với cùng một mức độ từ hóa của mẫu. Vì thế nam châm dài giữ từ tính tốt hơn nam châm ngắn, và không thể tạo ra nam châm quá ngắn. Khả năng giữ từ tính không chỉ phụ thuộc vào khoảng cách giữa các cực mà còn phụ thuộc vào tính chất vật liệu chế tạo nam châm. Chẳng hạn, băng ghi âm nhạc gồm rất nhiều nam châm nhỏ nằm ngang rất ngắn. Các nam châm nhỏ này khác nhau ở cường độ từ trường chúng tạo ra. Ta có thể ước tính số lượng các nam châm nhỏ đó trên $$1\text{ mm}$$ băng từ: giả sử tần số âm thanh là $$1000\text{ Hz}$$ và băng chạy với vận tốc $$10\text{ cm/s}$$. Khi đó số nam châm trong $$1\text{ cm}$$ sẽ là
 
@@ -1143,11 +1143,11 @@ $$\frac{1000}{10} = 100.$$
 
 Tức là có tới 10 nam châm trên mỗi milimét!
 
-![Hình 3: Chiều đường sức từ trường bên trong và bên ngoài một thanh nam châm.](public/kvant/1970-11/figures/scan-0050.jpg)
+![Hình 3: Chiều đường sức từ trường bên trong và bên ngoài một thanh nam châm.](/public/kvant/1970-11/figures/scan-0050.jpg)
 
 Trên Hình 4 là ảnh chụp sự xen kẽ các vùng có định hướng từ tính khác nhau trong một tinh thể. Các dải sáng biểu thị cực bắc hướng về phía người quan sát, các dải tối ngược lại. Bức ảnh chụp dưới kính hiển vi trong điều kiện đặc biệt với độ phóng đại 500 lần.
 
-![Hình 4: Ảnh hiển vi các dải miền từ xen kẽ trong tinh thể (phóng đại 500 lần).](public/kvant/1970-11/figures/scan-0050.jpg)
+![Hình 4: Ảnh hiển vi các dải miền từ xen kẽ trong tinh thể (phóng đại 500 lần).](/public/kvant/1970-11/figures/scan-0050.jpg)
 
 ## Kỳ thi Olympic hàm thụ Toàn Liên bang {#bai-14}
 
@@ -1230,7 +1230,7 @@ trong đó $$n_1, n_2, n_3, \ldots, n_{1971}$$ là các số tự nhiên lẻ đ
 
 10. (9–10) Trong một hệ thông tin quang học, chùm tia laser phát đi có dạng hình nón với góc mở ở đỉnh $$\alpha = 10^{-4}\text{ rad}$$. Ở thiết bị thu, năng lượng ánh sáng được hội tụ nhờ một thấu kính đường kính $$D = 1\text{ m}$$ lên tế bào quang điện. Thực tế cho thấy khi tăng khoảng cách $$L$$ giữa máy phát và máy thu từ $$5$$ lên $$10\text{ km}$$, tín hiệu ở đầu ra tế bào quang điện giảm đi 2 lần do sự hấp thụ ánh sáng trong khí quyển. Hỏi tín hiệu sẽ thay đổi bao nhiêu lần khi tăng khoảng cách $$L$$ từ $$10$$ lên $$20\text{ km}$$?
 
-![Hình 1–4 của phần Vật lý: (1) Giản đồ P–V hình bình hành; (2) Mạch tụ nối đất; (3) Ba tụ C được nối kín; (4) Mạch điốt–điện trở–nguồn xoay chiều và đặc tuyến ABC.](public/kvant/1970-11/figures/scan-0053.jpg)
+![Hình 1–4 của phần Vật lý: (1) Giản đồ P–V hình bình hành; (2) Mạch tụ nối đất; (3) Ba tụ C được nối kín; (4) Mạch điốt–điện trở–nguồn xoay chiều và đặc tuyến ABC.](/public/kvant/1970-11/figures/scan-0053.jpg)
 
 ### Hóa học
 
@@ -1264,23 +1264,23 @@ trong đó $$n_1, n_2, n_3, \ldots, n_{1971}$$ là các số tự nhiên lẻ đ
 
 1. Hãy vẽ hai đường thẳng chéo nhau $$a$$ và $$b$$. Trên Hình 1 là hình biểu diễn của chúng.
 
-![Hình 1: Biểu diễn hai đường thẳng chéo nhau bằng hai đường thẳng song song trên mặt phẳng vẽ.](public/kvant/1970-11/figures/p2-fig33.png)
+![Hình 1: Biểu diễn hai đường thẳng chéo nhau bằng hai đường thẳng song song trên mặt phẳng vẽ.](/public/kvant/1970-11/figures/p2-fig33.png)
 
 Bạn có ngạc nhiên khi thấy hai đường thẳng được vẽ song song không? Đừng vội! Đây là một hình vẽ hoàn toàn đúng, dù không trực quan. Ta biết rằng hai đường thẳng chéo nhau $$a$$ và $$b$$ luôn có thể đặt trong hai mặt phẳng song song $$\alpha$$ và $$\beta$$ sao cho $$a \subset \alpha$$ và $$b \subset \beta$$, rồi chiếu chúng lên một mặt phẳng $$\gamma$$ cắt cả $$\alpha$$ lẫn $$\beta$$ (Hình 2). Trên mặt phẳng này ta thu được hình chiếu $$a_1$$ và $$b_1$$ song song với nhau của $$a$$ và $$b$$.
 
-![Hình 2: Chiếu hai đường thẳng chéo nhau nằm trên hai mặt phẳng song song α, β lên mặt phẳng γ cắt chúng.](public/kvant/1970-11/figures/p2-fig34.png)
+![Hình 2: Chiếu hai đường thẳng chéo nhau nằm trên hai mặt phẳng song song α, β lên mặt phẳng γ cắt chúng.](/public/kvant/1970-11/figures/p2-fig34.png)
 
 2. Cho hai đường thẳng chéo nhau $$a$$ và $$b$$, lấy các điểm $$A_1, A_2$$ trên $$a$$ và $$B_1, B_2$$ trên $$b$$ (Hình 3). Kẻ hai đường thẳng $$A_1B_1$$ và $$A_2B_2$$. Hai đường thẳng này có thể cắt nhau không?
 
 Tất nhiên hình vẽ có thể đánh lừa ta. Nhưng nếu giả sử $$A_1B_1$$ và $$A_2B_2$$ cắt nhau, thì suy ra bốn điểm $$A_1, A_2, B_1, B_2$$ đồng phẳng, do đó hai đường thẳng ban đầu $$a$$ và $$b$$ cũng đồng phẳng — điều vô lý. Vậy ta kết luận $$A_1B_1$$ và $$A_2B_2$$ không thể cắt nhau.
 
-![Hình 3: Hai đường thẳng chéo nhau a, b với các điểm A1, A2 trên a và B1, B2 trên b.](public/kvant/1970-11/figures/p2-fig35.png)
+![Hình 3: Hai đường thẳng chéo nhau a, b với các điểm A1, A2 trên a và B1, B2 trên b.](/public/kvant/1970-11/figures/p2-fig35.png)
 
 3. Hình gồm hai đường thẳng chéo nhau có tâm đối xứng không?
 
 Thoạt nhìn tưởng như tồn tại tâm đối xứng trùng với trung điểm $$M$$ của đoạn vuông góc chung của chúng (Hình 4). Nhưng không phải vậy! Thật ra nếu có tâm đối xứng, phép đối xứng tâm sẽ biến đường thẳng $$a$$ thành đường thẳng $$b$$ song song với nó, nhưng $$b$$ lại không song song với $$a$$. Do đó hai đường thẳng chéo nhau không có tâm đối xứng.
 
-![Hình 4: Đoạn vuông góc chung KP, trung điểm M và ba trục đối xứng l1, l2, l3 của hai đường thẳng chéo nhau.](public/kvant/1970-11/figures/p2-fig36.png)
+![Hình 4: Đoạn vuông góc chung KP, trung điểm M và ba trục đối xứng l1, l2, l3 của hai đường thẳng chéo nhau.](/public/kvant/1970-11/figures/p2-fig36.png)
 
 4. Hai đường thẳng chéo nhau có trục đối xứng không?
 
@@ -1292,7 +1292,7 @@ Thông thường bài toán hình học phẳng được giải ngay trên mặt
 
 5. Trên mặt phẳng cho ba tia xuất phát từ một điểm chung $$O$$ (Hình 5, a) chia mặt phẳng thành ba góc đều nhỏ hơn $$180^\circ$$. Trong mỗi góc cho một điểm: $$A_1, B_1, C_1$$ — sao cho ba điểm này không thẳng hàng. Hãy dựng tam giác $$ABC$$ có ba đỉnh nằm trên ba tia đã cho và ba cạnh lần lượt đi qua ba điểm đã cho.
 
-![Hình 5a, b: Dựng tam giác ABC nội tiếp ba tia chung gốc O sao cho các cạnh đi qua A1, B1, C1 bằng phương pháp chiếu không gian.](public/kvant/1970-11/figures/p2-fig37.png)
+![Hình 5a, b: Dựng tam giác ABC nội tiếp ba tia chung gốc O sao cho các cạnh đi qua A1, B1, C1 bằng phương pháp chiếu không gian.](/public/kvant/1970-11/figures/p2-fig37.png)
 
 Giải bài toán này bằng hình học phẳng khá khó khăn, nhưng nhìn theo không gian ba chiều lại rất dễ dàng. Hãy hình dung (Hình 5, b) ba tia tạo thành ba cạnh của một góc tam diện đỉnh $$O$$ trong không gian. Ba điểm $$A_1, B_1, C_1$$ nằm trên ba mặt của góc tam diện đó. Ba điểm này xác định một mặt phẳng $$\beta$$; nó cắt ba mặt của góc tam diện theo ba cạnh cần tìm $$BC, CA, AB$$. Ta chỉ cần dựng giao tuyến của mặt phẳng $$\beta$$ với các mặt của góc tam diện.
 
@@ -1304,7 +1304,7 @@ Tiếp theo, lấy giao điểm của $$x_0C_1$$ với hai tia (cạnh) $$Ox, Oy
 
 Bài toán này nổi tiếng trong hình học dưới tên gọi *định lý Desargues*.
 
-![Hình 6: Minh họa chứng minh định lý Desargues bằng mô hình hình chóp đỉnh S.](public/kvant/1970-11/figures/p2-fig38.png)
+![Hình 6: Minh họa chứng minh định lý Desargues bằng mô hình hình chóp đỉnh S.](/public/kvant/1970-11/figures/p2-fig38.png)
 
 Đây là ý tưởng chứng minh: hãy hình dung điểm $$S$$ là đỉnh của một hình chóp có đáy $$ABC$$ và mặt cắt $$A_1B_1C_1$$ (Hình 6). Khi đó các đường thẳng $$AB, BC, AC$$ nằm trong mặt phẳng $$(ABC)$$, còn $$A_1B_1, B_1C_1, A_1C_1$$ nằm trong mặt phẳng $$(A_1B_1C_1)$$. Vì thế ba điểm $$x, y, z$$ đều thuộc cả mặt phẳng $$(ABC)$$ lẫn mặt phẳng $$(A_1B_1C_1)$$, nghĩa là chúng cùng nằm trên giao tuyến $$l$$ của hai mặt phẳng đó.
 
@@ -1320,7 +1320,7 @@ Xét một vài bài toán.
 
 7. Cho hình chóp tam giác $$ABCD$$ đỉnh $$D$$. Trên phần kéo dài các cạnh $$CA$$ và $$CB$$ lấy các điểm $$K$$ và $$P$$ sao cho $$AC = 2AK$$ và $$BC = 2BP$$; $$M$$ là trung điểm cạnh $$CD$$. Qua ba điểm $$K, P, M$$ kẻ mặt phẳng cắt. Hỏi mặt phẳng này chia thể tích hình chóp theo tỉ số nào?
 
-![Hình 7: Thiết diện của hình chóp ABCD bởi mặt phẳng đi qua K, P, M.](public/kvant/1970-11/figures/p2-fig39.png)
+![Hình 7: Thiết diện của hình chóp ABCD bởi mặt phẳng đi qua K, P, M.](/public/kvant/1970-11/figures/p2-fig39.png)
 
 Để giải bài toán, trước hết ta xác định thiết diện của hình chóp cắt bởi mặt phẳng $$(KPM)$$ (Hình 7). Hai tam giác $$ABC$$ và $$KCP$$ đồng dạng nên $$KP \parallel AB$$. Suy ra $$KP$$ song song với mặt phẳng $$(ABD)$$ và $$KP = \frac{3}{2} AB$$. Mặt phẳng cắt sẽ cắt mặt $$(ABD)$$ theo đoạn thẳng $$A_1B_1$$ song song với $$KP$$, do đó song song với $$AB$$. Kẻ đường trung bình $$ME$$ của tam giác $$BCD$$ ($$CE = EB = BP$$, $$ME \parallel BD$$). Nhận xét rằng $$BB_1$$ là đường trung bình của tam giác $$MPE$$, suy ra $$BD = 2ME = 4BB_1$$, do đó $$A_1B_1 = \frac{3}{4} AB$$ (vì hai tam giác $$ABD$$ và $$A_1B_1D$$ đồng dạng). Tỉ số diện tích hai hình đồng dạng bằng bình phương tỉ số đồng dạng, nên
 
@@ -1332,7 +1332,7 @@ $$V_1 = \frac{1}{3} S_{\triangle A_1B_1D} H_M = \frac{1}{3} \cdot \frac{9}{16} S
 
 Thể tích phần dưới $$V_2$$ chiếm $$\frac{23}{32}$$ thể tích hình chóp $$ABCD$$. Vậy tỉ số thể tích phần trên và phần dưới là $$V_1 : V_2 = 9 : 23$$.
 
-![Hình 8: Bốn quả cầu bán kính R tiếp xúc nhau trên mặt bàn và quả cầu thứ năm đặt vào hõm ở giữa.](public/kvant/1970-11/figures/p2-fig40.png)
+![Hình 8: Bốn quả cầu bán kính R tiếp xúc nhau trên mặt bàn và quả cầu thứ năm đặt vào hõm ở giữa.](/public/kvant/1970-11/figures/p2-fig40.png)
 
 8. Trên mặt bàn đặt bốn quả cầu bán kính $$R$$ tiếp xúc nhau (tâm bốn quả cầu tạo thành hình vuông). Sau đó người ta đặt quả cầu thứ năm cùng bán kính vào «hõm» tạo bởi bốn quả cầu ấy. Tìm khoảng cách từ điểm cao nhất của quả cầu thứ năm đến mặt bàn.
 
@@ -1434,7 +1434,7 @@ Mặc dù dung lượng khiêm tốn, cuốn sách đã làm sáng tỏ và hệ
 
 *(Dấu `(r)` chỉ từ được viết bắt đầu từ tâm vòng tròn đi ra.)*
 
-![Lưới ô chữ tròn Kvant số 11 năm 1970.](public/kvant/1970-11/figures/scan-0064_a.jpg)
+![Lưới ô chữ tròn Kvant số 11 năm 1970.](/public/kvant/1970-11/figures/scan-0064_a.jpg)
 
 ### Theo bán kính
 

@@ -132,7 +132,7 @@ Như vậy, nếu tìm được hàm số $$F$$, tổng $$(1)$$ có thể tính 
 
 Ta minh họa công thức $$(3)$$ về mặt hình học. Trên hình 1, ta cần tìm tổng $$(1)$$, ký hiệu đơn giản là $$\sum$$, như độ dài của một đoạn thẳng đứng. Mỗi số hạng dạng $$f(k)$$ ứng với độ dài một đoạn màu đỏ, bằng hiệu độ dài của hai đoạn màu xanh lá cây $$F(k+1)$$ và $$F(k)$$. Rõ ràng, tổng độ dài của tất cả các đoạn màu đỏ bằng hiệu độ dài giữa đoạn màu xanh lá cây cuối cùng và đoạn màu xanh lá cây đầu tiên.
 
-![Hình 1. Minh họa hình học cho công thức tính tổng sai phân (3)](public/kvant/1970-09/figures/p2-fig1.png)
+![Hình 1. Minh họa hình học cho công thức tính tổng sai phân (3)](/public/kvant/1970-09/figures/p2-fig1.png)
 
 **Ví dụ 1.** Tính tổng
 
@@ -208,7 +208,7 @@ $$\sum_{k=1}^{n} u_k v_k = u_n V_n - \sum_{k=1}^{n-1} (u_{k+1} - u_k)V_k. \tag{5
 
 Cách hiểu hình học của phương pháp này được trình bày trên hình 2. Mỗi số hạng dạng $$u_k v_k$$ ứng với diện tích của một hình chữ nhật (màu xanh lá cây). Các số hạng dạng $$(u_{k+1} - u_k)V_k$$ ứng với diện tích của các hình chữ nhật màu đỏ. Biểu thức $$u_n V_n$$ là diện tích của toàn bộ hình chữ nhật lớn. Nhìn vào hình, công thức $$(5)$$ trở nên hiển nhiên.
 
-![Hình 2. Minh họa hình học cho phép biến đổi Abel (5)](public/kvant/1970-09/figures/p2-fig2.png)
+![Hình 2. Minh họa hình học cho phép biến đổi Abel (5)](/public/kvant/1970-09/figures/p2-fig2.png)
 
 **Ví dụ 4.** Tính tổng $$1^2 + 2^2 + \ldots + n^2$$. Ký hiệu tổng cần tìm là $$S$$ và viết lại bằng dấu $$\sum$$:
 
@@ -342,11 +342,11 @@ d) $$\frac{(n+1)\sin\frac{2n+1}{2}x}{2\sin\frac{x}{2}} - \frac{1 - \cos(n+1)x}{4
 
 *Phòng thí nghiệm của «Kvant» · G. I. Kosourov · Kvant 1970, № 9 · tr. 41–47, 64*
 
-![Ảnh minh họa mở đầu bài «Viên bi thay cho thấu kính»: bóng của một viên bi tròn với điểm sáng nhỏ và ảnh của ký hiệu hằng số Planck ở chính giữa](public/kvant/1970-09/figures/scan-0041.jpg)
+![Ảnh minh họa mở đầu bài «Viên bi thay cho thấu kính»: bóng của một viên bi tròn với điểm sáng nhỏ và ảnh của ký hiệu hằng số Planck ở chính giữa](/public/kvant/1970-09/figures/scan-0041.jpg)
 
 Cơ sở của quang hình học là quan niệm về tính truyền thẳng của các tia sáng. Thực tiễn dạy chúng ta điều đó. Bạn hoàn toàn có thể tự mình tiến hành một thí nghiệm khẳng định ánh sáng truyền theo đường thẳng. Hãy thay vật kính của máy ảnh bằng một mảnh giấy đen có chọc một lỗ nhỏ. Với một “máy ảnh lỗ kim” như vậy (còn gọi là buồng tối — camera obscura), ta có thể chụp được ảnh của các vật được chiếu sáng mạnh, giống như bức ảnh ở hình 1. Ảnh trên phim hoàn toàn tương ứng với phép chiếu xuyên tâm của các điểm trên vật qua các đường thẳng đi qua lỗ, và đây là một lập luận vững chắc ủng hộ quan niệm coi tia sáng là những đường thẳng.
 
-![Hình 1 (trái). Ảnh chụp bằng máy ảnh «Zenit», trong đó vật kính được thay bằng mảnh giấy đen có lỗ. Đường kính lỗ 0,2 mm, độ nhạy phim 65 đơn vị, tốc độ màn trập 5 giây. Hình 2 (phải). Nhiễu xạ qua mép thẳng của một màn chắn không trong suốt. Bóng được chụp ở khoảng cách 0,5 m sau màn trong ánh sáng trắng qua kính lọc đỏ. Ảnh đã được phóng đại. Khoảng cách giữa hai vân tối đầu tiên là 0,6 mm.](public/kvant/1970-09/figures/scan-0042.jpg)
+![Hình 1 (trái). Ảnh chụp bằng máy ảnh «Zenit», trong đó vật kính được thay bằng mảnh giấy đen có lỗ. Đường kính lỗ 0,2 mm, độ nhạy phim 65 đơn vị, tốc độ màn trập 5 giây. Hình 2 (phải). Nhiễu xạ qua mép thẳng của một màn chắn không trong suốt. Bóng được chụp ở khoảng cách 0,5 m sau màn trong ánh sáng trắng qua kính lọc đỏ. Ảnh đã được phóng đại. Khoảng cách giữa hai vân tối đầu tiên là 0,6 mm.](/public/kvant/1970-09/figures/scan-0042.jpg)
 
 Chúng ta giải thích sự hình thành bóng của một vật không trong suốt trên màn trắng như là phép chiếu đường viền của vật lên mặt phẳng màn bằng các tia xuất phát từ mỗi điểm của nguồn sáng. Vì nguồn sáng thông thường có kích thước khá lớn, ranh giới của bóng được bao quanh bởi vùng nửa tối và bị nhòe. Người ta có thể nghĩ rằng khi thu nhỏ kích thước nguồn sáng, ta sẽ thu hẹp được vùng nửa tối và đến giới hạn sẽ thu được một bóng sắc nét.
 
@@ -356,7 +356,7 @@ Bóng của một sợi dây mảnh (hình 3) cũng có cấu trúc phức tạp
 
 Còn bóng của một viên bi hay một đĩa nhỏ không trong suốt (hình 4) thì trông hoàn toàn bất ngờ. Ngoài các vòng tròn tối và sáng bao quanh bóng (tương tự các vân đã quen thuộc), ở chính giữa bóng ta có thể thấy một đốm sáng rực, cứ như thể ở tâm đĩa có chọc một lỗ nhỏ vậy.
 
-![Hình 3 (trái). Nhiễu xạ qua sợi dây mảnh. Chụp trong ánh sáng trắng qua kính lọc đỏ. Đường kính dây 1,2 mm. Khoảng cách từ dây đến phim 0,5 m. Hình 4 (phải). Nhiễu xạ qua viên bi. Đường kính viên bi 2,5 mm, R₁ = R₂ = 0,5 m. Kính lọc đỏ.](public/kvant/1970-09/figures/scan-0043.jpg)
+![Hình 3 (trái). Nhiễu xạ qua sợi dây mảnh. Chụp trong ánh sáng trắng qua kính lọc đỏ. Đường kính dây 1,2 mm. Khoảng cách từ dây đến phim 0,5 m. Hình 4 (phải). Nhiễu xạ qua viên bi. Đường kính viên bi 2,5 mm, R₁ = R₂ = 0,5 m. Kính lọc đỏ.](/public/kvant/1970-09/figures/scan-0043.jpg)
 
 Những hiện tượng trong đó ta phát hiện thấy ánh sáng không truyền hoàn toàn theo các định luật của quang hình học được gọi là các *hiện tượng nhiễu xạ*. Nguyên nhân của chúng nằm ở bản chất sóng của ánh sáng. Mô tả chính xác sự truyền sáng không phải là việc dựng các tia sáng, mà là bức tranh lan truyền của sóng.
 
@@ -372,7 +372,7 @@ $$\frac{a}{R} \le \frac{\lambda}{a},$$
 
 thì nhiễu xạ đóng vai trò quyết định và cách biểu diễn bằng tia sáng không còn áp dụng được nữa.
 
-![Hình 5. Thiết bị dùng để quan sát và chụp ảnh các bức tranh nhiễu xạ. 1 — đèn, 2 — thấu kính hội tụ (chiếu ảnh), 3 — màn chắn có lỗ điểm kèm màn chắn sáng, 4 — giá đỡ chứa vật gây nhiễu xạ, 5 — ống chắn sáng, 6 — máy ảnh không có vật kính.](public/kvant/1970-09/figures/scan-0044.jpg)
+![Hình 5. Thiết bị dùng để quan sát và chụp ảnh các bức tranh nhiễu xạ. 1 — đèn, 2 — thấu kính hội tụ (chiếu ảnh), 3 — màn chắn có lỗ điểm kèm màn chắn sáng, 4 — giá đỡ chứa vật gây nhiễu xạ, 5 — ống chắn sáng, 6 — máy ảnh không có vật kính.](/public/kvant/1970-09/figures/scan-0044.jpg)
 
 Trong quang học, người ta thường gặp trường hợp thứ nhất nhất, bởi vì bước sóng ánh sáng khả kiến rất nhỏ (từ $$0{,}7\ \text{μm}$$ đối với ánh sáng đỏ đến $$0{,}4\ \text{μm}$$ đối với ánh sáng tím), nhưng ở khoảng cách xa từ một lỗ nhỏ hoặc từ một sợi dây mảnh, ta vẫn có thể gặp trường hợp thứ hai.
 
@@ -386,7 +386,7 @@ Bóng của một mép thẳng không trong suốt có thể tạo ra từ một
 
 Chắc hẳn bạn sẽ muốn chụp lại ảnh các bức tranh nhiễu xạ. Việc này rất dễ dàng nếu dùng một máy ảnh đã tháo vật kính. Bóng của vật được chiếu thẳng lên mặt phẳng phim. Để các vân nhiễu xạ trên ảnh rõ nét hơn và số lượng vân nhiều hơn, cần che lỗ đóng vai trò nguồn sáng bằng một kính lọc màu — tốt nhất là màu đỏ, vì trong quang phổ của đèn sợi đốt có rất nhiều tia đỏ. Với phim thông thường, thời gian phơi sáng $$5\text{–}10$$ giây là đủ. Để tránh làm lóa phim, cần đặt một ống có mặt trong bôi đen giữa máy ảnh và vật.
 
-![Hình 6. Ảnh chụp được nhờ viên bi. Các vòng ngoài bị nhòe. Đường kính viên bi 4 mm. Chiều cao ký hiệu ħ là 1 mm. Tấm phim dương bản được tạo bằng cách chụp lại chữ cái vẽ bằng mực tàu trên giấy trắng lên phim có độ tương phản cao.](public/kvant/1970-09/figures/scan-0045.jpg)
+![Hình 6. Ảnh chụp được nhờ viên bi. Các vòng ngoài bị nhòe. Đường kính viên bi 4 mm. Chiều cao ký hiệu ħ là 1 mm. Tấm phim dương bản được tạo bằng cách chụp lại chữ cái vẽ bằng mực tàu trên giấy trắng lên phim có độ tương phản cao.](/public/kvant/1970-09/figures/scan-0045.jpg)
 
 Sự dịch chuyển của nguồn sáng kéo theo sự dịch chuyển của bóng, và do đó cả của đốm sáng. Vì thế, nếu thay vì nguồn sáng điểm ta dùng một tấm phim dương bản kích thước nhỏ, thì mỗi điểm trong suốt trên đó sẽ tạo ra một bóng viên bi hơi lệch nhau kèm theo đốm sáng riêng của nó. Kết quả là các vòng nhiễu xạ bên ngoài sẽ bị nhòe đi, còn ở chính giữa bóng ta có thể thấy ảnh của tấm phim dương bản. Viên bi lúc này sẽ hoạt động giống như một thấu kính. Chính bằng cách đó người ta đã chụp được ảnh của ký hiệu hằng số Planck (hình 6).
 
@@ -394,13 +394,13 @@ Khoan một lỗ tròn đường kính khoảng $$2\ \text{mm}$$ trên một lá
 
 Trong ánh sáng trắng, ta có thể quan sát sự đổi màu tuyệt đẹp của các vòng nhiễu xạ. Các màu bạn thấy không giống màu quang phổ. Chúng được gọi là *màu bổ sung*, và xuất hiện khi một vùng quang phổ nào đó bị loại bỏ khỏi toàn bộ quang phổ ánh sáng trắng. Trong trường hợp của chúng ta, khi chẳng hạn ở tâm xuất hiện đốm tối đối với ánh sáng xanh lục, các phần còn lại của quang phổ (tức là đỏ-cam và tím) sẽ nhuộm tâm bức tranh thành màu đỏ tía (magenta). Việc thiếu ánh sáng đỏ dẫn tới màu bổ sung xanh lục-lam, v.v. Hình 7 trình bày các ví dụ về bức tranh nhiễu xạ qua lỗ tròn.
 
-![Hình 7. Nhiễu xạ qua lỗ tròn. a) Đường kính lỗ 1 mm, R₁ = R₂ = 0,5 m. Kính lọc đỏ. Lỗ mở hai đới. Ở tâm có đốm đen. b) Tương tự với kính lọc xanh lam. Lỗ mở gần ba đới. c) Đường kính lỗ 1,5 mm, R₁ = R₂ = 0,5 m. Kính lọc đỏ. Lỗ mở hơn bốn đới một chút. Hình 8 (trên phải). Tổng hợp các dao động tăng cường lẫn nhau. Hình 9 (dưới phải). Tổng hợp các dao động làm suy yếu lẫn nhau.](public/kvant/1970-09/figures/scan-0046.jpg)
+![Hình 7. Nhiễu xạ qua lỗ tròn. a) Đường kính lỗ 1 mm, R₁ = R₂ = 0,5 m. Kính lọc đỏ. Lỗ mở hai đới. Ở tâm có đốm đen. b) Tương tự với kính lọc xanh lam. Lỗ mở gần ba đới. c) Đường kính lỗ 1,5 mm, R₁ = R₂ = 0,5 m. Kính lọc đỏ. Lỗ mở hơn bốn đới một chút. Hình 8 (trên phải). Tổng hợp các dao động tăng cường lẫn nhau. Hình 9 (dưới phải). Tổng hợp các dao động làm suy yếu lẫn nhau.](/public/kvant/1970-09/figures/scan-0046.jpg)
 
 Nhưng tại sao ở chính giữa — nơi tưởng chừng các sóng ánh sáng đi tới không gặp bất kỳ trở ngại nào — lại xuất hiện một đốm tối?
 
 Hãy quay lại với việc quan sát sóng trên mặt ao. Giả sử ta đồng thời ném hai hòn đá xuống ao và trên mặt ao lan truyền hai hệ sóng. Khi đó sẽ có những điểm mà tại đó các đỉnh sóng của cả hai hệ đồng thời đi tới. Sau một khoảng thời gian, cũng tại các điểm đó các hõm sóng sẽ đồng thời đi tới. Các sóng sẽ tăng cường lẫn nhau, như minh họa trên hình 8. Sự tăng cường xảy ra tại các điểm nằm cách đều hai nguồn sóng. Ngoài ra, sóng còn tăng cường tại những điểm mà hiệu khoảng cách tới hai nguồn sóng bằng một số nguyên lần bước sóng (một bước sóng, hai bước sóng, v.v.). Tại những điểm mà đỉnh sóng này gặp hõm sóng kia, các sóng sẽ làm suy yếu, triệt tiêu lẫn nhau, như minh họa trên hình 9. Hiện tượng vừa mô tả gọi là *sự giao thoa*. Nó đóng vai trò quyết định trong việc hình thành các bức tranh nhiễu xạ.
 
-![Hình 10. Nguồn sáng có thể được thay thế bằng các nguồn thứ cấp.](public/kvant/1970-09/figures/scan-0047.jpg)
+![Hình 10. Nguồn sáng có thể được thay thế bằng các nguồn thứ cấp.](/public/kvant/1970-09/figures/scan-0047.jpg)
 
 Mỗi điểm trong không gian mà sóng ánh sáng đi qua bản thân nó có thể được coi là nguồn phát ra một sóng cầu thứ cấp (hình 10). Nếu ánh sáng đi qua một lỗ tròn trên màn chắn không trong suốt, ta có thể thay nguồn sáng bằng các nguồn thứ cấp phân bố trên diện tích lỗ. Tất cả các nguồn này dao động cùng nhịp với sóng sơ cấp đi tới lỗ. Biên độ dao động tại điểm quan sát phía sau màn bằng tổng các dao động mà mỗi nguồn thứ cấp gây ra tại điểm đó. Đồng thời cần lưu ý rằng sóng từ các nguồn khác nhau đi qua những quãng đường khác nhau, và khi cộng lại, chúng không chỉ tăng cường lẫn nhau mà còn có thể làm suy yếu lẫn nhau.
 
@@ -433,7 +433,7 @@ Trong số này và các số tiếp theo, mục «Đề bài của Kvant» gồ
 **Ф50.** Trên một mặt bàn nằm ngang nhẵn đặt hai khối lập phương giống hệt nhau có khối lượng $$m$$, nối với nhau bằng một lò xo độ cứng $$k$$ và chiều dài tự nhiên $$l_0$$ khi chưa biến dạng. Một lực $$F$$ có độ lớn và hướng không đổi đột ngột bắt đầu tác dụng lên khối bên trái (hình 1). Hãy tìm khoảng cách nhỏ nhất và lớn nhất giữa hai khối trong quá trình chuyển động tiếp theo của hệ. *(Lớp X)*
 *B. B. Bukhovtsev*
 
-![Hình 1 (trái). Hai khối lập phương nối bằng lò xo chịu tác dụng của lực F (Bài Ф50). Hình 2 (phải). Sơ đồ mạch điện có ampe kế (Bài Ф54).](public/kvant/1970-09/figures/scan-0048.jpg)
+![Hình 1 (trái). Hai khối lập phương nối bằng lò xo chịu tác dụng của lực F (Bài Ф50). Hình 2 (phải). Sơ đồ mạch điện có ampe kế (Bài Ф54).](/public/kvant/1970-09/figures/scan-0048.jpg)
 
 **Ф51.** Chụp ảnh một con hổ ở khoảng cách dưới $$20\ \text{m}$$ là nguy hiểm. Một chiếc máy ảnh lỗ kim (camera obscura) có lỗ đường kính $$1\ \text{mm}$$ cần có kích thước như thế nào để con hổ trên ảnh vẫn nhìn rõ các vằn? Khoảng cách giữa các vằn trên bộ lông hổ là $$20\ \text{cm}$$. *(Lớp X)*
 *A. L. Stasenko*
@@ -452,7 +452,7 @@ Trong số này và các số tiếp theo, mục «Đề bài của Kvant» gồ
 
 **М43.** Mỗi cạnh của một tam giác đều được chia thành $$n$$ phần bằng nhau. Qua các điểm chia người ta kẻ các đường thẳng song song với các cạnh của tam giác. Kết quả là tam giác được chia thành $$n^2$$ tam giác nhỏ (hình 3). Ta gọi một “chuỗi” là một dãy các tam giác nhỏ trong đó không có tam giác nào xuất hiện hai lần và mỗi tam giác tiếp theo đều có chung một cạnh với tam giác đứng ngay trước nó. Số tam giác nhỏ lớn nhất có thể có trong một chuỗi là bao nhiêu? *(Lớp VIII–X)*
 
-![Hình 3. Tam giác đều được chia thành n² tam giác nhỏ (Bài М43).](public/kvant/1970-09/figures/scan-0049.jpg)
+![Hình 3. Tam giác đều được chia thành n² tam giác nhỏ (Bài М43).](/public/kvant/1970-09/figures/scan-0049.jpg)
 
 **М44.** Chứng minh rằng với mọi số tự nhiên $$K$$, tồn tại vô hạn số tự nhiên $$T$$ không chứa chữ số $$0$$ trong biểu diễn thập phân sao cho $$T$$ và $$KT$$ có cùng tổng các chữ số. *(Lớp X)*
 
@@ -468,7 +468,7 @@ Hãy thử tổng quát hóa bài toán này: chứng minh rằng từ $$2n - 1$
 
 **Đáp số.** Có $$132$$ vị trí như vậy. Nói cách khác, có $$66$$ cặp vị trí kim sao cho trong mỗi cặp, vị trí này thu được từ vị trí kia bằng cách đổi vai trò kim giờ và kim phút cho nhau (như trên hình 1); tất nhiên, ở đây ta không tính những vị trí mà hướng của kim giờ và kim phút trùng nhau, vì trong các trường hợp đó thời gian được xác định duy nhất.
 
-![Hình 1. Một cặp vị trí kim đồng hồ không phân biệt được (a = 2, b = 5 và a = 5, b = 2).](public/kvant/1970-09/figures/scan-0050.jpg)
+![Hình 1. Một cặp vị trí kim đồng hồ không phân biệt được (a = 2, b = 5 và a = 5, b = 2).](/public/kvant/1970-09/figures/scan-0050.jpg)
 
 **Lời giải.** Chúng tôi nhận được rất nhiều lời giải khác nhau cho bài toán này. Dưới đây xin giới thiệu một số lời giải trong số đó. Trước hết là lời giải phổ biến nhất.
 
@@ -496,7 +496,7 @@ Hai trong số đó — tương ứng với $$a = 2, b = 5$$ và $$a = 5, b = 2$
 
 Một lời giải rất trực quan được gửi đến bởi học sinh lớp 10 **S. Pozdnyakov** (TP. Vilnius). Sau đây là lập luận của bạn ấy.
 
-![Hình 2. Đồ thị biểu diễn hàm x → y (màu xanh lam) và tập hợp đối xứng với nó qua đường phân giác x = y (màu đỏ).](public/kvant/1970-09/figures/scan-0051.jpg)
+![Hình 2. Đồ thị biểu diễn hàm x → y (màu xanh lam) và tập hợp đối xứng với nó qua đường phân giác x = y (màu đỏ).](/public/kvant/1970-09/figures/scan-0051.jpg)
 
 Hãy biểu diễn vị trí kim phút $$y$$ như một hàm số của vị trí kim giờ $$x$$. Đồ thị của hàm $$x \to y$$ này được vẽ trên hình 2 bằng màu xanh lam. Đồ thị này là tập hợp tất cả các vị trí kim $$(x, y)$$ có thể gặp trên mặt đồng hồ. Chúng ta quan tâm đến những cặp $$(x, y)$$ mà cặp $$(y, x)$$ cũng thuộc tập hợp đó. Nhưng điểm $$(y, x)$$ là điểm đối xứng với $$(x, y)$$ qua đường phân giác của góc $$xOy$$. Trên hình 2, tập hợp các điểm đối xứng với các điểm xanh lam được đánh dấu bằng màu đỏ *(chú thích gốc: Tác giả viết rằng «tập màu đỏ» là «đồ thị của hàm ngược với hàm $$x \to y$$». Điều này không hoàn toàn chính xác: rõ ràng hàm số của chúng ta không có hàm ngược trên toàn đoạn $$0 \le x \le 12$$, vì ở đây mỗi $$y$$ tương ứng với nhiều — cụ thể là mười hai — giá trị $$x$$ khác nhau. Có thể nói rằng ta xét hàm $$x \to y$$ trên từng đoạn $$0 \le x < 1, 1 \le x < 2, \ldots, 11 \le x < 12$$, lấy hàm ngược của mỗi hàm đó và vẽ đồ thị của từng hàm. Khi ấy ta mới thực sự thu được «tập màu đỏ» gồm mười hai đồ thị! Xem định nghĩa hàm ngược trong «Kvant» № 1, tr. 32–33.)*.
 
@@ -566,7 +566,7 @@ Vậy bán kính đường tròn ngoại tiếp một tam giác không nhỏ hơ
 
 **Ф7.** Một thanh nằm ngang $$O_1 A$$ dài $$l$$ quay quanh trục thẳng đứng $$O_1$$ (hình 3). Trên một trục gắn vào đầu $$A$$ của thanh có lắp một bánh xe bán kính $$r$$. Trục bánh xe nằm ngang và hợp với thanh $$O_1 A$$ một góc $$\alpha$$. Bánh xe quay không ma sát quanh trục của nó và lăn trên mặt đất. Ma sát giữa bánh xe và mặt đất rất lớn. Hỏi bánh xe quay được bao nhiêu vòng quanh trục của nó khi thanh $$O_1 A$$ quay được một vòng quanh trục thẳng đứng?
 
-![Hình 3 (trái). Thanh O₁A quay quanh trục O₁ mang theo bánh xe (Bài Ф7). Hình 4 (phải). Thanh dài AB có lỗ ren trên trục vít thẳng đứng (Bài Ф8).](public/kvant/1970-09/figures/scan-0053.jpg)
+![Hình 3 (trái). Thanh O₁A quay quanh trục O₁ mang theo bánh xe (Bài Ф7). Hình 4 (phải). Thanh dài AB có lỗ ren trên trục vít thẳng đứng (Bài Ф8).](/public/kvant/1970-09/figures/scan-0053.jpg)
 
 **Lời giải.** Bài toán này dễ giải nhất nếu lập luận theo góc nhìn của một người quan sát ngồi ở đầu $$A$$ của thanh $$O_1 A$$. Nếu tốc độ góc của thanh $$O_1 A$$ đối với mặt đất là $$\Omega$$, thì người quan sát sẽ nói rằng trong hệ quy chiếu của mình thanh đứng yên, còn mặt đất quay quanh trục $$O_1$$ với tốc độ góc $$\Omega$$ theo chiều ngược lại chiều quay của thanh đối với mặt đất. Vận tốc của điểm tiếp xúc trên mặt đất có độ lớn $$v = \Omega l$$ và có phương vuông góc với thanh $$O_1 A$$. Ta phân tích vận tốc này thành hai thành phần: $$v_1 = v \cos\alpha$$ và $$v_2 = v \sin\alpha$$, lần lượt song song và vuông góc với mặt phẳng bánh xe. Rõ ràng, vì ma sát giữa bánh xe và mặt đất lớn nên điểm trên bánh xe tiếp xúc với mặt đất sẽ chuyển động tương đối so với điểm $$A$$ (và do đó so với trục bánh xe) với vận tốc $$v_1$$. Điều này có nghĩa là bánh xe quay quanh trục của nó với tốc độ góc:
 
@@ -586,7 +586,7 @@ vòng quanh trục của nó.
 
 **Lời giải.** Nếu một con lắc đang dao động chịu tác dụng của một ngoại lực không đổi, lực đó sẽ làm dịch chuyển vị trí cân bằng của con lắc. Chẳng hạn, nếu so sánh dao động của vật gắn lò xo chuyển động không ma sát trên mặt phẳng ngang với dao động của chính hệ đó trên phương thẳng đứng (khi trọng lực tác dụng dọc theo phương chuyển động), ta thấy ở trường hợp thứ hai vị trí cân bằng sẽ cách xa đầu cố định của lò xo hơn một đoạn $$x = \frac{mg}{k}$$, trong đó $$k$$ là độ cứng lò xo và $$m$$ là khối lượng vật. Khi đó chu kỳ dao động trong cả hai trường hợp đều như nhau.
 
-![Hình 5. Các vị trí cân bằng A và B khi vật chuyển động sang phải và sang trái, đối xứng qua vị trí O khi lò xo không biến dạng (Bài Ф9).](public/kvant/1970-09/figures/scan-0054.jpg)
+![Hình 5. Các vị trí cân bằng A và B khi vật chuyển động sang phải và sang trái, đối xứng qua vị trí O khi lò xo không biến dạng (Bài Ф9).](/public/kvant/1970-09/figures/scan-0054.jpg)
 
 Tác dụng của ngoại lực không đổi không làm thay đổi chu kỳ và không làm tắt dần dao động của con lắc, vì trong nửa chu kỳ nó làm giảm năng lượng của con lắc bao nhiêu thì trong nửa chu kỳ kia nó lại làm tăng bấy nhiêu. Nhưng trong trường hợp của chúng ta thì khác: lực tác dụng lên con lắc chỉ không đổi trong từng nửa chu kỳ, sau đó đổi chiều ngược lại. Khi ấy dao động bị tắt dần, bởi vì lực ma sát luôn hướng ngược chiều chuyển động. Hơn nữa, mỗi nửa chu kỳ vật lại dao động quanh một vị trí cân bằng khác nhau. Khi vật chuyển động sang phải, vị trí cân bằng là điểm $$A$$ (hình 5), vì lực ma sát hướng sang trái; khi vật chuyển động sang trái, vị trí cân bằng là điểm $$B$$.
 
@@ -640,7 +640,7 @@ $$W = \frac{\varepsilon^2}{(R + r)^2} R.$$
 
 Hãy vẽ đồ thị phụ thuộc của $$W$$ theo điện trở tải $$R$$. Khi $$R = 0$$, $$W = 0$$; khi $$R \to \infty$$, ta có thể bỏ qua $$r$$ so với $$R$$ ở mẫu số. Khi đó $$W \approx \frac{\varepsilon^2 R}{R^2} = \frac{\varepsilon^2}{R}$$. Tức là khi $$R$$ lớn ($$R \gg r$$), đồ thị $$W(R)$$ là một đường hyperbol tiệm cận về trục $$R$$. Vì hàm $$W(R)$$ liên tục, bằng $$0$$ khi $$R = 0$$ và giảm về $$0$$ khi $$R \to \infty$$, nên nó phải đạt giá trị cực đại. Hãy tìm cực đại đó.
 
-![Hình 6 (trái). Đồ thị phụ thuộc công suất tỏa ra trên tải W vào điện trở tải R. Hình 7 (phải). Sơ đồ mắc dây điện trở tối ưu gồm hai nhánh song song (40 Ω // 10 Ω) mắc nối tiếp với (30 Ω // 20 Ω) (Bài Ф10).](public/kvant/1970-09/figures/scan-0056.jpg)
+![Hình 6 (trái). Đồ thị phụ thuộc công suất tỏa ra trên tải W vào điện trở tải R. Hình 7 (phải). Sơ đồ mắc dây điện trở tối ưu gồm hai nhánh song song (40 Ω // 10 Ω) mắc nối tiếp với (30 Ω // 20 Ω) (Bài Ф10).](/public/kvant/1970-09/figures/scan-0056.jpg)
 
 Biểu thức $$\frac{\varepsilon^2 R}{(R + r)^2}$$ đạt cực đại khi nghịch đảo của nó là $$\frac{(R + r)^2}{\varepsilon^2 R}$$ đạt cực tiểu. Mà:
 
@@ -666,7 +666,7 @@ Hiệu suất lớn khi điện trở tải lớn, lúc dòng điện chạy tro
 
 **Ф11.** Ba thùng nước hở miệng chứa đầy nước và được đặt ở các độ cao khác nhau (hình 8). Từ mỗi thùng có cắm các ống dẫn hướng lên trên và nối thông với nhau. Các ống cũng chứa đầy nước. Nước sẽ chảy theo các ống về đâu nếu đồng thời mở cả ba khóa $$K_1, K_2$$ và $$K_3$$?
 
-![Hình 8. Ba thùng nước đặt ở các độ cao khác nhau nối bằng hệ ống xi-phông có các khóa K₁, K₂, K₃ (Bài Ф11).](public/kvant/1970-09/figures/scan-0057.jpg)
+![Hình 8. Ba thùng nước đặt ở các độ cao khác nhau nối bằng hệ ống xi-phông có các khóa K₁, K₂, K₃ (Bài Ф11).](/public/kvant/1970-09/figures/scan-0057.jpg)
 
 **Lời giải.** Hệ thống ống sẽ hoạt động như một ống xi-phông. Từ thùng trên cùng, nước sẽ chảy sang thùng giữa và thùng dưới cùng. Ngoài ra, từ thùng giữa nước cũng chảy sang thùng dưới cùng. Vì tốc độ nước chảy qua ống xi-phông tỉ lệ với độ chênh lệch mực nước giữa hai bình, nên trong trường hợp mực nước ở thùng giữa gần mực nước ở thùng dưới hơn so với thùng trên, lượng nước chảy từ thùng trên vào thùng giữa sẽ lớn hơn lượng nước chảy từ thùng giữa sang thùng dưới. Khi đó cả thùng dưới lẫn thùng giữa đều sẽ đầy thêm nước. Ngược lại, nếu mực nước ở thùng giữa gần mực nước ở thùng trên hơn so với thùng dưới, thì chỉ có thùng dưới nhận thêm nước do nước từ cả thùng trên và thùng giữa chảy xuống.
 
@@ -698,7 +698,7 @@ Việc đặt mua bắt đầu từ ngày 1 tháng 9. Giá mỗi số là 30 cô
 
 *Điểm sách, thư mục · G. I. Kosourov · Kvant 1970, № 9 · tr. 58–59*
 
-![Hình 1. Bìa cuốn sách «Những ngôi sao» (Звезды) của H. A. Rey.](public/kvant/1970-09/figures/scan-0058.jpg)
+![Hình 1. Bìa cuốn sách «Những ngôi sao» (Звезды) của H. A. Rey.](/public/kvant/1970-09/figures/scan-0058.jpg)
 
 Không cần phải chứng minh thiên văn học đã đóng vai trò to lớn thế nào trong sự phát triển của văn hóa nhân loại. Bầu trời sao vừa là đồng hồ, vừa là lịch, lại vừa là la bàn. Nhờ tìm hiểu các quy luật chuyển động của hành tinh, loài người đã khám phá ra các định luật cơ học; nhờ nghiên cứu các vì sao, ta đã hiểu được quy luật tiến hóa của vật chất trong Vũ trụ và cấu trúc của nó. Góp phần hình thành thế giới quan duy vật, thiên văn học luôn là chiến trường của những cuộc đấu tranh tư tưởng gay gắt giữa khoa học và giáo hội. Cho đến ngày nay, thiên văn học vẫn mang lại cho chúng ta những phát hiện kỳ diệu. Kỷ nguyên vũ trụ đã thắp sáng mối quan tâm tới bầu trời sao theo một cách hoàn toàn mới.
 
@@ -714,7 +714,7 @@ Rey không khuyên dùng ống nhòm, cho rằng khi mới làm quen với hình
 
 Cuốn sách được viết cho việc quan sát bằng mắt thường. Nó không mô tả các sao đôi, cụm sao hay tinh vân. Để bước lên nấc thang tiếp theo trong thiên văn học với kính thiên văn, bạn cần dùng những cuốn sách khác; nhưng ai chọn cuốn sách của Rey làm người dẫn đường đầu tiên chắc chắn đã tìm được một người thầy giỏi.
 
-![Hình 2. Hình vẽ các chòm sao — kiểu cũ (trái) và do H. A. Rey vẽ lại (phải). Các ngôi sao đều giống hệt nhau, chỉ khác các đường nối giữa chúng. Từ trên xuống dưới: Hercules (người cầm chùy), Pegasus (ngựa có cánh), Cetus (cá voi).](public/kvant/1970-09/figures/scan-0059.jpg)
+![Hình 2. Hình vẽ các chòm sao — kiểu cũ (trái) và do H. A. Rey vẽ lại (phải). Các ngôi sao đều giống hệt nhau, chỉ khác các đường nối giữa chúng. Từ trên xuống dưới: Hercules (người cầm chùy), Pegasus (ngựa có cánh), Cetus (cá voi).](/public/kvant/1970-09/figures/scan-0059.jpg)
 
 ## Các nhà khoa học trong nghệ thuật hội họa thu nhỏ {#bai-12}
 
@@ -730,11 +730,11 @@ Cho đến gần đây, trong ngành sưu tầm tem vẫn thịnh hành nguyên 
 
 Tất nhiên, chúng tôi sẽ kể về những con tem gắn liền với khoa học.
 
-![Bộ tem bưu chính Liên Xô năm 1951 (mệnh giá 40 cô-pếch), trang 60: A. N. Lodygin, A. N. Severtsov, P. K. Kozlov, N. S. Kurnakov, A. G. Stoletov, D. I. Mendeleev, K. E. Tsiolkovsky.](public/kvant/1970-09/figures/scan-0060.jpg)
+![Bộ tem bưu chính Liên Xô năm 1951 (mệnh giá 40 cô-pếch), trang 60: A. N. Lodygin, A. N. Severtsov, P. K. Kozlov, N. S. Kurnakov, A. G. Stoletov, D. I. Mendeleev, K. E. Tsiolkovsky.](/public/kvant/1970-09/figures/scan-0060.jpg)
 
 Trên các trang ảnh này tái hiện một trong những bộ tem lớn vinh danh các nhân vật kiệt xuất của khoa học. Đây là chân dung gốc của các nhà khoa học lỗi lạc nước nhà: nhà thám hiểm bán đảo Kamchatka nổi tiếng **S. P. Krasheninnikov**, nhà toán học vĩ đại **N. I. Lobachevsky**, người sáng lập thuyết cấu tạo hóa học các hợp chất hữu cơ **A. M. Butlerov**, một trong những người đặt nền móng cho học thuyết hiện đại về hiệu ứng quang điện **A. G. Stoletov**, nhà sinh vật học và phôi sinh học **A. O. Kovalevsky**, nhà du hành và nhân chủng học **N. N. Miklukho-Maklay**, nhà kỹ thuật điện xuất sắc **P. N. Yablochkov** *(chú thích: bản gốc in nhầm chữ lót là P. I., trên tem ghi đúng là P. N. Yablochkov)*, người phát minh ra bóng đèn sợi đốt đầu tiên trên thế giới **A. N. Lodygin**, nhà toán học nổi tiếng — nữ giáo sư đầu tiên trên thế giới **S. V. Kovalevskaya**, nhà hóa học thiên tài người Nga phát minh ra định luật tuần hoàn các nguyên tố hóa học **D. I. Mendeleev**, nhà sinh học **K. A. Timiryazev**, nhà vật lý lừng danh lần đầu tiên phát hiện ra áp suất ánh sáng **P. N. Lebedev**, nhà phát minh kiệt xuất trong lĩnh vực lý thuyết và kỹ thuật tên lửa, hàng không **K. E. Tsiolkovsky**, người sáng lập hình thái học tiến hóa — viện sĩ **A. N. Severtsov**, người sáng lập phân tích hóa-lý — viện sĩ **N. S. Kurnakov** *(chú thích: bản gốc in nhầm chữ lót là I. S., trên tem ghi đúng là N. S. Kurnakov)*, nhà thám hiểm và nghiên cứu Trung Á **P. K. Kozlov**.
 
-![Bộ tem bưu chính Liên Xô năm 1951 (mệnh giá 40 cô-pếch, kích thước phóng đại thêm 1/3 khi in), trang 61: S. P. Krasheninnikov, P. N. Yablochkov, N. I. Lobachevsky, A. O. Kovalevsky, S. V. Kovalevskaya, N. N. Miklukho-Maklay, A. M. Butlerov, P. N. Lebedev, K. A. Timiryazev.](public/kvant/1970-09/figures/scan-0061.jpg)
+![Bộ tem bưu chính Liên Xô năm 1951 (mệnh giá 40 cô-pếch, kích thước phóng đại thêm 1/3 khi in), trang 61: S. P. Krasheninnikov, P. N. Yablochkov, N. I. Lobachevsky, A. O. Kovalevsky, S. V. Kovalevskaya, N. N. Miklukho-Maklay, A. M. Butlerov, P. N. Lebedev, K. A. Timiryazev.](/public/kvant/1970-09/figures/scan-0061.jpg)
 
 Trên tem Liên Xô không chỉ có các nhà khoa học của đất nước chúng ta mà còn có nhiều nhà khoa học nước ngoài. Chẳng hạn, đã phát hành tem in chân dung nhà hoạt động xã hội và nhà khoa học Mỹ **B. Franklin**, nhà vật lý và toán học Ý **E. Torricelli**, nhà tự nhiên học và địa lý Đức **A. Humboldt**, nhà tự nhiên học Anh **C. Darwin**, nhà vật lý và chiến sĩ đấu tranh vì hòa bình Pháp **F. Joliot-Curie** và nhiều người khác.
 
@@ -748,7 +748,7 @@ Hãy kể về một con tem dành riêng cho nhà toán học Nga vĩ đại **
 
 *Bìa 3 · Kvant 1970, № 9*
 
-![Ô chữ của Kvant số 9 năm 1970.](public/kvant/1970-09/figures/scan-0064_a.jpg)
+![Ô chữ của Kvant số 9 năm 1970.](/public/kvant/1970-09/figures/scan-0064_a.jpg)
 
 ### Đáp án ô chữ đăng trong số 8
 
@@ -816,6 +816,6 @@ Hãy kể về một con tem dành riêng cho nhà toán học Nga vĩ đại **
 
 *Bìa 4 · Kvant 1970, № 9*
 
-![Bìa sau (Bìa 4) của tạp chí Kvant năm 1970, số 9.](public/kvant/1970-09/figures/scan-0064_b.jpg)
+![Bìa sau (Bìa 4) của tạp chí Kvant năm 1970, số 9.](/public/kvant/1970-09/figures/scan-0064_b.jpg)
 
 Giá bán: 30 cô-pếch. Mã chỉ mục: **70465**. **Kvant 9**.

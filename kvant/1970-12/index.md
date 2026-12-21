@@ -85,7 +85,7 @@ b) Hãy chứng minh rằng nếu thay 14 bằng 15 thì bài toán sẽ có m�
 
 **M60.** Xét tất cả các số tự nhiên mà trong cách viết thập phân của chúng chỉ gồm các chữ số 1 và 0. Hãy chia các số này thành hai nhóm sao cho tổng của hai số bất kỳ khác nhau thuộc cùng một nhóm có ít nhất hai chữ số 1 trong cách viết thập phân của nó.
 
-![Hình 1. Mạch điện gồm pin 9 V, ampe kế, vôn kế và điện trở.](public/kvant/1970-12/figures/scan-0032.jpg)
+![Hình 1. Mạch điện gồm pin 9 V, ampe kế, vôn kế và điện trở.](/public/kvant/1970-12/figures/scan-0032.jpg)
 
 **F66.** Một pin có suất điện động 9 V và điện trở trong chưa biết được mắc nối tiếp với một ampe kế và một vôn kế (hình 1). Điện trở của các dụng cụ đo chưa biết. Nếu mắc song song với vôn kế một điện trở (giá trị của nó cũng chưa biết), thì số chỉ của ampe kế tăng gấp đôi, còn số chỉ của vôn kế giảm đi một nửa. Số chỉ của vôn kế sau khi mắc thêm điện trở bằng bao nhiêu?
 
@@ -101,7 +101,7 @@ Khối lượng của thanh, lò xo và ống lót rất nhỏ không đáng k�
 
 *(\*) E. B. Dynkin, S. A. Molchanov, A. L. Rozental, A. K. Tolpygo, Các bài toán toán học, ấn bản lần thứ 3, NXB «Nauka» (tủ sách «Thư viện trường phổ thông Vật lý – Toán học»).*
 
-![Hình 2. Thiết bị giảm chấn gồm thanh A, lò xo B, ống lót C, tường D và quả cầu M có vận tốc v₀.](public/kvant/1970-12/figures/scan-0033.jpg)
+![Hình 2. Thiết bị giảm chấn gồm thanh A, lò xo B, ống lót C, tường D và quả cầu M có vận tốc v₀.](/public/kvant/1970-12/figures/scan-0033.jpg)
 
 **F68.** Thành của một bình chứa khí có nhiệt độ $$T$$. Nhiệt độ của chất khí là $$T_1$$. Trong trường hợp nào áp suất của chất khí lên thành bình lớn hơn: khi thành bình lạnh hơn chất khí ($$T < T_1$$) hay khi thành bình nóng hơn chất khí ($$T > T_1$$)?
 
@@ -149,9 +149,9 @@ với $$8 - x > 0$$ và $$4x - 8 > 0$$, tức là $$2 < x < 8$$. Sau khi biến 
 
 $$(2 - \sqrt{3})x^2 - 2(5 - \sqrt{3})x + 16 = 0.$$
 
-![Hình 1. Sơ đồ các con đường và các đường vuông góc DH, DK trong bài M17.](public/kvant/1970-12/figures/scan-0035.jpg)
+![Hình 1. Sơ đồ các con đường và các đường vuông góc DH, DK trong bài M17.](/public/kvant/1970-12/figures/scan-0035.jpg)
 
-![Hình 2. Đồ thị hàm số f(x) trong bài M17.](public/kvant/1970-12/figures/scan-0035.jpg)
+![Hình 2. Đồ thị hàm số f(x) trong bài M17.](/public/kvant/1970-12/figures/scan-0035.jpg)
 
 Đặt tam thức ở vế trái là $$f(x)$$. Không khó kiểm tra rằng chỉ có nghiệm nhỏ hơn $$x_0$$ của phương trình $$f(x) = 0$$ thỏa mãn điều kiện $$0 < x < 8$$ (hình 2). Có thể viết nghiệm đó dưới dạng
 
@@ -183,9 +183,9 @@ Một số độc giả đã hiểu nhầm đề bài và cho rằng $$\angle D 
 
 *(\*) Thực ra, dễ dàng chứng minh được rằng chân đường vuông góc K nằm ngoài đoạn thẳng BC (như vẽ trên hình), nhưng ta không sử dụng điều này trong lời giải.*
 
-![Hình 3. Phép quay tam giác AMB quanh điểm A một góc 60° trong bài M18a.](public/kvant/1970-12/figures/scan-0036.jpg)
+![Hình 3. Phép quay tam giác AMB quanh điểm A một góc 60° trong bài M18a.](/public/kvant/1970-12/figures/scan-0036.jpg)
 
-![Hình 4. Ba đường tròn tiếp xúc đôi một cùng tâm O của đường tròn ngoại tiếp tam giác C₀C₁C₂ trong bài M18b.](public/kvant/1970-12/figures/scan-0036.jpg)
+![Hình 4. Ba đường tròn tiếp xúc đôi một cùng tâm O của đường tròn ngoại tiếp tam giác C₀C₁C₂ trong bài M18b.](/public/kvant/1970-12/figures/scan-0036.jpg)
 
 **M18.** a) Chứng minh rằng với mọi điểm $$M$$ nằm trên đường tròn ngoại tiếp tam giác đều $$ABC$$, một trong ba đoạn thẳng $$MA, MB, MC$$ bằng tổng hai đoạn còn lại.
 
@@ -231,7 +231,7 @@ Giả sử tại thời điểm ban đầu $$t = 0$$ chỉ có duy nhất một 
 
 Để chứng minh các quy luật này (bằng quy nạp theo $$k$$), có thể sử dụng tính chất rằng hai «sóng hưng phấn» sinh ra từ hai tế bào hoạt động tại thời điểm $$2^k$$ không hề chồng lấp lên nhau cho đến tận thời điểm $$t = 2^{k+1} - 1$$, và do đó mỗi sóng đều có cấu trúc hệt như sóng hưng phấn từ một tế bào duy nhất khi $$t < 2^k$$.
 
-![Hình 5. Bảng lan truyền trạng thái hưng phấn theo thời gian t = 1..16 và biểu diễn nhị phân của t.](public/kvant/1970-12/figures/scan-0038.jpg)
+![Hình 5. Bảng lan truyền trạng thái hưng phấn theo thời gian t = 1..16 và biểu diễn nhị phân của t.](/public/kvant/1970-12/figures/scan-0038.jpg)
 
 Bây giờ thật dễ dàng trả lời các câu hỏi của bài toán. Sau 15 ms, như thấy rõ trên hình vẽ, sẽ có 16 tế bào bị hưng phấn. Sau $$64 = 2^6$$ ms sẽ có hai tế bào, do đó sau 65 ms sẽ có bốn tế bào. Với một giá trị $$t$$ cụ thể bất kỳ, ta có thể tính $$f(t)$$ — số tế bào bị hưng phấn tại thời điểm $$t$$ — bằng cách áp dụng liên tiếp tính chất 3 vài lần: mỗi lần có thể trừ đi từ $$t$$ lũy thừa lớn nhất có thể của 2; khi đó $$f(t)$$ giảm đi một nửa. Chẳng hạn:
 
@@ -250,9 +250,9 @@ Câu trả lời cho câu hỏi thứ hai của đề bài — điều gì sẽ 
 *(\*\*) Xem bài «Hệ đếm» của I. M. Yaglom («Kvant» số 6) hoặc cuốn sách nhỏ cùng tên của S. V. Fomin.*
 *(\*\*\*) («Kvant» số 6).*
 
-![Hình 6. Hình 12-giác lồi được cắt bằng các đường chéo thành một bát giác và 4 tam giác.](public/kvant/1970-12/figures/scan-0039.jpg)
+![Hình 6. Hình 12-giác lồi được cắt bằng các đường chéo thành một bát giác và 4 tam giác.](/public/kvant/1970-12/figures/scan-0039.jpg)
 
-![Hình 7. Cách chia tam giác đều bằng cách cắt các tam giác bậc 1, 2, 3...](public/kvant/1970-12/figures/scan-0039.jpg)
+![Hình 7. Cách chia tam giác đều bằng cách cắt các tam giác bậc 1, 2, 3...](/public/kvant/1970-12/figures/scan-0039.jpg)
 
 **M20.** Có thể chia một tam giác đều thành một triệu đa giác lồi sao cho mọi đường thẳng cắt không quá bốn mươi đa giác trong số đó hay không? (Ta nói đường thẳng cắt một đa giác nếu nó có ít nhất một điểm chung với đa giác đó.)
 
@@ -338,7 +338,7 @@ Nếu $$a \ge g$$, vật sẽ rời khỏi giá đỡ ngay khi giá đỡ bắt 
 
 Lời giải đúng của bài toán này được gửi đến bởi *N. Fedin* từ Omsk.
 
-![Hình 8. Hai mạch điện có tế bào quang điện (a) và (b) trong bài F25.](public/kvant/1970-12/figures/scan-0042.jpg)
+![Hình 8. Hai mạch điện có tế bào quang điện (a) và (b) trong bài F25.](/public/kvant/1970-12/figures/scan-0042.jpg)
 
 **F25.** Nếu điện thế anốt của tế bào quang điện cao hơn điện thế catốt thì qua tế bào quang điện có dòng điện $$I_0 = 10\text{ mA}$$ (dòng bão hòa). Trong trường hợp ngược lại không có dòng điện qua tế bào quang điện. Bỏ qua điện trở trong của các nguồn điện, hãy tìm hiệu điện thế đặt lên các tế bào quang điện trong các mạch điện vẽ trên hình 8 (giá trị các điện trở trên hình ghi bằng kilôôm).
 
@@ -370,7 +370,7 @@ Cũng như đối với mạch trước, hai phương trình đầu trong hệ n
 
 Giải hệ phương trình này, ta thu được $$U_0 \approx 20{,}8\text{ V}$$.
 
-![Hình 9. Khối gỗ nhỏ trượt từ nửa mặt phẳng ngang trên xuống nửa mặt phẳng dưới.](public/kvant/1970-12/figures/scan-0043.jpg)
+![Hình 9. Khối gỗ nhỏ trượt từ nửa mặt phẳng ngang trên xuống nửa mặt phẳng dưới.](/public/kvant/1970-12/figures/scan-0043.jpg)
 
 **F26.** Hai nửa mặt phẳng nằm ngang, nằm lệch nhau một độ cao $$h$$, nối tiếp nhau một cách trơn tru như trên hình 9. Trên nửa mặt phẳng trên, một khối gỗ nhỏ chuyển động với vận tốc $$v$$ hợp với phương dốc xuống một góc $$\alpha$$. Hỏi khối gỗ sẽ chuyển động như thế nào trên nửa mặt phẳng dưới?
 
@@ -384,9 +384,9 @@ $$\frac{mv^2}{2} + mgh = \frac{mu^2}{2}.$$
 
 Từ đó $$u = \sqrt{v^2 + 2gh}$$.
 
-![Hình 10. Phân tích thành phần vận tốc của khối gỗ trong bài F26.](public/kvant/1970-12/figures/scan-0044.jpg)
+![Hình 10. Phân tích thành phần vận tốc của khối gỗ trong bài F26.](/public/kvant/1970-12/figures/scan-0044.jpg)
 
-![Hình 11. Chuông bán cầu bán kính R đặt úp kín trên mặt bàn, đổ nước qua lỗ trên đỉnh.](public/kvant/1970-12/figures/scan-0044.jpg)
+![Hình 11. Chuông bán cầu bán kính R đặt úp kín trên mặt bàn, đổ nước qua lỗ trên đỉnh.](/public/kvant/1970-12/figures/scan-0044.jpg)
 
 Bây giờ có thể tìm được góc $$\beta$$ mà hướng chuyển động của khối gỗ tạo với phương dốc trên nửa mặt phẳng dưới:
 
@@ -452,7 +452,7 @@ Như vậy, với mọi cặp số dạng $$(0; b)$$ trong đó $$b \ne 0$$, ph�
 
 *(\*) Ở dạng (1) phương trình này là: $$\frac{2a + b}{a + x} - \frac{2a - b}{a - x} - \frac{2a}{b} = 0$$.*
 
-![Hình 1. Mặt phẳng tham số aOb cho Ví dụ 1.](public/kvant/1970-12/figures/scan-0047.jpg)
+![Hình 1. Mặt phẳng tham số aOb cho Ví dụ 1.](/public/kvant/1970-12/figures/scan-0047.jpg)
 
 Có thể coi rằng với mọi $$a, b$$ khác không, hai giá trị $$x_1$$ và $$x_2$$ vừa tìm được đều là nghiệm của phương trình (2) hay không? Không, vì có thể xảy ra trường hợp tại một số giá trị của tham số, $$x_1$$ hoặc $$x_2$$ trùng với giá trị bị cấm $$\pm a$$.
 
@@ -486,7 +486,7 @@ Xét hai trường hợp:
 
 *Trường hợp I:* $$a + b > 0$$. Khi đó $$x = 0$$. Lúc này các điều kiện $$x \le a^2$$ và $$x \le b^2$$ tự động thỏa mãn, nhưng chưa chắc với điều kiện $$x \ge -ab$$. Nếu $$ab \ge 0$$ thì điều kiện này rõ ràng được thỏa mãn. Còn nếu $$ab < 0$$ thì $$-ab > 0$$ và $$x = 0 < -ab$$. Do đó trên hình 2, trong các miền $$II$$ và $$III$$ (nơi $$a + b > 0$$ nhưng $$ab < 0$$) phương trình vô nghiệm. Như vậy, $$x = 0$$ là nghiệm của phương trình (4) chỉ khi $$a + b > 0$$ và $$ab \ge 0$$, tức là đối với các điểm thuộc góc phần tư thứ nhất của mặt phẳng tham số, kể cả các điểm trên biên của nó (miền $$I$$ trên hình 2).
 
-![Hình 2. Mặt phẳng tham số aOb cho Ví dụ 2.](public/kvant/1970-12/figures/scan-0048.jpg)
+![Hình 2. Mặt phẳng tham số aOb cho Ví dụ 2.](/public/kvant/1970-12/figures/scan-0048.jpg)
 
 *Trường hợp II:* $$a + b = 0$$. Trong trường hợp này phương trình (5) trở thành đồng nhất thức $$x \cdot 0 = 0$$, nhưng điều đó hoàn toàn không có nghĩa là mọi số thực đều là nghiệm của phương trình ban đầu (4) (các bạn hãy tự giải thích vì sao). Khi $$a + b = 0$$, lần lượt suy ra $$b = -a$$, $$b^2 = a^2$$, và phương trình (4) nhận dạng $$2\sqrt{a^2 - x} = 0$$, từ đó $$x = a^2 = b^2$$, và mọi điều kiện đều rõ ràng thỏa mãn. Trên hình 2, đáp số này được ghi bên cạnh đường thẳng màu xanh lam $$b = -a$$.
 
@@ -587,7 +587,7 @@ $$v_{\text{tb}} = v_2 + \frac{v_1 v_2}{2(v_1 + v_2)} \ne v_1 + \frac{v_1 v_2}{2(
 
 Như vậy, đáp số đúng là đáp số thứ ba.
 
-![Hình 1. Hai vật m₁ và m₂ treo trên sợi dây vắt qua ròng rọc.](public/kvant/1970-12/figures/scan-0050.jpg)
+![Hình 1. Hai vật m₁ và m₂ treo trên sợi dây vắt qua ròng rọc.](/public/kvant/1970-12/figures/scan-0050.jpg)
 
 **Bài toán 2.** Hai vật nặng có khối lượng $$m_1$$ và $$m_2$$ được treo vào một sợi dây vắt qua ròng rọc (hình 1). Coi dây và ròng rọc không khối lượng và bỏ qua ma sát, hãy xác định gia tốc $$a_1, a_2$$ của hai vật và lực căng dây $$T$$.
 
@@ -605,7 +605,7 @@ Không khó thấy ở trường hợp thứ hai có mắc sai lầm. Thật v�
 
 Như vậy, ta chỉ còn phải lựa chọn giữa kết quả thứ nhất và thứ ba. Chúng chỉ khác nhau ở công thức lực căng dây. Ta lập luận như sau: giả sử một khối lượng nào đó, chẳng hạn $$m_1$$, bằng không. Hoàn toàn hiển nhiên trong trường hợp này vật thứ hai rơi tự do và sợi dây không bị căng. Kết quả đúng cũng phải thu được như vậy khi ta thay $$m_1 = 0$$ vào công thức. Làm như thế, ta thấy $$T = m_2 g$$ trong trường hợp thứ ba và $$T = 0$$ trong trường hợp thứ nhất. Điều đó có nghĩa đáp số thứ nhất đúng.
 
-![Hình 2. Viên đạn khối lượng m bay với vận tốc v dưới góc α bắn vào quả cầu khối lượng M treo trên thanh cứng.](public/kvant/1970-12/figures/scan-0051.jpg)
+![Hình 2. Viên đạn khối lượng m bay với vận tốc v dưới góc α bắn vào quả cầu khối lượng M treo trên thanh cứng.](/public/kvant/1970-12/figures/scan-0051.jpg)
 
 **Bài toán 3.** Vào một quả cầu khối lượng $$M$$ đứng yên, treo có bản lề trên một thanh cứng không nén được, có một viên đạn khối lượng $$m$$ bay tới với vận tốc $$v$$ dưới góc $$\alpha$$ so với thanh (hình 2). Hỏi nhiệt lượng $$Q$$ tỏa ra bằng bao nhiêu và quả cầu văng lên tới độ cao $$h$$ bằng bao nhiêu nếu viên đạn găm vào quả cầu?
 
@@ -632,7 +632,7 @@ Như vậy, đáp số thứ nhất đúng.
 
 Lưu ý thêm rằng để tự kiểm tra, ta có thể dùng các tình huống khi $$m = 0$$ hoặc $$M \to \infty$$. Các bạn hãy tự thử làm.
 
-![Hình 3. Khối gỗ lập phương cạnh a, khối lượng riêng ρ nổi trong nước có lớp dầu dày l phía trên.](public/kvant/1970-12/figures/scan-0052.jpg)
+![Hình 3. Khối gỗ lập phương cạnh a, khối lượng riêng ρ nổi trong nước có lớp dầu dày l phía trên.](/public/kvant/1970-12/figures/scan-0052.jpg)
 
 **Bài toán 4.** Một khối gỗ lập phương cạnh $$a$$, có khối lượng riêng $$\rho$$, đang nổi trong nước. Độ sâu chìm của khối gỗ sẽ thay đổi một lượng $$\Delta h$$ bằng bao nhiêu nếu ta đổ lên mặt nước một lớp dầu dày $$l$$ (hình 3)? Khối lượng riêng của nước và dầu tương ứng là $$\rho_{\text{в}}$$ và $$\rho_{\text{м}}$$.
 
@@ -656,7 +656,7 @@ Bước tiếp theo là nghiên cứu tính đối xứng của bài toán. Nế
 
 Một cách kiểm tra tiện lợi khác là: kết quả thu được phụ thuộc vào các tham số của bài toán (chẳng hạn khối lượng, vận tốc đầu, góc, điện dung, ...). Ta cố gắng, bằng cách thay đổi một tham số $$x$$ nào đó, đưa bài toán về một bài toán đã biết hoặc một bài toán có đáp số hiển nhiên. Giả sử ta làm được và ta biết đáp số đúng khi $$x = x_0$$. Khi đó phép kiểm tra gồm việc so sánh kết quả ấy với kết quả của ta khi $$x = x_0$$. Lưu ý rằng cách kiểm tra này là cách thường xuyên phải dùng nhất. Nhưng để áp dụng thành công nó, cần hiểu thấu đáo bản chất vật lý của bài toán.
 
-![Hình 4. Sơ đồ các lực tác dụng lên hai vật m₁ và m₂ trong Bài toán 2.](public/kvant/1970-12/figures/scan-0053.jpg)
+![Hình 4. Sơ đồ các lực tác dụng lên hai vật m₁ và m₂ trong Bài toán 2.](/public/kvant/1970-12/figures/scan-0053.jpg)
 
 **Bây giờ ta trình bày lời giải chi tiết cho các bài toán đã nêu.**
 
@@ -678,9 +678,9 @@ $$a = \frac{m_2 - m_1}{m_1 + m_2}g, \qquad T = 2\frac{m_1 m_2}{m_1 + m_2}g.$$
 
 *Bài toán 3.* Ở thời điểm ban đầu quả cầu chỉ có thể chuyển động theo phương ngang. Áp dụng định luật bảo toàn động lượng cho hệ quả cầu – viên đạn theo phương ngang, ta được $$mv\sin\alpha = (M + m)v'$$, trong đó $$v'$$ là vận tốc của viên đạn và quả cầu ngay sau khi đạn găm vào cầu (hình 5).
 
-![Hình 5. Phân tích thành phần vận tốc của viên đạn trong Bài toán 3.](public/kvant/1970-12/figures/scan-0054.jpg)
+![Hình 5. Phân tích thành phần vận tốc của viên đạn trong Bài toán 3.](/public/kvant/1970-12/figures/scan-0054.jpg)
 
-![Hình 6. Lực đẩy Ác-si-mét và trọng lực tác dụng lên khối gỗ lập phương trong Bài toán 4.](public/kvant/1970-12/figures/scan-0054.jpg)
+![Hình 6. Lực đẩy Ác-si-mét và trọng lực tác dụng lên khối gỗ lập phương trong Bài toán 4.](/public/kvant/1970-12/figures/scan-0054.jpg)
 
 Từ định luật bảo toàn cơ năng suy ra
 
@@ -716,7 +716,7 @@ $$\Delta h = h_1 - h_0 = l - l\frac{\rho_{\text{м}}}{\rho_{\text{в}}} = \frac{
 2) $$F \ge mg\frac{\sqrt{h(2R - h)}}{R};$$
 3) $$F \ge mg\frac{2R - h}{R - h}.$$
 
-![Hình 7. Quả cầu bán kính R nằm trước bậc thang cao h.](public/kvant/1970-12/figures/scan-0055.jpg)
+![Hình 7. Quả cầu bán kính R nằm trước bậc thang cao h.](/public/kvant/1970-12/figures/scan-0055.jpg)
 
 3. Một vật khối lượng $$m$$ chuyển động thẳng đứng với gia tốc $$a$$. Xác định lực $$F$$ tác dụng lên vật.
 
@@ -742,13 +742,13 @@ $$\Delta h = h_1 - h_0 = l - l\frac{\rho_{\text{м}}}{\rho_{\text{в}}} = \frac{
 2) $$q_1' = \frac{(q_1 + q_2)R_1}{R_1 - R_2}; \quad q_2' = -\frac{(q_1 + q_2)R_2}{R_1 - R_2}; \quad \varphi = \frac{q_1 + q_2}{R_1 - R_2}.$$
 3) $$q_1' = \frac{(q_1 + q_2)R_1}{R_1 + R_2}; \quad q_2' = \frac{(q_1 + q_2)R_2}{R_1 + R_2}; \quad \varphi = \frac{q_1 + q_2}{R_1 + R_2}.$$
 
-![Hình 8. Hệ hai thấu kính hội tụ tiêu cự F₁ và F₂ đặt sát nhau.](public/kvant/1970-12/figures/scan-0055.jpg)
+![Hình 8. Hệ hai thấu kính hội tụ tiêu cự F₁ và F₂ đặt sát nhau.](/public/kvant/1970-12/figures/scan-0055.jpg)
 
 ## G. I. Kosourov {#bai-10}
 
 *Ban biên tập · Chuyên mục: Mục khác · Kvant 1970, số 12 · Trang 61*
 
-![Chân dung Georgy Ivanovich Kosourov.](public/kvant/1970-12/figures/scan-0061.jpg)
+![Chân dung Georgy Ivanovich Kosourov.](/public/kvant/1970-12/figures/scan-0061.jpg)
 
 Vào tháng 10 năm 1970, Ban biên tập tạp chí «Kvant» đã phải chịu một tổn thất nặng nề. Một trong những người khởi xướng sáng lập tạp chí của chúng ta và là một trong những cộng tác viên tích cực nhất — phó tiến sĩ khoa học vật lý – toán học Georgy Ivanovich Kosourov — đã qua đời.
 
@@ -929,7 +929,7 @@ Toàn bộ cuộc đời của Georgy Ivanovich Kosourov là tấm gương sáng
 
 *Người phụ trách chuyên mục: A. V. Altykis · Chuyên mục: Góc của nhà sưu tập (Mục khác) · Kvant 1970, số 12 · Bìa 3*
 
-![Các mẫu tem bưu chính Liên Xô và nước ngoài (Bulgaria, Tiệp Khắc) kỷ niệm nhà phát minh radio A. S. Popov.](public/kvant/1970-12/figures/scan-0064_a.jpg)
+![Các mẫu tem bưu chính Liên Xô và nước ngoài (Bulgaria, Tiệp Khắc) kỷ niệm nhà phát minh radio A. S. Popov.](/public/kvant/1970-12/figures/scan-0064_a.jpg)
 
 Aleksandr Stepanovich Popov (1859–1905) là nhà vật lý lỗi lạc người Nga, người phát minh ra vô tuyến điện (radio). Nhiều con tem bưu chính đã được phát hành để tưởng nhớ ông. Hai con tem đầu tiên in chân dung ông (theo tranh vẽ của họa sĩ N. Kachur), được giới thiệu trong ảnh chụp, ra mắt vào tháng 10 năm 1925 nhân kỷ niệm 20 năm ngày mất của nhà bác học. Vào tháng 12 năm 1927, trên một trong hai con tem này có in đè thêm dòng «8 kop.».
 
