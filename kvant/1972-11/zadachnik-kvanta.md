@@ -62,7 +62,7 @@ $$
 
 ## Các bài Vật lý
 
-Toàn bộ 5 bài vật lý mới **Ф183–Ф187** đều có phần dẫn nhập đề bài trên `kvant.digital` (trong mục lời giải, **Ф148–Ф152** đang chờ cập nhật). Xem tại [kvant.digital — Задачи М171—М175; Ф183—Ф187](https://www.kvant.digital/issues/1972/11/zadachi-10c23357/).
+Các bài vật lý **Ф183–Ф187** (lời giải: **Ф148–Ф152**). Xem tại [kvant.digital — Задачи М171—М175; Ф183—Ф187](https://www.kvant.digital/issues/1972/11/zadachi-10c23357/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1972. — № 11. — С. 40–41. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

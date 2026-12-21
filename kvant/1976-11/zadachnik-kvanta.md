@@ -42,7 +42,7 @@ Chuyên mục **Задачник «Кванта»** của số **1976 № 11** (
 
 ### Bài M414 *(tr. 32–33)*
 
-- а) Из пяти треугольников, отсекаемых от данного выпуклого пятиугольника, площади четырёх равны $$S$$, площадь пятого — $$\dfrac{3S}{2}$$. Найдите площадь $$x$$ пятиугольника. *(Chú thích của `kvant.digital`: отсекаемых диагоналями.)*
+- а) Из пяти треугольников, отсекаемых от данного выпуклого пятиугольника, площади четырёх равны $$S$$, площадь пятого — $$\dfrac{3S}{2}$$. Найдите площадь $$x$$ пятиугольника.
 - б)\* Докажите, что если $$S_1$$, $$S_2$$, $$S_3$$, $$S_4$$, $$S_5$$ — площади пяти этих треугольников, а $$x$$ — площадь пятиугольника, то
 
 $$
@@ -61,7 +61,7 @@ $$
 
 ## Các bài Vật lý
 
-Các bài **F423–F427** *(tr. 33–34)* hiện ở trạng thái «Текст задачи готовится» trên `kvant.digital`. Xem [f423](https://www.kvant.digital/problems/f423/), [f424](https://www.kvant.digital/problems/f424/), [f425](https://www.kvant.digital/problems/f425/), [f426](https://www.kvant.digital/problems/f426/), [f427](https://www.kvant.digital/problems/f427/).
+Các bài **F423–F427** *(tr. 33–34)*: [f423](https://www.kvant.digital/problems/f423/), [f424](https://www.kvant.digital/problems/f424/), [f425](https://www.kvant.digital/problems/f425/), [f426](https://www.kvant.digital/problems/f426/), [f427](https://www.kvant.digital/problems/f427/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1976. — № 11. — С. 32–34. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

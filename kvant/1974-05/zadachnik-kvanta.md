@@ -61,7 +61,7 @@ Mục **Задачник «Кванта»** trong số 5 năm 1974 giới thiệ
 
 ## Các bài Vật lý
 
-Các bài **F273–F277** hiện ở trạng thái «Текст задачи готовится» trên `kvant.digital`; xem [f273](https://www.kvant.digital/problems/f273/), [f274](https://www.kvant.digital/problems/f274/), [f275](https://www.kvant.digital/problems/f275/), [f276](https://www.kvant.digital/problems/f276/), [f277](https://www.kvant.digital/problems/f277/).
+Các bài **F273–F277**: [f273](https://www.kvant.digital/problems/f273/), [f274](https://www.kvant.digital/problems/f274/), [f275](https://www.kvant.digital/problems/f275/), [f276](https://www.kvant.digital/problems/f276/), [f277](https://www.kvant.digital/problems/f277/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1974. — № 5. — С. 48–49. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

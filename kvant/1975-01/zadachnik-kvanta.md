@@ -68,7 +68,7 @@ $$\sqrt{\dfrac{s'}{s}}=\dfrac{q'}{q}=\dfrac{s'+(q')^2}{t}=\dfrac{t}{s+q^2}.$$
 
 ## Các bài Vật lý
 
-Các bài **F313–F317** *(tr. 42)* hiện ở trạng thái «Текст задачи готовится» trên `kvant.digital`; xem [f313](https://www.kvant.digital/problems/f313/), [f314](https://www.kvant.digital/problems/f314/), [f315](https://www.kvant.digital/problems/f315/), [f316](https://www.kvant.digital/problems/f316/), [f317](https://www.kvant.digital/problems/f317/).
+Các bài **F313–F317** *(tr. 42)*: [f313](https://www.kvant.digital/problems/f313/), [f314](https://www.kvant.digital/problems/f314/), [f315](https://www.kvant.digital/problems/f315/), [f316](https://www.kvant.digital/problems/f316/), [f317](https://www.kvant.digital/problems/f317/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1975. — № 1. — С. 40–42. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

@@ -51,7 +51,7 @@ Mục **Задачник «Кванта»** trong số 3 năm 1975 giới thiệ
 
 ## Các bài Vật lý
 
-Các bài **F323–F327** *(tr. 47)* hiện ở trạng thái «Текст задачи готовится» trên `kvant.digital`; xem [f323](https://www.kvant.digital/problems/f323/), [f324](https://www.kvant.digital/problems/f324/), [f325](https://www.kvant.digital/problems/f325/), [f326](https://www.kvant.digital/problems/f326/), [f327](https://www.kvant.digital/problems/f327/).
+Các bài **F323–F327** *(tr. 47)*: [f323](https://www.kvant.digital/problems/f323/), [f324](https://www.kvant.digital/problems/f324/), [f325](https://www.kvant.digital/problems/f325/), [f326](https://www.kvant.digital/problems/f326/), [f327](https://www.kvant.digital/problems/f327/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1975. — № 3. — С. 46–47. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

@@ -56,7 +56,7 @@ $$A$$ обещает платить $$B$$ в среднем $$\sqrt{2}$$ руб.
 
 ## Các bài Vật lý
 
-Các bài vật lý mới **Ф153, Ф155, Ф156, Ф157** đang ở trạng thái *«Текст задачи готовится»* trên `kvant.digital` (riêng **Ф154** đã có đề bài). Xem tại [kvant.digital — Задачи М141—М145; Ф153—Ф157](https://www.kvant.digital/issues/1972/5/zadachi-7299444d/).
+Các bài vật lý **Ф153, Ф155, Ф156, Ф157** (riêng **Ф154** đã có đề bài). Xem tại [kvant.digital — Задачи М141—М145; Ф153—Ф157](https://www.kvant.digital/issues/1972/5/zadachi-7299444d/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1972. — № 5. — С. 25–26. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

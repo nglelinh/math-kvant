@@ -54,7 +54,7 @@ Mục **Задачник «Кванта»** trong số 12 năm 1975 giới thi�
 
 ## Các bài Vật lý
 
-Các bài **F368–F372** *(tr. 37)* hiện ở trạng thái «в процессе подготовки» trên `kvant.digital` *(lưu ý: metadata trang `f372` in nhầm năm `1976 № 12` thay vì `1975 № 12`)*. Xem [f368](https://www.kvant.digital/problems/f368/), [f369](https://www.kvant.digital/problems/f369/), [f370](https://www.kvant.digital/problems/f370/), [f371](https://www.kvant.digital/problems/f371/), [f372](https://www.kvant.digital/problems/f372/).
+Các bài **F368–F372** *(tr. 37)*: [f368](https://www.kvant.digital/problems/f368/), [f369](https://www.kvant.digital/problems/f369/), [f370](https://www.kvant.digital/problems/f370/), [f371](https://www.kvant.digital/problems/f371/), [f372](https://www.kvant.digital/problems/f372/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1975. — № 12. — С. 36–37. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

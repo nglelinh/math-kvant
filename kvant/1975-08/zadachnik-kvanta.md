@@ -58,7 +58,7 @@ Mục **Задачник «Кванта»** trong số 8 năm 1975 đăng các b
 
 ## Các bài Vật lý
 
-Các bài **F348–F352** *(tr. 50–51)* hiện ở trạng thái «в процессе подготовки» trên `kvant.digital`; xem [f348](https://www.kvant.digital/problems/f348/), [f349](https://www.kvant.digital/problems/f349/), [f350](https://www.kvant.digital/problems/f350/), [f351](https://www.kvant.digital/problems/f351/), [f352](https://www.kvant.digital/problems/f352/).
+Các bài **F348–F352** *(tr. 50–51)*: [f348](https://www.kvant.digital/problems/f348/), [f349](https://www.kvant.digital/problems/f349/), [f350](https://www.kvant.digital/problems/f350/), [f351](https://www.kvant.digital/problems/f351/), [f352](https://www.kvant.digital/problems/f352/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1975. — № 8. — С. 49–51. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

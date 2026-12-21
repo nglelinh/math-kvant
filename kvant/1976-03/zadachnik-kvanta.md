@@ -51,7 +51,7 @@ $$
 
 ## Các bài Vật lý
 
-Các bài **F383–F387** *(tr. 38–39)* hiện ở trạng thái «в процессе подготовки» trên `kvant.digital`. Xem [f383](https://www.kvant.digital/problems/f383/), [f384](https://www.kvant.digital/problems/f384/), [f385](https://www.kvant.digital/problems/f385/), [f386](https://www.kvant.digital/problems/f386/), [f387](https://www.kvant.digital/problems/f387/).
+Các bài **F383–F387** *(tr. 38–39)*: [f383](https://www.kvant.digital/problems/f383/), [f384](https://www.kvant.digital/problems/f384/), [f385](https://www.kvant.digital/problems/f385/), [f386](https://www.kvant.digital/problems/f386/), [f387](https://www.kvant.digital/problems/f387/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1976. — № 3. — С. 38–39. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

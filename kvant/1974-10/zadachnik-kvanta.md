@@ -46,7 +46,7 @@ $$N$$ гирь, каждая из которых весит целое числ�
 
 ## Các bài Vật lý
 
-Các bài **F298–F302** *(tr. 20–21)* hiện ở trạng thái «Текст задачи готовится» trên `kvant.digital`; xem [f298](https://www.kvant.digital/problems/f298/), [f299](https://www.kvant.digital/problems/f299/), [f300](https://www.kvant.digital/problems/f300/), [f301](https://www.kvant.digital/problems/f301/), [f302](https://www.kvant.digital/problems/f302/).
+Các bài **F298–F302** *(tr. 20–21)*: [f298](https://www.kvant.digital/problems/f298/), [f299](https://www.kvant.digital/problems/f299/), [f300](https://www.kvant.digital/problems/f300/), [f301](https://www.kvant.digital/problems/f301/), [f302](https://www.kvant.digital/problems/f302/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1974. — № 10. — С. 20–21. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

@@ -60,7 +60,7 @@ $$
 
 ## Các bài Vật lý
 
-Toàn bộ 5 bài vật lý mới **Ф213–Ф217** đang ở trạng thái *«Текстовое представление условия задачи находится в процессе подготовки»* trên `kvant.digital`. Xem tại [kvant.digital — Задачи М201—М206; Ф213—Ф217](https://www.kvant.digital/issues/1973/5/zadachi_m201_m206_f213_f217-f088d37c/).
+Các bài vật lý **Ф213–Ф217**. Xem tại [kvant.digital — Задачи М201—М206; Ф213—Ф217](https://www.kvant.digital/issues/1973/5/zadachi_m201_m206_f213_f217-f088d37c/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1973. — № 5. — С. 28–29. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

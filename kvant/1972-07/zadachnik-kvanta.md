@@ -62,7 +62,7 @@ $$
 
 ## Các bài Vật lý
 
-Các bài vật lý mới **Ф163, Ф164, Ф165, Ф167** đang ở trạng thái *«Текст задачи готовится»* trên `kvant.digital` (chỉ **Ф166** đã đăng nội dung). Xem tại [kvant.digital — Задачи М151—М155; Ф163—Ф167](https://www.kvant.digital/issues/1972/7/zadachi-acf223c6/).
+Các bài vật lý **Ф163, Ф164, Ф165, Ф167** (chỉ **Ф166** đã đăng nội dung). Xem tại [kvant.digital — Задачи М151—М155; Ф163—Ф167](https://www.kvant.digital/issues/1972/7/zadachi-acf223c6/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1972. — № 7. — С. 33–34. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

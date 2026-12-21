@@ -61,7 +61,7 @@ Mục **Задачник «Кванта»** trong số 10 năm 1975 giới thi�
 
 ## Các bài Vật lý
 
-Các bài **F358–F362** *(tr. 39)* hiện ở trạng thái «в процессе подготовки» trên `kvant.digital`; xem [f358](https://www.kvant.digital/problems/f358/), [f359](https://www.kvant.digital/problems/f359/), [f360](https://www.kvant.digital/problems/f360/), [f361](https://www.kvant.digital/problems/f361/), [f362](https://www.kvant.digital/problems/f362/).
+Các bài **F358–F362** *(tr. 39)*: [f358](https://www.kvant.digital/problems/f358/), [f359](https://www.kvant.digital/problems/f359/), [f360](https://www.kvant.digital/problems/f360/), [f361](https://www.kvant.digital/problems/f361/), [f362](https://www.kvant.digital/problems/f362/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1975. — № 10. — С. 38–39. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

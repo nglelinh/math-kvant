@@ -64,7 +64,7 @@ $$
 
 ## Các bài Vật lý
 
-Các bài vật lý mới **Ф190–Ф192** đang ở trạng thái *«Текст задачи готовится»* trên `kvant.digital` (**Ф188–Ф189** đã có phần dẫn nhập đề bài). Trong mục lời giải, **Ф153, Ф155–Ф158** cũng đang chờ cập nhật (**Ф154** đã có phần dẫn nhập). Xem tại [kvant.digital — Задачи М176—М180; Ф188—Ф192](https://www.kvant.digital/issues/1972/12/zadachi-b661a558/).
+Các bài vật lý **Ф188–Ф192** (lời giải: **Ф153–Ф158**). Xem tại [kvant.digital — Задачи М176—М180; Ф188—Ф192](https://www.kvant.digital/issues/1972/12/zadachi-b661a558/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1972. — № 12. — С. 34–35. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

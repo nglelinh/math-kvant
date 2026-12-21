@@ -61,7 +61,7 @@ $$n(a_1b_1+a_2b_2+\ldots+a_nb_n)\ge(a_1+a_2+\ldots+a_n)(b_1+b_2+\ldots+b_n).$$
 
 ## Các bài Vật lý
 
-Các bài **F253–F257** *(tr. 43)* hiện chưa có văn bản HTML trên `kvant.digital` («в процессе подготовки»); xem bản scan gốc tại [f253](https://www.kvant.digital/problems/f253/), [f254](https://www.kvant.digital/problems/f254/), [f255](https://www.kvant.digital/problems/f255/), [f256](https://www.kvant.digital/problems/f256/), [f257](https://www.kvant.digital/problems/f257/).
+Các bài **F253–F257** *(tr. 43)*: [f253](https://www.kvant.digital/problems/f253/), [f254](https://www.kvant.digital/problems/f254/), [f255](https://www.kvant.digital/problems/f255/), [f256](https://www.kvant.digital/problems/f256/), [f257](https://www.kvant.digital/problems/f257/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1974. — № 1. — С. 41–43. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

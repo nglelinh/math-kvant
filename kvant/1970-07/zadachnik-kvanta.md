@@ -36,7 +36,7 @@ Mục **Задачник «Кванта»** trong số 7 năm 1970 giới thiệ
 
 ## Các bài Vật lý
 
-Các bài vật lý **F36–F41** xem tại [kvant.digital — 1970, № 7](https://www.kvant.digital/issues/1970/7/zadachnik_kvanta-4f317c9b/) (trên trang gốc, **F36** và **F38** hiện ghi chú «Текст задачи готовится»).
+Các bài vật lý **F36–F41** xem tại [kvant.digital — 1970, № 7](https://www.kvant.digital/issues/1970/7/zadachnik_kvanta-4f317c9b/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1970. — № 7. — С. 46–58. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

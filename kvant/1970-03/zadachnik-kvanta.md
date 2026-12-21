@@ -30,7 +30,7 @@ Các tứ giác có thể cắt thành hai tứ giác đồng dạng. *(Xem đi�
 
 ### Bài M14 *(tr. 45)*
 
-Đa diện lồi mặt trắng với các mặt đen không kề nhau. *(Lưu ý: trang riêng của M14 trên `kvant.digital` gặp lỗi đọc khi trích xuất tự động; xem bản đầy đủ tại trang Zadachnik số 3.)*
+Đa diện lồi mặt trắng với các mặt đen không kề nhau.
 
 ![Hình 2 — Bài M14](/public/kvant/1970-03/figures/m14-fig2.png)
 

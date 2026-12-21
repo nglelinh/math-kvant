@@ -52,7 +52,7 @@ Mục **Задачник «Кванта»** trong số 2 năm 1972 giới thiệ
 
 ## Các bài Vật lý
 
-Các bài vật lý mới **Ф138, Ф140, Ф141, Ф142** đang ở trạng thái *«Текст задачи готовится»* trên `kvant.digital` (riêng **Ф139** đã có đề bài). Các bài lời giải **Ф92–Ф99** cũng chưa được đăng nội dung. Xem tại [kvant.digital — Задачи М126—М130; Ф138—Ф142](https://www.kvant.digital/issues/1972/2/zadachi-8c526b51/).
+Các bài vật lý **Ф138, Ф140, Ф141, Ф142** (riêng **Ф139** đã có đề bài; lời giải: **Ф92–Ф99**). Xem tại [kvant.digital — Задачи М126—М130; Ф138—Ф142](https://www.kvant.digital/issues/1972/2/zadachi-8c526b51/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1972. — № 2. — С. 42–43. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

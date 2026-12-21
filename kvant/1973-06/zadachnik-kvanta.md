@@ -68,7 +68,7 @@ $$
 
 ## Các bài Vật lý
 
-Toàn bộ 5 bài vật lý mới **Ф218–Ф222** đang ở trạng thái *«Текстовое представление условия задачи находится в процессе подготовки»* trên `kvant.digital`. Xem tại [kvant.digital — Задачи М206—М210; Ф218—Ф222](https://www.kvant.digital/issues/1973/6/zadachi_m206_m210_f218_f222-6250ebe2/).
+Các bài vật lý **Ф218–Ф222**. Xem tại [kvant.digital — Задачи М206—М210; Ф218—Ф222](https://www.kvant.digital/issues/1973/6/zadachi_m206_m210_f218_f222-6250ebe2/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1973. — № 6. — С. 42–43. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

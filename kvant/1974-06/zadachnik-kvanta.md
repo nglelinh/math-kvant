@@ -55,7 +55,7 @@ $$T_2(4) = 1 \cdot 2 + 1 \cdot 3 + 1 \cdot 4 + 2 \cdot 4 + 3 \cdot 4 = 35.$$
 
 ## Các bài Vật lý
 
-Các bài **F278–F282** hiện ở trạng thái «Текст задачи готовится» trên `kvant.digital`; xem [f278](https://www.kvant.digital/problems/f278/), [f279](https://www.kvant.digital/problems/f279/), [f280](https://www.kvant.digital/problems/f280/), [f281](https://www.kvant.digital/problems/f281/), [f282](https://www.kvant.digital/problems/f282/).
+Các bài **F278–F282**: [f278](https://www.kvant.digital/problems/f278/), [f279](https://www.kvant.digital/problems/f279/), [f280](https://www.kvant.digital/problems/f280/), [f281](https://www.kvant.digital/problems/f281/), [f282](https://www.kvant.digital/problems/f282/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1974. — № 6. — С. 18–19. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

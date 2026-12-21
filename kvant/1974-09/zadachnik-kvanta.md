@@ -46,7 +46,7 @@ Mục **Задачник «Кванта»** trong số 9 năm 1974 đăng các b
 
 ## Các bài Vật lý
 
-Các bài **F293–F297** *(tr. 42–43)* hiện chưa có văn bản HTML trên `kvant.digital` («в процессе подготовки»); xem [f293](https://www.kvant.digital/problems/f293/), [f294](https://www.kvant.digital/problems/f294/), [f295](https://www.kvant.digital/problems/f295/), [f296](https://www.kvant.digital/problems/f296/), [f297](https://www.kvant.digital/problems/f297/).
+Các bài **F293–F297** *(tr. 42–43)*: [f293](https://www.kvant.digital/problems/f293/), [f294](https://www.kvant.digital/problems/f294/), [f295](https://www.kvant.digital/problems/f295/), [f296](https://www.kvant.digital/problems/f296/), [f297](https://www.kvant.digital/problems/f297/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1974. — № 9. — С. 42–43. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

@@ -12,8 +12,6 @@ permalink: /kvant/1973-07/
 
 Nguồn thông tin mục lục và siêu dữ liệu: [Архив журнала «Квант» — 1973, № 7](https://www.kvant.digital/issues/1973/7/) (64 trang, Viện Hàn lâm Khoa học Liên Xô và Viện Hàn lâm Khoa học Sư phạm Liên Xô).
 
-Dự án chỉ ghi lại mục lục, siêu dữ liệu bài viết, phần dẫn nhập, hình minh họa gốc và công thức toán học dưới dạng Markdown + MathJax; **không** lưu hành bản PDF hay bản quét gốc của tạp chí.
-
 ## Mục lục đầy đủ trong bản gốc
 
 - **Основные статьи**

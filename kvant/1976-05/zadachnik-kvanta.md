@@ -51,7 +51,7 @@ $$
 - а) $$N(nF)$$ является многочленом от $$n$$;
 - б) $$2S(F)=N(2F)-2N(F)+1$$;
 - в) $$S(F)=N(F)-\dfrac{1}{2}N(\overline{F})+1$$;
-- г) для любых двух выпуклых многоугольников $$F$$ и $$G$$ с вершинами в узлах $$N(nF+mG)$$ является многочленом от $$n$$ и $$m$$. *(Ghi chú gốc: имеется в виду сумма Минковского — см. статью Н. Васильева [«Сложение фигур»](https://www.kvant.digital/issues/1976/4/vasilev-slozhenie_figur-79e77233/) в № 4 журнала và рис. 2.)*
+- г) для любых двух выпуклых многоугольников $$F$$ и $$G$$ с вершинами в узлах $$N(nF+mG)$$ является многочленом от $$n$$ и $$m$$. *(Имеется в виду сумма Минковского — см. статью Н. Васильева [«Сложение фигур»](https://www.kvant.digital/issues/1976/4/vasilev-slozhenie_figur-79e77233/) в № 4 журнала и рис. 2.)*
 
 ![Рис. 1](/public/kvant/1976-05/figures/m385-fig1.png)
 
@@ -69,7 +69,7 @@ $$
 
 ## Các bài Vật lý
 
-Các bài **F393–F397** *(tr. 50–51)* hiện ở trạng thái «Текст задачи готовится» trên `kvant.digital`. Xem [f393](https://www.kvant.digital/problems/f393/), [f394](https://www.kvant.digital/problems/f394/), [f395](https://www.kvant.digital/problems/f395/), [f396](https://www.kvant.digital/problems/f396/), [f397](https://www.kvant.digital/problems/f397/).
+Các bài **F393–F397** *(tr. 50–51)*: [f393](https://www.kvant.digital/problems/f393/), [f394](https://www.kvant.digital/problems/f394/), [f395](https://www.kvant.digital/problems/f395/), [f396](https://www.kvant.digital/problems/f396/), [f397](https://www.kvant.digital/problems/f397/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1976. — № 5. — С. 48–50. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

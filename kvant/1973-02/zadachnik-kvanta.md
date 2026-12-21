@@ -64,7 +64,7 @@ Mục **Задачник «Кванта»** trong số 2 năm 1973 giới thiệ
 
 ## Các bài Vật lý
 
-Bài vật lý mới **Ф202** đang ở trạng thái *«Текстовое представление условия задачи находится в процессе подготовки»* (**Ф198–Ф201** đã đăng nội dung). Xem tại [kvant.digital — Задачи М186—М190; Ф198—Ф202](https://www.kvant.digital/issues/1973/2/zadachi_m186_m190_f198_f202-556f7032/).
+Các bài vật lý **Ф202** (**Ф198–Ф201** đã đăng nội dung). Xem tại [kvant.digital — Задачи М186—М190; Ф198—Ф202](https://www.kvant.digital/issues/1973/2/zadachi_m186_m190_f198_f202-556f7032/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1973. — № 2. — С. 45–46. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

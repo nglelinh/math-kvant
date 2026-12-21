@@ -53,7 +53,7 @@ Mục **Задачник «Кванта»** trong số 2 năm 1974 giới thiệ
 
 ## Các bài Vật lý
 
-Các bài **F258–F262** *(tr. 35–36)* hiện chưa có văn bản HTML trên `kvant.digital` («в процессе подготовки»); xem bản scan gốc tại [f258](https://www.kvant.digital/problems/f258/), [f259](https://www.kvant.digital/problems/f259/), [f260](https://www.kvant.digital/problems/f260/), [f261](https://www.kvant.digital/problems/f261/), [f262](https://www.kvant.digital/problems/f262/).
+Các bài **F258–F262** *(tr. 35–36)*: [f258](https://www.kvant.digital/problems/f258/), [f259](https://www.kvant.digital/problems/f259/), [f260](https://www.kvant.digital/problems/f260/), [f261](https://www.kvant.digital/problems/f261/), [f262](https://www.kvant.digital/problems/f262/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1974. — № 2. — С. 34–36. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*
