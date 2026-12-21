@@ -503,3 +503,171 @@ issues:
     title: Bài tập Kvant (M176–M180; F188–F192)
     pages: 34–35
     url: /kvant/1972-12/zadachnik-kvanta/
+- slug: 1973-01
+  year: 1973
+  issue: 1
+  label: 1973 № 1
+  title: Kvant 1973 — Số 1
+  pages: 64
+  url: /kvant/1973-01/
+  cover: /public/kvant/covers/1973-01.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M181–M185; F193–F197)
+    pages: 24–25
+    url: /kvant/1973-01/zadachnik-kvanta/
+- slug: 1973-02
+  year: 1973
+  issue: 2
+  label: 1973 № 2
+  title: Kvant 1973 — Số 2
+  pages: 80
+  url: /kvant/1973-02/
+  cover: /public/kvant/covers/1973-02.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M186–M190; F198–F202)
+    pages: 45–46
+    url: /kvant/1973-02/zadachnik-kvanta/
+- slug: 1973-03
+  year: 1973
+  issue: 3
+  label: 1973 № 3
+  title: Kvant 1973 — Số 3
+  pages: 64
+  url: /kvant/1973-03/
+  cover: /public/kvant/covers/1973-03.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M191–M195; F203–F207)
+    pages: 35–36
+    url: /kvant/1973-03/zadachnik-kvanta/
+- slug: 1973-04
+  year: 1973
+  issue: 4
+  label: 1973 № 4
+  title: Kvant 1973 — Số 4
+  pages: 80
+  url: /kvant/1973-04/
+  cover: /public/kvant/covers/1973-04.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M196–M200; F208–F212)
+    pages: 43–45
+    url: /kvant/1973-04/zadachnik-kvanta/
+- slug: 1973-05
+  year: 1973
+  issue: 5
+  label: 1973 № 5
+  title: Kvant 1973 — Số 5
+  pages: 64
+  url: /kvant/1973-05/
+  cover: /public/kvant/covers/1973-05.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M201–M205; F213–F217)
+    pages: 28–29
+    url: /kvant/1973-05/zadachnik-kvanta/
+- slug: 1973-06
+  year: 1973
+  issue: 6
+  label: 1973 № 6
+  title: Kvant 1973 — Số 6
+  pages: 80
+  url: /kvant/1973-06/
+  cover: /public/kvant/covers/1973-06.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M206–M210; F218–F222)
+    pages: 42–43
+    url: /kvant/1973-06/zadachnik-kvanta/
+- slug: 1973-07
+  year: 1973
+  issue: 7
+  label: 1973 № 7
+  title: Kvant 1973 — Số 7
+  pages: 64
+  url: /kvant/1973-07/
+  cover: /public/kvant/covers/1973-07.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M211–M215; F223–F227)
+    pages: 24–25
+    url: /kvant/1973-07/zadachnik-kvanta/
+- slug: 1973-08
+  year: 1973
+  issue: 8
+  label: 1973 № 8
+  title: Kvant 1973 — Số 8
+  pages: 80
+  url: /kvant/1973-08/
+  cover: /public/kvant/covers/1973-08.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M216–M220; F228–F232)
+    pages: 60–61
+    url: /kvant/1973-08/zadachnik-kvanta/
+- slug: 1973-09
+  year: 1973
+  issue: 9
+  label: 1973 № 9
+  title: Kvant 1973 — Số 9
+  pages: 80
+  url: /kvant/1973-09/
+  cover: /public/kvant/covers/1973-09.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M221–M225; F233–F237)
+    pages: 25–26
+    url: /kvant/1973-09/zadachnik-kvanta/
+- slug: 1973-10
+  year: 1973
+  issue: 10
+  label: 1973 № 10
+  title: Kvant 1973 — Số 10
+  pages: 80
+  url: /kvant/1973-10/
+  cover: /public/kvant/covers/1973-10.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M226–M230; F238–F242)
+    pages: 46–47
+    url: /kvant/1973-10/zadachnik-kvanta/
+- slug: 1973-11
+  year: 1973
+  issue: 11
+  label: 1973 № 11
+  title: Kvant 1973 — Số 11
+  pages: 80
+  url: /kvant/1973-11/
+  cover: /public/kvant/covers/1973-11.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M231–M235; F243–F247)
+    pages: 40–41
+    url: /kvant/1973-11/zadachnik-kvanta/
+- slug: 1973-12
+  year: 1973
+  issue: 12
+  label: 1973 № 12
+  title: Kvant 1973 — Số 12
+  pages: 64
+  url: /kvant/1973-12/
+  cover: /public/kvant/covers/1973-12.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M236–M240; F248–F252)
+    pages: 29–30
+    url: /kvant/1973-12/zadachnik-kvanta/

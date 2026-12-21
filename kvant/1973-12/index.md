@@ -1,0 +1,51 @@
+---
+layout: kvant_issue
+title: "Kvant 1973 — Số 12"
+issue_slug: "1973-12"
+issue: 12
+year: 1973
+label: "1973 № 12"
+date_label: "Tháng 12/1973"
+summary: "Số 12 năm 1973 (64 trang) kỷ niệm 100 năm lý thuyết tập hợp của Georg Cantor, xấp xỉ hữu tỷ và số siêu việt, mục lục cả năm 1973 và loạt bài toán M236–M240, F248–F252."
+permalink: /kvant/1973-12/
+---
+
+Nguồn thông tin mục lục và siêu dữ liệu: [Архив журнала «Квант» — 1973, № 12](https://www.kvant.digital/issues/1973/12/) (64 trang, Viện Hàn lâm Khoa học Liên Xô và Viện Hàn lâm Khoa học Sư phạm Liên Xô).
+
+Dự án chỉ ghi lại mục lục, siêu dữ liệu bài viết, phần dẫn nhập, hình minh họa gốc và công thức toán học dưới dạng Markdown + MathJax; **không** lưu hành bản PDF hay bản quét gốc của tạp chí.
+
+## Mục lục đầy đủ trong bản gốc
+
+- **Основные статьи**
+  - Калужнин Л. А. — [*К 100-летию теории множеств Георга Кантора*](https://www.kvant.digital/issues/1973/12/kaluzhnin-k_100-letiyu_teorii_mnozhestv_georga_kantora-16a05cd7/) — tr. 2
+  - Фукс Д. Б., Фукс М. Б. — [*Рациональные приближения и трансцендентность*](https://www.kvant.digital/issues/1973/12/fuks_fuks-ratsionalnyie_priblizheniya_i_transtsendentnost-107cb070/) — tr. 9
+  - Соколовский Ю. И. — [*Тепловые машины*](https://www.kvant.digital/issues/1973/12/sokolovskiy-teplovyie_mashinyi-382bdfe7/) — tr. 12
+  - Жаутыков О. А. — [*О границах корней кубического уравнения*](https://www.kvant.digital/issues/1973/12/zhautyikov-o_granitsah_korney_kubicheskogo_uravneniya-5feb2c45/) — tr. 21
+  - Березин В. Н. — [*Что видит внимательный глаз*](https://www.kvant.digital/issues/1973/12/berezin-chto_vidit_vnimatelnyiy_glaz-7b4c0650/) — tr. 24
+- **Задачник «Кванта»**
+  - [Задачи М236—М240; Ф248—Ф252](https://www.kvant.digital/issues/1973/12/zadachi_m236_m240_f248_f252-b6de97d3/) — tr. 29
+  - [Решения задач М179, М196—М199; Ф208, Ф209](https://www.kvant.digital/issues/1973/12/resheniya_zadach_m179_m196_m199_f208_f209-b5f29209/) — tr. 31
+- **«Квант» для младших школьников**
+  - [*Задачи*](https://www.kvant.digital/issues/1973/12/zadachi-a04eb790/) — tr. 54
+  - Розентуллер В. М. — [*Часы-календарь*](https://www.kvant.digital/issues/1973/12/rozentuller-chasyi-kalendar-ddd5a5a4/) — tr. 55
+- **Математический кружок**
+  - Лысов Ю. П. — [*Каких чисел больше?*](https://www.kvant.digital/issues/1973/12/lyisov-kakih_chisel_bolshe-b49bd95d/) — tr. 26
+- **Практикум абитуриента**
+  - Груденов Я. И. — [*Поиск решения задачи*](https://www.kvant.digital/issues/1973/12/grudenov-poisk_resheniya_zadachi-13b0e2f3/) — tr. 39
+  - Борзяк А. Н. и др. — [*Телевидение готовит в вуз*](https://www.kvant.digital/issues/1973/12/borzyak-televidenie_gotovit_v_vuz-c5326681/) — tr. 45
+- **Информация**
+  - Новикова Л., Стрельцов В. — [*Полигон логических структур*](https://www.kvant.digital/issues/1973/12/novikova_streltsov-poligon_logicheskih_struktur-002518ec/) — tr. 46
+- **Смесь**
+  - [[О паровой машине Сенерна и Ньюкомена]](https://www.kvant.digital/issues/1973/12/o_parovoy_mashine_senerna_i_nyukomena-29964f56/) — Bìa (tr. 2)
+  - [*Сколько треугольников?*](https://www.kvant.digital/issues/1973/12/skolko_treugolnikov-99b2d056/) — tr. 8
+  - Смородинский Я. А. — [*Из старого словаря*](https://www.kvant.digital/issues/1973/12/ya-iz_starogo_slovarya-6d1050bb/) — tr. 20
+  - [*Раскраска плоскости*](https://www.kvant.digital/issues/1973/12/raskraska_ploskosti-ee6a0de9/) — tr. 38
+  - Соркин Ю. И. — [*[Решение задачи М167]*](https://www.kvant.digital/issues/1973/12/sorkin-reshenie_zadachi_m167-716a9c17/) — tr. 48
+  - [*К теории охоты (как поймать льва в пустыне)*](https://www.kvant.digital/issues/1973/12/k_teorii_ohotyi_kak_poymat_lva_v_pustyine-d70492ab/) — tr. 51
+  - [[Задача о построении изображений фигур по заданным проекциям]](https://www.kvant.digital/issues/1973/12/zadacha_o_postroenii_izobrazheniy_figur_po_zadannyim_proektsiyam-2adfcf41/) — Bìa (tr. 4)
+- **Разное**
+  - Венецкий И. Г., Соркин Ю. И. — [*IV математическая олимпиада МЭСИ*](https://www.kvant.digital/issues/1973/12/venetskiy_sorkin-iv_matematicheskaya_olimpiada_mesi-742995c5/) — tr. 49
+  - Александров В. В. — [*Математика на подготовительных отделениях вузов*](https://www.kvant.digital/issues/1973/12/aleksandrov-matematika_na_podgotovitelnyih_otdeleniyah_vuzov-c8912efd/) — tr. 50
+  - Березин В. Н., Смолянский М. Л. — [*Наша почта*](https://www.kvant.digital/issues/1973/12/berezin_smolyanskiy-nasha_pochta-5e5f7b5f/) — tr. 52
+  - [*Напечатано в 1973 году*](https://www.kvant.digital/issues/1973/12/napechatano_v_1973_godu-2e0cd7f8/) — tr. 59
+  - Лешковцев В. А. — [*Первая ракета к Марсу*](https://www.kvant.digital/issues/1973/12/leshkovtsev-pervaya_raketa_k_marsu-5a0db33d/) — Bìa (tr. 3)
