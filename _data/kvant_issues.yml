@@ -1,15 +1,169 @@
 issues:
-  - slug: "1970-01"
-    year: 1970
-    issue: 1
-    label: "1970 № 1"
-    title: "Kvant 1970 — Số 1 (Số khai trương)"
-    pages: 64
-    url: /kvant/1970-01/
-    cover: /public/kvant/covers/1970-01.svg
-    articles:
-      - slug: zadachnik-kvanta
-        section: "Задачник «Кванта»"
-        title: "Bài tập Kvant (M1–M5; F1–F4)"
-        pages: "52–54"
-        url: /kvant/1970-01/zadachnik-kvanta/
+- slug: 1970-01
+  year: 1970
+  issue: 1
+  label: 1970 № 1
+  title: Kvant 1970 — Số 1 (Số khai trương)
+  pages: 64
+  url: /kvant/1970-01/
+  cover: /public/kvant/covers/1970-01.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M1–M5; F1–F4)
+    pages: 52–54
+    url: /kvant/1970-01/zadachnik-kvanta/
+- slug: 1970-02
+  year: 1970
+  issue: 2
+  label: 1970 № 2
+  title: Kvant 1970 — Số 2
+  pages: 64
+  url: /kvant/1970-02/
+  cover: /public/kvant/covers/1970-02.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M6–M10; F7–F11)
+    pages: 47–48
+    url: /kvant/1970-02/zadachnik-kvanta/
+- slug: 1970-03
+  year: 1970
+  issue: 3
+  label: 1970 № 3
+  title: Kvant 1970 — Số 3
+  pages: 64
+  url: /kvant/1970-03/
+  cover: /public/kvant/covers/1970-03.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M11–M15; F12–F17)
+    pages: 45–47
+    url: /kvant/1970-03/zadachnik-kvanta/
+- slug: 1970-04
+  year: 1970
+  issue: 4
+  label: 1970 № 4
+  title: Kvant 1970 — Số 4
+  pages: 64
+  url: /kvant/1970-04/
+  cover: /public/kvant/covers/1970-04.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M16–M20; F18–F23)
+    pages: 25–27
+    url: /kvant/1970-04/zadachnik-kvanta/
+- slug: 1970-05
+  year: 1970
+  issue: 5
+  label: 1970 № 5
+  title: Kvant 1970 — Số 5
+  pages: 64
+  url: /kvant/1970-05/
+  cover: /public/kvant/covers/1970-05.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M21–M25; F24–F28)
+    pages: '39'
+    url: /kvant/1970-05/zadachnik-kvanta/
+- slug: 1970-06
+  year: 1970
+  issue: 6
+  label: 1970 № 6
+  title: Kvant 1970 — Số 6
+  pages: 64
+  url: /kvant/1970-06/
+  cover: /public/kvant/covers/1970-06.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M26–M30; F29–F35)
+    pages: '26'
+    url: /kvant/1970-06/zadachnik-kvanta/
+- slug: 1970-07
+  year: 1970
+  issue: 7
+  label: 1970 № 7
+  title: Kvant 1970 — Số 7
+  pages: 64
+  url: /kvant/1970-07/
+  cover: /public/kvant/covers/1970-07.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M31–M35; F36–F41)
+    pages: 46–58
+    url: /kvant/1970-07/zadachnik-kvanta/
+- slug: 1970-08
+  year: 1970
+  issue: 8
+  label: 1970 № 8
+  title: Kvant 1970 — Số 8
+  pages: 64
+  url: /kvant/1970-08/
+  cover: /public/kvant/covers/1970-08.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M36–M40; F42–F47)
+    pages: 40–42
+    url: /kvant/1970-08/zadachnik-kvanta/
+- slug: 1970-09
+  year: 1970
+  issue: 9
+  label: 1970 № 9
+  title: Kvant 1970 — Số 9
+  pages: 64
+  url: /kvant/1970-09/
+  cover: /public/kvant/covers/1970-09.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M41–M45; F48–F54)
+    pages: 48–57
+    url: /kvant/1970-09/zadachnik-kvanta/
+- slug: 1970-10
+  year: 1970
+  issue: 10
+  label: 1970 № 10
+  title: Kvant 1970 — Số 10
+  pages: 64
+  url: /kvant/1970-10/
+  cover: /public/kvant/covers/1970-10.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M46–M50; F55–F60)
+    pages: 37–51
+    url: /kvant/1970-10/zadachnik-kvanta/
+- slug: 1970-11
+  year: 1970
+  issue: 11
+  label: 1970 № 11
+  title: Kvant 1970 — Số 11
+  pages: 64
+  url: /kvant/1970-11/
+  cover: /public/kvant/covers/1970-11.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M51–M55; F61–F65)
+    pages: 27–43
+    url: /kvant/1970-11/zadachnik-kvanta/
+- slug: 1970-12
+  year: 1970
+  issue: 12
+  label: 1970 № 12
+  title: Kvant 1970 — Số 12
+  pages: 64
+  url: /kvant/1970-12/
+  cover: /public/kvant/covers/1970-12.svg
+  articles:
+  - slug: zadachnik-kvanta
+    section: Задачник «Кванта»
+    title: Bài tập Kvant (M56–M60; F66–F71)
+    pages: 32–45
+    url: /kvant/1970-12/zadachnik-kvanta/
