@@ -30,6 +30,10 @@ Bài toán người nông dân đứng tại ngã ba đường tạo góc $$60^\
 
 Chuỗi vô hạn các nơ-ron với quy tắc kích thích / trơ. *(Xem chi tiết quy tắc tại `kvant.digital`.)*
 
+![Hình 3 — Bài M19](/public/kvant/1970-04/figures/m19-fig3.png)
+
+![Hình 4 — Bài M19](/public/kvant/1970-04/figures/m19-fig4.png)
+
 ### Bài M20 *(tr. 27; lời giải 1970 № 12 tr. 39)*
 
 Chia tam giác đều thành $$1\,000\,000$$ đa giác lồi sao cho mọi đường thẳng bất kỳ cắt tối đa $$40$$ đa giác. *(Xem yêu cầu chứng minh tại `kvant.digital`.)*

@@ -18,6 +18,8 @@ Mục **Задачник «Кванта»** trong số 3 năm 1970 giới thiệ
 
 Bài toán tổ hợp về 44 con chim sẻ (siskin) đậu trên 44 cái cây xếp thành vòng tròn. *(Xem toàn văn đề bài tại `kvant.digital`.)*
 
+![Hình 1 — Bài M11](/public/kvant/1970-03/figures/m11-fig1.png)
+
 ### Bài M12 *(tr. 45; lời giải 1970 № 11 tr. 30–32)*
 
 Các tứ giác có thể cắt thành hai tứ giác đồng dạng. *(Xem điều kiện cụ thể tại `kvant.digital`.)*
@@ -29,6 +31,8 @@ Các tứ giác có thể cắt thành hai tứ giác đồng dạng. *(Xem đi�
 ### Bài M14 *(tr. 45)*
 
 Đa diện lồi mặt trắng với các mặt đen không kề nhau. *(Lưu ý: trang riêng của M14 trên `kvant.digital` gặp lỗi đọc khi trích xuất tự động; xem bản đầy đủ tại trang Zadachnik số 3.)*
+
+![Hình 2 — Bài M14](/public/kvant/1970-03/figures/m14-fig2.png)
 
 ### Bài M15 *(tr. 46; lời giải 1970 № 11 tr. 34–35)*
 

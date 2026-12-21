@@ -30,6 +30,8 @@ Mục **Задачник «Кванта»** trong số 9 năm 1970 gồm các b�
 
 *(Bản trích lược; xem toàn văn tại [kvant.digital/problems/m43/](https://www.kvant.digital/problems/m43/).)*
 
+![Hình 3 — Bài M43](/public/kvant/1970-09/figures/m43-fig3.png)
+
 ### Bài M44 *(tr. 48)*
 
 Доказать, что для каждого натурального числа $$K$$ существует бесконечно много натуральных чисел $$T$$, не содержащих нулей в десятичной записи и таких, что $$T$$ и $$KT$$ имеют одинаковые суммы цифр. ([M44](https://www.kvant.digital/problems/m44/))
