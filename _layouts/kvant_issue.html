@@ -3,11 +3,24 @@ layout: default
 ---
 
 {% assign page_issue_key = page.issue_slug | append: "" %}
+{% assign all_issues = site.data.kvant_issues.issues %}
 {% if site.data.kvant_issues_by_issue %}
   {% assign issue_data = site.data.kvant_issues_by_issue[page_issue_key] %}
 {% else %}
-  {% assign issue_data = site.data.kvant_issues.issues | where: "slug", page.issue_slug | first %}
+  {% assign issue_data = all_issues | where: "slug", page.issue_slug | first %}
 {% endif %}
+
+{% assign prev_issue = nil %}
+{% assign next_issue = nil %}
+{% for it in all_issues %}
+  {% assign it_key = it.slug | append: "" %}
+  {% if it_key == page_issue_key %}
+    {% assign idx_prev = forloop.index0 | minus: 1 %}
+    {% assign idx_next = forloop.index0 | plus: 1 %}
+    {% if idx_prev >= 0 %}{% assign prev_issue = all_issues[idx_prev] %}{% endif %}
+    {% if idx_next < all_issues.size %}{% assign next_issue = all_issues[idx_next] %}{% endif %}
+  {% endif %}
+{% endfor %}
 
 <nav class="thtt-breadcrumb">
   <a href="{{ '/kvant/' | relative_url }}">Tạp chí Kvant</a> / <strong>{{ page.label | default: page.title }}</strong>
@@ -15,13 +28,13 @@ layout: default
 
 <header class="thtt-issue-header">
   {% if issue_data and issue_data.cover %}
-  <img class="thtt-issue-cover" src="{{ issue_data.cover | relative_url }}" alt="Bìa Tạp chí Kvant {{ page.label }}">
+  <img class="thtt-issue-cover" src="{{ issue_data.cover | relative_url }}" alt="Bìa Tạp chí Kvant {{ page.label | default: page.title }}">
   {% endif %}
   <div>
     <span class="thtt-issue-badge">Số {{ page.issue }} &middot; {{ page.date_label | default: page.year }}</span>
     <h1 style="margin: 6px 0 10px;">{{ page.title }}</h1>
     {% if page.summary %}<p>{{ page.summary }}</p>{% endif %}
-    {% if issue_data and issue_data.articles %}
+    {% if issue_data and issue_data.articles and issue_data.articles.size > 0 %}
     <h2 style="margin-top: 20px; font-size: 1.15rem;">Mục lục trong số này</h2>
     <ul class="thtt-toc-list">
       {% for art in issue_data.articles %}
@@ -35,9 +48,39 @@ layout: default
       {% endfor %}
     </ul>
     {% endif %}
+    <div style="margin-top: 14px;">
+      <button id="pi-col-btn" class="thtt-layout-toggle" type="button" onclick="togglePiCols()">Xem 2 cột tạp chí</button>
+    </div>
   </div>
 </header>
 
-<div class="thtt-body">
+<article id="pi-article-body" class="thtt-body">
   {{ content }}
-</div>
+</article>
+
+<nav class="thtt-nav-footer">
+  <div>
+    {% if prev_issue %}
+      <a class="thtt-nav-btn" href="{{ prev_issue.url | relative_url }}">&larr; {{ prev_issue.label | default: prev_issue.title }}</a>
+    {% else %}
+      <a class="thtt-nav-btn" href="{{ '/kvant/' | relative_url }}">&larr; Tất cả các số</a>
+    {% endif %}
+  </div>
+  <div>
+    {% if next_issue %}
+      <a class="thtt-nav-btn" href="{{ next_issue.url | relative_url }}">{{ next_issue.label | default: next_issue.title }} &rarr;</a>
+    {% else %}
+      <a class="thtt-nav-btn" href="{{ '/kvant/' | relative_url }}">Tất cả các số &rarr;</a>
+    {% endif %}
+  </div>
+</nav>
+
+<script>
+function togglePiCols() {
+  var el = document.getElementById('pi-article-body');
+  var btn = document.getElementById('pi-col-btn');
+  var isTwo = el.classList.toggle('two-col');
+  btn.classList.toggle('active', isTwo);
+  btn.textContent = isTwo ? 'Xem 1 cột đọc web' : 'Xem 2 cột tạp chí';
+}
+</script>

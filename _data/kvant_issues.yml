@@ -7,12 +7,7 @@ issues:
   pages: 64
   url: /kvant/1970-01/
   cover: /public/kvant/covers/1970-01.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M1–M5; F1–F4)
-    pages: 52–54
-    url: /kvant/1970-01/zadachnik-kvanta/
+  articles: []
 - slug: 1970-02
   year: 1970
   issue: 2
@@ -21,12 +16,7 @@ issues:
   pages: 64
   url: /kvant/1970-02/
   cover: /public/kvant/covers/1970-02.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M6–M10; F7–F11)
-    pages: 47–48
-    url: /kvant/1970-02/zadachnik-kvanta/
+  articles: []
 - slug: 1970-03
   year: 1970
   issue: 3
@@ -35,12 +25,7 @@ issues:
   pages: 64
   url: /kvant/1970-03/
   cover: /public/kvant/covers/1970-03.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M11–M15; F12–F17)
-    pages: 45–47
-    url: /kvant/1970-03/zadachnik-kvanta/
+  articles: []
 - slug: 1970-04
   year: 1970
   issue: 4
@@ -49,12 +34,7 @@ issues:
   pages: 64
   url: /kvant/1970-04/
   cover: /public/kvant/covers/1970-04.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M16–M20; F18–F23)
-    pages: 25–27
-    url: /kvant/1970-04/zadachnik-kvanta/
+  articles: []
 - slug: 1970-05
   year: 1970
   issue: 5
@@ -63,12 +43,7 @@ issues:
   pages: 64
   url: /kvant/1970-05/
   cover: /public/kvant/covers/1970-05.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M21–M25; F24–F28)
-    pages: '39'
-    url: /kvant/1970-05/zadachnik-kvanta/
+  articles: []
 - slug: 1970-06
   year: 1970
   issue: 6
@@ -77,12 +52,7 @@ issues:
   pages: 64
   url: /kvant/1970-06/
   cover: /public/kvant/covers/1970-06.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M26–M30; F29–F35)
-    pages: '26'
-    url: /kvant/1970-06/zadachnik-kvanta/
+  articles: []
 - slug: 1970-07
   year: 1970
   issue: 7
@@ -91,12 +61,7 @@ issues:
   pages: 64
   url: /kvant/1970-07/
   cover: /public/kvant/covers/1970-07.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M31–M35; F36–F41)
-    pages: 46–58
-    url: /kvant/1970-07/zadachnik-kvanta/
+  articles: []
 - slug: 1970-08
   year: 1970
   issue: 8
@@ -105,12 +70,7 @@ issues:
   pages: 64
   url: /kvant/1970-08/
   cover: /public/kvant/covers/1970-08.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M36–M40; F42–F47)
-    pages: 40–42
-    url: /kvant/1970-08/zadachnik-kvanta/
+  articles: []
 - slug: 1970-09
   year: 1970
   issue: 9
@@ -119,12 +79,7 @@ issues:
   pages: 64
   url: /kvant/1970-09/
   cover: /public/kvant/covers/1970-09.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M41–M45; F48–F54)
-    pages: 48–57
-    url: /kvant/1970-09/zadachnik-kvanta/
+  articles: []
 - slug: 1970-10
   year: 1970
   issue: 10
@@ -133,12 +88,7 @@ issues:
   pages: 64
   url: /kvant/1970-10/
   cover: /public/kvant/covers/1970-10.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M46–M50; F55–F60)
-    pages: 37–51
-    url: /kvant/1970-10/zadachnik-kvanta/
+  articles: []
 - slug: 1970-11
   year: 1970
   issue: 11
@@ -147,12 +97,7 @@ issues:
   pages: 64
   url: /kvant/1970-11/
   cover: /public/kvant/covers/1970-11.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M51–M55; F61–F65)
-    pages: 27–43
-    url: /kvant/1970-11/zadachnik-kvanta/
+  articles: []
 - slug: 1970-12
   year: 1970
   issue: 12
@@ -161,12 +106,7 @@ issues:
   pages: 64
   url: /kvant/1970-12/
   cover: /public/kvant/covers/1970-12.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M56–M60; F66–F71)
-    pages: 32–45
-    url: /kvant/1970-12/zadachnik-kvanta/
+  articles: []
 - slug: 1971-01
   year: 1971
   issue: 1
@@ -175,12 +115,7 @@ issues:
   pages: 64
   url: /kvant/1971-01/
   cover: /public/kvant/covers/1971-01.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M61–M65; F72–F76)
-    pages: 38–40
-    url: /kvant/1971-01/zadachnik-kvanta/
+  articles: []
 - slug: 1971-02
   year: 1971
   issue: 2
@@ -189,12 +124,7 @@ issues:
   pages: 64
   url: /kvant/1971-02/
   cover: /public/kvant/covers/1971-02.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M66–M70; F77–F82)
-    pages: 24–36
-    url: /kvant/1971-02/zadachnik-kvanta/
+  articles: []
 - slug: 1971-03
   year: 1971
   issue: 3
@@ -203,12 +133,7 @@ issues:
   pages: 64
   url: /kvant/1971-03/
   cover: /public/kvant/covers/1971-03.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M71–M75; F83–F87)
-    pages: 30–39
-    url: /kvant/1971-03/zadachnik-kvanta/
+  articles: []
 - slug: 1971-04
   year: 1971
   issue: 4
@@ -217,12 +142,7 @@ issues:
   pages: 64
   url: /kvant/1971-04/
   cover: /public/kvant/covers/1971-04.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M76–M80; F88–F92)
-    pages: 33–42
-    url: /kvant/1971-04/zadachnik-kvanta/
+  articles: []
 - slug: 1971-05
   year: 1971
   issue: 5
@@ -231,12 +151,7 @@ issues:
   pages: 64
   url: /kvant/1971-05/
   cover: /public/kvant/covers/1971-05.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M81–M85; F93–F97)
-    pages: 30–39
-    url: /kvant/1971-05/zadachnik-kvanta/
+  articles: []
 - slug: 1971-06
   year: 1971
   issue: 6
@@ -245,12 +160,7 @@ issues:
   pages: 64
   url: /kvant/1971-06/
   cover: /public/kvant/covers/1971-06.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M86–M90; F98–F102)
-    pages: 33–45
-    url: /kvant/1971-06/zadachnik-kvanta/
+  articles: []
 - slug: 1971-07
   year: 1971
   issue: 7
@@ -259,12 +169,7 @@ issues:
   pages: 64
   url: /kvant/1971-07/
   cover: /public/kvant/covers/1971-07.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M91–M95; F103–F107)
-    pages: 22–40
-    url: /kvant/1971-07/zadachnik-kvanta/
+  articles: []
 - slug: 1971-08
   year: 1971
   issue: 8
@@ -273,12 +178,7 @@ issues:
   pages: 64
   url: /kvant/1971-08/
   cover: /public/kvant/covers/1971-08.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M96–M100; F108–F112)
-    pages: 33–50
-    url: /kvant/1971-08/zadachnik-kvanta/
+  articles: []
 - slug: 1971-09
   year: 1971
   issue: 9
@@ -287,12 +187,7 @@ issues:
   pages: 64
   url: /kvant/1971-09/
   cover: /public/kvant/covers/1971-09.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M101–M105; F113–F117)
-    pages: 31–39
-    url: /kvant/1971-09/zadachnik-kvanta/
+  articles: []
 - slug: 1971-10
   year: 1971
   issue: 10
@@ -301,12 +196,7 @@ issues:
   pages: 64
   url: /kvant/1971-10/
   cover: /public/kvant/covers/1971-10.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M106–M110; F118–F122)
-    pages: 33–44
-    url: /kvant/1971-10/zadachnik-kvanta/
+  articles: []
 - slug: 1971-11
   year: 1971
   issue: 11
@@ -315,12 +205,7 @@ issues:
   pages: 64
   url: /kvant/1971-11/
   cover: /public/kvant/covers/1971-11.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M111–M115; F118–F122*)
-    pages: 24–34
-    url: /kvant/1971-11/zadachnik-kvanta/
+  articles: []
 - slug: 1971-12
   year: 1971
   issue: 12
@@ -329,12 +214,7 @@ issues:
   pages: 64
   url: /kvant/1971-12/
   cover: /public/kvant/covers/1971-12.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M116–M120; F128–F132)
-    pages: 31–38
-    url: /kvant/1971-12/zadachnik-kvanta/
+  articles: []
 - slug: 1972-01
   year: 1972
   issue: 1
@@ -343,12 +223,7 @@ issues:
   pages: 72
   url: /kvant/1972-01/
   cover: /public/kvant/covers/1972-01.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M121–M125; F133–F137)
-    pages: 36–38
-    url: /kvant/1972-01/zadachnik-kvanta/
+  articles: []
 - slug: 1972-02
   year: 1972
   issue: 2
@@ -357,12 +232,7 @@ issues:
   pages: 72
   url: /kvant/1972-02/
   cover: /public/kvant/covers/1972-02.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M126–M130; F138–F142)
-    pages: 42–43
-    url: /kvant/1972-02/zadachnik-kvanta/
+  articles: []
 - slug: 1972-03
   year: 1972
   issue: 3
@@ -371,12 +241,7 @@ issues:
   pages: 72
   url: /kvant/1972-03/
   cover: /public/kvant/covers/1972-03.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M131–M135; F143–F147)
-    pages: 38–39
-    url: /kvant/1972-03/zadachnik-kvanta/
+  articles: []
 - slug: 1972-04
   year: 1972
   issue: 4
@@ -385,12 +250,7 @@ issues:
   pages: 80
   url: /kvant/1972-04/
   cover: /public/kvant/covers/1972-04.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M136–M140; F148–F152)
-    pages: 40–41
-    url: /kvant/1972-04/zadachnik-kvanta/
+  articles: []
 - slug: 1972-05
   year: 1972
   issue: 5
@@ -399,12 +259,7 @@ issues:
   pages: 64
   url: /kvant/1972-05/
   cover: /public/kvant/covers/1972-05.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M141–M145; F153–F157)
-    pages: 25–26
-    url: /kvant/1972-05/zadachnik-kvanta/
+  articles: []
 - slug: 1972-06
   year: 1972
   issue: 6
@@ -413,12 +268,7 @@ issues:
   pages: 80
   url: /kvant/1972-06/
   cover: /public/kvant/covers/1972-06.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M146–M150; F158–F162)
-    pages: 36–37
-    url: /kvant/1972-06/zadachnik-kvanta/
+  articles: []
 - slug: 1972-07
   year: 1972
   issue: 7
@@ -427,12 +277,7 @@ issues:
   pages: 64
   url: /kvant/1972-07/
   cover: /public/kvant/covers/1972-07.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M151–M155; F163–F167)
-    pages: 33–34
-    url: /kvant/1972-07/zadachnik-kvanta/
+  articles: []
 - slug: 1972-08
   year: 1972
   issue: 8
@@ -441,12 +286,7 @@ issues:
   pages: 80
   url: /kvant/1972-08/
   cover: /public/kvant/covers/1972-08.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M156–M160; F168–F172)
-    pages: 56–57
-    url: /kvant/1972-08/zadachnik-kvanta/
+  articles: []
 - slug: 1972-09
   year: 1972
   issue: 9
@@ -455,12 +295,7 @@ issues:
   pages: 64
   url: /kvant/1972-09/
   cover: /public/kvant/covers/1972-09.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M161–M165; F173–F177)
-    pages: 37–38
-    url: /kvant/1972-09/zadachnik-kvanta/
+  articles: []
 - slug: 1972-10
   year: 1972
   issue: 10
@@ -469,12 +304,7 @@ issues:
   pages: 80
   url: /kvant/1972-10/
   cover: /public/kvant/covers/1972-10.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M166–M170; F178–F182)
-    pages: 38–39
-    url: /kvant/1972-10/zadachnik-kvanta/
+  articles: []
 - slug: 1972-11
   year: 1972
   issue: 11
@@ -483,12 +313,7 @@ issues:
   pages: 64
   url: /kvant/1972-11/
   cover: /public/kvant/covers/1972-11.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M171–M175; F183–F187)
-    pages: 40–41
-    url: /kvant/1972-11/zadachnik-kvanta/
+  articles: []
 - slug: 1972-12
   year: 1972
   issue: 12
@@ -497,12 +322,7 @@ issues:
   pages: 80
   url: /kvant/1972-12/
   cover: /public/kvant/covers/1972-12.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M176–M180; F188–F192)
-    pages: 34–35
-    url: /kvant/1972-12/zadachnik-kvanta/
+  articles: []
 - slug: 1973-01
   year: 1973
   issue: 1
@@ -511,12 +331,7 @@ issues:
   pages: 64
   url: /kvant/1973-01/
   cover: /public/kvant/covers/1973-01.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M181–M185; F193–F197)
-    pages: 24–25
-    url: /kvant/1973-01/zadachnik-kvanta/
+  articles: []
 - slug: 1973-02
   year: 1973
   issue: 2
@@ -525,12 +340,7 @@ issues:
   pages: 80
   url: /kvant/1973-02/
   cover: /public/kvant/covers/1973-02.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M186–M190; F198–F202)
-    pages: 45–46
-    url: /kvant/1973-02/zadachnik-kvanta/
+  articles: []
 - slug: 1973-03
   year: 1973
   issue: 3
@@ -539,12 +349,7 @@ issues:
   pages: 64
   url: /kvant/1973-03/
   cover: /public/kvant/covers/1973-03.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M191–M195; F203–F207)
-    pages: 35–36
-    url: /kvant/1973-03/zadachnik-kvanta/
+  articles: []
 - slug: 1973-04
   year: 1973
   issue: 4
@@ -553,12 +358,7 @@ issues:
   pages: 80
   url: /kvant/1973-04/
   cover: /public/kvant/covers/1973-04.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M196–M200; F208–F212)
-    pages: 43–45
-    url: /kvant/1973-04/zadachnik-kvanta/
+  articles: []
 - slug: 1973-05
   year: 1973
   issue: 5
@@ -567,12 +367,7 @@ issues:
   pages: 64
   url: /kvant/1973-05/
   cover: /public/kvant/covers/1973-05.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M201–M205; F213–F217)
-    pages: 28–29
-    url: /kvant/1973-05/zadachnik-kvanta/
+  articles: []
 - slug: 1973-06
   year: 1973
   issue: 6
@@ -581,12 +376,7 @@ issues:
   pages: 80
   url: /kvant/1973-06/
   cover: /public/kvant/covers/1973-06.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M206–M210; F218–F222)
-    pages: 42–43
-    url: /kvant/1973-06/zadachnik-kvanta/
+  articles: []
 - slug: 1973-07
   year: 1973
   issue: 7
@@ -595,12 +385,7 @@ issues:
   pages: 64
   url: /kvant/1973-07/
   cover: /public/kvant/covers/1973-07.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M211–M215; F223–F227)
-    pages: 24–25
-    url: /kvant/1973-07/zadachnik-kvanta/
+  articles: []
 - slug: 1973-08
   year: 1973
   issue: 8
@@ -609,12 +394,7 @@ issues:
   pages: 80
   url: /kvant/1973-08/
   cover: /public/kvant/covers/1973-08.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M216–M220; F228–F232)
-    pages: 60–61
-    url: /kvant/1973-08/zadachnik-kvanta/
+  articles: []
 - slug: 1973-09
   year: 1973
   issue: 9
@@ -623,12 +403,7 @@ issues:
   pages: 80
   url: /kvant/1973-09/
   cover: /public/kvant/covers/1973-09.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M221–M225; F233–F237)
-    pages: 25–26
-    url: /kvant/1973-09/zadachnik-kvanta/
+  articles: []
 - slug: 1973-10
   year: 1973
   issue: 10
@@ -637,12 +412,7 @@ issues:
   pages: 80
   url: /kvant/1973-10/
   cover: /public/kvant/covers/1973-10.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M226–M230; F238–F242)
-    pages: 46–47
-    url: /kvant/1973-10/zadachnik-kvanta/
+  articles: []
 - slug: 1973-11
   year: 1973
   issue: 11
@@ -651,12 +421,7 @@ issues:
   pages: 80
   url: /kvant/1973-11/
   cover: /public/kvant/covers/1973-11.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M231–M235; F243–F247)
-    pages: 40–41
-    url: /kvant/1973-11/zadachnik-kvanta/
+  articles: []
 - slug: 1973-12
   year: 1973
   issue: 12
@@ -665,12 +430,7 @@ issues:
   pages: 64
   url: /kvant/1973-12/
   cover: /public/kvant/covers/1973-12.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M236–M240; F248–F252)
-    pages: 29–30
-    url: /kvant/1973-12/zadachnik-kvanta/
+  articles: []
 - slug: 1974-01
   year: 1974
   issue: 1
@@ -679,12 +439,7 @@ issues:
   pages: 80
   url: /kvant/1974-01/
   cover: /public/kvant/covers/1974-01.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M241–M245; F253–F257)
-    pages: 41–43
-    url: /kvant/1974-01/zadachnik-kvanta/
+  articles: []
 - slug: 1974-02
   year: 1974
   issue: 2
@@ -693,12 +448,7 @@ issues:
   pages: 64
   url: /kvant/1974-02/
   cover: /public/kvant/covers/1974-02.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M246–M250; F258–F262)
-    pages: 34–36
-    url: /kvant/1974-02/zadachnik-kvanta/
+  articles: []
 - slug: 1974-03
   year: 1974
   issue: 3
@@ -707,12 +457,7 @@ issues:
   pages: 80
   url: /kvant/1974-03/
   cover: /public/kvant/covers/1974-03.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M251–M255; F263–F267)
-    pages: 34–35
-    url: /kvant/1974-03/zadachnik-kvanta/
+  articles: []
 - slug: 1974-04
   year: 1974
   issue: 4
@@ -721,12 +466,7 @@ issues:
   pages: 64
   url: /kvant/1974-04/
   cover: /public/kvant/covers/1974-04.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M256–M260; F268–F272)
-    pages: 30–31
-    url: /kvant/1974-04/zadachnik-kvanta/
+  articles: []
 - slug: 1974-05
   year: 1974
   issue: 5
@@ -735,12 +475,7 @@ issues:
   pages: 80
   url: /kvant/1974-05/
   cover: /public/kvant/covers/1974-05.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M261–M265; F273–F277)
-    pages: 48–49
-    url: /kvant/1974-05/zadachnik-kvanta/
+  articles: []
 - slug: 1974-06
   year: 1974
   issue: 6
@@ -749,12 +484,7 @@ issues:
   pages: 64
   url: /kvant/1974-06/
   cover: /public/kvant/covers/1974-06.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M266–M270; F278–F282)
-    pages: 18–19
-    url: /kvant/1974-06/zadachnik-kvanta/
+  articles: []
 - slug: 1974-07
   year: 1974
   issue: 7
@@ -763,12 +493,7 @@ issues:
   pages: 80
   url: /kvant/1974-07/
   cover: /public/kvant/covers/1974-07.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M271–M275; F283–F287) — Olympic Liên Xô VIII (1974)
-    pages: 36–37
-    url: /kvant/1974-07/zadachnik-kvanta/
+  articles: []
 - slug: 1974-08
   year: 1974
   issue: 8
@@ -777,12 +502,7 @@ issues:
   pages: 64
   url: /kvant/1974-08/
   cover: /public/kvant/covers/1974-08.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M276–M280; F288–F292) — Olympic Liên Xô VIII (1974)
-    pages: 44–45
-    url: /kvant/1974-08/zadachnik-kvanta/
+  articles: []
 - slug: 1974-09
   year: 1974
   issue: 9
@@ -791,12 +511,7 @@ issues:
   pages: 80
   url: /kvant/1974-09/
   cover: /public/kvant/covers/1974-09.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M281–M285; F293–F297) — Olympic Moskva 1974
-    pages: 42–43
-    url: /kvant/1974-09/zadachnik-kvanta/
+  articles: []
 - slug: 1974-10
   year: 1974
   issue: 10
@@ -805,12 +520,7 @@ issues:
   pages: 64
   url: /kvant/1974-10/
   cover: /public/kvant/covers/1974-10.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M286–M290; F298–F302)
-    pages: 20–21
-    url: /kvant/1974-10/zadachnik-kvanta/
+  articles: []
 - slug: 1974-11
   year: 1974
   issue: 11
@@ -819,12 +529,7 @@ issues:
   pages: 80
   url: /kvant/1974-11/
   cover: /public/kvant/covers/1974-11.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M291–M295; F303–F307)
-    pages: 40–41
-    url: /kvant/1974-11/zadachnik-kvanta/
+  articles: []
 - slug: 1974-12
   year: 1974
   issue: 12
@@ -833,12 +538,7 @@ issues:
   pages: 80
   url: /kvant/1974-12/
   cover: /public/kvant/covers/1974-12.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M296–M300; F308–F312)
-    pages: 44–45
-    url: /kvant/1974-12/zadachnik-kvanta/
+  articles: []
 - slug: 1975-01
   year: 1975
   issue: 1
@@ -847,12 +547,7 @@ issues:
   pages: 80
   url: /kvant/1975-01/
   cover: /public/kvant/covers/1975-01.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M301–M305; F313–F317)
-    pages: 40–42
-    url: /kvant/1975-01/zadachnik-kvanta/
+  articles: []
 - slug: 1975-02
   year: 1975
   issue: 2
@@ -861,12 +556,7 @@ issues:
   pages: 64
   url: /kvant/1975-02/
   cover: /public/kvant/covers/1975-02.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M306–M310; F318–F322)
-    pages: 26–27
-    url: /kvant/1975-02/zadachnik-kvanta/
+  articles: []
 - slug: 1975-03
   year: 1975
   issue: 3
@@ -875,12 +565,7 @@ issues:
   pages: 80
   url: /kvant/1975-03/
   cover: /public/kvant/covers/1975-03.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M311–M315; F323–F327)
-    pages: 46–47
-    url: /kvant/1975-03/zadachnik-kvanta/
+  articles: []
 - slug: 1975-04
   year: 1975
   issue: 4
@@ -889,12 +574,7 @@ issues:
   pages: 64
   url: /kvant/1975-04/
   cover: /public/kvant/covers/1975-04.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M316–M320; F328–F332)
-    pages: 25–26
-    url: /kvant/1975-04/zadachnik-kvanta/
+  articles: []
 - slug: 1975-05
   year: 1975
   issue: 5
@@ -903,12 +583,7 @@ issues:
   pages: 80
   url: /kvant/1975-05/
   cover: /public/kvant/covers/1975-05.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M321–M325; F333–F337)
-    pages: 50–51
-    url: /kvant/1975-05/zadachnik-kvanta/
+  articles: []
 - slug: 1975-06
   year: 1975
   issue: 6
@@ -917,12 +592,7 @@ issues:
   pages: 64
   url: /kvant/1975-06/
   cover: /public/kvant/covers/1975-06.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M326–M330; F338–F342)
-    pages: 22–23
-    url: /kvant/1975-06/zadachnik-kvanta/
+  articles: []
 - slug: 1975-07
   year: 1975
   issue: 7
@@ -931,12 +601,7 @@ issues:
   pages: 80
   url: /kvant/1975-07/
   cover: /public/kvant/covers/1975-07.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M331–M335; F343–F347) — Olympic Liên Xô IX (1975)
-    pages: 40–41
-    url: /kvant/1975-07/zadachnik-kvanta/
+  articles: []
 - slug: 1975-08
   year: 1975
   issue: 8
@@ -945,12 +610,7 @@ issues:
   pages: 64
   url: /kvant/1975-08/
   cover: /public/kvant/covers/1975-08.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M336–M340; F348–F352) — Olympic Liên Xô VIII–IX
-    pages: 49–51
-    url: /kvant/1975-08/zadachnik-kvanta/
+  articles: []
 - slug: 1975-09
   year: 1975
   issue: 9
@@ -959,12 +619,7 @@ issues:
   pages: 80
   url: /kvant/1975-09/
   cover: /public/kvant/covers/1975-09.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M341–M345; F353–F357)
-    pages: 32–33
-    url: /kvant/1975-09/zadachnik-kvanta/
+  articles: []
 - slug: 1975-10
   year: 1975
   issue: 10
@@ -973,12 +628,7 @@ issues:
   pages: 64
   url: /kvant/1975-10/
   cover: /public/kvant/covers/1975-10.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M346–M350; F358–F362)
-    pages: 38–39
-    url: /kvant/1975-10/zadachnik-kvanta/
+  articles: []
 - slug: 1975-11
   year: 1975
   issue: 11
@@ -987,12 +637,7 @@ issues:
   pages: 80
   url: /kvant/1975-11/
   cover: /public/kvant/covers/1975-11.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M351–M355; F363–F367)
-    pages: 30–31
-    url: /kvant/1975-11/zadachnik-kvanta/
+  articles: []
 - slug: 1975-12
   year: 1975
   issue: 12
@@ -1001,12 +646,7 @@ issues:
   pages: 80
   url: /kvant/1975-12/
   cover: /public/kvant/covers/1975-12.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M356–M360; F368–F372)
-    pages: 36–37
-    url: /kvant/1975-12/zadachnik-kvanta/
+  articles: []
 - slug: 1976-01
   year: 1976
   issue: 1
@@ -1015,12 +655,7 @@ issues:
   pages: 80
   url: /kvant/1976-01/
   cover: /public/kvant/covers/1976-01.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M361–M365; F373–F377)
-    pages: 50–51
-    url: /kvant/1976-01/zadachnik-kvanta/
+  articles: []
 - slug: 1976-02
   year: 1976
   issue: 2
@@ -1029,12 +664,7 @@ issues:
   pages: 64
   url: /kvant/1976-02/
   cover: /public/kvant/covers/1976-02.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M366–M370; F378–F382)
-    pages: 36–37
-    url: /kvant/1976-02/zadachnik-kvanta/
+  articles: []
 - slug: 1976-03
   year: 1976
   issue: 3
@@ -1043,12 +673,7 @@ issues:
   pages: 80
   url: /kvant/1976-03/
   cover: /public/kvant/covers/1976-03.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M371–M375; F383–F387)
-    pages: 38–39
-    url: /kvant/1976-03/zadachnik-kvanta/
+  articles: []
 - slug: 1976-04
   year: 1976
   issue: 4
@@ -1057,12 +682,7 @@ issues:
   pages: 64
   url: /kvant/1976-04/
   cover: /public/kvant/covers/1976-04.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M376–M380; F388–F392)
-    pages: 30–32
-    url: /kvant/1976-04/zadachnik-kvanta/
+  articles: []
 - slug: 1976-05
   year: 1976
   issue: 5
@@ -1071,12 +691,7 @@ issues:
   pages: 80
   url: /kvant/1976-05/
   cover: /public/kvant/covers/1976-05.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M381–M385; F393–F397)
-    pages: 48–50
-    url: /kvant/1976-05/zadachnik-kvanta/
+  articles: []
 - slug: 1976-06
   year: 1976
   issue: 6
@@ -1085,12 +700,7 @@ issues:
   pages: 80
   url: /kvant/1976-06/
   cover: /public/kvant/covers/1976-06.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M386–M390; F398–F402)
-    pages: 28–29
-    url: /kvant/1976-06/zadachnik-kvanta/
+  articles: []
 - slug: 1976-07
   year: 1976
   issue: 7
@@ -1099,12 +709,7 @@ issues:
   pages: 64
   url: /kvant/1976-07/
   cover: /public/kvant/covers/1976-07.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M391–M395; F403–F407)
-    pages: 28–30
-    url: /kvant/1976-07/zadachnik-kvanta/
+  articles: []
 - slug: 1976-08
   year: 1976
   issue: 8
@@ -1113,12 +718,7 @@ issues:
   pages: 64
   url: /kvant/1976-08/
   cover: /public/kvant/covers/1976-08.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M396–M400; F408–F412)
-    pages: 36–38
-    url: /kvant/1976-08/zadachnik-kvanta/
+  articles: []
 - slug: 1976-09
   year: 1976
   issue: 9
@@ -1127,12 +727,7 @@ issues:
   pages: 80
   url: /kvant/1976-09/
   cover: /public/kvant/covers/1976-09.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M401–M405; F413–F417)
-    pages: 47–48
-    url: /kvant/1976-09/zadachnik-kvanta/
+  articles: []
 - slug: 1976-10
   year: 1976
   issue: 10
@@ -1141,12 +736,7 @@ issues:
   pages: 64
   url: /kvant/1976-10/
   cover: /public/kvant/covers/1976-10.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M406–M410; F418–F422)
-    pages: 32–33
-    url: /kvant/1976-10/zadachnik-kvanta/
+  articles: []
 - slug: 1976-11
   year: 1976
   issue: 11
@@ -1155,12 +745,7 @@ issues:
   pages: 80
   url: /kvant/1976-11/
   cover: /public/kvant/covers/1976-11.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M411–M415; F423–F427)
-    pages: 32–34
-    url: /kvant/1976-11/zadachnik-kvanta/
+  articles: []
 - slug: 1976-12
   year: 1976
   issue: 12
@@ -1169,12 +754,7 @@ issues:
   pages: 80
   url: /kvant/1976-12/
   cover: /public/kvant/covers/1976-12.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M416–M420; F428–F432)
-    pages: 26–28
-    url: /kvant/1976-12/zadachnik-kvanta/
+  articles: []
 - slug: 1977-01
   year: 1977
   issue: 1
@@ -1183,12 +763,7 @@ issues:
   pages: 64
   url: /kvant/1977-01/
   cover: /public/kvant/covers/1977-01.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M421–M425; F433–F437)
-    pages: 26–27
-    url: /kvant/1977-01/zadachnik-kvanta/
+  articles: []
 - slug: 1977-02
   year: 1977
   issue: 2
@@ -1197,12 +772,7 @@ issues:
   pages: 64
   url: /kvant/1977-02/
   cover: /public/kvant/covers/1977-02.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M426–M430; F438–F442)
-    pages: 22–23
-    url: /kvant/1977-02/zadachnik-kvanta/
+  articles: []
 - slug: 1977-03
   year: 1977
   issue: 3
@@ -1211,12 +781,7 @@ issues:
   pages: 64
   url: /kvant/1977-03/
   cover: /public/kvant/covers/1977-03.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M431–M435; F443–F447)
-    pages: 28–29
-    url: /kvant/1977-03/zadachnik-kvanta/
+  articles: []
 - slug: 1977-04
   year: 1977
   issue: 4
@@ -1225,12 +790,7 @@ issues:
   pages: 64
   url: /kvant/1977-04/
   cover: /public/kvant/covers/1977-04.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M436–M440; F448–F452)
-    pages: 30–31
-    url: /kvant/1977-04/zadachnik-kvanta/
+  articles: []
 - slug: 1977-05
   year: 1977
   issue: 5
@@ -1239,12 +799,7 @@ issues:
   pages: 64
   url: /kvant/1977-05/
   cover: /public/kvant/covers/1977-05.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M441–M445; F453–F457)
-    pages: 20–22
-    url: /kvant/1977-05/zadachnik-kvanta/
+  articles: []
 - slug: 1977-06
   year: 1977
   issue: 6
@@ -1253,12 +808,7 @@ issues:
   pages: 96
   url: /kvant/1977-06/
   cover: /public/kvant/covers/1977-06.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M446–M450; F458–F462)
-    pages: 44–46
-    url: /kvant/1977-06/zadachnik-kvanta/
+  articles: []
 - slug: 1977-07
   year: 1977
   issue: 7
@@ -1267,12 +817,7 @@ issues:
   pages: 64
   url: /kvant/1977-07/
   cover: /public/kvant/covers/1977-07.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M451–M455; F463–F467)
-    pages: 32–34
-    url: /kvant/1977-07/zadachnik-kvanta/
+  articles: []
 - slug: 1977-08
   year: 1977
   issue: 8
@@ -1281,12 +826,7 @@ issues:
   pages: 64
   url: /kvant/1977-08/
   cover: /public/kvant/covers/1977-08.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M456–M460; F468–F472)
-    pages: 42–43
-    url: /kvant/1977-08/zadachnik-kvanta/
+  articles: []
 - slug: 1977-09
   year: 1977
   issue: 9
@@ -1295,12 +835,7 @@ issues:
   pages: 64
   url: /kvant/1977-09/
   cover: /public/kvant/covers/1977-09.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M461–M465; F473–F477)
-    pages: 33–34
-    url: /kvant/1977-09/zadachnik-kvanta/
+  articles: []
 - slug: 1977-10
   year: 1977
   issue: 10
@@ -1309,12 +844,7 @@ issues:
   pages: 64
   url: /kvant/1977-10/
   cover: /public/kvant/covers/1977-10.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M466–M470; F478–F482)
-    pages: 40–41
-    url: /kvant/1977-10/zadachnik-kvanta/
+  articles: []
 - slug: 1977-11
   year: 1977
   issue: 11
@@ -1323,12 +853,7 @@ issues:
   pages: 96
   url: /kvant/1977-11/
   cover: /public/kvant/covers/1977-11.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M471–M475; F483–F487)
-    pages: 47–48
-    url: /kvant/1977-11/zadachnik-kvanta/
+  articles: []
 - slug: 1977-12
   year: 1977
   issue: 12
@@ -1337,12 +862,7 @@ issues:
   pages: 64
   url: /kvant/1977-12/
   cover: /public/kvant/covers/1977-12.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M476–M480; F488–F492)
-    pages: 34–35
-    url: /kvant/1977-12/zadachnik-kvanta/
+  articles: []
 - slug: 1978-01
   year: 1978
   issue: 1
@@ -1351,12 +871,7 @@ issues:
   pages: 64
   url: /kvant/1978-01/
   cover: /public/kvant/covers/1978-01.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M481–M485; F493–F497)
-    pages: 28–29
-    url: /kvant/1978-01/zadachnik-kvanta/
+  articles: []
 - slug: 1978-02
   year: 1978
   issue: 2
@@ -1365,12 +880,7 @@ issues:
   pages: 64
   url: /kvant/1978-02/
   cover: /public/kvant/covers/1978-02.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M486–M490; F498–F502)
-    pages: 26–27
-    url: /kvant/1978-02/zadachnik-kvanta/
+  articles: []
 - slug: 1978-03
   year: 1978
   issue: 3
@@ -1379,12 +889,7 @@ issues:
   pages: 64
   url: /kvant/1978-03/
   cover: /public/kvant/covers/1978-03.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M491–M495; F503–F507)
-    pages: 30–31
-    url: /kvant/1978-03/zadachnik-kvanta/
+  articles: []
 - slug: 1978-04
   year: 1978
   issue: 4
@@ -1393,12 +898,7 @@ issues:
   pages: 64
   url: /kvant/1978-04/
   cover: /public/kvant/covers/1978-04.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M496–M500; F508–F512)
-    pages: 26–27
-    url: /kvant/1978-04/zadachnik-kvanta/
+  articles: []
 - slug: 1978-05
   year: 1978
   issue: 5
@@ -1407,12 +907,7 @@ issues:
   pages: 64
   url: /kvant/1978-05/
   cover: /public/kvant/covers/1978-05.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M501–M505; F513–F517)
-    pages: 22–24
-    url: /kvant/1978-05/zadachnik-kvanta/
+  articles: []
 - slug: 1978-06
   year: 1978
   issue: 6
@@ -1421,12 +916,7 @@ issues:
   pages: 96
   url: /kvant/1978-06/
   cover: /public/kvant/covers/1978-06.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M506–M510; F518–F522)
-    pages: 42–43
-    url: /kvant/1978-06/zadachnik-kvanta/
+  articles: []
 - slug: 1978-07
   year: 1978
   issue: 7
@@ -1435,12 +925,7 @@ issues:
   pages: 64
   url: /kvant/1978-07/
   cover: /public/kvant/covers/1978-07.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M511–M515; F523–F527)
-    pages: 33–35
-    url: /kvant/1978-07/zadachnik-kvanta/
+  articles: []
 - slug: 1978-08
   year: 1978
   issue: 8
@@ -1449,12 +934,7 @@ issues:
   pages: 64
   url: /kvant/1978-08/
   cover: /public/kvant/covers/1978-08.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M516–M520; F528–F532)
-    pages: 33–36
-    url: /kvant/1978-08/zadachnik-kvanta/
+  articles: []
 - slug: 1978-09
   year: 1978
   issue: 9
@@ -1463,12 +943,7 @@ issues:
   pages: 64
   url: /kvant/1978-09/
   cover: /public/kvant/covers/1978-09.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M521–M525; F533–F537)
-    pages: 36–38
-    url: /kvant/1978-09/zadachnik-kvanta/
+  articles: []
 - slug: 1978-10
   year: 1978
   issue: 10
@@ -1477,12 +952,7 @@ issues:
   pages: 96
   url: /kvant/1978-10/
   cover: /public/kvant/covers/1978-10.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M526–M530; F538–F542)
-    pages: 38–39
-    url: /kvant/1978-10/zadachnik-kvanta/
+  articles: []
 - slug: 1978-11
   year: 1978
   issue: 11
@@ -1491,12 +961,7 @@ issues:
   pages: 64
   url: /kvant/1978-11/
   cover: /public/kvant/covers/1978-11.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M531–M535; F543–F547)
-    pages: 18–19
-    url: /kvant/1978-11/zadachnik-kvanta/
+  articles: []
 - slug: 1978-12
   year: 1978
   issue: 12
@@ -1505,9 +970,112 @@ issues:
   pages: 64
   url: /kvant/1978-12/
   cover: /public/kvant/covers/1978-12.svg
-  articles:
-  - slug: zadachnik-kvanta
-    section: Задачник «Кванта»
-    title: Bài tập Kvant (M536–M540; F548–F552)
-    pages: 22–23
-    url: /kvant/1978-12/zadachnik-kvanta/
+  articles: []
+- slug: 1979-01
+  year: 1979
+  issue: 1
+  label: 1979 № 1
+  title: Kvant 1979 № 1
+  pages: 64
+  url: /kvant/1979-01/
+  cover: /public/kvant/covers/1979-01.svg
+  articles: []
+- slug: 1979-02
+  year: 1979
+  issue: 2
+  label: 1979 № 2
+  title: Kvant 1979 № 2
+  pages: 64
+  url: /kvant/1979-02/
+  cover: /public/kvant/covers/1979-02.svg
+  articles: []
+- slug: 1979-03
+  year: 1979
+  issue: 3
+  label: 1979 № 3
+  title: Kvant 1979 № 3
+  pages: 64
+  url: /kvant/1979-03/
+  cover: /public/kvant/covers/1979-03.svg
+  articles: []
+- slug: 1979-04
+  year: 1979
+  issue: 4
+  label: 1979 № 4
+  title: Kvant 1979 № 4
+  pages: 64
+  url: /kvant/1979-04/
+  cover: /public/kvant/covers/1979-04.svg
+  articles: []
+- slug: 1979-05
+  year: 1979
+  issue: 5
+  label: 1979 № 5
+  title: Kvant 1979 № 5
+  pages: 64
+  url: /kvant/1979-05/
+  cover: /public/kvant/covers/1979-05.svg
+  articles: []
+- slug: 1979-06
+  year: 1979
+  issue: 6
+  label: 1979 № 6
+  title: Kvant 1979 № 6
+  pages: 64
+  url: /kvant/1979-06/
+  cover: /public/kvant/covers/1979-06.svg
+  articles: []
+- slug: 1979-07
+  year: 1979
+  issue: 7
+  label: 1979 № 7
+  title: Kvant 1979 № 7
+  pages: 64
+  url: /kvant/1979-07/
+  cover: /public/kvant/covers/1979-07.svg
+  articles: []
+- slug: 1979-08
+  year: 1979
+  issue: 8
+  label: 1979 № 8
+  title: Kvant 1979 № 8
+  pages: 64
+  url: /kvant/1979-08/
+  cover: /public/kvant/covers/1979-08.svg
+  articles: []
+- slug: 1979-09
+  year: 1979
+  issue: 9
+  label: 1979 № 9
+  title: Kvant 1979 № 9
+  pages: 64
+  url: /kvant/1979-09/
+  cover: /public/kvant/covers/1979-09.svg
+  articles: []
+- slug: 1979-10
+  year: 1979
+  issue: 10
+  label: 1979 № 10
+  title: Kvant 1979 № 10
+  pages: 64
+  url: /kvant/1979-10/
+  cover: /public/kvant/covers/1979-10.svg
+  articles: []
+- slug: 1979-11
+  year: 1979
+  issue: 11
+  label: 1979 № 11
+  title: Kvant 1979 № 11
+  pages: 64
+  url: /kvant/1979-11/
+  cover: /public/kvant/covers/1979-11.svg
+  articles: []
+- slug: 1979-12
+  year: 1979
+  issue: 12
+  label: 1979 № 12
+  title: Kvant 1979 № 12
+  pages: 64
+  url: /kvant/1979-12/
+  cover: /public/kvant/covers/1979-12.svg
+  articles: []
