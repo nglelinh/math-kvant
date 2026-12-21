@@ -81,7 +81,7 @@ $$)
 
 ## Các bài Vật lý
 
-Toàn bộ 5 bài vật lý mới **Ф148–Ф152** đang ở trạng thái *«Текст задачи готовится»* trên `kvant.digital`. Xem tại [kvant.digital — Задачи М136—М140; Ф148—Ф152](https://www.kvant.digital/issues/1972/4/zadachi-3e2687aa/).
+Các bài vật lý **Ф148–Ф152**. Xem tại [kvant.digital — Задачи М136—М140; Ф148—Ф152](https://www.kvant.digital/issues/1972/4/zadachi-3e2687aa/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1972. — № 4. — С. 40–41. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

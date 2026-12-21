@@ -44,7 +44,7 @@ Mục **Задачник «Кванта»** trong số 9 năm 1970 gồm các b�
 
 ## Các bài Vật lý
 
-Các bài vật lý **F48–F54** xem tại [kvant.digital — 1970, № 9](https://www.kvant.digital/issues/1970/9/zadachi-49c68367/) (trên trang gốc, **F48, F50, F52, F53** hiện ghi chú «Текст задачи готовится»).
+Các bài vật lý **F48–F54** xem tại [kvant.digital — 1970, № 9](https://www.kvant.digital/issues/1970/9/zadachi-49c68367/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1970. — № 9. — С. 48–57. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

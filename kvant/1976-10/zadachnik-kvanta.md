@@ -70,7 +70,7 @@ $$
 
 ## Các bài Vật lý
 
-Các bài **F418–F422** *(tr. 33)* hiện ở trạng thái «Текст задачи готовится» trên `kvant.digital`. Xem [f418](https://www.kvant.digital/problems/f418/), [f419](https://www.kvant.digital/problems/f419/), [f420](https://www.kvant.digital/problems/f420/), [f421](https://www.kvant.digital/problems/f421/), [f422](https://www.kvant.digital/problems/f422/).
+Các bài **F418–F422** *(tr. 33)*: [f418](https://www.kvant.digital/problems/f418/), [f419](https://www.kvant.digital/problems/f419/), [f420](https://www.kvant.digital/problems/f420/), [f421](https://www.kvant.digital/problems/f421/), [f422](https://www.kvant.digital/problems/f422/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1976. — № 10. — С. 32–33. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

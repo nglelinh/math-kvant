@@ -50,7 +50,7 @@ $$
 
 ## Các bài Vật lý
 
-Toàn bộ 5 bài vật lý mới **Ф228–Ф232** đang ở trạng thái *«Текст задачи готовится»* trên `kvant.digital`. Xem tại [kvant.digital — Задачи М216—М220; Ф228—Ф232](https://www.kvant.digital/issues/1973/8/zadachi_m216_m220_f228_f232-e34ec57c/).
+Các bài vật lý **Ф228–Ф232**. Xem tại [kvant.digital — Задачи М216—М220; Ф228—Ф232](https://www.kvant.digital/issues/1973/8/zadachi_m216_m220_f228_f232-e34ec57c/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1973. — № 8. — С. 60–61. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

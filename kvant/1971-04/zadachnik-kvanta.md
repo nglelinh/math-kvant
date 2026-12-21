@@ -36,7 +36,7 @@ Mục **Задачник «Кванта»** trong số 4 năm 1971 gồm các b�
 
 ## Các bài Vật lý
 
-Trong các bài vật lý **F88–F92**, bài **[F89](https://www.kvant.digital/problems/f89/)** đã có toàn văn trên `kvant.digital`; **F88, F90, F91, F92** hiện ghi chú «Текст задачи готовится».
+Các bài vật lý **F88–F92**: **[F89](https://www.kvant.digital/problems/f89/)**, **F88, F90, F91, F92**.
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1971. — № 4. — С. 33–42. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

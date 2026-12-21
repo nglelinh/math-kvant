@@ -42,7 +42,7 @@ $$\begin{array}{ccccccccc} & & & &1\\ & & &1&1&1\\ & &1&2&3&2&1\\ &1&3&6&7&6&3&1
 
 ## Các bài Vật lý
 
-Các bài vật lý **F108–F112** hiện ghi chú «Текст задачи готовится» trên `kvant.digital`.
+Các bài vật lý **F108–F112**.
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1971. — № 8. — С. 33–50. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

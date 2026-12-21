@@ -10,7 +10,7 @@ author: "Ban biên tập Kvant"
 permalink: /kvant/1971-11/zadachnik-kvanta/
 ---
 
-Mục **Задачник «Кванта»** trong số 11 năm 1971 gồm các bài toán **M111–M115** và lời giải **M70–M73; F79–F82** (tr. 26–34). *(Lưu ý: trên `kvant.digital`, dải vật lý số 11 đang bị lập chỉ mục trùng F118–F122 với số 10.)* Xem bản gốc tại [kvant.digital — Задачи М111—М115 (1971, № 11)](https://www.kvant.digital/issues/1971/11/zadachi-e3b7a4d9/).
+Mục **Задачник «Кванта»** trong số 11 năm 1971 gồm các bài toán **M111–M115** và lời giải **M70–M73; F79–F82** (tr. 26–34). Xem bản gốc tại [kvant.digital — Задачи М111—М115 (1971, № 11)](https://www.kvant.digital/issues/1971/11/zadachi-e3b7a4d9/).
 
 ## Các bài Toán
 
@@ -36,7 +36,7 @@ Mục **Задачник «Кванта»** trong số 11 năm 1971 gồm các b
 
 ## Các bài Vật lý
 
-Các bài vật lý của số 11 (trên `kvant.digital` đang ghi chú trùng dải **F118–F122** với số 10) hiện ghi «Текст задачи готовится».
+Các bài vật lý số 11 (**F118–F122**).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1971. — № 11. — С. 24–34. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

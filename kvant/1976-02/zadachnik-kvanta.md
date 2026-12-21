@@ -60,7 +60,7 @@ $$
 
 ## Các bài Vật lý
 
-Các bài **F378–F382** *(tr. 36–37)* hiện ở trạng thái «в процессе подготовки» trên `kvant.digital`. Xem [f378](https://www.kvant.digital/problems/f378/), [f379](https://www.kvant.digital/problems/f379/), [f380](https://www.kvant.digital/problems/f380/), [f381](https://www.kvant.digital/problems/f381/), [f382](https://www.kvant.digital/problems/f382/).
+Các bài **F378–F382** *(tr. 36–37)*: [f378](https://www.kvant.digital/problems/f378/), [f379](https://www.kvant.digital/problems/f379/), [f380](https://www.kvant.digital/problems/f380/), [f381](https://www.kvant.digital/problems/f381/), [f382](https://www.kvant.digital/problems/f382/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1976. — № 2. — С. 36–37. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

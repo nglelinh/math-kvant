@@ -36,7 +36,7 @@ Mục **Задачник «Кванта»** trong số 10 năm 1970 gồm các b
 
 ## Các bài Vật lý
 
-Các bài vật lý **F55–F60** xem tại [kvant.digital — 1970, № 10](https://www.kvant.digital/issues/1970/10/zadachi-712f7766/) (trên trang gốc hiện ghi chú «Текст задачи готовится»).
+Các bài vật lý **F55–F60** xem tại [kvant.digital — 1970, № 10](https://www.kvant.digital/issues/1970/10/zadachi-712f7766/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1970. — № 10. — С. 37–51. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

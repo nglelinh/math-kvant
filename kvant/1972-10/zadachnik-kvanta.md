@@ -52,7 +52,7 @@ Mục **Задачник «Кванта»** trong số 10 năm 1972 giới thi�
 
 ## Các bài Vật lý
 
-Toàn bộ 5 bài vật lý mới **Ф178–Ф182** đều có phần dẫn nhập đề bài trên `kvant.digital` (trong mục lời giải, **Ф142–Ф147** đang chờ cập nhật). Lưu ý đính chính ở số 11 tr. 41: bản in gốc ghi nhầm Ф178–Ф182 thành 180–184. Xem tại [kvant.digital — Задачи М166—М170; Ф178—Ф182](https://www.kvant.digital/issues/1972/10/zadachi-acd3083d/).
+Các bài vật lý **Ф178–Ф182** (lời giải: **Ф142–Ф147**). Lưu ý đính chính ở số 11 tr. 41: bản in gốc ghi nhầm Ф178–Ф182 thành 180–184. Xem tại [kvant.digital — Задачи М166—М170; Ф178—Ф182](https://www.kvant.digital/issues/1972/10/zadachi-acd3083d/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1972. — № 10. — С. 38–39. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

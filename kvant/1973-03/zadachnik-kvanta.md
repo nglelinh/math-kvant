@@ -55,7 +55,7 @@ Mục **Задачник «Кванта»** trong số 3 năm 1973 giới thiệ
 
 ## Các bài Vật lý
 
-Toàn bộ 5 bài vật lý mới **Ф203–Ф207** đang ở trạng thái *«Текстовое представление условия задачи находится в процессе подготовки»* trên `kvant.digital`. Xem tại [kvant.digital — Задачи М191—М195; Ф203—Ф207](https://www.kvant.digital/issues/1973/3/zadachi_m191_m195_f203_f207-f9bbde51/).
+Các bài vật lý **Ф203–Ф207**. Xem tại [kvant.digital — Задачи М191—М195; Ф203—Ф207](https://www.kvant.digital/issues/1973/3/zadachi_m191_m195_f203_f207-f9bbde51/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1973. — № 3. — С. 35–36. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

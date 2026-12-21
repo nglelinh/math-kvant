@@ -40,7 +40,7 @@ Mục **Задачник «Кванта»** trong số 11 năm 1970 gồm các b
 
 ## Các bài Vật lý
 
-Các bài vật lý **F61–F65** xem tại [kvant.digital — 1970, № 11](https://www.kvant.digital/issues/1970/11/zadachi-daab4cc3/) (trên trang gốc, **F61–F64** hiện ghi chú «Текст задачи готовится»).
+Các bài vật lý **F61–F65** xem tại [kvant.digital — 1970, № 11](https://www.kvant.digital/issues/1970/11/zadachi-daab4cc3/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1970. — № 11. — С. 27–43. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

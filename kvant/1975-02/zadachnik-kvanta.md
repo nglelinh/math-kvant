@@ -63,7 +63,7 @@ $$a_1+a_2+\ldots+a_n\le n.$$
 
 ## Các bài Vật lý
 
-Các bài **F318** (Б. Б. Буховцев, đã đăng) và **F319** (В. Е. Белонучкин, đã đăng) có toàn văn trên nguồn; **F320–F322** ở trạng thái «Текст задачи готовится». Xem [f318](https://www.kvant.digital/problems/f318/), [f319](https://www.kvant.digital/problems/f319/), [f320](https://www.kvant.digital/problems/f320/), [f321](https://www.kvant.digital/problems/f321/), [f322](https://www.kvant.digital/problems/f322/).
+Các bài **F318** (Б. Б. Буховцев, đã đăng) và **F319** (В. Е. Белонучкин, đã đăng), **F320–F322**: [f318](https://www.kvant.digital/problems/f318/), [f319](https://www.kvant.digital/problems/f319/), [f320](https://www.kvant.digital/problems/f320/), [f321](https://www.kvant.digital/problems/f321/), [f322](https://www.kvant.digital/problems/f322/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1975. — № 2. — С. 26–27. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

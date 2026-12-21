@@ -52,7 +52,7 @@ $$\dfrac{1}{5},\quad\dfrac{1}{4},\quad\dfrac{1}{3},\quad\dfrac{2}{5},\quad\dfrac
 
 ## Các bài Vật lý
 
-Các bài **F308–F312** *(tr. 45)* hiện ở trạng thái «Текст задачи готовится» trên `kvant.digital`; xem [f308](https://www.kvant.digital/problems/f308/), [f309](https://www.kvant.digital/problems/f309/), [f310](https://www.kvant.digital/problems/f310/), [f311](https://www.kvant.digital/problems/f311/), [f312](https://www.kvant.digital/problems/f312/).
+Các bài **F308–F312** *(tr. 45)*: [f308](https://www.kvant.digital/problems/f308/), [f309](https://www.kvant.digital/problems/f309/), [f310](https://www.kvant.digital/problems/f310/), [f311](https://www.kvant.digital/problems/f311/), [f312](https://www.kvant.digital/problems/f312/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1974. — № 12. — С. 44–45. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

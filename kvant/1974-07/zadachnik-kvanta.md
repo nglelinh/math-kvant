@@ -63,7 +63,7 @@ $$f(x) \le 1{,}9\,x?$$
 
 ## Các bài Vật lý
 
-Các bài **F283–F287** *(tr. 37)* hiện chưa có văn bản HTML trên `kvant.digital` («в процессе подготовки»); xem [f283](https://www.kvant.digital/problems/f283/), [f284](https://www.kvant.digital/problems/f284/), [f285](https://www.kvant.digital/problems/f285/), [f286](https://www.kvant.digital/problems/f286/), [f287](https://www.kvant.digital/problems/f287/).
+Các bài **F283–F287** *(tr. 37)*: [f283](https://www.kvant.digital/problems/f283/), [f284](https://www.kvant.digital/problems/f284/), [f285](https://www.kvant.digital/problems/f285/), [f286](https://www.kvant.digital/problems/f286/), [f287](https://www.kvant.digital/problems/f287/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1974. — № 7. — С. 36–37. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

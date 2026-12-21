@@ -48,7 +48,7 @@ Mục **Задачник «Кванта»** trong số 9 năm 1973 giới thiệ
 
 ## Các bài Vật lý
 
-Toàn bộ 5 bài vật lý mới **Ф233–Ф237** (cùng **Ф194–Ф196** trong mục lời giải) đang ở trạng thái *«Текст задачи готовится»* trên `kvant.digital`. Xem tại [kvant.digital — Задачи М222—М225; Ф233—Ф237](https://www.kvant.digital/issues/1973/9/zadachi_m222_m225_f233_f237-3facea52/).
+Các bài vật lý **Ф233–Ф237** (lời giải: **Ф194–Ф196**). Xem tại [kvant.digital — Задачи М222—М225; Ф233—Ф237](https://www.kvant.digital/issues/1973/9/zadachi_m222_m225_f233_f237-3facea52/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1973. — № 9. — С. 25–26. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

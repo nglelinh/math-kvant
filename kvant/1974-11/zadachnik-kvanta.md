@@ -57,7 +57,7 @@ $$\begin{gathered} (ax+bu)(av+by)(cx+dv)(cu+dy)\ge\\ \ge(acuvx+bcuxy+advxy+bduvy
 
 ## Các bài Vật lý
 
-Các bài **F303–F307** *(tr. 41)* hiện ở trạng thái «Текст задачи готовится» trên `kvant.digital`; xem [f303](https://www.kvant.digital/problems/f303/), [f304](https://www.kvant.digital/problems/f304/), [f305](https://www.kvant.digital/problems/f305/), [f306](https://www.kvant.digital/problems/f306/), [f307](https://www.kvant.digital/problems/f307/).
+Các bài **F303–F307** *(tr. 41)*: [f303](https://www.kvant.digital/problems/f303/), [f304](https://www.kvant.digital/problems/f304/), [f305](https://www.kvant.digital/problems/f305/), [f306](https://www.kvant.digital/problems/f306/), [f307](https://www.kvant.digital/problems/f307/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1974. — № 11. — С. 40–41. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

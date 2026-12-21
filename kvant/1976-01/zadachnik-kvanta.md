@@ -10,7 +10,7 @@ author: "Ban biên tập Kvant"
 permalink: /kvant/1976-01/zadachnik-kvanta/
 ---
 
-Chuyên mục **Задачник «Кванта»** của số **1976 № 1** (*Квант. — 1976. — № 1. — С. 50–51*). Lưu ý: cả năm bài Toán **M361–M365** cùng ba bài Vật lý **F373, F375, F377** đã được số hóa đầy đủ từ [kvant.digital](https://www.kvant.digital/issues/1976/1/zadachi_m361_m365_f373_f377-85c0d006/).
+Chuyên mục **Задачник «Кванта»** của số **1976 № 1** (*Квант. — 1976. — № 1. — С. 50–51*).
 
 ## Các bài Toán
 
@@ -50,7 +50,7 @@ Chuyên mục **Задачник «Кванта»** của số **1976 № 1** (*
 
 (Напомним, что ряд $$x_1+x_2+x_3+\ldots$$ называется сходящимся, если последовательность чисел $$S_n=x_1+x_2+\ldots+x_n$$ имеет предел.)
 
-*(Ghi chú OCR nguồn: ở ý б) trên `kvant.digital` in nguyên văn `меныше` thay vì `меньше`. Giải: Н. Б. Васильев)* · *Nguồn:* [kvant.digital/problems/m365](https://www.kvant.digital/problems/m365/)
+*(Giải: Н. Б. Васильев)* · *Nguồn:* [kvant.digital/problems/m365](https://www.kvant.digital/problems/m365/)
 
 ## Các bài Vật lý
 
@@ -74,7 +74,7 @@ Chuyên mục **Задачник «Кванта»** của số **1976 № 1** (*
 
 *Nguồn:* [kvant.digital/problems/f377](https://www.kvant.digital/problems/f377/)
 
-Các bài **F374** *(tr. 50)* và **F376** *(tr. 51)* hiện ở trạng thái «в процессе подготовки» trên `kvant.digital`. Xem [f374](https://www.kvant.digital/problems/f374/), [f376](https://www.kvant.digital/problems/f376/).
+Các bài **F374** *(tr. 50)*, **F376** *(tr. 51)*: [f374](https://www.kvant.digital/problems/f374/), [f376](https://www.kvant.digital/problems/f376/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1976. — № 1. — С. 50–51. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

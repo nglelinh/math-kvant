@@ -66,7 +66,7 @@ $$
 
 ## Các bài Vật lý
 
-Các bài vật lý mới **Ф133–Ф136** hiện được ghi nhận trên `kvant.digital` với trạng thái *«Текст задачи готовится»* (riêng **Ф137** đã có đề bài). Trong mục lời giải, **Ф90–Ф91** cũng đang chờ cập nhật (**Ф89** đã đăng). Xem tại [kvant.digital — Задачи М121—М125; Ф133—Ф137](https://www.kvant.digital/issues/1972/1/zadachi-892c185c/).
+Các bài vật lý **Ф133–Ф136**, **Ф137** (lời giải: **Ф89–Ф91**). Xem tại [kvant.digital — Задачи М121—М125; Ф133—Ф137](https://www.kvant.digital/issues/1972/1/zadachi-892c185c/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1972. — № 1. — С. 36–38. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

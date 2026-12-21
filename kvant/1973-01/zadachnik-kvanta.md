@@ -58,7 +58,7 @@ $$
 
 ## Các bài Vật lý
 
-Các bài vật lý mới **Ф194–Ф196** đang ở trạng thái *«Текстовое представление условия задачи находится в процессе подготовки»* trên `kvant.digital` (**Ф193, Ф197** đã đăng nội dung). Xem tại [kvant.digital — Задачи М181—М185; Ф193—Ф197](https://www.kvant.digital/issues/1973/1/zadachi_m181_m185_f193_f197-b5c3d9bc/).
+Các bài vật lý **Ф194–Ф196** (**Ф193, Ф197** đã đăng nội dung). Xem tại [kvant.digital — Задачи М181—М185; Ф193—Ф197](https://www.kvant.digital/issues/1973/1/zadachi_m181_m185_f193_f197-b5c3d9bc/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1973. — № 1. — С. 24–25. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

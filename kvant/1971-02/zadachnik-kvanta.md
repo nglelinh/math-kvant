@@ -44,7 +44,7 @@ $$\begin{gathered} 3^2+4^2=5^2,\\ 36^2+37^2+38^2+39^2+40^2=41^2+42^2+43^2+44^2,\
 
 ## Các bài Vật lý
 
-Các bài vật lý **F77–F82** hiện ghi chú «Текст задачи готовится» trên `kvant.digital`.
+Các bài vật lý **F77–F82**.
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1971. — № 2. — С. 24–36. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

@@ -77,7 +77,7 @@ Chuyên mục **Задачник «Кванта»** của số **1976 № 8** (*
 
 ## Các bài Vật lý
 
-Các bài **F408–F412** *(tr. 37–38)* hiện ở trạng thái «Текст задачи готовится» trên `kvant.digital`. Xem [f408](https://www.kvant.digital/problems/f408/), [f409](https://www.kvant.digital/problems/f409/), [f410](https://www.kvant.digital/problems/f410/), [f411](https://www.kvant.digital/problems/f411/), [f412](https://www.kvant.digital/problems/f412/).
+Các bài **F408–F412** *(tr. 37–38)*: [f408](https://www.kvant.digital/problems/f408/), [f409](https://www.kvant.digital/problems/f409/), [f410](https://www.kvant.digital/problems/f410/), [f411](https://www.kvant.digital/problems/f411/), [f412](https://www.kvant.digital/problems/f412/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1976. — № 8. — С. 36–38. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

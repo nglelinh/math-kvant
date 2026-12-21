@@ -74,7 +74,7 @@ $$x_1^2 + x_2^2 + \ldots + x_n^2 \ge p(x_1x_2 + x_2x_3 + \ldots + x_{n-1}x_n)$$
 
 ## Các bài Vật lý
 
-Các bài **F268–F272** hiện ở trạng thái «Текст задачи готовится» trên `kvant.digital`; xem [f268](https://www.kvant.digital/problems/f268/), [f269](https://www.kvant.digital/problems/f269/), [f270](https://www.kvant.digital/problems/f270/), [f271](https://www.kvant.digital/problems/f271/), [f272](https://www.kvant.digital/problems/f272/).
+Các bài **F268–F272**: [f268](https://www.kvant.digital/problems/f268/), [f269](https://www.kvant.digital/problems/f269/), [f270](https://www.kvant.digital/problems/f270/), [f271](https://www.kvant.digital/problems/f271/), [f272](https://www.kvant.digital/problems/f272/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1974. — № 4. — С. 30–31. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

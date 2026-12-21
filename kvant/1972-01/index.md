@@ -12,8 +12,6 @@ permalink: /kvant/1972-01/
 
 Nguồn thông tin mục lục và siêu dữ liệu: [Архив журнала «Квант» — 1972, № 1](https://www.kvant.digital/issues/1972/1/) (72 trang, Viện Hàn lâm Khoa học Liên Xô và Viện Hàn lâm Khoa học Sư phạm Liên Xô).
 
-Dự án chỉ ghi lại mục lục, siêu dữ liệu bài viết, phần dẫn nhập và công thức toán học dưới dạng Markdown + MathJax; **không** lưu hành bản PDF hay bản quét gốc của tạp chí.
-
 ## Mục lục đầy đủ trong bản gốc
 
 - **Основные статьи**

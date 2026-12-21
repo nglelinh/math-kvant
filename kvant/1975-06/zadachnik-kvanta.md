@@ -56,7 +56,7 @@ Mục **Задачник «Кванта»** trong số 6 năm 1975 giới thiệ
 
 ## Các bài Vật lý
 
-Các bài **F338–F342** hiện ở trạng thái «Текст задачи готовится» trên `kvant.digital`; xem [f338](https://www.kvant.digital/problems/f338/), [f339](https://www.kvant.digital/problems/f339/), [f340](https://www.kvant.digital/problems/f340/), [f341](https://www.kvant.digital/problems/f341/), [f342](https://www.kvant.digital/problems/f342/).
+Các bài **F338–F342**: [f338](https://www.kvant.digital/problems/f338/), [f339](https://www.kvant.digital/problems/f339/), [f340](https://www.kvant.digital/problems/f340/), [f341](https://www.kvant.digital/problems/f341/), [f342](https://www.kvant.digital/problems/f342/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1975. — № 6. — С. 22–23. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

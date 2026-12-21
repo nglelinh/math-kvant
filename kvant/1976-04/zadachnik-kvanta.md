@@ -52,7 +52,7 @@ Chuyên mục **Задачник «Кванта»** của số **1976 № 4** (*
 
 ## Các bài Vật lý
 
-Các bài **F388–F392** *(tr. 32)* hiện ở trạng thái «Текст задачи готовится» trên `kvant.digital`. Xem [f388](https://www.kvant.digital/problems/f388/), [f389](https://www.kvant.digital/problems/f389/), [f390](https://www.kvant.digital/problems/f390/), [f391](https://www.kvant.digital/problems/f391/), [f392](https://www.kvant.digital/problems/f392/).
+Các bài **F388–F392** *(tr. 32)*: [f388](https://www.kvant.digital/problems/f388/), [f389](https://www.kvant.digital/problems/f389/), [f390](https://www.kvant.digital/problems/f390/), [f391](https://www.kvant.digital/problems/f391/), [f392](https://www.kvant.digital/problems/f392/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1976. — № 4. — С. 30–32. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

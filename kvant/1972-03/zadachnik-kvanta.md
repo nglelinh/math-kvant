@@ -68,7 +68,7 @@ $$
 
 ## Các bài Vật lý
 
-Toàn bộ 5 bài vật lý mới **Ф143–Ф147** và các bài lời giải **Ф100–Ф107** đang ở trạng thái *«Текст задачи готовится»* trên `kvant.digital`. Xem tại [kvant.digital — Задачи М131—М135; Ф143—Ф147](https://www.kvant.digital/issues/1972/3/zadachi-f7b4b75f/).
+Các bài vật lý **Ф143–Ф147** (lời giải: **Ф100–Ф107**). Xem tại [kvant.digital — Задачи М131—М135; Ф143—Ф147](https://www.kvant.digital/issues/1972/3/zadachi-f7b4b75f/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1972. — № 3. — С. 38–39. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

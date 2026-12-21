@@ -63,7 +63,7 @@ $$N$$ ребят перекидываются $$N$$ мячами. В начал�
 
 ## Các bài Vật lý
 
-**F366** *(tr. 31, А. В. Митрофанов)* đã đăng toàn văn: «Колба-шар ёмкостью $$V = 1~\text{л}$$ была откачана и закрыта. На стенках колбы остался мономолекулярный слой воздуха. Оценить давление, которое будет в колбе, нагретой до $$300^\circ~\text{C}$$, если известно, что при такой температуре стенки колбы полностью обезгаживаются.» Các bài **F363–F365, F367** ở trạng thái «в процессе подготовки». Xem [f363](https://www.kvant.digital/problems/f363/), [f364](https://www.kvant.digital/problems/f364/), [f365](https://www.kvant.digital/problems/f365/), [f366](https://www.kvant.digital/problems/f366/), [f367](https://www.kvant.digital/problems/f367/).
+**F366** *(tr. 31, А. В. Митрофанов)* đã đăng toàn văn: «Колба-шар ёмкостью $$V = 1~\text{л}$$ была откачана и закрыта. На стенках колбы остался мономолекулярный слой воздуха. Оценить давление, которое будет в колбе, нагретой до $$300^\circ~\text{C}$$, если известно, что при такой температуре стенки колбы полностью обезгаживаются.» Các bài **F363–F365, F367**: [f363](https://www.kvant.digital/problems/f363/), [f364](https://www.kvant.digital/problems/f364/), [f365](https://www.kvant.digital/problems/f365/), [f366](https://www.kvant.digital/problems/f366/), [f367](https://www.kvant.digital/problems/f367/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1975. — № 11. — С. 30–31. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

@@ -38,7 +38,7 @@ Mục **Задачник «Кванта»** trong số 9 năm 1971 gồm các b�
 
 ## Các bài Vật lý
 
-Các bài vật lý **F113–F117** hiện ghi chú «Текст задачи готовится» trên `kvant.digital`.
+Các bài vật lý **F113–F117**.
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1971. — № 9. — С. 31–39. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

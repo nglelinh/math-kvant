@@ -54,7 +54,7 @@ Mục **Задачник «Кванта»** trong số 10 năm 1973 giới thi�
 
 ## Các bài Vật lý
 
-Toàn bộ 5 bài vật lý mới **Ф238–Ф242** (cùng **Ф202** trong mục lời giải) đang ở trạng thái *«Текстовое представление условия задачи находится в процессе подготовки»* trên `kvant.digital`. Xem tại [kvant.digital — Задачи М226—М230; Ф238—Ф242](https://www.kvant.digital/issues/1973/10/zadachi_m226_m230_f238_f242-0bfe4b2a/).
+Các bài vật lý **Ф238–Ф242** (lời giải: **Ф202**). Xem tại [kvant.digital — Задачи М226—М230; Ф238—Ф242](https://www.kvant.digital/issues/1973/10/zadachi_m226_m230_f238_f242-0bfe4b2a/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1973. — № 10. — С. 46–47. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*

@@ -32,7 +32,7 @@ Các tính chất tương đương đặc trưng cho tứ diện đều mặt (t
 
 ### Bài M10 *(tr. 47–48)*
 
-Bốn hình tròn có tâm tại bốn đỉnh của một tứ giác lồi phủ kín tứ giác đó; chứng minh tồn tại ba hình tròn phủ kín tam giác tạo bởi ba đỉnh tương ứng. *(Lưu ý: trang riêng của M10 trên `kvant.digital` đang lỗi đọc dữ liệu khi trích xuất tự động; xem bản đầy đủ tại trang Zadachnik số 2.)*
+Bốn hình tròn có tâm tại bốn đỉnh của một tứ giác lồi phủ kín tứ giác đó; chứng minh tồn tại ba hình tròn phủ kín tam giác tạo bởi ba đỉnh tương ứng.
 
 ## Các bài Vật lý
 

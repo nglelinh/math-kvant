@@ -54,7 +54,7 @@ $$
 
 ## Các bài Vật lý
 
-Các bài **F428–F432** *(tr. 27–28)* hiện ở trạng thái «Текст задачи готовится» trên `kvant.digital`. Xem [f428](https://www.kvant.digital/problems/f428/), [f429](https://www.kvant.digital/problems/f429/), [f430](https://www.kvant.digital/problems/f430/), [f431](https://www.kvant.digital/problems/f431/), [f432](https://www.kvant.digital/problems/f432/).
+Các bài **F428–F432** *(tr. 27–28)*: [f428](https://www.kvant.digital/problems/f428/), [f429](https://www.kvant.digital/problems/f429/), [f430](https://www.kvant.digital/problems/f430/), [f431](https://www.kvant.digital/problems/f431/), [f432](https://www.kvant.digital/problems/f432/).
 
 ---
 *Ghi nhận nguồn: Задачник «Кванта» // Квант. — 1976. — № 12. — С. 26–28. Mọi bản quyền thuộc về Tạp chí Kvant và các tác giả gốc.*
