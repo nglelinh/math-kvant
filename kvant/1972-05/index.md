@@ -171,7 +171,7 @@ Trong một số trường hợp rất hiếm gặp, hạt nhân phức hợp b�
 
 Thông thường một nuclôn mang ra khỏi hạt nhân phức hợp năng lượng cỡ $$10\ \text{MeV}$$. Vì vậy trong trường hợp sáp nhập urani với neon, khi năng lượng của các hạt nhân neon được gia tốc vượt nhẹ qua độ cao rào $$B$$ và $$E^* = 42\ \text{MeV}$$, có bốn nơtron bay ra khỏi hạt nhân phức hợp. Phản ứng đó được viết như sau:
 
-$$\underbrace{{}_{92}^{238}\text{U} + {}_{10}^{22}\text{Ne}}_{\substack{\text{I} \\ \text{Các hạt nhân} \\ \text{tương tác}}} \to \underbrace{{}_{102}^{260}\text{X}'}_{\substack{\text{Hạt nhân phức hợp} \\ \text{kích thích}}} \to \underbrace{\underbrace{{}_{102}^{256}\text{X}}_{\text{Hạt nhân sản phẩm}} + \underbrace{4\,{}_{0}^{1}n}_{\substack{\text{Các nơtron} \\ \text{bay hơi}}}}_{\text{II}}.$$
+$$\underbrace{ {}_{92}^{238}\text{U} + {}_{10}^{22}\text{Ne}}_{\substack{\text{I} \\ \text{Các hạt nhân} \\ \text{tương tác}}} \to \underbrace{ {}_{102}^{260}\text{X}'}_{\substack{\text{Hạt nhân phức hợp} \\ \text{kích thích}}} \to \underbrace{\underbrace{ {}_{102}^{256}\text{X}}_{\text{Hạt nhân sản phẩm}} + \underbrace{4\,{}_{0}^{1}n}_{\substack{\text{Các nơtron} \\ \text{bay hơi}}}}_{\text{II}}.$$
 
 Ở đây $${}_{0}^{1}n$$ là ký hiệu của nơtron (giống như mọi đồng vị khác, phía trên bên trái là số khối, phía dưới là điện tích bằng không). Số nuclôn trong các phản ứng hạt nhân không thay đổi. Vì vậy tổng các chỉ số trên ở vế phải (II) của phương trình phản ứng bằng tổng các chỉ số trên ở vế trái (I), có tính đến hệ số 4 đứng trước ký hiệu nơtron. Điện tích cũng được bảo toàn, nên tổng các chỉ số dưới được bảo toàn.
 

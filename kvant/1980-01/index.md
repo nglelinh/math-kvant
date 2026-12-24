@@ -1115,9 +1115,9 @@ Chu trình Bethe dẫn đến việc tạo thành từ bốn proton một hạt 
 
 $$4p \to {}^{4}\mathrm{He} + 2e^+ + 3\gamma + 2\nu.$$
 
-Tính theo công thức $$E = mc^2$$ năng lượng của các hạt ở vế trái và vế phải, ta tìm được năng lượng tỏa ra khi tổng hợp một hạt nhân nguyên tử heli ($$m_p = 1{,}6724 \cdot 10^{-27}\text{ kg}$$, $$m_{{}^{4}\mathrm{He}} = 6{,}6439 \cdot 10^{-27}\text{ kg}$$, $$m_{e^+} = 0{,}9108 \cdot 10^{-30}\text{ kg}$$, $$c = 3 \cdot 10^8\text{ m/s}$$):
+Tính theo công thức $$E = mc^2$$ năng lượng của các hạt ở vế trái và vế phải, ta tìm được năng lượng tỏa ra khi tổng hợp một hạt nhân nguyên tử heli ($$m_p = 1{,}6724 \cdot 10^{-27}\text{ kg}$$, $$m_{ {}^{4}\mathrm{He}} = 6{,}6439 \cdot 10^{-27}\text{ kg}$$, $$m_{e^+} = 0{,}9108 \cdot 10^{-30}\text{ kg}$$, $$c = 3 \cdot 10^8\text{ m/s}$$):
 
-$$E_{\text{tỏa}} = (4m_p - m_{{}^{4}\mathrm{He}} - 2m_{e^+})c^2 = 0{,}3951 \cdot 10^{-11}\text{ J}.$$
+$$E_{\text{tỏa}} = (4m_p - m_{ {}^{4}\mathrm{He}} - 2m_{e^+})c^2 = 0{,}3951 \cdot 10^{-11}\text{ J}.$$
 
 Khi tạo thành một mol heli, năng lượng tỏa ra là
 

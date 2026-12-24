@@ -6,7 +6,7 @@ issue: 11
 year: 1978
 label: "1978 № 11"
 date_label: "Tháng 11/1978"
-summary: "Bản dịch tiếng Việt trọn bộ 30 chuyên mục của Tạp chí Toán – Lý Kvant số 11 năm 1978 (Bìa tạp chí và Mục lục, Các hệ vật lý tuyến tính và phi tuyến, Đồng dư theo môđun nguyên tố, Xây dựng và... màng xà phòng, Những thí nghiệm đơn giản với màng và bong bóng xà phòng, Lũy thừa bậc cao, Kính vạn hoa mới, Trọng tâm của bán cầu, Đề bài của Kvant (M531–M535; Ф543–Ф547), Lời giải các bài toán (M482, M485, M487, M489–M490; Ф498–Ф501), Số $$\pi$$ là gì?, Bài toán của bạn đọc, ...)."
+summary: "Bản dịch tiếng Việt trọn bộ 30 chuyên mục của Tạp chí Toán – Lý Kvant số 11 năm 1978 (Bìa tạp chí và Mục lục, Các hệ vật lý tuyến tính và phi tuyến, Đồng dư theo môđun nguyên tố, Xây dựng và... màng xà phòng, Những thí nghiệm đơn giản với màng và bong bóng xà phòng, Lũy thừa bậc cao, Kính vạn hoa mới, Trọng tâm của bán cầu, Đề bài của Kvant (M531–M535; Ф543–Ф547), Lời giải các bài toán (M482, M485, M487, M489–M490; Ф498–Ф501), Số $$\\pi$$ là gì?, Bài toán của bạn đọc, ...)."
 permalink: /kvant/1978-11/
 ---
 

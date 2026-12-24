@@ -1162,7 +1162,7 @@ $$4 r_{\text{п}} I_1 + \alpha_{\text{п}} I_2 = 4 r_{\text{б}} I_1 + \alpha_{\
 
 Cũng theo cách đó, ta thu được điều kiện cân bằng độ rọi của vết dầu và giấy sạch cho trường hợp thứ hai, khi nhìn từ phía nguồn thứ hai:
 
-$$\alpha_{\text{п}}\frac{I_1}{{l'_1}^2} + r_{\text{п}}\frac{I_2}{{l'_2}^2} = \alpha_{\text{б}}\frac{I_1}{{l'_1}^2} + r_{\text{б}}\frac{I_2}{{l'_2}^2}. \qquad (3)$$
+$$\alpha_{\text{п}}\frac{I_1}{ {l'_1}^2} + r_{\text{п}}\frac{I_2}{ {l'_2}^2} = \alpha_{\text{б}}\frac{I_1}{ {l'_1}^2} + r_{\text{б}}\frac{I_2}{ {l'_2}^2}. \qquad (3)$$
 
 Vì trong trường hợp này $$l'_1 = l'_2$$, nên
 
