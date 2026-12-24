@@ -86,9 +86,9 @@ Ta sẽ coi tất cả các số $$p_1, \dots, p_n, a_{11}, \dots, a_{n1}, a_{12
 
 Mỗi bộ ba số thực $$(x_1, x_2, x_3)$$ có thể được biểu diễn bằng một điểm trong không gian ba chiều. Các điểm $$(x_1, x_2, x_3)$$ có $$x_1 = 0$$ nằm trong mặt phẳng của hai trục $$Ox_2$$ và $$Ox_3$$. Mặt phẳng này chia toàn bộ không gian thành hai phần. Mỗi phần cùng với chính mặt phẳng đó được gọi là một nửa không gian. Một trong hai nửa không gian (trên Hình 1 là phần nằm bên phải mặt phẳng $$x_2Ox_3$$) gồm các điểm có $$x_1 \geqslant 0$$, phần kia gồm các điểm có $$x_1 \leqslant 0$$. Các điểm thỏa mãn bất đẳng thức $$x_2 \geqslant 0$$ tạo thành nửa không gian nằm «phía sau» mặt phẳng $$x_1Ox_3$$, còn các điểm thỏa mãn bất đẳng thức $$x_3 \geqslant 0$$ tạo thành nửa không gian nằm phía trên mặt phẳng $$x_1Ox_2$$. Như vậy, các điểm $$(x_1, x_2, x_3)$$ đồng thời thỏa mãn cả ba bất đẳng thức $$x_1 \geqslant 0, x_2 \geqslant 0, x_3 \geqslant 0$$ nằm trong giao của ba nửa không gian vừa mô tả, tức là trong góc phần tám dương («1/8 phần») của không gian (xem Hình 1).
 
-![Hình 1. Góc phần tám dương trong không gian ba chiều.](public/kvant/1971-04/figures/scan-0003.jpg)
+![Hình 1. Góc phần tám dương trong không gian ba chiều.](/public/kvant/1971-04/figures/scan-0003.jpg)
 
-![Hình 2. Tứ diện không đều OP1Q1S1.](public/kvant/1971-04/figures/scan-0003.jpg)
+![Hình 2. Tứ diện không đều OP1Q1S1.](/public/kvant/1971-04/figures/scan-0003.jpg)
 
 Các điểm $$(x_1, x_2, x_3)$$ có
 
@@ -128,9 +128,9 @@ $$\dfrac{p_1}{a_{11}} \geqslant \dfrac{p_2}{a_{21}}, \quad \dfrac{p_1}{a_{12}} \
 
 [nguyên bản in nhầm mẫu số cuối thành $$a_{32}$$]. Trong trường hợp này giao của hai tứ diện $$OP_1Q_1S_1$$ và $$OP_2Q_2S_2$$ trùng với $$OP_2Q_2S_2$$.
 
-![Hình 3, a. Giao của hai tứ diện khi P2, Q2, S2 nằm ngoài OP1Q1S1.](public/kvant/1971-04/figures/scan-0004.jpg)
+![Hình 3, a. Giao của hai tứ diện khi P2, Q2, S2 nằm ngoài OP1Q1S1.](/public/kvant/1971-04/figures/scan-0004.jpg)
 
-![Hình 3, b. Mặt phẳng P2Q2S2 cắt cụt một góc của tứ diện OP1Q1S1 tạo thành đa diện sáu đỉnh OP2Q2D1D2S1.](public/kvant/1971-04/figures/scan-0004.jpg)
+![Hình 3, b. Mặt phẳng P2Q2S2 cắt cụt một góc của tứ diện OP1Q1S1 tạo thành đa diện sáu đỉnh OP2Q2D1D2S1.](/public/kvant/1971-04/figures/scan-0004.jpg)
 
 Khi bổ sung lần lượt các bất đẳng thức tiếp theo của hệ (2) vào hệ (4), ta sẽ thấy mỗi bất đẳng thức sau hoặc không làm thay đổi tập nghiệm của hệ các bất đẳng thức trước đó (như ở trường hợp a)), hoặc mặt phẳng mới dựng sẽ «cắt bớt» một phần của đa diện tương ứng với tập nghiệm của hệ trước đó (như ở các trường hợp b) và c)).
 
@@ -152,7 +152,7 @@ Sẽ tồn tại một giá trị (Hình 4) $$K = K_0$$ sao cho mặt phẳng $$
 
 Rõ ràng hàm tuyến tính $$f(x) = x_1 + x_2 + x_3$$ đạt giá trị lớn nhất trên đa diện $$A$$ tại mọi điểm thuộc giao của đa diện $$A$$ với mặt phẳng $$x_1 + x_2 + x_3 = K_0$$. Như ta thấy, trong họ các mặt phẳng song song cho bởi phương trình (5), tồn tại hai mặt phẳng tựa của đa diện $$A$$: một mặt ứng với giá trị nhỏ nhất, mặt kia ứng với giá trị lớn nhất cần tìm của hàm $$x_1 + x_2 + x_3$$ trên $$A$$. Giao của một đa diện lồi với mặt phẳng tựa có thể chỉ gồm một đỉnh duy nhất của đa diện, hoặc gồm các điểm của một cạnh nào đó của đa diện, hoặc gồm các điểm của một mặt nào đó của đa diện. Cả ba trường hợp này đều có thể xảy ra trong tình huống của chúng ta.
 
-![Hình 4. Mặt phẳng tựa x1 + x2 + x3 = K0 ứng với giá trị lớn nhất trên đa diện A.](public/kvant/1971-04/figures/scan-0005.jpg)
+![Hình 4. Mặt phẳng tựa x1 + x2 + x3 = K0 ứng với giá trị lớn nhất trên đa diện A.](/public/kvant/1971-04/figures/scan-0005.jpg)
 
 Các mặt của đa diện $$A$$ nằm trên các mặt phẳng
 
@@ -220,7 +220,7 @@ Petya rời nhà đi tới sân vận động — buổi tối đội bóng đá
 
 Hãy tìm tam giác mà cuối cùng Petya hay do dự sẽ đi quanh gần nó (phần đầu đường đi của Petya được vẽ trên hình).
 
-![Hình minh họa. Sơ đồ khởi đầu đường đi của Petya giữa nhà (П), sân vận động (C), nhà Lyusya (Л) và cửa hàng (M).](public/kvant/1971-04/figures/scan-0007.jpg)
+![Hình minh họa. Sơ đồ khởi đầu đường đi của Petya giữa nhà (П), sân vận động (C), nhà Lyusya (Л) và cửa hàng (M).](/public/kvant/1971-04/figures/scan-0007.jpg)
 
 ## Định luật Ohm {#bai-3}
 
@@ -234,13 +234,13 @@ $$I = \dfrac{V_A - V_B}{R},$$
 
 trong đó $$R$$ là điện trở của dây dẫn. Ngoài ra, người ta còn thêm rằng nếu dây dẫn có tiết diện không đổi $$S$$ và đồng chất suốt chiều dài $$l$$, thì $$R = \dfrac{1}{\sigma}\dfrac{l}{S}$$, trong đó $$\sigma$$ gọi là độ dẫn điện riêng (điện dẫn suất), còn $$\dfrac{1}{\sigma} = \rho$$ là điện trở suất.
 
-![Hình 1. Đoạn dây dẫn với hiệu điện thế VA - VB và dòng điện I.](public/kvant/1971-04/figures/scan-0008.jpg)
+![Hình 1. Đoạn dây dẫn với hiệu điện thế VA - VB và dòng điện I.](/public/kvant/1971-04/figures/scan-0008.jpg)
 
 Đồ thị sự phụ thuộc của cường độ dòng điện vào hiệu điện thế đặt vào có dạng một đường thẳng (Hình 2).
 
 Định luật Ohm trông rất đơn giản và hiển nhiên. Rõ ràng hiệu điện thế càng lớn thì dòng điện càng mạnh. Nhưng tại sao giữa hai đại lượng này lại tồn tại sự tỉ lệ đơn giản như thế, tại sao đại lượng $$R$$ bản thân nó không thay đổi khi dòng điện tăng? Thực nghiệm cho thấy định luật Ohm đúng đối với cả những dòng điện rất nhỏ lẫn những dòng điện rất lớn trong kim loại. Người ta từng đặt vào dây kim loại một hiệu điện thế lớn đến mức trên chiều dài $$1\text{ cm}$$ điện thế thay đổi tới một triệu vôn. Vậy mà dòng điện vẫn có thể tính theo định luật Ohm. Đúng là trong những thí nghiệm như vậy thực tế có quan sát thấy những sai lệch rất nhỏ so với định luật này, nhưng hoàn toàn có thể giải thích được chúng do dây dẫn, bất chấp mọi biện pháp đề phòng, vẫn bị nóng lên làm điện trở thay đổi theo nhiệt độ. Định luật thoạt nhìn đơn giản ấy lại gợi ra những câu hỏi thú vị.
 
-![Hình 2. Đồ thị phụ thuộc cường độ dòng điện I vào hiệu điện thế ΔV = VA - VB (tg α = 1/R).](public/kvant/1971-04/figures/scan-0009.jpg)
+![Hình 2. Đồ thị phụ thuộc cường độ dòng điện I vào hiệu điện thế ΔV = VA - VB (tg α = 1/R).](/public/kvant/1971-04/figures/scan-0009.jpg)
 
 Dòng điện chạy theo chiều nào?
 
@@ -256,7 +256,7 @@ Người ta còn có thể hỏi: trạng thái cân bằng được thiết l�
 
 Xét chẳng hạn hai quả cầu kim loại. Quả cầu đỏ tích điện dương $$Q$$, còn quả cầu xanh tích điện âm cùng độ lớn (Hình 3). Nối chúng (vào thời điểm $$t = 0$$) bằng một dây dẫn có điện trở $$R$$.
 
-![Hình 3. Hai quả cầu kim loại tích điện +Q và -Q nối bằng dây dẫn có điện trở R.](public/kvant/1971-04/figures/scan-0009.jpg)
+![Hình 3. Hai quả cầu kim loại tích điện +Q và -Q nối bằng dây dẫn có điện trở R.](/public/kvant/1971-04/figures/scan-0009.jpg)
 
 Ta biết rằng điện thế của quả cầu tỉ lệ với điện tích trên nó. Nếu hai quả cầu giống nhau, có thể coi rằng
 
@@ -314,11 +314,11 @@ trong đó dòng điện $$I$$ trên toàn mạch là như nhau, $$r_k$$ là đi
 
 $$IR + Ir = \varepsilon.$$
 
-![Hình 4. Mạch điện kín gồm nguồn điện (điện trở trong r) và dây dẫn có điện trở R.](public/kvant/1971-04/figures/scan-0011.jpg)
+![Hình 4. Mạch điện kín gồm nguồn điện (điện trở trong r) và dây dẫn có điện trở R.](/public/kvant/1971-04/figures/scan-0011.jpg)
 
 Ta hãy vẽ đồ thị biến thiên điện thế dọc theo mạch. Ta coi rằng khoảng cách từ $$a$$ đến $$f$$ (kích thước của nguồn) rất nhỏ so với chiều dài của mạch. Đó tất nhiên là sự đơn giản hóa không ảnh hưởng tới bản chất. Khi đó đồ thị biến thiên điện thế sẽ có dạng như Hình 5. Vì mạch kín nên một điểm bất kỳ (trên hình là điểm $$c$$) được đánh dấu hai lần.
 
-![Hình 5. Đồ thị biến thiên điện thế V dọc theo mạch kín.](public/kvant/1971-04/figures/scan-0011.jpg)
+![Hình 5. Đồ thị biến thiên điện thế V dọc theo mạch kín.](/public/kvant/1971-04/figures/scan-0011.jpg)
 
 Tại nơi đặt nguồn điện xảy ra một bước nhảy đột ngột của hiệu điện thế — chính bước nhảy này xác định suất điện động trong mạch kín. Nếu chỉ quan tâm tới mạch ngoài, ta có thể viết lại công thức trên thành:
 
@@ -788,7 +788,7 @@ Cách chia này đơn giản hơn cách thông thường và dễ thực hiện 
 
 *N. E. Zhukovsky · Kvant 1971, Số 4 · tr. 21–29 · Vật lý*
 
-![Ảnh chân dung N. E. Zhukovsky đang ngồi làm việc bên bàn giấy.](public/kvant/1971-04/figures/scan-0021.jpg)
+![Ảnh chân dung N. E. Zhukovsky đang ngồi làm việc bên bàn giấy.](/public/kvant/1971-04/figures/scan-0021.jpg)
 
 *Tác giả bài viết này hẳn không cần phải giới thiệu với bạn đọc. Nhà khoa học và kỹ sư lỗi lạc người Nga N. E. Zhukovsky là người sáng lập khí động lực học lý thuyết, kỹ thuật và thực nghiệm. N. E. Zhukovsky được mệnh danh là cha đẻ của ngành hàng không Nga. Nhưng có lẽ không phải ai cũng biết rằng ông còn là một nhà phổ biến khoa học xuất sắc, biết cách trình bày thật giản dị những vấn đề phức tạp nhất của cơ học.*
 
@@ -806,7 +806,7 @@ Bây giờ tôi sẽ cố gắng giải thích với bạn một cách giản d�
 
 Hãy tưởng tượng một bình trụ có chiều cao hữu hạn (Hình 1) với đáy rất lớn, chứa đầy chất lỏng (hoặc chất khí), và giả sử chất lỏng này chuyển động như sau: cột trụ trung tâm có độ dày nào đó quay như một vật rắn quanh trục của nó, còn toàn bộ khối chất lỏng còn lại quay quanh cột này theo các đường tròn với vận tốc tỉ lệ nghịch với khoảng cách tới trục cột, sao cho khi tiến sát cột trung tâm, vận tốc tăng lên và khớp liên tục với vận tốc ở bề mặt cột.
 
-![Hình 1. Bình trụ chứa chất lỏng có cột trụ xoáy ở giữa.](public/kvant/1971-04/figures/scan-0022.jpg)
+![Hình 1. Bình trụ chứa chất lỏng có cột trụ xoáy ở giữa.](/public/kvant/1971-04/figures/scan-0022.jpg)
 
 Chuyển động như vậy của chất lỏng được gọi là *xoáy*, còn cột trụ đặc trưng cho nó được gọi là *dây xoáy*. Ta định nghĩa *cường độ xoáy* bằng một nửa tích của vận tốc chất lỏng trên bề mặt dây xoáy với chu vi tiết diện thẳng của dây.
 
@@ -816,9 +816,9 @@ Nói chung, lưu số vận tốc theo một đường cong kín bất kỳ bên
 
 Vì trong chuyển động chất lỏng vẽ trên Hình 1, vận tốc tỉ lệ nghịch với bán kính, nên lưu số vận tốc dọc theo mọi đường tròn nằm ngang có tâm trên trục cột và bao lấy cột đều bằng nhau và do đó bằng hai lần cường độ xoáy; còn lưu số vận tốc dọc theo các đường cong tạo bởi hai cung tròn nằm giữa hai đoạn bán kính và nằm bên ngoài dây xoáy (đường cong $$ABCD$$ trên Hình 2) đều bằng không. Ngoài ra, có thể chứng minh rằng lưu số vận tốc dọc theo mọi đường cong kín bao lấy dây xoáy đều bằng hai lần cường độ xoáy, còn lưu số vận tốc dọc theo mọi đường cong kín không bao lấy dây xoáy đều bằng không.
 
-![Hình 2. Đường cong kín ABCD nằm ngoài dây xoáy (lưu số vận tốc bằng không).](public/kvant/1971-04/figures/scan-0023.jpg)
+![Hình 2. Đường cong kín ABCD nằm ngoài dây xoáy (lưu số vận tốc bằng không).](/public/kvant/1971-04/figures/scan-0023.jpg)
 
-![Hình 3. Hai dây xoáy song song có cường độ khác nhau quay cùng chiều.](public/kvant/1971-04/figures/scan-0023.jpg)
+![Hình 3. Hai dây xoáy song song có cường độ khác nhau quay cùng chiều.](/public/kvant/1971-04/figures/scan-0023.jpg)
 
 Nhận xét này cho phép ta tìm dây xoáy trong một chất lỏng đang chuyển động. Muốn vậy cần vẽ một đường cong kín và tính lưu số ứng với nó. Nếu lưu số khác không, thì có dây xoáy đi xuyên qua đường cong đó. Sau đó ta thu hẹp dần đường cong sao cho lưu số không đổi. Bằng cách thu hẹp như vậy, ta có thể tiến sát tới bề mặt dây xoáy.
 
@@ -826,15 +826,15 @@ Nếu trong bình trụ rất rộng đang xét chỉ có một xoáy do một d
 
 Nếu hai xoáy quay ngược chiều nhau, thì hai dây xoáy (Hình 4) sẽ quay quanh một tâm nằm về phía dây có cường độ lớn hơn, và sự quay diễn ra theo chiều chuyển động của xoáy có cường độ lớn hơn. Nếu đồng thời hai cường độ bằng nhau, thì tâm quay đó lùi ra vô cực, và cả hai dây xoáy sẽ lao về phía trước theo phương vuông góc với đường thẳng nối hai tâm, như thấy trên Hình 5.
 
-![Hình 4. Hai dây xoáy song song quay ngược chiều có cường độ khác nhau.](public/kvant/1971-04/figures/scan-0023.jpg)
+![Hình 4. Hai dây xoáy song song quay ngược chiều có cường độ khác nhau.](/public/kvant/1971-04/figures/scan-0023.jpg)
 
-![Hình 5. Hai dây xoáy song song quay ngược chiều có cường độ bằng nhau chuyển động thẳng song song.](public/kvant/1971-04/figures/scan-0024.jpg)
+![Hình 5. Hai dây xoáy song song quay ngược chiều có cường độ bằng nhau chuyển động thẳng song song.](/public/kvant/1971-04/figures/scan-0024.jpg)
 
 Trên Hình 6 trình bày quỹ đạo (đường đi) của ba dây xoáy, trong đó $$1$$ và $$2$$ quay ngược chiều kim đồng hồ, còn $$3$$ quay theo chiều kim đồng hồ.
 
-![Hình 6. Quỹ đạo của ba dây xoáy (1 và 2 quay ngược chiều kim đồng hồ, 3 quay theo chiều kim đồng hồ).](public/kvant/1971-04/figures/scan-0024.jpg)
+![Hình 6. Quỹ đạo của ba dây xoáy (1 và 2 quay ngược chiều kim đồng hồ, 3 quay theo chiều kim đồng hồ).](/public/kvant/1971-04/figures/scan-0024.jpg)
 
-![Hình 7. Vòng xoáy (dây xoáy khép kín).](public/kvant/1971-04/figures/scan-0024.jpg)
+![Hình 7. Vòng xoáy (dây xoáy khép kín).](/public/kvant/1971-04/figures/scan-0024.jpg)
 
 Khái niệm ta vừa thiết lập về dây xoáy thẳng chứa trong bình trụ rất rộng được mở rộng cho các dây xoáy sinh ra trong một khối chất lỏng bất kỳ. Khi đó các dây xoáy có thể được tìm nhờ việc lập lưu số dọc theo các đường cong kín, như đã giải thích ở trường hợp dây xoáy thẳng.
 
@@ -864,9 +864,9 @@ Helmholtz đã minh họa sự hình thành các xoáy thẳng bằng một thí
 
 Ở đáy một bình trụ (Hình 8) khoan một lỗ nhỏ đậy bằng nút. Đổ đầy nước vào bình. Nhờ các tia không khí thổi qua một ống hướng vào một mép mặt thoáng nước, ta làm cho nước chuyển động quay chậm. Nước bắt đầu chảy ra khỏi lỗ, tiến từ thành bình về phía trục bình. Vì lưu số vận tốc dọc theo các đường tròn vẽ từ một điểm trên trục qua cùng những hạt chất lỏng không được thay đổi theo thời gian, nên khi bán kính các đường tròn đó giảm đi, vận tốc các hạt chất lỏng sẽ tăng lên. Nước quay càng gần trục càng nhanh, và ta thấy một xoáy hình thành đột ngột, phía trên nó xuất hiện một cái phễu ngày càng sâu hơn.
 
-![Hình 8. Thí nghiệm Helmholtz tạo xoáy thẳng trong nước.](public/kvant/1971-04/figures/scan-0026.jpg)
+![Hình 8. Thí nghiệm Helmholtz tạo xoáy thẳng trong nước.](/public/kvant/1971-04/figures/scan-0026.jpg)
 
-![Hình 9. Thiết bị của Giáo sư F. N. Shvedov.](public/kvant/1971-04/figures/scan-0026.jpg)
+![Hình 9. Thiết bị của Giáo sư F. N. Shvedov.](/public/kvant/1971-04/figures/scan-0026.jpg)
 
 Tôi sẽ chỉ thêm cách tạo xoáy nhờ một đĩa quay nhanh.
 
@@ -874,13 +874,13 @@ Trên Hình 9 là thiết bị của Giáo sư F. N. Shvedov. Xuyên qua đáy b
 
 Thú vị hơn nữa là cách tạo xoáy thẳng trong không khí. Không khí nằm trên mặt nước được làm quay bằng một cánh quạt đặc biệt quay nhanh đặt ở một độ cao nào đó phía trên mặt nước (Hình 10). Xoáy không khí hút nước dọc theo trục của nó và nâng nước lên thành một vòi rồng vươn tận tới cánh quạt.
 
-![Hình 10. Tạo xoáy thẳng trong không khí phía trên mặt nước bằng cánh quạt quay nhanh.](public/kvant/1971-04/figures/scan-0027.jpg)
+![Hình 10. Tạo xoáy thẳng trong không khí phía trên mặt nước bằng cánh quạt quay nhanh.](/public/kvant/1971-04/figures/scan-0027.jpg)
 
 Các vòng xoáy trong không khí được trình diễn nhờ thiết bị của Tait. Nó gồm một cái hộp (Hình 11) có mặt sau căng da, còn mặt trước khoét lỗ cạnh sắc. Hình dạng lỗ có thể thay đổi tùy ý (bằng cách lắp các tấm chắn): tròn, elip, tứ giác, v.v.
 
 Trong hộp đặt hai bình: một bình đựng axit clohydric, bình kia đựng dung dịch amoniac. Do đó bên trong tạo thành lớp sương dày gồm các hạt amoni clorua. Đập tay hoặc búa gỗ vào mặt da căng, ta đẩy nhanh ra khỏi hộp một khối không khí mang theo sương amoni clorua. Khối này trượt giữa không khí đứng yên xung quanh, kéo nó vào chuyển động xoáy, còn bản thân tự cuộn lại thành một vòng xoáy rất dễ nhìn thấy nhờ lớp sương chứa bên trong. Khi đó hiển nhiên không khí quanh vòng quay sao cho người quan sát nhìn vào lỗ thiết bị thấy khối không khí lao về phía mình từ giữa vòng. Do đó vòng mới hình thành phải chuyển động ra xa lỗ thiết bị.
 
-![Hình 11. Thiết bị của Tait tạo vòng xoáy trong không khí với các lỗ hình tròn, elip, vuông.](public/kvant/1971-04/figures/scan-0027.jpg)
+![Hình 11. Thiết bị của Tait tạo vòng xoáy trong không khí với các lỗ hình tròn, elip, vuông.](/public/kvant/1971-04/figures/scan-0027.jpg)
 
 Ta đã trình bày trên hình sự tương tác của nhiều xoáy thẳng. Theo dõi các vòng lao ra từ thiết bị Tait, bạn có thể quan sát các trường hợp tương tác giữa các vòng xoáy. Bạn thấy các vòng tiến lại gần nhau theo phương bên thì đẩy nhau, còn khi đuổi theo nhau thì xuyên qua nhau. Trường hợp thú vị này đã được Helmholtz nghiên cứu lý thuyết kỹ lưỡng. Ông chỉ ra rằng vòng đi sau phải thu nhỏ kích thước và tăng vận tốc, còn vòng đi trước phải nở to kích thước và giảm vận tốc. Điều đó tiếp diễn cho tới khi vòng sau chui xuyên qua vòng trước. Sau đó vòng trước trở thành vòng sau và hiện tượng lặp lại. Tiếc rằng màn chơi đùa như vậy của hai vòng rất hiếm khi quan sát được, chỉ khi chúng được tạo ra thật khéo.
 
@@ -894,7 +894,7 @@ Ngoài các vòng khói trong không khí, người ta còn quan sát được c
 
 Tôi sẽ giới thiệu thiết bị tạo vòng không khí trong nước — bản cải tiến thiết bị của Giáo sư Osborne Reynolds. Có một bể kính lớn (Hình 12) đổ đầy nước. Nhúng vào bể một ống thủy tinh rộng uốn vuông góc. Đầu trên ống nhô khỏi mặt nước nối với một quả bóng cao su giúp đẩy không khí vào ống để tống nước ra ngoài. Bóp nhanh quả bóng, ta đẩy một cột nước ra khỏi nhánh ngang của ống sao cho không khí gần tới đầu dưới ống nhưng chưa thoát ra nhiều. Cột nước khi lao vào nước tĩnh xung quanh sẽ cuộn thành vòng xoáy. Đồng thời cùng với nước có một vài bọt khí bị đẩy ra. Chúng vỡ thành các bọt nhỏ xếp dọc theo trục vòng. Nhờ các bọt này mà vòng xoáy hiện ra rất rõ: trông như được xâu bằng những hạt cườm lấp lánh. Đi suốt chiều dài bể, các vòng đập vào thành đối diện rồi nở rộng và biến mất.
 
-![Hình 12. Thiết bị tạo vòng xoáy không khí trong nước (cải tiến từ thiết bị của O. Reynolds).](public/kvant/1971-04/figures/scan-0028.jpg)
+![Hình 12. Thiết bị tạo vòng xoáy không khí trong nước (cải tiến từ thiết bị của O. Reynolds).](/public/kvant/1971-04/figures/scan-0028.jpg)
 
 Nhờ thiết bị của mình ta cũng có thể minh họa rõ rệt sự phản xạ của các vòng tại mặt thoáng nước. Chỉ cần xoay ống sao cho đầu dưới hơi hướng lên trên. Vòng xoáy khi tiến tới mặt thoáng chất lỏng sẽ phản xạ khỏi đó với góc tới bằng góc phản xạ.
 
@@ -921,7 +921,7 @@ Vì các chất lỏng thực có độ nhớt và cọ xát với thành bình 
 
 Hãy gỡ rối nghịch lý này.
 
-![Hình minh họa. Bánh xe lăn xuống mặt phẳng nghiêng nhẹ dưới tác dụng của trọng lực P và phản lực R.](public/kvant/1971-04/figures/scan-0029.jpg)
+![Hình minh họa. Bánh xe lăn xuống mặt phẳng nghiêng nhẹ dưới tác dụng của trọng lực P và phản lực R.](/public/kvant/1971-04/figures/scan-0029.jpg)
 
 *(Xem tiếp ở trang 34.)*
 
@@ -929,7 +929,7 @@ Hãy gỡ rối nghịch lý này.
 
 *L. G. Aslamazov · Kvant 1971, Số 4 · tr. 30–32 · Vật lý*
 
-![Hình mở đầu. Hệ thống các vòng sóng do một nguồn chuyển động phát ra.](public/kvant/1971-04/figures/scan-0030.jpg)
+![Hình mở đầu. Hệ thống các vòng sóng do một nguồn chuyển động phát ra.](/public/kvant/1971-04/figures/scan-0030.jpg)
 
 Trong giai thoại nổi tiếng về nhà vật lý trứ danh Robert Wood, người ta kể rằng khi xe ô tô của Wood vượt ngã tư lúc đèn đỏ và bị chặn lại, Wood giải thích sai sót của mình với cảnh sát bằng hiệu ứng Doppler: đối với người quan sát đang chuyển động, tần số ánh sáng từ nguồn thay đổi nên tín hiệu đèn giao thông trông đối với ông có màu xanh lá. Người ta bảo viên cảnh sát không phải kẻ ngoại đạo. Ông ta biết rõ rằng sự thay đổi tần số đáng kể chỉ có thể xảy ra khi vận tốc ô tô rất lớn, gần bằng vận tốc ánh sáng. Do đó cảnh sát không tranh cãi với nhà vật lý nổi tiếng mà chỉ phạt ông vì tội chạy quá tốc độ. Tuy câu chuyện bổ ích này có thể khiến người ta hết muốn giải thích mọi thứ trong đời bằng hiệu ứng Doppler, song hầu như ai cũng từng gặp hiệu ứng này. Khi một đoàn tàu đang kéo còi vượt qua ta hay một chiếc máy bay bay vút trên đầu, ta nghe thấy âm thanh đột ngột đổi tông. Đó cũng chính là hiệu ứng Doppler.
 
@@ -1006,13 +1006,13 @@ Nguyên tử hấp thụ ánh sáng đơn sắc có tần số $$f$$ theo từng
 
 **Ф91.** Để cấp điện cho một thiết bị, cần điều chỉnh điện áp ở đầu vào của nó càng chính xác càng tốt. Để làm điều này, người ta sử dụng hai biến trở mắc như hình 1. Chiều dài của hai biến trở bằng nhau, nhưng điện trở của biến trở này gấp $$10$$ lần điện trở của biến trở kia. Phải thao tác như thế nào để điều chỉnh điện áp được chính xác nhất? Độ chính xác khi điều chỉnh điện áp tăng lên bao nhiêu lần so với trường hợp chỉ sử dụng một biến trở? Phải mắc hai biến trở như thế nào nếu muốn cấp điện cho thiết bị bằng cách điều chỉnh chính xác không phải điện áp mà là cường độ dòng điện?
 
-![Hình 1: Sơ đồ mắc hai biến trở có điện trở R1 và R2 = 10R1 cùng vôn kế V và thiết bị cần cấp điện](public/kvant/1971-04/figures/scan-0034.jpg)
+![Hình 1: Sơ đồ mắc hai biến trở có điện trở R1 và R2 = 10R1 cùng vôn kế V và thiết bị cần cấp điện](/public/kvant/1971-04/figures/scan-0034.jpg)
 
 **Ф92.** Một cái vòng khối lượng $$m$$ đứng trên một tấm ván khối lượng $$M$$ (hình 2). Hệ số ma sát giữa tấm ván và vòng là $$k$$. Tấm ván nằm trên một chiếc bàn nhẵn. Tấm ván sẽ chuyển động với gia tốc bằng bao nhiêu nếu người ta kéo vòng bằng một lực $$F$$ (tác dụng tiếp tuyến ở điểm cao nhất của vòng)?
 
 *S. N. Domozhakov*
 
-![Hình 2: Vòng tròn khối lượng m đặt trên tấm ván khối lượng M, chịu tác dụng của lực ngang F tại điểm cao nhất](public/kvant/1971-04/figures/scan-0034.jpg)
+![Hình 2: Vòng tròn khối lượng m đặt trên tấm ván khối lượng M, chịu tác dụng của lực ngang F tại điểm cao nhất](/public/kvant/1971-04/figures/scan-0034.jpg)
 
 ## Lời giải các bài toán M28–M30; Ф41, Ф42, Ф44–Ф47 {#bai-10}
 
@@ -1026,7 +1026,7 @@ Trong số báo này chúng tôi đăng lời giải các bài toán M28–M30.
 
 Hình 1 trình bày cách tìm ra $$2$$ quả cầu trong $$7$$ quả sau $$5$$ lần thử.
 
-![Hình 1: Sơ đồ cây chỉ ra cách chọn đúng 2 quả cầu phóng xạ trong 7 quả sau 5 lần thử](public/kvant/1971-04/figures/scan-0035.jpg)
+![Hình 1: Sơ đồ cây chỉ ra cách chọn đúng 2 quả cầu phóng xạ trong 7 quả sau 5 lần thử](/public/kvant/1971-04/figures/scan-0035.jpg)
 
 Khẳng định của bài toán M28a) là $$f_2(19) \le 8$$ (học sinh lớp 8 *V. Krivitsky* từ làng Kletnoye, tỉnh Minsk đã gửi lời giải đúng cho bài này); còn M28b) tương đương với khẳng định $$f_2(11) \ge 7$$. Dưới đây chúng tôi chứng minh ngắn gọn rằng $$f_2(6) \ge 5$$; $$f_2(8) \ge 6$$; $$f_2(11) \ge 7$$; $$f_2(10) \le 6$$; $$f_2(15) \le 7$$; $$f_2(21) \le 8$$. Những độc giả muốn tự kiểm chứng rằng tất cả các con số ở dòng cuối của bảng trang 35 đều đúng sẽ cần chứng minh thêm rằng $$f_2(16) \ge 8$$; $$f_2(22) \le 8$$; $$f_2(23) \ge 9$$; $$f_2(25) \le 9$$ (quả thật, rõ ràng hàm $$f_2$$ không giảm, tức là nếu $$m > n$$ thì $$f_2(m) \ge f_2(n)$$, vì vậy chỉ cần chỉ ra đúng những giá trị $$n$$ mà tại đó $$f_2(n+1)$$ lớn hơn hẳn $$f_2(n)$$).
 
@@ -1068,15 +1068,15 @@ Dưới đây chúng ta dùng các ký hiệu: dấu «$$-$$» biểu thị tron
 
 *Có $$n$$ đồng xu giống hệt nhau nằm trên bàn, tạo thành một chuỗi khép kín (xem hình 2). Một đồng xu cùng kích thước sẽ quay bao nhiêu vòng trong thời gian nó lăn đúng một vòng xung quanh phía ngoài toàn bộ chuỗi như trên hình vẽ? Đáp số thay đổi thế nào nếu đồng xu $$M$$ có bán kính khác bán kính mỗi đồng xu trong chuỗi $$k$$ lần?*
 
-![Hình 2: Một chuỗi khép kín các đồng xu giống nhau và đồng xu M lăn dọc theo mặt ngoài](public/kvant/1971-04/figures/scan-0037.jpg)
+![Hình 2: Một chuỗi khép kín các đồng xu giống nhau và đồng xu M lăn dọc theo mặt ngoài](/public/kvant/1971-04/figures/scan-0037.jpg)
 
 Hãy chọn bán kính của các đồng xu tạo thành chuỗi làm đơn vị. Từ hình 3 ta thấy rằng, trong thời gian đồng xu bán kính $$k$$ lăn qua một cung $$\alpha$$ của đường tròn cố định bán kính $$1$$, nó quay được một góc $$\alpha\left(1 + \frac{1}{k}\right)$$: trên hình này hai bán kính $$MA$$ và $$M'A''$$ song song với nhau, $$\angle A''M'B = \angle AOB = \alpha$$, và vì hai cung $$\widehat{A'B}$$ và $$\widehat{AB}$$ có độ dài bằng nhau nên $$\angle BMA' = \frac{\alpha}{k}$$; do đó toàn bộ góc $$\angle A''MA'$$ mà đồng xu $$M$$ đã quay bằng $$\alpha + \frac{\alpha}{k}$$ (đặc biệt khi $$k = 1$$ góc này bằng $$2\alpha$$).
 
-![Hình 3: Sơ đồ đồng xu bán kính k lăn dọc theo cung góc alpha của đường tròn cố định bán kính 1](public/kvant/1971-04/figures/scan-0037.jpg)
+![Hình 3: Sơ đồ đồng xu bán kính k lăn dọc theo cung góc alpha của đường tròn cố định bán kính 1](/public/kvant/1971-04/figures/scan-0037.jpg)
 
 Bây giờ ta tìm tổng các cung gồm những điểm của các đồng xu cố định mà đồng xu $$M$$ đã tiếp xúc khi lăn quanh chuỗi. Gọi $$O_1, O_2, \dots, O_n$$ là tâm của các đồng xu trong chuỗi. Tổng các cung nằm bên trong đa giác $$O_1 O_2 \dots O_n$$ bằng tổng các góc trong của nó, tức là $$\pi(n - 2)$$. Do đó, tổng các cung nằm bên ngoài đa giác bằng $$2\pi n - \pi(n - 2) = \pi(n + 2)$$. Từ đại lượng này ta còn phải trừ đi tổng các cung nằm trong các chỗ lõm giữa hai đồng xu kề nhau mà đồng xu $$M$$ không lọt vào tới. Tại mỗi trong $$n$$ chỗ lõm đó, tổng hai cung bị bỏ lỡ bằng $$\frac{2\pi}{3}$$ khi $$k = 1$$ (hình 4a) và bằng $$2\arccos\frac{1}{k+1}$$ trong trường hợp tổng quát (hình 4b).
 
-![Hình 4a và 4b: Các cung bị bỏ qua trong chỗ lõm giữa hai đồng xu kề nhau khi k = 1 và trong trường hợp tổng quát](public/kvant/1971-04/figures/scan-0037.jpg)
+![Hình 4a và 4b: Các cung bị bỏ qua trong chỗ lõm giữa hai đồng xu kề nhau khi k = 1 và trong trường hợp tổng quát](/public/kvant/1971-04/figures/scan-0037.jpg)
 
 Vậy tổng các cung mà đồng xu $$M$$ thực sự lăn qua bằng $$\pi(n + 2) - \frac{2\pi n}{3}$$ (trong trường hợp tổng quát là $$\pi(n + 2) - 2n\arccos\frac{1}{k+1}$$). Để tìm số vòng quay cần tìm, ta nhân đại lượng này với $$2$$ (trong trường hợp tổng quát với $$1 + \frac{1}{k}$$) rồi chia cho $$2\pi$$.
 
@@ -1088,11 +1088,11 @@ vòng trong trường hợp tổng quát ($$n \ge 3$$).
 
 Trong lời giải này, chúng ta đã sử dụng (khi tính «phần bị mất» trong các chỗ lõm giữa hai đồng xu) giả thiết rằng đồng xu $$M$$ lần lượt lăn qua **tất cả** $$n$$ đồng xu, không bỏ sót đồng xu nào. Như độc giả *A. Virovlyansky* từ Gorky đã nhận xét rất đúng khi gửi lời giải cho chúng tôi, điều kiện này là cần thiết để bài toán có đáp số xác định. Đối với những chuỗi có «khe hẹp» (xem hình 5), hiển nhiên không thể chỉ dựa vào số $$n$$ mà biết đồng xu $$M$$ quay được bao nhiêu. Một điều kiện đủ, nhưng không cần thiết, để bài toán giải được là: *đa giác $$O_1 O_2 \dots O_n$$ lồi*.
 
-![Hình 5: Chuỗi đồng xu có khe hẹp khiến đồng xu lăn không thể đi qua toàn bộ các đồng xu](public/kvant/1971-04/figures/scan-0038.jpg)
+![Hình 5: Chuỗi đồng xu có khe hẹp khiến đồng xu lăn không thể đi qua toàn bộ các đồng xu](/public/kvant/1971-04/figures/scan-0038.jpg)
 
 Các em hãy thử nghĩ xem làm thế nào để nhận được đáp số nếu thay vì một chuỗi khép kín, chỉ có đúng một đồng xu, hai đồng xu tiếp xúc nhau, hoặc nói chung một chuỗi hở gồm $$n$$ đồng xu $$O_1, \dots, O_n$$ trong đó $$O_k$$ tiếp xúc với $$O_{k+1}$$, được sắp xếp sao cho $$M$$ có thể lăn qua lại dọc theo toàn bộ các đồng xu theo thứ tự: $$O_1, O_2, \dots, O_{n-1}, O_n, O_{n-1}, \dots, O_1$$ (hình 6). *(Hướng dẫn: Trong các công thức viết ở trên chỉ cần thay $$n$$ bằng $$2n - 2$$.)*
 
-![Hình 6: Chuỗi đồng xu hở để đồng xu M lăn đi rồi lăn về dọc theo cả hai phía](public/kvant/1971-04/figures/scan-0038.jpg)
+![Hình 6: Chuỗi đồng xu hở để đồng xu M lăn đi rồi lăn về dọc theo cả hai phía](/public/kvant/1971-04/figures/scan-0038.jpg)
 
 ### M30
 
@@ -1102,7 +1102,7 @@ Ta sẽ cần bổ đề hiển nhiên sau đây:
 
 *Nếu hai hình tròn có đường kính $$d_1$$ và $$d_2$$ giao nhau (có ít nhất một điểm chung), thì chúng có thể được bao trọn bởi một hình tròn duy nhất có đường kính không lớn hơn $$d_1 + d_2$$ (hình 7a, 7b).*
 
-![Hình 7a và 7b: Minh họa bổ đề phủ hai hình tròn cắt nhau bằng một hình tròn có đường kính không vượt quá tổng đường kính hai hình ban đầu](public/kvant/1971-04/figures/scan-0039.jpg)
+![Hình 7a và 7b: Minh họa bổ đề phủ hai hình tròn cắt nhau bằng một hình tròn có đường kính không vượt quá tổng đường kính hai hình ban đầu](/public/kvant/1971-04/figures/scan-0039.jpg)
 
 Dựng một hình tròn tâm tại mỗi điểm trong $$N$$ điểm đã cho với bán kính $$a$$ (với $$a$$ lớn hơn $$\frac{1}{2}$$ một chút; giá trị chính xác của $$a$$ sẽ được chọn sau). Nếu trong số các hình tròn này có hai hình giao nhau, áp dụng bổ đề để thay thế hai hình tròn giao nhau đó (tùy ý cặp nào) bằng một hình tròn bao cả hai. Nếu trong hệ hình tròn mới thu được vẫn còn hai hình giao nhau, ta lại áp dụng bổ đề, v.v. Nói chung, nếu ta có một hệ hình tròn thỏa mãn: (1) phủ tất cả các điểm đã cho cùng với các hình tròn bán kính $$a$$ tâm tại các điểm đó, và (2) có tổng đường kính không lớn hơn $$N \cdot 2a$$, thì khi còn bất kỳ hai hình nào giao nhau, ta đều có thể áp dụng bổ đề để xây dựng một hệ mới gồm ít hình tròn hơn mà vẫn thỏa mãn các điều kiện (1), (2), cho tới khi thu được một hệ gồm $$k$$ hình tròn đôi một không giao nhau.
 
@@ -1147,7 +1147,7 @@ $$\frac{E_{\text{tr}}}{E_{\text{MT}}} = \frac{1}{2}\left(\frac{r}{l}\right)^2 = 
 
 *Một sợi dây vắt qua ròng rọc, một phần nằm trên bàn, phần còn lại nằm trên sàn. Sau khi thả tay, sợi dây bắt đầu chuyển động. Hãy tìm vận tốc chuyển động đều ổn định của sợi dây. Chiều cao của bàn là $$h$$ (hình 8).*
 
-![Hình 8: Sợi dây vắt qua ròng rọc giữa mặt bàn cao h và sàn nhà](public/kvant/1971-04/figures/scan-0040.jpg)
+![Hình 8: Sợi dây vắt qua ròng rọc giữa mặt bàn cao h và sàn nhà](/public/kvant/1971-04/figures/scan-0040.jpg)
 
 Cách đơn giản nhất để giải bài toán này là sử dụng định luật II Newton.
 
@@ -1185,7 +1185,7 @@ $$\omega_2 = \omega_1\left(1 + \frac{v}{u}\right) = \omega_1 \frac{u + v}{u} = \
 
 Ta xét một «vật dẫn» hình nón hẹp bên trong chất điện môi. Rõ ràng với bất kỳ điểm $$A$$ nào (hình 9), ta luôn có thể tìm được một «vật dẫn» hình nón khác sao cho dòng điện chạy qua nó tạo ra tại điểm $$A$$ một từ trường có cường độ bằng cường độ từ trường do «vật dẫn» đã chọn tạo ra nhưng ngược hướng. Điều này có nghĩa là từ trường của các dòng phóng điện trong khoảng không gian giữa hai mặt cầu bằng không.
 
-![Hình 9: Hai vật dẫn hình nón đối xứng qua điểm A bên trong lớp điện môi của tụ điện cầu](public/kvant/1971-04/figures/scan-0041.jpg)
+![Hình 9: Hai vật dẫn hình nón đối xứng qua điểm A bên trong lớp điện môi của tụ điện cầu](/public/kvant/1971-04/figures/scan-0041.jpg)
 
 ### Ф46
 
@@ -1211,7 +1211,7 @@ Các em hãy tự phân tích xem sự va chạm giữa hai quả bóng sẽ di�
 
 *Nếu thực hiện quá trình $$ABC$$ với một khối khí lý tưởng (hình 10), người ta truyền cho nó một nhiệt lượng $$Q$$. Khối khí sẽ nhận được nhiệt lượng bao nhiêu trong quá trình $$ADC$$?*
 
-![Hình 10: Giản đồ áp suất – thể tích P–V biểu diễn hai quá trình ABC và ADC](public/kvant/1971-04/figures/scan-0041.jpg)
+![Hình 10: Giản đồ áp suất – thể tích P–V biểu diễn hai quá trình ABC và ADC](/public/kvant/1971-04/figures/scan-0041.jpg)
 
 Nhiệt lượng truyền cho chất khí dùng để tăng nội năng $$W$$ của nó và thực hiện công khi khí dãn nở. Vì trạng thái đầu và trạng thái cuối, và do đó cả nhiệt độ của chất khí, đều như nhau trong cả hai quá trình, nên độ biến thiên nội năng của khí là như nhau. Còn về công thực hiện khi khí dãn nở, trong trường hợp đầu công đó bằng $$P_2(V_2 - V_1)$$, còn trong trường hợp thứ hai bằng $$P_1(V_2 - V_1)$$.
 
@@ -1263,7 +1263,7 @@ $$x < \frac{\pi}{4} + k\pi, \quad \text{với } k = 0, \pm 1, \pm 2, \dots$$
 
 Để thu được đáp số đúng, rất nên xét đồ thị hàm số $$y = \operatorname{tg} x$$ (hình 1), vì khi đó lập luận sẽ mang tính trực quan hình học.
 
-![Hình 1: Đồ thị hàm số y = tg x và đường thẳng nét đứt y = 1](public/kvant/1971-04/figures/scan-0044.jpg)
+![Hình 1: Đồ thị hàm số y = tg x và đường thẳng nét đứt y = 1](/public/kvant/1971-04/figures/scan-0044.jpg)
 
 Các giá trị $$x$$ thỏa mãn $$\operatorname{tg} x < 1$$ là và chỉ là những giá trị mà điểm tương ứng trên đồ thị nằm phía dưới đường thẳng nằm ngang nét đứt $$y = 1$$. Tiếp theo, từ hình 1 rõ ràng rằng nếu ta tìm được tất cả các nghiệm nằm trong một khoảng xác định nào đó có độ dài $$\pi$$, thì tất cả các nghiệm còn lại sẽ nhận được từ các nghiệm đó bằng cách tịnh tiến sang phải hoặc sang trái một đoạn $$\pi, 2\pi, 3\pi, \dots$$ Lý do là vì $$\pi$$ là chu kỳ của hàm $$y = \operatorname{tg} x$$.
 
@@ -1277,7 +1277,7 @@ Như vậy, đáp số là một họ các khoảng, mỗi khoảng ứng với 
 
 **Lời giải.** Xét đồ thị hàm số $$y = \sin x$$ (hình 2). Các giá trị $$x$$ thỏa mãn bất đẳng thức là những giá trị mà điểm tương ứng trên đồ thị nằm *không thấp hơn* đường thẳng nét đứt $$y = -\frac{1}{2}$$ (nếu điểm trên đồ thị nằm ngay trên đường thẳng này thì $$x$$ vẫn thỏa mãn vì bất đẳng thức là «không ngặt», cho phép dấu bằng giữa hai vế). Hàm $$y = \sin x$$ có chu kỳ $$2\pi$$. Vì vậy trước hết ta xét một khoảng bất kỳ có độ dài $$2\pi$$, chẳng hạn khoảng từ $$-\frac{\pi}{2}$$ đến $$\frac{3\pi}{2}$$. Từ hình 2 thấy rằng trên khoảng này, bất đẳng thức $$\sin x \ge -\frac{1}{2}$$ được thỏa mãn bởi các giá trị $$x$$ sau: $$-\frac{\pi}{6} \le x \le \frac{7\pi}{6}$$.
 
-![Hình 2: Đồ thị hàm số y = sin x và đường thẳng nét đứt y = -1/2](public/kvant/1971-04/figures/scan-0045.jpg)
+![Hình 2: Đồ thị hàm số y = sin x và đường thẳng nét đứt y = -1/2](/public/kvant/1971-04/figures/scan-0045.jpg)
 
 Tính đến tính tuần hoàn, ta được đáp số:
 
@@ -1339,7 +1339,7 @@ Xin nhấn mạnh sự khác biệt giữa tình huống này và ví dụ 4. �
 
 Vì hàm $$y = \cos x$$ có chu kỳ $$2\pi$$, trước hết xét các giá trị $$x$$ thuộc khoảng từ $$-\pi$$ đến $$\pi$$. Vẽ đồ thị hàm $$y = \cos x$$ trên khoảng đó (hình 3). Hệ bất đẳng thức được thỏa mãn bởi các giá trị $$x$$ mà điểm tương ứng trên đồ thị rơi vào bên trong dải ngang giới hạn trên bởi đường nét đứt $$y = \frac{\sqrt{3}}{2}$$ và dưới bởi đường nét đứt $$y = -\frac{\sqrt{3}}{2}$$.
 
-![Hình 3: Đồ thị hàm số y = cos x và dải ngang giữa hai đường y = -sqrt(3)/2 và y = sqrt(3)/2](public/kvant/1971-04/figures/scan-0047.jpg)
+![Hình 3: Đồ thị hàm số y = cos x và dải ngang giữa hai đường y = -sqrt(3)/2 và y = sqrt(3)/2](/public/kvant/1971-04/figures/scan-0047.jpg)
 
 Từ hình vẽ ta thấy điều kiện này được thỏa mãn bởi thứ nhất là $$\frac{\pi}{6} < x < \frac{5\pi}{6}$$, thứ hai là $$-\frac{5\pi}{6} < x < -\frac{\pi}{6}$$. Tính đến tính tuần hoàn, ta có thể viết đáp số dưới dạng hai họ:
 
@@ -1415,7 +1415,7 @@ $$k\pi < x < \frac{\pi}{4} + k\pi \quad (k = 0, \pm 1, \pm 2, \dots).$$
 
 Nhưng ta còn bị ràng buộc bởi điều kiện $$0 < x < 1$$. Từ hình 4 ta thấy chỉ có các giá trị $$0 < x < \frac{\pi}{4}$$ thỏa mãn đồng thời cả hai bất đẳng thức $$0 < x < 1$$ và $$0 < \operatorname{tg} x < 1$$.
 
-![Hình 4: Biểu diễn giao các khoảng nghiệm trên trục số trong trường hợp 0 < x < 1](public/kvant/1971-04/figures/scan-0049.jpg)
+![Hình 4: Biểu diễn giao các khoảng nghiệm trên trục số trong trường hợp 0 < x < 1](/public/kvant/1971-04/figures/scan-0049.jpg)
 
 Bây giờ giả sử $$x > 1$$. Vì với cơ số lớn hơn $$1$$, các số lớn hơn $$1$$ có lôgarit dương, ta được $$\operatorname{tg} x > 1$$, từ đó:
 
@@ -1423,7 +1423,7 @@ $$\frac{\pi}{4} + k\pi < x < \frac{\pi}{2} + k\pi \quad (k = 0, \pm 1, \pm 2, \d
 
 Bây giờ tính đến điều kiện $$x > 1$$. Từ hình 5 ta thấy thỏa mãn đồng thời $$x > 1$$ và $$\operatorname{tg} x > 1$$ là: thứ nhất $$1 < x < \frac{\pi}{2}$$, thứ hai $$\frac{\pi}{4} + k\pi < x < \frac{\pi}{2} + k\pi$$ với $$k$$ nguyên dương, tức $$k = 1, 2, 3, \dots$$
 
-![Hình 5: Biểu diễn giao các khoảng nghiệm trên trục số trong trường hợp x > 1](public/kvant/1971-04/figures/scan-0049.jpg)
+![Hình 5: Biểu diễn giao các khoảng nghiệm trên trục số trong trường hợp x > 1](/public/kvant/1971-04/figures/scan-0049.jpg)
 
 Gom tất cả các giá trị $$x$$ tìm được từ hai trường hợp, ta thu được đáp số cuối cùng:
 
@@ -1578,7 +1578,7 @@ $$-\frac{\pi}{6} + \pi n \le x \le \frac{\pi}{6} + \pi n \quad (n = 0, \pm 1, \d
 
 **5.** Tâm $$O'$$ của mặt cầu nội tiếp (hình 1) là điểm cách đều tất cả các mặt của hình chóp, vì thế nó nằm trên giao tuyến của các mặt phẳng phân giác của tất cả các góc nhị diện của hình chóp. Vì hai đường chéo của hình thoi là đường phân giác các góc trong của nó, nên các mặt phẳng đi qua đường cao và hai đường chéo cũng là mặt phẳng phân giác các góc nhị diện tại các cạnh bên (các em hãy tự kiểm tra điều này). Theo giả thiết, các mặt bên đều nghiêng một góc bằng nhau so với mặt đáy, vì vậy giao điểm $$O$$ của hai đường chéo hình thoi chính là chân đường cao $$SO$$. Như vậy tâm mặt cầu $$O'$$ nằm trên đường cao của hình chóp. Đường vuông góc hạ từ $$O'$$ xuống một mặt bên của hình chóp nằm trong mặt phẳng đi qua đường cao $$SO$$ và đường cao $$FE$$ của đáy ($$FE$$ đi qua điểm $$O$$) — điều này dễ dàng suy ra từ định lý ba đường vuông góc.
 
-![Hình 1: Hình chóp S.ABCD có đáy là hình thoi ngoại tiếp mặt cầu tâm O' bán kính R](public/kvant/1971-04/figures/scan-0053.jpg)
+![Hình 1: Hình chóp S.ABCD có đáy là hình thoi ngoại tiếp mặt cầu tâm O' bán kính R](/public/kvant/1971-04/figures/scan-0053.jpg)
 
 Bây giờ từ tam giác vuông $$SOE$$ ($$O'O = O'O'' = R$$, $$\angle SEO = \beta$$ *(bản in gốc ghi nhầm $$\alpha$$)*) ta tìm được:
 
@@ -1656,7 +1656,7 @@ Hàm số xác định trên khoảng $$-\infty < x < \infty$$. Do tính tuần 
 
 Trên đoạn $$\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$$ ta có $$\sin y = \sin x$$ và $$y = x$$; còn nếu $$\frac{\pi}{2} \le x \le \frac{3\pi}{2}$$ thì $$-\frac{\pi}{2} \le \pi - x \le \frac{\pi}{2}$$ và từ đẳng thức $$\sin(\pi - x) = \sin x$$ suy ra $$y = \pi - x$$. Đồ thị cuối cùng được vẽ trên hình 2.
 
-![Hình 2: Đồ thị hàm số răng cưa y = arcsin(sin x)](public/kvant/1971-04/figures/scan-0055.jpg)
+![Hình 2: Đồ thị hàm số răng cưa y = arcsin(sin x)](/public/kvant/1971-04/figures/scan-0055.jpg)
 
 ### Các bài toán tự luyện từ các đề thi viết khác năm 1970
 
@@ -1751,7 +1751,7 @@ Chúng tôi sẽ giới thiệu với độc giả tạp chí kết quả của 
 
 Chúng ta đã làm quen với câu chuyện của nhà văn Đan Mạch nổi tiếng Hans Christian Andersen từ khi còn rất nhỏ. Còn với tấm gương thì hẳn là còn sớm hơn nữa. Không nghi ngờ gì nữa, gương là dụng cụ vật lý phổ biến nhất. Nhà nào cũng có gương. Không quá lời khi nói rằng mỗi ngày, vô tình hay hữu ý, chúng ta đều soi mình vào đó ít nhất một lần. Con người đã biết làm gương từ vài nghìn năm trước. Còn chuyện tấm gương có thể làm được những gì thì được kể trong cuốn sách của Irwin Gluck, có tựa đề đúng như thế: *«Và tất cả những điều đó đều do gương làm nên»* (*И все это делают зеркала*). Sách do Nhà xuất bản «Mir» phát hành năm 1970. Bất kỳ ai đọc cuốn sách này cũng sẽ vô cùng thích thú, sẽ nhìn những đồ vật quen thuộc dưới một góc độ mới và chắc chắn sẽ khám phá ra điều gì đó mới mẻ cho bản thân.
 
-![Bìa cuốn sách «Và tất cả những điều đó đều do gương làm nên» của I. Gluck](public/kvant/1971-04/figures/scan-0058.jpg)
+![Bìa cuốn sách «Và tất cả những điều đó đều do gương làm nên» của I. Gluck](/public/kvant/1971-04/figures/scan-0058.jpg)
 
 Nhiếp ảnh và thiên văn học, y học và hàng hải, kỹ thuật vũ trụ và các phép đo vật lý chính xác cao đòi hỏi vô số loại gương với công dụng và cấu tạo rất khác nhau. Những chiếc gương đầu tiên do con người tạo ra là gương kim loại — bởi lẽ con người biết khai thác kim loại sáng bóng sớm hơn biết làm thủy tinh. Tuy nhiên, gương thủy tinh cũng có tuổi đời rất đáng kính: người ta đã chế tạo chúng từ một nghìn rưỡi năm trước Công nguyên. Còn việc sản xuất hàng loạt gương thủy tinh bắt đầu muộn hơn nhiều, vào thời Phục Hưng ở Ý. Tại Venice, người ta tráng lên thủy tinh một lớp hỗn hống — hỗn hợp nhão gồm thiếc và thủy ngân. Công nghệ của Venice vẫn còn tồn tại tới tận ngày nay.
 
@@ -1783,7 +1783,7 @@ Cuốn sách của I. Gluck được viết khá sinh động, tuy có phần h�
 
 *Góc người sưu tầm · A. V. Altykis · Trang 60–61*
 
-![Bộ tem Liên Xô và Ba Lan kỷ niệm các nhà tiên phong du hành vũ trụ và những chuyến bay đầu tiên](public/kvant/1971-04/figures/scan-0060.jpg)
+![Bộ tem Liên Xô và Ba Lan kỷ niệm các nhà tiên phong du hành vũ trụ và những chuyến bay đầu tiên](/public/kvant/1971-04/figures/scan-0060.jpg)
 
 Những thành tựu trong công cuộc chinh phục vũ trụ đã trở thành hiện thực nhờ công trình của các nhà khoa học Nga K. E. Tsiolkovsky, N. I. Kibalchich, F. A. Tsander, S. P. Korolev cùng nhiều người khác.
 
@@ -1838,7 +1838,7 @@ Các em có thể đọc thêm về chủ đề này trong cuốn *«Các con s�
 3. Sẽ xuất hiện thêm ràng buộc $$x + y \le S$$. Trên hình 2 vẽ trường hợp khi nghiệm bị thay đổi, vì nghiệm cũ — điểm $$M$$ — nằm ngoài miền chấp nhận mới.
 5. a) Các nghiệm sẽ tạo thành đoạn $$M'_1 M'_2$$ của đường thẳng $$a_1 x + b_1 y = c_1 + \delta$$ nằm bên trong tập $$A$$. b) Các nghiệm không thay đổi. c) Các nghiệm sẽ tạo thành đoạn thu hẹp $$M''_1 M_2$$ (điểm $$M''_1$$ nằm trên đoạn $$M_1 M_2$$).
 
-![Hình 1 và Hình 2 minh họa đáp số bài Kinh tế học và bất đẳng thức tuyến tính](public/kvant/1971-04/figures/scan-0062.jpg)
+![Hình 1 và Hình 2 minh họa đáp số bài Kinh tế học và bất đẳng thức tuyến tính](/public/kvant/1971-04/figures/scan-0062.jpg)
 
 *(«Kvant» № 4)*
 2. Mặt phẳng $$x_1 + x_2 + x_3 = K_0$$ có thể không đi qua cạnh này.
@@ -1911,7 +1911,7 @@ $$A \lor A \land B \equiv A; \qquad \overline{A} \lor A \land B \equiv \overline
 
 *Bìa trang 3 · Trang 64a*
 
-![Hình 1: Thanh sô-cô-la có rãnh chia ô; Hình 2: Ba vòng dây đan nhau; Hình 3: Đẳng thức sai bằng que diêm XXIII / VII = II](public/kvant/1971-04/figures/scan-0064_a.jpg)
+![Hình 1: Thanh sô-cô-la có rãnh chia ô; Hình 2: Ba vòng dây đan nhau; Hình 3: Đẳng thức sai bằng que diêm XXIII / VII = II](/public/kvant/1971-04/figures/scan-0064_a.jpg)
 
 1. Cần ít nhất bao nhiêu lần bẻ để bẻ hoàn toàn thanh sô-cô-la (hình 1) thành từng miếng nhỏ? Chỉ được phép bẻ dọc theo các đường thẳng là rãnh lõm trên thanh sô-cô-la.
 2. Ở đây có một bài thơ rất nổi tiếng bị mã hóa. Các em có thể giải mã nó không?
@@ -1941,7 +1941,7 @@ $$A \lor A \land B \equiv A; \qquad \overline{A} \lor A \land B \equiv \overline
 
 *Bìa trang 4 · Trang 64b*
 
-![Lưới ô chữ hình tròn đăng trên bìa sau tạp chí Kvant số 4 năm 1971](public/kvant/1971-04/figures/scan-0064_b.jpg)
+![Lưới ô chữ hình tròn đăng trên bìa sau tạp chí Kvant số 4 năm 1971](/public/kvant/1971-04/figures/scan-0064_b.jpg)
 
 ### Theo bán kính
 

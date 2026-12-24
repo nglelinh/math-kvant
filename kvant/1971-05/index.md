@@ -42,7 +42,7 @@ Nguồn lưu trữ bản gốc tiếng Nga: [Архив журнала «Ква�
 
 *N. N. Kolesnikov · Kvant 1971, số 5, tr. 1–3 · [Nguồn gốc](https://www.kvant.digital/issues/1971/5/kolesnikov-pafnutiy_lvovich_chebyishev_1821_1894-3bf8ca9e/)*
 
-![Chân dung Pafnuty Lvovich Chebyshev (1821–1894)](public/kvant/1971-05/figures/scan-0001.jpg)
+![Chân dung Pafnuty Lvovich Chebyshev (1821–1894)](/public/kvant/1971-05/figures/scan-0001.jpg)
 
 Pafnuty Lvovich Chebyshev — nhà toán học và cơ học vĩ đại người Nga — sinh ra trong một gia đình quý tộc tại làng Okatovo, huyện Borovsk, tỉnh Kaluga. Sau khi được giáo dục tại nhà, năm 1837 ông nhập học Đại học Moskva, tốt nghiệp xuất sắc năm 1841, rồi chuyển đến Sankt-Peterburg năm 1847 và bảo vệ luận án tiến sĩ vào năm 1849.
 
@@ -155,7 +155,7 @@ trong đó $$A$$ là một hằng số nào đó, còn các số hạng phụ $$
 
 Sự phát triển tiếp theo các ý tưởng của Chebyshev đã dẫn đến kết quả sau: với $$x \ge 48$$, ta có $$\theta\left(\frac{9}{8}x\right) - \theta(x) > 0$$, tức là bắt đầu từ vị trí đó, giữa $$x$$ và $$\frac{9}{8}x$$ luôn tồn tại ít nhất một số nguyên tố.
 
-![Đồ thị hàm bậc thang y = π(x) màu đen và đường cong tiệm cận y = x / log_e x màu đỏ với x từ 0 đến 80](public/kvant/1971-05/figures/scan-0005.jpg)
+![Đồ thị hàm bậc thang y = π(x) màu đen và đường cong tiệm cận y = x / log_e x màu đỏ với x từ 0 đến 80](/public/kvant/1971-05/figures/scan-0005.jpg)
 
 *Trong hình vẽ này, các bậc thang màu đen biểu diễn đồ thị hàm số $$y = \pi(x)$$, chỉ số lượng số nguyên tố không vượt quá $$x$$. Hàm này biến thiên rất thiếu đều đặn; chẳng hạn, có thể chứng minh rằng trên đồ thị của nó xuất hiện những bậc thang dài tùy ý. Chebyshev lần đầu tiên đã thu được những đánh giá đặc trưng cho tốc độ tăng của hàm này. Ông chứng minh rằng tỉ số giữa $$\pi(x)$$ và $$x / \log_e x$$ (trong đó $$e = 2,718\dots$$; đồ thị của hàm $$y = x / \log_e x$$ với $$x > 1$$ được vẽ bằng đường màu đỏ trên cùng hình) gần với $$1$$ với mọi $$x$$ đủ lớn; ông cũng chứng minh rằng đường màu đen và đường màu đỏ cắt nhau vô số lần.*
 
@@ -319,7 +319,7 @@ Như vậy, $$E \ge U$$; ta đã thu được tiêu chuẩn để xác định v
 
 Xét ví dụ chuyển động của một vật dọc theo đường thẳng (trục $$x$$). Khi đó thế năng chỉ phụ thuộc vào vị trí trên đường thẳng này: $$U = U(x)$$. Trong trường hợp này, tiêu chuẩn của chúng ta rất tiện áp dụng bằng đồ thị. Trên đồ thị thế năng, ta kẻ một đường thẳng nằm ngang $$U(x) = E$$. Ở mọi nơi mà đồ thị thế năng nằm phía dưới đường thẳng đó, ta có $$E > U$$ và chuyển động là có thể xảy ra. Tại các giao điểm, vận tốc bằng không (ở đây $$E = U$$), còn trong các vùng khác chuyển động không thể xảy ra. Hình 1 đưa ra một số ví dụ về sự phụ thuộc của thế năng vào tọa độ và chỉ rõ vật có thể chuyển động trong những vùng nào.
 
-![Hình 1: Các ví dụ về đồ thị thế năng U(x) và đường mức năng lượng E xác định vùng chuyển động khả dĩ](public/kvant/1971-05/figures/scan-0009.jpg)
+![Hình 1: Các ví dụ về đồ thị thế năng U(x) và đường mức năng lượng E xác định vùng chuyển động khả dĩ](/public/kvant/1971-05/figures/scan-0009.jpg)
 
 *Hình 1. a) Chuyển động có thể xảy ra trong vùng $$x_1 \le x \le x_2$$. b) Chuyển động có thể xảy ra trong vùng $$x \ge x_1$$. c) Chuyển động có thể xảy ra trong các vùng $$x_1 \le x \le x_2$$ và $$x \ge x_3$$.*
 
@@ -329,7 +329,7 @@ $$v = \pm \sqrt{\frac{2}{m}\,[E - U]}.$$
 
 Hai dấu của vận tốc tương ứng với hai chiều chuyển động có thể dọc theo trục $$x$$. Hình 2 biểu diễn bằng đồ thị sự phụ thuộc của vận tốc hạt vào vị trí của nó trong trường hợp cơ năng và thế năng tương ứng với hình 1a. Chiều chuyển động được đánh dấu bằng mũi tên trên đồ thị.
 
-![Hình 2: Đồ thị pha phụ thuộc vận tốc v vào tọa độ x đối với thế năng ở hình 1a](public/kvant/1971-05/figures/scan-0010.jpg)
+![Hình 2: Đồ thị pha phụ thuộc vận tốc v vào tọa độ x đối với thế năng ở hình 1a](/public/kvant/1971-05/figures/scan-0010.jpg)
 
 *Hình 2. Vật chuyển động sang trái, tiến đến điểm $$x_1$$, nơi vận tốc của nó bằng không. Tuy nhiên nó không thể đứng yên tại điểm này vì có lực tác dụng lên nó (xem hình ở tr. 12). Do đó, sau đó vật sẽ chuyển động sang phải với vận tốc tăng dần.*
 
@@ -357,7 +357,7 @@ Công thức (5) cũng có thể thu được bằng cách khác, lưu ý rằng
 
 Hãy làm rõ ý nghĩa hình học của công thức (5). Giả sử ta có đồ thị thế năng. Rõ ràng đại lượng $$x_2 - x_1$$ càng nhỏ thì tốc độ biến thiên của thế năng càng trùng sát với tang của góc nghiêng của tiếp tuyến với đường cong thế năng (hình 3). Thật vậy, $$\operatorname{tg}\alpha_1 = \frac{a}{b} = \frac{U(x_2) - U(x_1)}{x_2 - x_1}$$, mà $$x_2 - x_1$$ càng nhỏ thì góc $$\alpha_1$$ càng gần góc $$\alpha$$. Như vậy, ta đi đến kết luận rằng tang của góc nghiêng của tiếp tuyến với đồ thị thế năng, lấy với dấu ngược lại, trùng với lực tác dụng lên vật. Điều này có nghĩa là thế năng tăng càng dốc thì độ lớn của lực càng lớn và ngược lại.
 
-![Hình 3: Tiếp tuyến tại x1 trên đồ thị U(x) và ý nghĩa hình học của ΔU/Δx = tg α](public/kvant/1971-05/figures/scan-0010.jpg)
+![Hình 3: Tiếp tuyến tại x1 trên đồ thị U(x) và ý nghĩa hình học của ΔU/Δx = tg α](/public/kvant/1971-05/figures/scan-0010.jpg)
 
 *Hình 3.*
 
@@ -365,7 +365,7 @@ Sau khi công thức (5) có được ý nghĩa hình học trực quan, ta dễ
 
 Hãy quay lại đồ thị thế năng. Như chúng ta đã thấy, lực tác dụng lên vật bằng giá trị âm của tang góc nghiêng tiếp tuyến với đường cong thế năng. Nếu góc này bằng không thì lực cũng bằng không. Như vậy, trên đồ thị thế năng, các vị trí cân bằng tương ứng với những điểm có tiếp tuyến song song với trục hoành. Rõ ràng, chẳng hạn, các cực đại và cực tiểu của thế năng đều là những vị trí cân bằng (hình 4).
 
-![Hình 4: Vị trí cực tiểu A và cực đại B của thế năng với tiếp tuyến nằm ngang](public/kvant/1971-05/figures/scan-0011.jpg)
+![Hình 4: Vị trí cực tiểu A và cực đại B của thế năng với tiếp tuyến nằm ngang](/public/kvant/1971-05/figures/scan-0011.jpg)
 
 *Hình 4.*
 
@@ -373,7 +373,7 @@ Các vị trí cân bằng có thể *bền* hoặc *không bền*. Điều đó
 
 Hãy khảo sát tính bền vững của vị trí cân bằng tương ứng với cực tiểu trên đường cong thế năng (điểm $$A$$ trên hình 4). Giả sử vật bị dịch chuyển từ điểm $$A$$ sang phải. Tại vị trí mới $$A_1$$ (hình 5a), tang của góc nghiêng tiếp tuyến dương nên lực âm, tức là hướng ngược chiều dịch chuyển và kéo vật quay về điểm $$A$$. Nếu dịch chuyển nhẹ sang trái điểm $$A$$, thì tại vị trí $$A_2$$ (hình 5a), tang của góc nghiêng tiếp tuyến âm nên lực dương, tức là hướng về điểm $$A$$ và buộc vật quay trở về vị trí ban đầu. Như vậy, vị trí cân bằng tại cực tiểu của thế năng là bền. Tương tự, có thể xét tính bền vững của vị trí cân bằng khi thế năng đạt cực đại (hình 5b).
 
-![Hình 5a,b: Phân tích dấu của góc nghiêng tiếp tuyến và hướng lực quanh cực tiểu A và cực đại B](public/kvant/1971-05/figures/scan-0011.jpg)
+![Hình 5a,b: Phân tích dấu của góc nghiêng tiếp tuyến và hướng lực quanh cực tiểu A và cực đại B](/public/kvant/1971-05/figures/scan-0011.jpg)
 
 *Hình 5a,b.*
 
@@ -404,7 +404,7 @@ trong đó $$A$$ là công của lực $$F$$ trên đoạn đường từ $$a$$ 
 
 Công thức (7) mang ý nghĩa hình học trực quan khi xét đồ thị sự phụ thuộc của lực vào tọa độ $$F = F(x)$$ (hình 6). Bản chất của phép chứng minh mà chúng ta vừa thực hiện nằm ở chỗ ta thay thế đường cong phụ thuộc thực sự của lực vào tọa độ bằng một đường gấp khúc bậc thang, vì trên mỗi đoạn lực được giả thiết là không đổi. Rõ ràng, nếu làm cho số bậc thang thật lớn thì cả hai đường — đường đen và đường đỏ (đường trắng/màu trong hình) — thực tế sẽ trùng nhau.
 
-![Hình 6: Xấp xỉ diện tích dưới đồ thị lực F(x) từ a đến b bằng tổng diện tích các hình chữ nhật](public/kvant/1971-05/figures/scan-0012.jpg)
+![Hình 6: Xấp xỉ diện tích dưới đồ thị lực F(x) từ a đến b bằng tổng diện tích các hình chữ nhật](/public/kvant/1971-05/figures/scan-0012.jpg)
 
 *Hình 6.*
 
@@ -420,7 +420,7 @@ $$U(x) - U(x_0) = -F \cdot (x - x_0) \qquad (8)$$
 
 (\*\*) *Trường trong đó lực tác dụng lên vật không đổi tại mọi nơi gọi là trường đều. Ví dụ về trường đều là trường trọng lực gần bề mặt Trái Đất $$F = mg$$ và điện trường bên trong tụ điện phẳng.*
 
-![Hình 7a,b: Đồ thị lực không đổi F và thế năng tuyến tính U = -Fx trong trường đều](public/kvant/1971-05/figures/scan-0013.jpg)
+![Hình 7a,b: Đồ thị lực không đổi F và thế năng tuyến tính U = -Fx trong trường đều](/public/kvant/1971-05/figures/scan-0013.jpg)
 
 *Hình 7a,b.*
 
@@ -444,7 +444,7 @@ Vì vậy, khi cộng thêm vào $$U$$ một hằng số nào đó, năng lượ
 
 Bây giờ ta hãy xét chuyển động của một khối lập phương gắn vào lò xo khi không có ma sát (hình 8) và tính xem thế năng trong trường hợp này bằng bao nhiêu. Theo định luật Hooke, lực tác dụng lên khối lập phương bằng $$F = -kx$$, trong đó $$k$$ là độ cứng của lò xo và $$x$$ là độ biến dạng của nó. Trong trường hợp đó, đồ thị của lực là một đường thẳng có hệ số góc (tang góc nghiêng với trục $$x$$) bằng $$-k$$ (độ dốc về độ lớn bằng $$k$$, hình 9a).
 
-![Hình 8: Khối lập phương gắn vào lò xo trong trường hợp cân bằng và biến dạng x](public/kvant/1971-05/figures/scan-0014.jpg)
+![Hình 8: Khối lập phương gắn vào lò xo trong trường hợp cân bằng và biến dạng x](/public/kvant/1971-05/figures/scan-0014.jpg)
 
 *Hình 8.*
 
@@ -458,7 +458,7 @@ Kết quả là đối với $$U(x)$$ ta nhận được biểu thức sau: $$U(
 
 Đồ thị thế năng trong trường hợp này là một parabol có cực tiểu tại điểm $$x = 0$$ (hình 9b).
 
-![Hình 9a,b: Đồ thị lực đàn hồi F = -kx với hình thang gạch sọc ABCD và đồ thị thế năng parabol U(x) = kx²/2](public/kvant/1971-05/figures/scan-0014.jpg)
+![Hình 9a,b: Đồ thị lực đàn hồi F = -kx với hình thang gạch sọc ABCD và đồ thị thế năng parabol U(x) = kx²/2](/public/kvant/1971-05/figures/scan-0014.jpg)
 
 *Hình 9a,b.*
 
@@ -466,7 +466,7 @@ Một bài toán thú vị nữa là chuyển động của một điện tích 
 
 $$U = \frac{\alpha}{r}. \qquad (10)$$
 
-![Hình 10a,b: Đồ thị lực F = α/r² và thế năng U = α/r cho cả trường hợp α > 0 (đẩy) và α < 0 (hút)](public/kvant/1971-05/figures/scan-0015.jpg)
+![Hình 10a,b: Đồ thị lực F = α/r² và thế năng U = α/r cho cả trường hợp α > 0 (đẩy) và α < 0 (hút)](/public/kvant/1971-05/figures/scan-0015.jpg)
 
 *Hình 10a,b.*
 
@@ -478,15 +478,15 @@ Chính quy tắc này cho phép phác họa định tính dạng đồ thị th�
 
 (\*) *Điều này có thể liên quan đến cả khó khăn tính toán (ví dụ chưa biết phép tính tích phân) lẫn khó khăn nguyên tắc (ví dụ sự phụ thuộc của lực hạt nhân vào khoảng cách mới chỉ biết gần đúng).*
 
-![Hình 11: Đồ thị thế năng tương tác giữa hai nguyên tử trong phân tử với vị trí cân bằng bền r0](public/kvant/1971-05/figures/scan-0016.jpg)
+![Hình 11: Đồ thị thế năng tương tác giữa hai nguyên tử trong phân tử với vị trí cân bằng bền r0](/public/kvant/1971-05/figures/scan-0016.jpg)
 
 *Hình 11.*
 
-![Hình 12: Đồ thị thế năng có hai hố thế và rào thế ở giữa với độ cao U0](public/kvant/1971-05/figures/scan-0016.jpg)
+![Hình 12: Đồ thị thế năng có hai hố thế và rào thế ở giữa với độ cao U0](/public/kvant/1971-05/figures/scan-0016.jpg)
 
 *Hình 12.*
 
-![Hình 13: Đồ thị thế năng có các điểm A, B, C để khảo sát cân bằng](public/kvant/1971-05/figures/scan-0016.jpg)
+![Hình 13: Đồ thị thế năng có các điểm A, B, C để khảo sát cân bằng](/public/kvant/1971-05/figures/scan-0016.jpg)
 
 *Hình 13.*
 
@@ -517,11 +517,11 @@ Trong lịch sử hình học, tên tuổi của Hippocrates gắn liền với 
 
 Trên hình 1, bốn hình trăng lưỡi liềm như thế được tô màu vàng. Hippocrates nhận thấy rằng tổng diện tích của chúng bằng diện tích hình vuông tô màu xanh lam ở đây. Thật vậy, tổng diện tích các nửa hình tròn dựng trên các cạnh hình vuông bằng diện tích hình tròn ngoại tiếp hình vuông đó. Nếu bỏ đi các hình viên phân tô màu tím khỏi bốn nửa hình tròn, ta còn lại bốn hình trăng lưỡi liềm; nếu bỏ đi chúng khỏi hình tròn lớn, ta còn lại hình vuông.
 
-![Hình 1: Bốn hình trăng lưỡi liềm màu vàng dựng trên các cạnh hình vuông nội tiếp có tổng diện tích bằng hình vuông màu xanh lam](public/kvant/1971-05/figures/scan-0017.jpg)
+![Hình 1: Bốn hình trăng lưỡi liềm màu vàng dựng trên các cạnh hình vuông nội tiếp có tổng diện tích bằng hình vuông màu xanh lam](/public/kvant/1971-05/figures/scan-0017.jpg)
 
 *Hình 1.*
 
-![Hình 2: Hình thang nội tiếp đường tròn tâm O với ba hình trăng lưỡi liềm màu cam và một nửa hình tròn màu cam](public/kvant/1971-05/figures/scan-0018.jpg)
+![Hình 2: Hình thang nội tiếp đường tròn tâm O với ba hình trăng lưỡi liềm màu cam và một nửa hình tròn màu cam](/public/kvant/1971-05/figures/scan-0018.jpg)
 
 *Hình 2.*
 
@@ -529,7 +529,7 @@ Hình 2 minh họa một định lý khác của Hippocrates. Hóa ra diện tí
 
 Hình 3 giới thiệu một hình khác cũng do Hippocrates dựng nên. Hai cạnh bên và đáy nhỏ của hình thang đều bằng $$1$$, đáy lớn bằng $$\sqrt{3}$$. Cung dưới của hình được gạch sọc đen (tự nhiên nên gọi nó là *hình trăng lưỡi liềm suy rộng*) tiếp xúc với đường chéo của hình thang. Hóa ra diện tích của hình thang nội tiếp và diện tích hình trăng lưỡi liềm đó bằng nhau (có thể chứng minh điều này bằng cách xác lập rằng tổng diện tích hai viên phân bên và viên phân trên bằng diện tích viên phân dưới).
 
-![Hình 3: Hình thang nội tiếp với hai cạnh bên và đáy nhỏ bằng 1, đáy lớn bằng căn 3 cùng hình trăng lưỡi liềm suy rộng gạch sọc](public/kvant/1971-05/figures/scan-0018.jpg)
+![Hình 3: Hình thang nội tiếp với hai cạnh bên và đáy nhỏ bằng 1, đáy lớn bằng căn 3 cùng hình trăng lưỡi liềm suy rộng gạch sọc](/public/kvant/1971-05/figures/scan-0018.jpg)
 
 *Hình 3.*
 
@@ -537,11 +537,11 @@ Việc cầu phương hình tam giác hay hình thang không khó, nên Hippocra
 
 Trên hình 4 là một hình mà dường như Hippocrates chưa biết tới những đặc tính của nó. Ấy vậy mà diện tích của tam giác vuông vẽ ở đây bằng tổng diện tích của hai hình trăng lưỡi liềm. Chứng minh sự kiện này rất dễ dàng nếu dùng định lý Pythagoras. Nhân tiện, hình này còn có một tính chất đáng kinh ngạc khác: hai hình trăng lưỡi liềm có *cùng bề rộng*. Chính xác hơn, đường kính của các hình tròn lớn nhất nội tiếp trong mỗi hình trăng lưỡi liềm đều bằng một nửa hiệu giữa tổng hai cạnh góc vuông và cạnh huyền của tam giác trên cùng hình vẽ.
 
-![Hình 4: Tam giác vuông màu vàng với hai hình trăng lưỡi liềm dựng trên hai cạnh góc vuông có cùng đường kính đường tròn nội tiếp lớn nhất](public/kvant/1971-05/figures/scan-0018.jpg)
+![Hình 4: Tam giác vuông màu vàng với hai hình trăng lưỡi liềm dựng trên hai cạnh góc vuông có cùng đường kính đường tròn nội tiếp lớn nhất](/public/kvant/1971-05/figures/scan-0018.jpg)
 
 *Hình 4.*
 
-![Hình 5: Hình arbelos (dao của thợ đóng giày) của Archimedes màu hồng và hình tròn có cùng diện tích màu xanh lá](public/kvant/1971-05/figures/scan-0018.jpg)
+![Hình 5: Hình arbelos (dao của thợ đóng giày) của Archimedes màu hồng và hình tròn có cùng diện tích màu xanh lá](/public/kvant/1971-05/figures/scan-0018.jpg)
 
 *Hình 5.*
 
@@ -551,7 +551,7 @@ Thābit ibn Qurra đã chứng minh — có lẽ phỏng theo Archimedes — r�
 
 Hình vẽ trên hình 6a không có liên hệ trực tiếp với toán học cổ đại. Tam giác $$T$$ là tùy ý, các cạnh của nó đóng vai trò đường kính của ba hình tròn. Hình này sở hữu một tính chất gắn kết nó với các hình vừa xét. Hóa ra tổng diện tích của ba hình arbelos $$A_1, A_2$$ và $$A_3$$ trừ đi diện tích tam giác cong $$S$$ bằng hai lần diện tích tam giác $$T$$ (nếu tam giác $$T$$ vuông thì hai hình arbelos suy biến thành hai hình trăng lưỡi liềm).
 
-![Hình 6a: Tam giác T tùy ý với ba đường tròn nhận ba cạnh làm đường kính tạo nên các hình arbelos A1, A2, A3 và tam giác cong S](public/kvant/1971-05/figures/scan-0019.jpg)
+![Hình 6a: Tam giác T tùy ý với ba đường tròn nhận ba cạnh làm đường kính tạo nên các hình arbelos A1, A2, A3 và tam giác cong S](/public/kvant/1971-05/figures/scan-0019.jpg)
 
 *Hình 6a.*
 
@@ -561,23 +561,23 @@ Trên hình 6b, ta kẻ và kéo dài các đoạn thẳng nối các đỉnh c�
 
 Trên hình 6c (trong bản gốc là 6в), ta thấy các cặp hình viên phân đối xứng khác (các trục đối xứng vẫn là các cạnh của tam giác $$T$$).
 
-![Hình 6b,c: Các đường nối và cặp hình viên phân đối xứng có cùng diện tích](public/kvant/1971-05/figures/scan-0019.jpg)
+![Hình 6b,c: Các đường nối và cặp hình viên phân đối xứng có cùng diện tích](/public/kvant/1971-05/figures/scan-0019.jpg)
 
 *Hình 6b,c.*
 
 Vì các hình viên phân đối xứng có diện tích bằng nhau, nên giờ đây chỉ cần chứng minh (xem hình 6d, trong bản gốc là 6г) rằng tổng diện tích của ba tứ giác $$R_1, R_2$$ và $$R_3$$ trừ đi diện tích tam giác $$L$$ bằng hai lần diện tích tam giác $$T$$.
 
-![Hình 6d: Phép đối xứng các tam giác P, Q, L' qua các cạnh của tam giác T](public/kvant/1971-05/figures/scan-0020.jpg)
+![Hình 6d: Phép đối xứng các tam giác P, Q, L' qua các cạnh của tam giác T](/public/kvant/1971-05/figures/scan-0020.jpg)
 
 *Hình 6d.*
 
 Hai tam giác $$L$$ và $$L'$$ đối xứng nhau qua cạnh $$c$$. Bây giờ ta lấy đối xứng hai tam giác $$P$$ và $$Q$$ trước hết qua cạnh $$c$$, thu được hai tam giác $$P'$$ và $$Q'$$. Sau đó lấy đối xứng tam giác $$P'$$ qua cạnh $$b$$ và tam giác $$Q'$$ qua cạnh $$a$$. Ta được hình tạo bởi hai tam giác $$T_1$$ và $$T_2$$. Cả hai tam giác này đều đối xứng với tam giác $$T$$ (một qua cạnh $$b$$, một qua cạnh $$a$$), vì vậy chúng đều có diện tích bằng diện tích tam giác $$T$$. Như vậy khẳng định của chúng ta đã được chứng minh.
 
-![Hình 7: Tam giác cong tạo bởi giao của ba hình tròn cùng bán kính](public/kvant/1971-05/figures/scan-0020.jpg)
+![Hình 7: Tam giác cong tạo bởi giao của ba hình tròn cùng bán kính](/public/kvant/1971-05/figures/scan-0020.jpg)
 
 *Hình 7.*
 
-![Hình 8a,b,c: Hình arbelos, hình dấu phẩy phản chiếu và phần bù của arbelos với tỉ số diện tích S/s = π](public/kvant/1971-05/figures/scan-0020.jpg)
+![Hình 8a,b,c: Hình arbelos, hình dấu phẩy phản chiếu và phần bù của arbelos với tỉ số diện tích S/s = π](/public/kvant/1971-05/figures/scan-0020.jpg)
 
 *Hình 8a,b,c.*
 
@@ -624,7 +624,7 @@ Khi học vật lý, dĩ nhiên người ta phải sử dụng toán học. Như
 
 Hơn nữa, vì điểm $$C$$ có khối lượng $$m$$, còn điểm $$K$$ “đại diện” cho hệ điểm $$A$$ và $$B$$ có khối lượng $$2m$$, nên $$KS$$ bằng một nửa $$SC$$. Vậy giao điểm của ba đường trung tuyến chia mỗi đường theo tỉ lệ $$2:1$$.
 
-![Hình 1: Tam giác ABC với ba đường trung tuyến CK, AL, BM đồng quy](public/kvant/1971-05/figures/scan-0022.jpg)
+![Hình 1: Tam giác ABC với ba đường trung tuyến CK, AL, BM đồng quy](/public/kvant/1971-05/figures/scan-0022.jpg)
 
 *Hình 1.*
 
@@ -632,7 +632,7 @@ Hơn nữa, vì điểm $$C$$ có khối lượng $$m$$, còn điểm $$K$$ “�
 
 Lưu ý rằng trong lập luận của chúng ta không hề sử dụng giả thiết bốn điểm $$A, B, C, D$$ cùng nằm trong một mặt phẳng. Có nghĩa là định lý vừa chứng minh cũng đúng cho cả *tứ giác không gian* (suy ra rằng hai đường trung bình của tứ giác như vậy nhất thiết phải cắt nhau).
 
-![Hình 2: Tứ giác ABCD với hai đường trung bình KM và LN cắt nhau tại trung điểm S](public/kvant/1971-05/figures/scan-0023.jpg)
+![Hình 2: Tứ giác ABCD với hai đường trung bình KM và LN cắt nhau tại trung điểm S](/public/kvant/1971-05/figures/scan-0023.jpg)
 
 *Hình 2.*
 
@@ -654,7 +654,7 @@ thì hai đoạn thẳng $$NL$$ và $$KM$$ cũng bị chia theo đúng những t
 
 $$\frac{NS}{SL} = \alpha, \qquad \frac{KS}{SM} = \beta.$$
 
-![Hình 3: Tứ giác ABCD với các điểm K, L, M, N chia các cạnh theo tỉ lệ α và β](public/kvant/1971-05/figures/scan-0023.jpg)
+![Hình 3: Tứ giác ABCD với các điểm K, L, M, N chia các cạnh theo tỉ lệ α và β](/public/kvant/1971-05/figures/scan-0023.jpg)
 
 *Hình 3.*
 
@@ -662,11 +662,11 @@ $$\frac{NS}{SL} = \alpha, \qquad \frac{KS}{SM} = \beta.$$
 
 (\*) *Định lý này cũng đúng với cả tứ giác không gian (không phẳng).*
 
-![Hình 4: Lưới chia cạnh tứ giác với k = 3 và l = 4](public/kvant/1971-05/figures/scan-0024.jpg)
+![Hình 4: Lưới chia cạnh tứ giác với k = 3 và l = 4](/public/kvant/1971-05/figures/scan-0024.jpg)
 
 *Hình 4.*
 
-![Hình 5: Tam giác ABC với các điểm K, L trên hai cạnh AB, BC và giao điểm S của AL với CK](public/kvant/1971-05/figures/scan-0024.jpg)
+![Hình 5: Tam giác ABC với các điểm K, L trên hai cạnh AB, BC và giao điểm S của AL với CK](/public/kvant/1971-05/figures/scan-0024.jpg)
 
 *Hình 5.*
 
@@ -688,7 +688,7 @@ $$\frac{AS}{SL} = \frac{m_B + m_C}{m_A} = \frac{5m + 3m}{10m} = \frac{4}{5},$$
 
 $$\frac{CS}{SK} = \frac{m_A + m_B}{m_C} = \frac{10m + 5m}{3m} = \frac{5}{1}.$$
 
-![Hình 6: Tam giác ABC với các điểm K, L, M chia cạnh theo tỉ lệ 1/3 và ba tam giác nhỏ gạch sọc](public/kvant/1971-05/figures/scan-0024.jpg)
+![Hình 6: Tam giác ABC với các điểm K, L, M chia cạnh theo tỉ lệ 1/3 và ba tam giác nhỏ gạch sọc](/public/kvant/1971-05/figures/scan-0024.jpg)
 
 *Hình 6.*
 
@@ -704,7 +704,7 @@ $$\frac{CS}{SK} = \frac{m_A + m_B}{m_C} = \frac{10m + 5m}{3m} = \frac{5}{1}.$$
 
 Trong hình vẽ bên phải, các chữ số $$1, 2, \dots, 9$$ được đánh dấu tại những điểm trên parabol $$y = x^2$$ có hoành độ lần lượt bằng $$\pm 1, \pm 2, \dots, \pm 9$$. Kết quả là ta thu được một bảng cửu chương khác thường. Để biết chẳng hạn $$4 \times 7$$ bằng bao nhiêu, chỉ cần nối bằng một đường thẳng điểm mang số $$4$$ trên nhánh trái của parabol với điểm mang số $$7$$ trên nhánh phải. Đường thẳng đó cắt trục tung tại điểm mang số $$28$$, và quả thật $$4 \times 7 = 28$$.
 
-![Toán đồ nhân bằng parabol y = x² với đường nối từ 4 (nhánh trái) đến 7 (nhánh phải) cắt trục tung tại 28](public/kvant/1971-05/figures/scan-0025.jpg)
+![Toán đồ nhân bằng parabol y = x² với đường nối từ 4 (nhánh trái) đến 7 (nhánh phải) cắt trục tung tại 28](/public/kvant/1971-05/figures/scan-0025.jpg)
 
 Bạn hãy tự kiểm tra các “hàng” khác của “bảng” này. Dĩ nhiên, không cần phải kẻ các đường thẳng; chỉ cần áp thước kẻ hoặc căng một sợi chỉ là đủ.
 
@@ -725,15 +725,15 @@ Cảm giác về các vật thể ba chiều có thể được truyền tải t
 
 Ở đây chúng tôi mô tả các hình vẽ của những kết cấu không tồn tại. Mỗi bộ phận riêng lẻ được cảm nhận như hình ảnh của một vật thể khối ba chiều, nhưng toàn bộ bức vẽ do cách ghép nối phi lý các bộ phận ấy lại tạo cảm giác về một vật thể ma ảo.
 
-![Hình 1: Tam giác bất khả thi Penrose](public/kvant/1971-05/figures/scan-0026.jpg)
+![Hình 1: Tam giác bất khả thi Penrose](/public/kvant/1971-05/figures/scan-0026.jpg)
 
 *Hình 1.*
 
-![Hình 2: Cầu thang bất khả thi liên tục đi lên](public/kvant/1971-05/figures/scan-0026.jpg)
+![Hình 2: Cầu thang bất khả thi liên tục đi lên](/public/kvant/1971-05/figures/scan-0026.jpg)
 
 *Hình 2.*
 
-![Hình 3: Ảnh chụp mô hình thật tạo ảo giác giống cầu thang bất khả thi](public/kvant/1971-05/figures/scan-0026.jpg)
+![Hình 3: Ảnh chụp mô hình thật tạo ảo giác giống cầu thang bất khả thi](/public/kvant/1971-05/figures/scan-0026.jpg)
 
 *Hình 3.*
 
@@ -751,27 +751,27 @@ Những bức ảnh và tranh vẽ hai chiều thông thường có thể đư�
 
 Đôi khi từ một bức vẽ hay bức ảnh hai chiều, não bộ không thể dựng nên một cách duy nhất một vật thể ba chiều thực sự tồn tại. Những vật thể như thế được gọi là *vật thể bất khả thi*. Dù thực tế chúng không tồn tại, người ta vẫn có thể làm một mô hình ba chiều tạo ấn tượng về vật thể bất khả thi nếu chụp nó từ một điểm nhìn nhất định. Chẳng hạn, tam giác bất khả thi do Penrose nghĩ ra trên hình 1 có thể thu được bằng cách chế tạo một mô hình ba chiều hở (hình 2). Nếu nhìn mô hình này bằng một mắt và tìm đúng điểm nhìn, ta có thể thấy hai cạnh rời nhau của mô hình chập lại làm một. Chụp ảnh mô hình từ vị trí đó, bạn sẽ thu được bức ảnh tam giác bất khả thi Penrose.
 
-![Hình 1: Ảnh chụp tam giác bất khả thi Penrose](public/kvant/1971-05/figures/scan-0027.jpg)
+![Hình 1: Ảnh chụp tam giác bất khả thi Penrose](/public/kvant/1971-05/figures/scan-0027.jpg)
 
 *Hình 1. Tam giác bất khả thi Penrose.*
 
-![Hình 2: Mô hình ba chiều hở do Gregory nghĩ ra để chụp ảnh tam giác bất khả thi Penrose](public/kvant/1971-05/figures/scan-0027.jpg)
+![Hình 2: Mô hình ba chiều hở do Gregory nghĩ ra để chụp ảnh tam giác bất khả thi Penrose](/public/kvant/1971-05/figures/scan-0027.jpg)
 
 *Hình 2. Mô hình do Gregory nghĩ ra, cho phép chụp được ảnh tam giác bất khả thi Penrose.*
 
 Kỹ thuật này cũng được sử dụng để tạo ra hình ảnh của *khối lập phương bất khả thi* (hình 3). Nếu bạn làm một khung lồng như vậy rồi đặt nó sao cho các cạnh sau của khung che khuất các khe hở ở các cạnh trước, bạn sẽ nhìn thấy khối lập phương bất khả thi: các cạnh sau của khung sẽ có vẻ như nhô ra phía trước (cũng có thể chụp ảnh từ vị trí đó). Nhà sinh lý học Gibson, vận dụng ý tưởng này, đã sáng tạo ra một loạt ảo giác thú vị trong đó ông dùng các tấm bìa chữ nhật có khoét khe ở một số tấm, để tấm chữ nhật nằm xa hơn lại có vẻ nằm ở tiền cảnh. Trên hình 4, hai nhóm hình vuông tuy trông giống hệt nhau nhưng lại được bố trí khác nhau trong không gian; còn ở hàng thứ ba, lá bồi (J) thực ra ở gần hơn lá sáu (6), và do đó hai lá bài có kích thước bằng nhau. Có thể thu được bức ảnh như vậy bằng cách khoét những khe tương ứng trên lá bài ở gần hơn và trên tấm bìa ở giữa, để qua đó nhìn thấy lá sáu ở xa hơn (hình 5).
 
-![Hình 3: Mô hình khối lập phương bất khả thi bằng khung gỗ có khe hở](public/kvant/1971-05/figures/scan-0028.jpg)
+![Hình 3: Mô hình khối lập phương bất khả thi bằng khung gỗ có khe hở](/public/kvant/1971-05/figures/scan-0028.jpg)
 
 *Hình 3. Mô hình khối lập phương bất khả thi.*
 
-![Hình 4: Ảo giác Gibson với hai bộ hình vuông và cặp lá bài bồi – sáu](public/kvant/1971-05/figures/scan-0028.jpg)
+![Hình 4: Ảo giác Gibson với hai bộ hình vuông và cặp lá bài bồi – sáu](/public/kvant/1971-05/figures/scan-0028.jpg)
 
 *Hình 4.*
 
 Một loạt ảo giác thị giác khác cùng loại có thể thu được nhờ cái gọi là *căn phòng méo Ames*, với hình học được minh họa trên hình 6. Căn phòng này được làm hơi khác thường: sàn nhà nghiêng và cao dần về phía bên phải người quan sát, bức tường hậu lùi ra xa hơn khi đi sang trái, các cửa sổ trên tường này có kích thước khác nhau và mang hình thang. Tuy nhiên, nếu nhìn vào căn phòng đó từ một điểm xác định, nó trông hoàn toàn bình thường: sàn nhà có vẻ phẳng, bức tường hậu vuông góc với hướng nhìn, còn các cửa sổ có hình chữ nhật và bằng nhau. Ames đã dựng một căn phòng như vậy đủ lớn để người có thể bước vào bên trong. Kết quả tạo ra một hiệu ứng đáng kinh ngạc: khi khán giả ngắm nhìn người đi lại dọc căn phòng, họ thấy kích thước của người đó thay đổi một cách kỳ lạ. Tùy thuộc vào hướng đi, người đó dường như lúc thì lớn dần lên, lúc thì thu nhỏ lại.
 
-![Hình 5: Thiết bị quan sát ảo giác Gibson với các màn chắn lật, giá đỡ đầu, tấm che mắt và lỗ ngắm](public/kvant/1971-05/figures/scan-0029.jpg)
+![Hình 5: Thiết bị quan sát ảo giác Gibson với các màn chắn lật, giá đỡ đầu, tấm che mắt và lỗ ngắm](/public/kvant/1971-05/figures/scan-0029.jpg)
 
 *Hình 5. Thiết bị cho phép quan sát ảo giác trên hình 4.*
 
@@ -779,7 +779,7 @@ Một mô hình thu nhỏ của căn phòng này cho phép nhìn thấy bàn tay
 
 Dĩ nhiên, tự xây một căn phòng Ames lớn thì khá phức tạp. Nhưng làm một mô hình nhỏ thì hoàn toàn khả thi. Đặt vào bên trong những đồ vật khác nhau, nếu muốn bạn có thể chụp được những bức ảnh khá ấn tượng. Sao bạn không thử xem?
 
-![Hình 6: Sơ đồ hình học mặt bằng căn phòng méo Ames và vị trí điểm quan sát](public/kvant/1971-05/figures/scan-0029.jpg)
+![Hình 6: Sơ đồ hình học mặt bằng căn phòng méo Ames và vị trí điểm quan sát](/public/kvant/1971-05/figures/scan-0029.jpg)
 
 *Hình 6. Hình học của căn phòng méo Ames.*
 
@@ -807,7 +807,7 @@ $$AR = AS.$$
 
 Bài toán này (hoặc một vài biến thể của nó) đôi khi được gọi là «bài toán con bướm»; nguồn gốc tên gọi này rất rõ ràng từ hình 1.
 
-![Hình 1: Minh họa bài toán con bướm M84 với hai cát tuyến PQ và MN qua B và C trên đường thẳng l](public/kvant/1971-05/figures/scan-0030.jpg)
+![Hình 1: Minh họa bài toán con bướm M84 với hai cát tuyến PQ và MN qua B và C trên đường thẳng l](/public/kvant/1971-05/figures/scan-0030.jpg)
 
 **M85.** Chứng minh rằng nếu $$a_1, a_2, \dots, a_m$$ là các số tự nhiên đôi một phân biệt, không có số nào chia hết cho bình phương của một số nguyên lớn hơn 1, và $$b_1, b_2, \dots, b_m$$ là các số nguyên khác không, thì
 
@@ -823,7 +823,7 @@ Bỏ qua sự thay đổi tiết diện ngang của tia nước; coi chiết su�
 
 **Ф94.** Người ta thực hiện một chu trình (quá trình khép kín) với một mol khí lý tưởng gồm hai quá trình đẳng tích và hai quá trình đẳng áp (hình 2). Nhiệt độ tại các điểm $$1$$ và $$3$$ lần lượt là $$T_1$$ và $$T_3$$. Xác định công do khí thực hiện trong chu trình, biết rằng hai điểm $$2$$ và $$4$$ nằm trên cùng một đường đẳng nhiệt.
 
-![Hình 2: Chu trình khép kín 1-2-3-4 của một mol khí lý tưởng trên đồ thị p–V, trong đó 2 và 4 nằm trên cùng một đường đẳng nhiệt](public/kvant/1971-05/figures/scan-0031.jpg)
+![Hình 2: Chu trình khép kín 1-2-3-4 của một mol khí lý tưởng trên đồ thị p–V, trong đó 2 và 4 nằm trên cùng một đường đẳng nhiệt](/public/kvant/1971-05/figures/scan-0031.jpg)
 
 **Ф95.** Mặt nước của một con sông tạo thành một mặt phẳng nghiêng. Liệu một vật có thể trôi tự do theo dòng sông với vận tốc lớn hơn vận tốc dòng chảy hay vận tốc dòng chảy cực đại không?
 
@@ -877,7 +877,7 @@ $$x(100 - y) + (100 - x)y = 100x + 100y - 2xy,$$
 
 trong đó $$x, y$$ là các số nguyên.
 
-![Hình 1: Bảng dấu 10×10 minh họa sự phụ thuộc của số dấu trừ vào tính chẵn lẻ của số lần đổi dấu hàng và cột trong bài M32](public/kvant/1971-05/figures/scan-0033.jpg)
+![Hình 1: Bảng dấu 10×10 minh họa sự phụ thuộc của số dấu trừ vào tính chẵn lẻ của số lần đổi dấu hàng và cột trong bài M32](/public/kvant/1971-05/figures/scan-0033.jpg)
 
 Bây giờ quay lại bài toán của chúng ta và chứng minh rằng câu trả lời là phủ định, tức là không thể thu được 1970 dấu trừ. Giả sử ta đã thu được đúng 1970 dấu trừ. Khi đó $$1970 = 100x + 100y - 2xy$$, suy ra
 
@@ -981,7 +981,7 @@ $$\frac{s_1}{r_1^2}\cos\alpha_1 = \frac{s_2}{r_2^2}\cos\alpha_2 = \Omega$$
 
 ($$\Omega$$ là góc khối tại đỉnh hình nón), còn $$\alpha_1 = \alpha_2$$; các tam giác gạch chéo đồng dạng, tức là $$\angle OA_1M_1 = \angle OA_2M_2$$, $$\angle OA_1B_1 = \angle OA_2B_2$$ (chúng cùng chắn một cung) và $$\alpha_1 = \angle OA_1B_1 - \angle OA_1M_1$$, $$\alpha_2 = \angle OA_2B_2 - \angle OA_2M_2$$. Do đó $$\frac{s_1}{r_1^2} = \frac{s_2}{r_2^2}$$. Nhờ vậy $$F_1 = F_2$$, tức là hai lực này cân bằng nhau. Tiến hành xét tương tự cho các phần khác của lớp cầu, ta chứng minh được khẳng định nêu trên.
 
-![Hình 1: Hình nón góc khối nhỏ cắt lớp cầu mỏng thành hai phần diện tích s₁ và s₂](public/kvant/1971-05/figures/scan-0035.jpg)
+![Hình 1: Hình nón góc khối nhỏ cắt lớp cầu mỏng thành hai phần diện tích s₁ và s₂](/public/kvant/1971-05/figures/scan-0035.jpg)
 
 Lực hút tác dụng lên một phần tử của lớp cầu có diện tích $$\Delta s$$ và độ dày $$\Delta r$$ về phía tâm hành tinh bằng
 
@@ -999,7 +999,7 @@ Vì tổng $$\sum r \Delta r$$ bằng diện tích hình phẳng giới hạn b�
 
 $$\sum r \Delta r = \frac{(R + r_0)(R - r_0)}{2} = \frac{R^2 - r_0^2}{2}.$$
 
-![Hình 2: Diện tích hình thang dưới đồ thị y = r từ r₀ đến R biểu diễn tổng ΣrΔr](public/kvant/1971-05/figures/scan-0036.jpg)
+![Hình 2: Diện tích hình thang dưới đồ thị y = r từ r₀ đến R biểu diễn tổng ΣrΔr](/public/kvant/1971-05/figures/scan-0036.jpg)
 
 Do đó
 
@@ -1023,13 +1023,13 @@ Sau khi nối tải, trong cuộn dây phần ứng xuất hiện dòng điện.
 
 Đồ thị sự phụ thuộc của tốc độ quay của phần ứng vào thời gian được chỉ ra trên hình 3: đường màu đỏ ứng với trường hợp khi tốc độ quay của phần ứng tại thời điểm nối tải nhỏ hơn $$\omega_0$$, và đường màu xanh lam ứng với trường hợp khi tốc độ đó lớn hơn $$\omega_0$$.
 
-![Hình 3: Đồ thị tốc độ quay ω của phần ứng theo thời gian t khi nối tải trước (đỏ) và sau (xanh lam) khi đạt tốc độ ổn định ω₀](public/kvant/1971-05/figures/scan-0036.jpg)
+![Hình 3: Đồ thị tốc độ quay ω của phần ứng theo thời gian t khi nối tải trước (đỏ) và sau (xanh lam) khi đạt tốc độ ổn định ω₀](/public/kvant/1971-05/figures/scan-0036.jpg)
 
 ### Ф49
 
 *Đề bài.* Một ống hình chữ U chứa đầy nước (hình 4). Ở một nhánh người ta hút hết không khí; áp suất không khí ở nhánh kia ở nhiệt độ $$T_0 = 20^\circ\text{C}$$ bằng áp suất khí quyển. Cả hai đầu ống đều được hàn kín. Độ chênh lệch mực nước ở hai nhánh sẽ là bao nhiêu nếu nung nóng ống đến $$T = 100^\circ\text{C}$$?
 
-![Hình 4: Ống hình chữ U chứa nước đã hàn kín hai đầu, độ chênh lệch mực nước h₀ ban đầu và h sau khi đun nóng](public/kvant/1971-05/figures/scan-0037.jpg)
+![Hình 4: Ống hình chữ U chứa nước đã hàn kín hai đầu, độ chênh lệch mực nước h₀ ban đầu và h sau khi đun nóng](/public/kvant/1971-05/figures/scan-0037.jpg)
 
 *Lời giải.* Áp suất ở nhánh trái bằng áp suất hơi nước bão hòa. Ở nhánh phải có cả không khí lẫn hơi nước, nên áp suất bằng tổng áp suất riêng phần của không khí và của hơi nước. Hơn nữa, hơi nước ở nhánh phải cũng bão hòa và áp suất riêng phần của nó bằng áp suất hơi ở nhánh trái. Vì vậy, khi xét sự cân bằng của nước, ta có thể bỏ qua áp suất hơi nước ở cả hai nhánh.
 
@@ -1071,7 +1071,7 @@ $$\Delta h \approx 3\text{ m}$$, $$\frac{1}{2}\Delta h \approx 1{,}5\text{ m} \l
 
 *Đề bài.* Trên một mặt bàn ngang nhẵn có đặt hai khối lập phương giống hệt nhau khối lượng $$m$$, được nối bằng một lò xo độ cứng $$k$$ và chiều dài tự nhiên $$l_0$$. Một lực $$F$$ có độ lớn và phương chiều không đổi đột ngột tác dụng lên khối bên trái (hình 5). Tìm khoảng cách cực tiểu và cực đại giữa hai khối trong quá trình chuyển động tiếp theo của hệ.
 
-![Hình 5: Hai khối lập phương nối bằng lò xo trên mặt bàn ngang nhẵn chịu tác dụng lực F](public/kvant/1971-05/figures/scan-0037.jpg)
+![Hình 5: Hai khối lập phương nối bằng lò xo trên mặt bàn ngang nhẵn chịu tác dụng lực F](/public/kvant/1971-05/figures/scan-0037.jpg)
 
 *Lời giải.* Giả sử khoảng cách $$l$$ giữa hai khối đạt cực tiểu hoặc cực đại (ta gọi chung là «cực trị»). Khi đó cả hai khối chuyển động cùng một vận tốc $$v$$, và động năng của hệ bằng $$2\frac{mv^2}{2} = mv^2$$. Đồng thời, thế năng của hệ bằng thế năng của lò xo bị biến dạng, tức là $$\frac{kx^2}{2}$$, trong đó $$x$$ là độ biến dạng chiều dài lò xo ($$x$$ có thể dương — khi chiều dài lò xo $$l = l_0 - x < l_0$$, hoặc âm — khi $$l > l_0$$). Năng lượng toàn phần của hệ bằng tổng động năng và thế năng, tức là $$mv^2 + \frac{kx^2}{2}$$. Vì hệ nhận năng lượng này nhờ công của lực $$F$$, nên ta có thể viết
 
@@ -1079,7 +1079,7 @@ $$FL = mv^2 + \frac{kx^2}{2}. \qquad (*)$$
 
 $$L$$ là quãng đường mà khối bên trái đi được tính đến thời điểm chiều dài lò xo đạt cực trị (hình 6): $$L = S + \frac{l_0}{2} - \frac{l_0 - x}{2} = S + \frac{x}{2}$$ ($$S$$ là quãng đường đi được của khối tâm hệ).
 
-![Hình 6: Mối liên hệ giữa quãng đường L của khối bên trái, quãng đường S của khối tâm và độ nén x của lò xo](public/kvant/1971-05/figures/scan-0038.jpg)
+![Hình 6: Mối liên hệ giữa quãng đường L của khối bên trái, quãng đường S của khối tâm và độ nén x của lò xo](/public/kvant/1971-05/figures/scan-0038.jpg)
 
 Vận tốc $$v$$ của các khối bằng vận tốc của khối tâm hệ. Hệ chịu tác dụng của ngoại lực không đổi nên chuyển động nhanh dần đều với gia tốc $$a = \frac{F}{2m}$$. Do đó, nếu ký hiệu $$t$$ là thời gian kể từ lúc bắt đầu chuyển động đến khi chiều dài lò xo đạt cực trị, thì $$v = at$$ và $$L = \frac{at^2}{2} + \frac{x}{2}$$.
 
@@ -1101,7 +1101,7 @@ Như vậy, khoảng cách cực tiểu giữa hai vật bằng $$l_{\min} = l_0
 
 *Lời giải.* Máy ảnh lỗ kim là một chiếc hộp có đục một lỗ nhỏ. Trên tấm phim đặt trong máy ảnh, một chùm tia sáng rộng đi từ mỗi điểm của vật cần chụp sẽ rọi xuống (hình 7). Để con hổ trên ảnh hiện ra có vằn, các vệt sáng tạo bởi các tia đi từ những điểm gần nhất của hai vằn kế tiếp trên da hổ không được chồng lên nhau. Muốn vậy, phim phải cách lỗ một khoảng $$x$$ lớn hơn $$\frac{d}{\operatorname{tg}\alpha}$$.
 
-![Hình 7: Sơ đồ tạo ảnh hai vằn kề nhau trên da hổ qua máy ảnh lỗ kim](public/kvant/1971-05/figures/scan-0038.jpg)
+![Hình 7: Sơ đồ tạo ảnh hai vằn kề nhau trên da hổ qua máy ảnh lỗ kim](/public/kvant/1971-05/figures/scan-0038.jpg)
 
 Vì
 
@@ -1140,11 +1140,11 @@ Về nhà, Vasya quyết định làm các phép tính toán học, đặt bán 
 
 Vasya đã thực hiện những phép tính nào và cậu đi đến kết quả gì?
 
-![Hình 1: Quảng trường hình vuông ABCD với bồn hoa tròn ở giữa, đường đỏ AMC và đường xanh ADC](public/kvant/1971-05/figures/scan-0039.jpg)
+![Hình 1: Quảng trường hình vuông ABCD với bồn hoa tròn ở giữa, đường đỏ AMC và đường xanh ADC](/public/kvant/1971-05/figures/scan-0039.jpg)
 
-![Hình 2: Trường hợp không có bồn hoa, đường chéo AC](public/kvant/1971-05/figures/scan-0039.jpg)
+![Hình 2: Trường hợp không có bồn hoa, đường chéo AC](/public/kvant/1971-05/figures/scan-0039.jpg)
 
-![Hình 3: Trường hợp hình tròn nội tiếp hình vuông ABCD](public/kvant/1971-05/figures/scan-0039.jpg)
+![Hình 3: Trường hợp hình tròn nội tiếp hình vuông ABCD](/public/kvant/1971-05/figures/scan-0039.jpg)
 
 ## Ở đây chúng ta mất hay thừa nghiệm? {#bai-15}
 
@@ -1384,7 +1384,7 @@ Nhiều thí sinh, sau khi lập được hệ phương trình tìm $$B$$ và $$
 
 **5.** Gọi $$x$$ là góc cần tìm giữa hai đường sinh $$SA_1$$ và $$SB_1$$ mà theo đó mặt xung quanh của hình nón cắt hai tam giác $$OSA$$ và $$OSB$$ (xem hình vẽ): $$\angle ASB = \frac{\pi}{2}$$, $$\angle OSA = \alpha$$, $$\angle OSB = \beta$$, $$\angle OSA_1 = \angle OSB_1 = \varphi$$.
 
-![Hình minh họa bài 5: Hình nón tròn xoay đỉnh S, đường cao SO, và các tam giác OSA, OSB](public/kvant/1971-05/figures/scan-0045.jpg)
+![Hình minh họa bài 5: Hình nón tròn xoay đỉnh S, đường cao SO, và các tam giác OSA, OSB](/public/kvant/1971-05/figures/scan-0045.jpg)
 
 Tính côsin của góc $$A_1 OB_1$$ — góc phẳng của góc nhị diện tạo bởi hai mặt phẳng tam giác $$OSA$$ và $$OSB$$. Để làm điều này, ta tìm $$A_1 B_1^2$$ theo định lý côsin từ tam giác $$A_1 SB_1$$ và từ tam giác $$A_1 OB_1$$, rồi cho hai biểu thức bằng nhau. Ta thu được
 
@@ -1536,7 +1536,7 @@ còn từ tam giác vuông $$BEC$$:
 
 $$BE = BC\cos\alpha = a\cos\alpha.$$
 
-![Hình 1: Tam giác ABC với hai đường cao AD, CE và BC = a, BA = b, DE/AC = k](public/kvant/1971-05/figures/scan-0047.jpg)
+![Hình 1: Tam giác ABC với hai đường cao AD, CE và BC = a, BA = b, DE/AC = k](/public/kvant/1971-05/figures/scan-0047.jpg)
 
 Từ tam giác $$BDE$$ theo định lý côsin ta tìm được độ dài đoạn $$ED$$:
 
@@ -1562,13 +1562,13 @@ Trong bài toán này, khó khăn chính là chọn ẩn phụ hợp lý. Việc
 
 **4.** Xét các đa giác thu được khi cắt tứ diện bởi hai mặt phẳng đã cho (hình 2). Không khó để chứng minh rằng tứ giác $$EFGH$$ và tứ giác $$KLMN$$ đều là các hình chữ nhật.
 
-![Hình 2: Tứ diện đều ABCD với hai thiết diện EFGH và KLMN song song với AB và CD](public/kvant/1971-05/figures/scan-0048.jpg)
+![Hình 2: Tứ diện đều ABCD với hai thiết diện EFGH và KLMN song song với AB và CD](/public/kvant/1971-05/figures/scan-0048.jpg)
 
 Hãy trải phẳng góc nhị diện giữa hai mặt phẳng $$ABC$$ và $$ACD$$ (hình 3), rồi ký hiệu độ dài đoạn $$EF$$ là $$x$$ và độ dài đoạn $$LM$$ là $$y$$. Vì cả hai tam giác $$ABC$$ và $$ACD$$ đều là tam giác đều, còn các cạnh của hai hình chữ nhật $$EFGH$$ và $$KLMN$$ lần lượt song song với $$AB$$ và $$CD$$, nên đoạn $$KL$$ sẽ là phần kéo dài của đoạn $$LM$$, còn đoạn $$FG$$ là phần kéo dài của đoạn $$EF$$. Nếu gọi cạnh của tứ diện đều là $$a$$ thì hiển nhiên $$FG = a - x$$ và $$KL = a - y$$. Dễ thấy hai hình thang $$EFLK$$ và $$FGML$$ có chiều cao bằng nhau. Hãy tìm chiều cao đó. Chiều cao $$h$$ của hình thang $$EFLK$$ bằng hiệu các đường cao của hai tam giác đều $$EFC$$ và $$KLC$$, do đó
 
 $$h = x\frac{\sqrt{3}}{2} - (a - y)\frac{\sqrt{3}}{2} = \frac{\sqrt{3}}{2}(x + y - a).$$
 
-![Hình 3: Hình trải phẳng hai mặt kề ABC và ACD của tứ diện đều](public/kvant/1971-05/figures/scan-0048.jpg)
+![Hình 3: Hình trải phẳng hai mặt kề ABC và ACD của tứ diện đều](/public/kvant/1971-05/figures/scan-0048.jpg)
 
 Tính diện tích của hai hình thang nói trên. Diện tích hình thang $$EFLK$$ bằng
 
@@ -1665,7 +1665,7 @@ Nói đôi điều về chính các định luật. Có thể phát biểu chún
 
 Ý nghĩa vectơ của định luật là hết sức quan trọng: chính tổng vectơ của các lực phải bằng không (hình 1), và chính vectơ vận tốc mới giữ nguyên trong trường hợp này: vận tốc không đổi cả về độ lớn lẫn hướng.
 
-![Hình 1: Tổng vectơ của ba lực bằng không nên vectơ vận tốc không đổi cả về độ lớn lẫn hướng](public/kvant/1971-05/figures/scan-0050.jpg)
+![Hình 1: Tổng vectơ của ba lực bằng không nên vectơ vận tốc không đổi cả về độ lớn lẫn hướng](/public/kvant/1971-05/figures/scan-0050.jpg)
 
 Nếu hợp lực của tất cả các lực tác dụng lên vật $$\vec{R} = \sum\vec{F}$$ khác không, thì nhất thiết sẽ xuất hiện gia tốc tỷ lệ thuận với hợp lực đó và tỷ lệ nghịch với khối lượng $$m$$ của vật:
 
@@ -1673,21 +1673,21 @@ $$\vec{a} = \frac{\sum\vec{F}}{m}.$$
 
 Đây chính là *định luật II Newton*. Và một lần nữa, tính chất vectơ của nó rất quan trọng: đẳng thức vectơ $$\vec{a} = \frac{\sum\vec{F}}{m}$$ có nghĩa là gia tốc tổng hợp không chỉ tỷ lệ với hợp lực tác dụng lên vật, mà còn cùng hướng với hợp lực đó. Tất nhiên cũng có thể hiểu rằng: mỗi lực gây ra một gia tốc riêng cùng hướng với nó, và gia tốc tổng hợp bằng tổng vectơ của các gia tốc ấy (hình 2).
 
-![Hình 2: Cộng lực và cộng gia tốc theo quy tắc hình bình hành](public/kvant/1971-05/figures/scan-0050.jpg)
+![Hình 2: Cộng lực và cộng gia tốc theo quy tắc hình bình hành](/public/kvant/1971-05/figures/scan-0050.jpg)
 
 Cần nhớ rằng cùng hướng với lực là *gia tốc*, chứ không phải vận tốc — vận tốc nói chung có thể hướng tùy ý tùy thuộc vào chuyển động trước đó của vật. Ví dụ, khi một hòn đá bay lên do bị ném xiên góc với phương ngang, vận tốc của nó liên tục thay đổi cả độ lớn lẫn hướng, trong khi trọng lực $$\vec{P} = m\vec{g}$$ gây ra sự thay đổi đó và gia tốc rơi tự do $$\vec{g}$$ thực tế không đổi (hình 3).
 
-![Hình 3: Chuyển động ném xiên: vận tốc v thay đổi liên tục trong khi trọng lực P và gia tốc rơi tự do g luôn hướng thẳng đứng xuống dưới](public/kvant/1971-05/figures/scan-0051.jpg)
+![Hình 3: Chuyển động ném xiên: vận tốc v thay đổi liên tục trong khi trọng lực P và gia tốc rơi tự do g luôn hướng thẳng đứng xuống dưới](/public/kvant/1971-05/figures/scan-0051.jpg)
 
 *Định luật III Newton* khẳng định rằng mọi lực trong cơ học đều là lực tương tác giữa các vật, bằng nhau về độ lớn, ngược chiều nhau và đặt vào các vật khác nhau (hình 4). Điểm sau cùng này đôi khi bị lãng quên, chẳng hạn có người khẳng định một vật đứng trên mặt đất được cân bằng theo định luật III Newton nhờ hai lực tác dụng lên nó: trọng lực $$\vec{P}$$ và phản lực của mặt tựa $$\vec{N}$$ (hình 5). Thực tế, sự bằng nhau giữa hai lực này chẳng liên quan gì đến định luật III Newton và, như chúng ta sẽ sớm thấy, thậm chí có thể không đúng.
 
-![Hình 4: Lực tương tác giữa hai quả cầu tích điện trái dấu đặt vào hai vật khác nhau](public/kvant/1971-05/figures/scan-0051.jpg)
+![Hình 4: Lực tương tác giữa hai quả cầu tích điện trái dấu đặt vào hai vật khác nhau](/public/kvant/1971-05/figures/scan-0051.jpg)
 
-![Hình 5: Vật đứng trên mặt đất chịu trọng lực P và phản lực N (cả hai đều đặt vào vật)](public/kvant/1971-05/figures/scan-0051.jpg)
+![Hình 5: Vật đứng trên mặt đất chịu trọng lực P và phản lực N (cả hai đều đặt vào vật)](/public/kvant/1971-05/figures/scan-0051.jpg)
 
 Tuy nhiên, theo định luật III Newton, mỗi lực trong hai lực ấy đều có một «cặp» của riêng nó, bằng nhau về độ lớn, ngược chiều và đặt vào vật kia — trong trường hợp của chúng ta là đặt vào Trái Đất: phản lực của mặt tựa $$\vec{N}$$ ghép cặp với áp lực $$\vec{N}'$$ của vật lên mặt đất; trọng lực $$\vec{P}$$ (lực Trái Đất hút vật) ghép cặp với lực $$\vec{P}'$$ mà vật hút Trái Đất (hình 6).
 
-![Hình 6: Các cặp lực và phản lực theo định luật III Newton: N và N', P và P'](public/kvant/1971-05/figures/scan-0051.jpg)
+![Hình 6: Các cặp lực và phản lực theo định luật III Newton: N và N', P và P'](/public/kvant/1971-05/figures/scan-0051.jpg)
 
 Bây giờ hãy xem xét cách giải bài toán.
 
@@ -1703,13 +1703,13 @@ thứ tư — viết định luật II Newton cho từng vật, riêng cho mỗi
 
 thứ năm — giải hệ phương trình đã lập để tìm các ẩn số.
 
-![Hình 7: Chiếu lực F lên hai trục tọa độ x và y](public/kvant/1971-05/figures/scan-0052.jpg)
+![Hình 7: Chiếu lực F lên hai trục tọa độ x và y](/public/kvant/1971-05/figures/scan-0052.jpg)
 
 Hãy xét một vài ví dụ.
 
 **1.** Tìm lực căng các sợi dây và gia tốc của các vật trong hệ chỉ ra ở hình 8. Coi dây không dãn, bỏ qua lực cản, khối lượng ròng rọc và khối lượng dây.
 
-![Hình 8: Hệ ba vật m₁ = 2 kg, m₂ = 0,5 kg, m₃ = 2,5 kg treo qua ròng rọc](public/kvant/1971-05/figures/scan-0052.jpg)
+![Hình 8: Hệ ba vật m₁ = 2 kg, m₂ = 0,5 kg, m₃ = 2,5 kg treo qua ròng rọc](/public/kvant/1971-05/figures/scan-0052.jpg)
 
 Trước hết hãy xét xem những lực nào tác dụng lên từng vật. Thứ nhất, đó là trọng lực $$P = mg$$. Nếu lấy $$g = 10\text{ m/s}^2$$ thì $$P_1 = 20\text{ N}$$, $$P_2 = 5\text{ N}$$, $$P_3 = 25\text{ N}$$.
 
@@ -1721,7 +1721,7 @@ Tương tự đối với ròng rọc: nói một cách chặt chẽ, chỉ có 
 
 Vẽ các lực tác dụng lên từng vật (hình 9), ta thử xác định hướng và tính chất chuyển động.
 
-![Hình 9: Sơ đồ lực và trục tọa độ x cho từng vật trong hệ ở hình 8](public/kvant/1971-05/figures/scan-0052.jpg)
+![Hình 9: Sơ đồ lực và trục tọa độ x cho từng vật trong hệ ở hình 8](/public/kvant/1971-05/figures/scan-0052.jpg)
 
 Phần bên phải của hệ nặng hơn nên các vật $$m_2$$ và $$m_3$$ sẽ đi xuống, còn vật $$m_1$$ đi lên. Chuyển động sẽ là nhanh dần đều với cùng gia tốc đối với tất cả các vật, vì phần trọng lượng trội hơn ở bên phải khi không có lực cản và dây không dãn tương đương với một hợp lực không đổi tác dụng lên toàn hệ, theo định luật II Newton phải gây ra một gia tốc không đổi.
 
@@ -1753,13 +1753,13 @@ Tất nhiên, ta cũng có thể chọn chiều các trục theo cách khác, ch
 
 **2.** Tìm gia tốc, áp lực của vật lên mặt phẳng nghiêng và lực ma sát (hình 10). Hệ số ma sát $$k = 0{,}2$$. Lực $$F = 10\text{ N}$$ hướng thẳng đứng lên trên.
 
-![Hình 10: Vật khối lượng m = 2 kg trên mặt phẳng nghiêng góc α = 30° chịu lực F = 10 N thẳng đứng lên trên](public/kvant/1971-05/figures/scan-0053.jpg)
+![Hình 10: Vật khối lượng m = 2 kg trên mặt phẳng nghiêng góc α = 30° chịu lực F = 10 N thẳng đứng lên trên](/public/kvant/1971-05/figures/scan-0053.jpg)
 
 Tác dụng lên vật có bốn lực: lực $$F$$ hướng lên, trọng lực $$P$$ hướng xuống, phản lực mặt tựa $$N$$ vuông góc với mặt phẳng nghiêng và lực ma sát $$f_{\text{ms}}$$ — lực này chỉ biết được hướng sau khi xác định hướng chuyển động của vật. Trong những trường hợp tương tự, người ta thường ước lượng xem nếu không có ma sát thì vật sẽ chuyển động về phía nào dưới tác dụng của tất cả các lực còn lại, trong trường hợp này là dưới tác dụng của các lực $$F$$, $$P$$ và $$N$$ (hình 11a). Lực ma sát rõ ràng không thể làm đổi hướng chuyển động mà chỉ có thể làm giảm vận tốc hoặc làm vật dừng hẳn.
 
 Có thể giả thiết rằng vật sẽ trượt lên trên hoặc xuống dưới dọc theo mặt phẳng nghiêng. Để tìm hướng chuyển động, ta chọn hai trục: trục $$x$$ hướng dọc theo mặt phẳng nghiêng xuống dưới, trục $$y$$ vuông góc với mặt phẳng nghiêng hướng lên (hình 11b). Phân tích các lực $$F$$, $$P$$ và $$N$$ theo hai trục này$$^*$$, ta thấy dọc theo mặt phẳng nghiêng vật chỉ có thể trượt xuống dưới vì trong hai lực tác dụng dọc theo mặt phẳng thì $$P\sin\alpha$$ lớn hơn $$F\sin\alpha$$. Do đó lực ma sát chỉ có thể hướng lên trên dọc theo mặt phẳng nghiêng.
 
-![Hình 11a, b: Sơ đồ lực và phép chiếu các lực lên hệ trục x, y dọc theo và vuông góc với mặt phẳng nghiêng](public/kvant/1971-05/figures/scan-0053.jpg)
+![Hình 11a, b: Sơ đồ lực và phép chiếu các lực lên hệ trục x, y dọc theo và vuông góc với mặt phẳng nghiêng](/public/kvant/1971-05/figures/scan-0053.jpg)
 
 > *) Nhân tiện lưu ý rằng khi đã phân tích một lực theo các trục thì cần nhớ là nó đã được thay thế bằng các lực thành phần; vì vậy có thể gạch chéo lực đó trên hình vẽ để không xét lại nữa, hoặc vẽ một hình mới chỉ gồm các lực «đã phân tích».
 
@@ -1791,7 +1791,7 @@ $$a = \frac{(P - F)\sin\alpha - f_{\text{ms}}}{m} = \frac{(20 - 10) \cdot 0{,}5 
 
 **3.** Trong một tên lửa người ta lắp một chiếc cân lò xo trên đó có đặt một khối gỗ. Trước khi phóng, cân chỉ $$10\text{ N}$$. Trong khi bay, ban đầu cân chỉ $$30\text{ N}$$, sau đó $$10\text{ N}$$, $$5\text{ N}$$, $$0\text{ N}$$. Có thể nói gì về gia tốc và hướng chuyển động của tên lửa tại các thời điểm đó?
 
-![Hình 12: Khối gỗ đặt trên cân lò xo trong tên lửa đang bay với gia tốc a](public/kvant/1971-05/figures/scan-0054.jpg)
+![Hình 12: Khối gỗ đặt trên cân lò xo trong tên lửa đang bay với gia tốc a](/public/kvant/1971-05/figures/scan-0054.jpg)
 
 Trước hết hãy phân tích các lực. Tác dụng lên khối gỗ có hai lực: trọng lực $$P$$ và phản lực mặt tựa $$N$$ (hình 12). Khi tên lửa không có gia tốc thẳng đứng (chẳng hạn trước khi phóng), hai lực này bằng nhau. Trong trường hợp của chúng ta $$P = N = 10\text{ N}$$.
 
@@ -1817,7 +1817,7 @@ Vấn đề nằm ở chỗ ta mới chỉ tìm được gia tốc, chứ không
 
 **4.** Một quả cầu nhỏ khối lượng $$m$$ treo trên sợi dây dài $$R$$ được kéo lệch sang bên đến vị trí nằm ngang rồi thả ra (hình 13). Xác định lực căng dây và gia tốc của quả cầu khi sợi dây hợp với phương ngang một góc $$\alpha$$. Tìm quy luật biến đổi của lực căng dây, vận tốc và gia tốc của quả cầu theo góc $$\alpha$$. Bỏ qua các lực cản.
 
-![Hình 13: Quả cầu khối lượng m treo trên dây dài R được thả ra từ vị trí nằm ngang](public/kvant/1971-05/figures/scan-0055.jpg)
+![Hình 13: Quả cầu khối lượng m treo trên dây dài R được thả ra từ vị trí nằm ngang](/public/kvant/1971-05/figures/scan-0055.jpg)
 
 Để giải bài toán, ta sử dụng đúng phương pháp như trước: vẽ các lực tác dụng lên hình, dự đoán hướng và tính chất chuyển động, chọn các trục tọa độ và chiếu các lực lên đó, rồi viết phương trình chuyển động.
 
@@ -1825,15 +1825,15 @@ Tác dụng lên quả cầu có hai lực: trọng lực $$P$$ và lực căng 
 
 Ta chọn một trục ($$x$$) hướng theo tiếp tuyến với quỹ đạo, trục thứ hai ($$y$$) vuông góc với nó — hướng dọc theo bán kính về phía tâm. Chiếu các lực lên hai trục, ta thấy dọc theo trục $$x$$ có lực $$P\cos\alpha$$, dọc theo trục $$y$$ có các lực $$T$$ và $$P\sin\alpha$$.
 
-![Hình 14: Phân tích trọng lực P theo trục tiếp tuyến x và trục pháp tuyến y](public/kvant/1971-05/figures/scan-0056.jpg)
+![Hình 14: Phân tích trọng lực P theo trục tiếp tuyến x và trục pháp tuyến y](/public/kvant/1971-05/figures/scan-0056.jpg)
 
 Lực $$P\cos\alpha$$ gây ra cái gọi là gia tốc tiếp tuyến $$a_t$$, làm thay đổi độ lớn của vận tốc. $$a_t$$ là một vectơ hướng giống như $$P\cos\alpha$$ dọc theo tiếp tuyến với quỹ đạo chuyển động của quả cầu (hình 15).
 
-![Hình 15: Gia tốc tiếp tuyến aₜ và gia tốc pháp tuyến (hướng tâm) aₙ của quả cầu](public/kvant/1971-05/figures/scan-0056.jpg)
+![Hình 15: Gia tốc tiếp tuyến aₜ và gia tốc pháp tuyến (hướng tâm) aₙ của quả cầu](/public/kvant/1971-05/figures/scan-0056.jpg)
 
 Hợp lực của hai lực $$T$$ và $$P\sin\alpha$$ gây ra cho quả cầu gia tốc hướng tâm (pháp tuyến) làm thay đổi phương chiều của vận tốc (hình 16).
 
-![Hình 16: Vectơ vận tốc v tại các vị trí khác nhau trên quỹ đạo cung tròn](public/kvant/1971-05/figures/scan-0056.jpg)
+![Hình 16: Vectơ vận tốc v tại các vị trí khác nhau trên quỹ đạo cung tròn](/public/kvant/1971-05/figures/scan-0056.jpg)
 
 Viết định luật II Newton cho chuyển động dọc theo trục $$x$$ và trục $$y$$, ta được:
 
@@ -1851,17 +1851,17 @@ $$mgh = \frac{mv^2}{2}, \qquad (3)$$
 
 trong đó $$h = R\sin\alpha$$ (hình 17). Từ đó $$v = \sqrt{2gh} = \sqrt{2gR\sin\alpha}$$ và $$a_n = \frac{2gR\sin\alpha}{R} = 2g\sin\alpha$$.
 
-![Hình 17: Xác định độ cao hạ xuống h = R sin α của quả cầu](public/kvant/1971-05/figures/scan-0056.jpg)
+![Hình 17: Xác định độ cao hạ xuống h = R sin α của quả cầu](/public/kvant/1971-05/figures/scan-0056.jpg)
 
 Vận tốc $$v$$ và gia tốc hướng tâm $$a_n$$ bằng không ở vị trí cao nhất ($$\sin\alpha = 0$$) và đạt cực đại ở vị trí thấp nhất ($$\alpha = 90^\circ$$, $$\sin\alpha = 1$$).
 
 Gia tốc tiếp tuyến $$a_t$$ ngược lại, có giá trị lớn nhất khi bắt đầu chuyển động ở trên cao ($$\cos\alpha = 1$$) và bằng không khi dây ở vị trí thẳng đứng ($$\cos\alpha = 0$$). Sau khi quả cầu đi qua điểm thấp nhất của quỹ đạo, $$a_t$$ trở nên âm ($$\cos\alpha < 0$$). Nó hướng ngược chiều vận tốc (hình 18) và làm giảm vận tốc (nhân tiện, điều này cũng thấy rõ từ định luật bảo toàn năng lượng — $$h$$ trong công thức $$(3)$$ giảm đi).
 
-![Hình 18: Chiều của vectơ vận tốc v và gia tốc tiếp tuyến aₜ trước và sau điểm thấp nhất](public/kvant/1971-05/figures/scan-0057.jpg)
+![Hình 18: Chiều của vectơ vận tốc v và gia tốc tiếp tuyến aₜ trước và sau điểm thấp nhất](/public/kvant/1971-05/figures/scan-0057.jpg)
 
 Chúng ta đã tìm được độ lớn của vận tốc, gia tốc tiếp tuyến và gia tốc hướng tâm tại góc $$\alpha$$ tùy ý, cũng như quy luật biến đổi của chúng theo sự thay đổi của góc này. Ta cũng biết hướng của chúng ở mọi thời điểm ($$\vec{a}_t$$ và $$\vec{v}$$ theo tiếp tuyến, $$\vec{a}_n$$ theo bán kính). Bây giờ còn có thể xác định gia tốc toàn phần, bằng tổng vectơ của gia tốc tiếp tuyến và gia tốc hướng tâm ($$\vec{a}_t + \vec{a}_n$$) (hình 19).
 
-![Hình 19: Tổng hợp gia tốc toàn phần a = aₜ + aₙ](public/kvant/1971-05/figures/scan-0057.jpg)
+![Hình 19: Tổng hợp gia tốc toàn phần a = aₜ + aₙ](/public/kvant/1971-05/figures/scan-0057.jpg)
 
 Lực căng dây và quy luật biến đổi của nó theo góc không khó để tìm từ phương trình $$(2)$$: $$T = P\sin\alpha + ma_n$$.
 
@@ -1881,11 +1881,11 @@ Hãy thử tự giải các bài toán sau đây:
 
 **4.** Giải bài toán tương tự bài 3 nhưng có thay đổi sau: thay vì vật $$m_2$$ là hai vật $$m_2 = 2\text{ kg}$$ và $$m_3 = 5\text{ kg}$$ nối với nhau bằng sợi dây (hình 22); hệ số ma sát của vật thứ hai là $$k_2 = 0{,}1$$, của vật thứ ba là $$k_3 = 0{,}05$$. Ngoài ra cần xác định lực căng sợi dây nối giữa vật thứ hai và vật thứ ba.
 
-![Hình 20: Bài tập tự giải 1 — lực F hợp với mặt phẳng nghiêng góc β = 45°](public/kvant/1971-05/figures/scan-0057.jpg)
+![Hình 20: Bài tập tự giải 1 — lực F hợp với mặt phẳng nghiêng góc β = 45°](/public/kvant/1971-05/figures/scan-0057.jpg)
 
-![Hình 21: Bài tập tự giải 3 — hệ hai vật m₁ = 4,5 kg và m₂ = 7 kg qua ròng rọc trên mặt phẳng nghiêng α = 30°](public/kvant/1971-05/figures/scan-0057.jpg)
+![Hình 21: Bài tập tự giải 3 — hệ hai vật m₁ = 4,5 kg và m₂ = 7 kg qua ròng rọc trên mặt phẳng nghiêng α = 30°](/public/kvant/1971-05/figures/scan-0057.jpg)
 
-![Hình 22: Bài tập tự giải 4 — hệ ba vật m₁ = 4,5 kg, m₂ = 2 kg, m₃ = 5 kg](public/kvant/1971-05/figures/scan-0057.jpg)
+![Hình 22: Bài tập tự giải 4 — hệ ba vật m₁ = 4,5 kg, m₂ = 2 kg, m₃ = 5 kg](/public/kvant/1971-05/figures/scan-0057.jpg)
 
 *(Đáp số ở trang 64.)*
 
@@ -1974,13 +1974,13 @@ Cuối cùng xin gửi tới các bạn địa chỉ của MMT: Moskva, E-43, Ni
 
 **3.** Cách xếp cần tìm được chỉ ra trên hình 1.
 
-![Hình 1: Cách xếp ba vòng dây đan vào nhau](public/kvant/1971-05/figures/scan-0059.jpg)
+![Hình 1: Cách xếp ba vòng dây đan vào nhau](/public/kvant/1971-05/figures/scan-0059.jpg)
 
 **4.** $$7\,375\,428\,413 : 125\,473 = 58\,781.$$
 
 **5.** Cách xếp lại các que diêm được chỉ ra trên hình 2.
 
-![Hình 2: Cách xếp lại các que diêm để được XXII / VII = π ≈ 3,14...](public/kvant/1971-05/figures/scan-0059.jpg)
+![Hình 2: Cách xếp lại các que diêm để được XXII / VII = π ≈ 3,14...](/public/kvant/1971-05/figures/scan-0059.jpg)
 
 
 ## Đáp số, hướng dẫn và lời giải {#bai-21}
@@ -2011,19 +2011,19 @@ khi $$x < -h_0$$.
 
 Đồ thị thế năng được chỉ ra trên hình 4. Hằng số $$C$$ được chọn sao cho $$U(0) = 0$$. Có thể thấy rõ $$x = 0$$ là vị trí cân bằng bền.
 
-![Hình 1: Đồ thị thế năng U(x) với các mức năng lượng E₁, E₂ và U₀](public/kvant/1971-05/figures/scan-0060.jpg)
+![Hình 1: Đồ thị thế năng U(x) với các mức năng lượng E₁, E₂ và U₀](/public/kvant/1971-05/figures/scan-0060.jpg)
 
-![Hình 2: Đồ thị lực F(x) ứng với bài 2](public/kvant/1971-05/figures/scan-0060.jpg)
+![Hình 2: Đồ thị lực F(x) ứng với bài 2](/public/kvant/1971-05/figures/scan-0060.jpg)
 
-![Hình 3: Đồ thị lực F(x) tác dụng lên khối lập phương nổi](public/kvant/1971-05/figures/scan-0060.jpg)
+![Hình 3: Đồ thị lực F(x) tác dụng lên khối lập phương nổi](/public/kvant/1971-05/figures/scan-0060.jpg)
 
-![Hình 4: Đồ thị thế năng U(x) của khối lập phương nổi](public/kvant/1971-05/figures/scan-0060.jpg)
+![Hình 4: Đồ thị thế năng U(x) của khối lập phương nổi](/public/kvant/1971-05/figures/scan-0060.jpg)
 
 ### Về bài «Hình trăng khuyết Hippocrates»
 
 **Bài tập 1.** Đáp án rõ ràng ngay khi quan sát hình vẽ.
 
-![Hình minh họa bài tập 1: Hình trăng khuyết Hippocrates](public/kvant/1971-05/figures/scan-0061.jpg)
+![Hình minh họa bài tập 1: Hình trăng khuyết Hippocrates](/public/kvant/1971-05/figures/scan-0061.jpg)
 
 **Bài tập 2b.** Xét tam giác $$BFC$$. Vẽ thêm các đoạn phụ $$BD$$, $$DC$$ và $$FD$$ (xem hình 8b trong bài). Dễ dàng chứng minh hai đường thẳng $$BF$$ và $$DC$$ song song. Do đó diện tích hai tam giác $$BFC$$ và $$BFD$$ bằng nhau. Chỉ còn việc tính tỷ số diện tích hình tròn đi qua các điểm $$B, F, D$$ với diện tích tam giác $$BFD$$.
 
@@ -2039,9 +2039,9 @@ khi $$x < -h_0$$.
 
 **1.** Parabol $$y = ax^2$$ nhận được từ parabol $$y = x^2$$ bằng phép co/dãn dọc theo trục $$Ox$$ với hệ số $$\frac{1}{\sqrt{a}}$$. Khi đó các đường thẳng biến thành các đường thẳng cắt trục tung tại đúng điểm cũ (xem hình 1). Do đó các vạch chia $$p$$ có thể đặt ở đúng độ cao như trước, tức là tại các điểm có tung độ $$p^2$$ và hoành độ lần lượt là $$\pm p_i \sqrt{a}$$.
 
-![Hình 1: Toán đồ nhân trên các parabol y = x² và y = ax²](public/kvant/1971-05/figures/scan-0061.jpg)
+![Hình 1: Toán đồ nhân trên các parabol y = x² và y = ax²](/public/kvant/1971-05/figures/scan-0061.jpg)
 
-![Hình 2: Hình vẽ chứng minh toán đồ trên parabol y = x²](public/kvant/1971-05/figures/scan-0061.jpg)
+![Hình 2: Hình vẽ chứng minh toán đồ trên parabol y = x²](/public/kvant/1971-05/figures/scan-0061.jpg)
 
 **2.** *Chứng minh toán đồ cho parabol $$y = x^2$$.* Giả sử ta muốn tính $$m \times n$$. Để làm điều này ta nối điểm $$A$$ có tọa độ $$(-m, m^2)$$ (hình 2) với điểm $$B$$ có tọa độ $$(n, n^2)$$. Để xác định, giả sử $$m < n$$. Từ các điểm $$A$$ và $$B$$ hạ các đường vuông góc xuống trục hoành và qua $$A$$ kẻ đường thẳng song song với trục hoành. Rõ ràng $$EF = CN = m^2$$, nên $$BC = BN - CN = n^2 - m^2$$. Hai tam giác $$ADE$$ và $$ABC$$ đồng dạng với tỷ số đồng dạng bằng
 
@@ -2251,7 +2251,7 @@ $$\left(\frac{4}{7}, \frac{5}{7}\right), \quad \left(\frac{2}{7}, \frac{6}{7}\ri
 
 *A. V. Altykis · Góc nhà sưu tầm · Kvant 1971, số 5 · Bìa 3*
 
-![Ảnh tem bưu chính và nhãn bao diêm kỷ niệm các nhà toán học Nga: P. L. Chebyshev, A. M. Lyapunov, A. A. Markov, V. A. Steklov](public/kvant/1971-05/figures/scan-0064_a.jpg)
+![Ảnh tem bưu chính và nhãn bao diêm kỷ niệm các nhà toán học Nga: P. L. Chebyshev, A. M. Lyapunov, A. A. Markov, V. A. Steklov](/public/kvant/1971-05/figures/scan-0064_a.jpg)
 
 Năm 1946, nhân dịp kỷ niệm 125 năm ngày sinh nhà toán học và cơ học vĩ đại người Nga Pafnuty Lvovich Chebyshev, một bộ tem bưu chính gồm hai mẫu do họa sĩ E. Bulanova vẽ đã được phát hành. Một trong hai mẫu đó được chúng tôi giới thiệu trên hình minh họa.
 
@@ -2275,7 +2275,7 @@ P. L. Chebyshev là người sáng lập và truyền cảm hứng cho trường
 
 **Giá 30 kôpếch · Chỉ số đặt báo 70465**
 
-![Ảnh ghép các bìa tạp chí Kvant năm 1970](public/kvant/1971-05/figures/scan-0064_b.jpg)
+![Ảnh ghép các bìa tạp chí Kvant năm 1970](/public/kvant/1971-05/figures/scan-0064_b.jpg)
 
 Đang tiếp tục nhận đặt báo dài hạn cho nửa cuối năm 1971 đối với tạp chí khoa học phổ thông về vật lý và toán học *«Kvant»*.
 

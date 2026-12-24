@@ -55,7 +55,7 @@ Thiết bị vào và ra dùng cho việc «giao tiếp» giữa con người v�
 
 Ta có thể hình dung về mối liên hệ giữa các thiết bị vừa nêu qua hình 1, mô tả cái gọi là sơ đồ khối của máy tính.
 
-![Hình 1: Sơ đồ khối của máy tính điện tử gồm bộ điều khiển, bộ số học, bộ nhớ, thiết bị vào và thiết bị ra](public/kvant/1971-10/figures/scan-0001.jpg)
+![Hình 1: Sơ đồ khối của máy tính điện tử gồm bộ điều khiển, bộ số học, bộ nhớ, thiết bị vào và thiết bị ra](/public/kvant/1971-10/figures/scan-0001.jpg)
 
 Bộ nhớ của máy gồm một số lớn (ta ký hiệu là $$N$$) các *ô* giống hệt nhau, được đánh số liên tiếp từ $$0$$ đến $$N - 1$$. Số hiệu của một ô được gọi là *địa chỉ* của nó. Mỗi ô chứa một số lượng chữ số nhị phân nhất định, tức là có thể đặt vào đó một tập hợp các số không và số một, cái gọi là *từ máy*.
 
@@ -96,7 +96,7 @@ $$4005:\ 77$$
 
 Ngoài các ô nhớ nêu trên, chương trình còn sử dụng các ô $$1701\text{–}1704$$, dùng để ghi và lưu giữ các kết quả trung gian. Mã $$77$$ trong ô $$4005$$, nơi quyền điều khiển chuyển tới sau khi thực hiện lệnh chia, biểu thị thao tác dừng máy (ở vị trí các địa chỉ của lệnh này, theo quy ước nêu trên, ta đặt các số không). Trên hình 2 cho thấy lệnh đầu tiên của chương trình trông như thế nào trong ô nhớ của máy. (Hãy so sánh kỹ hơn hai cách ghi, và bạn sẽ không còn chỗ nào chưa rõ về hệ «nhị phân-bát phân» nữa.)
 
-![Hình 2: Biểu diễn nhị phân 45 bit của lệnh đầu tiên trong ô nhớ gồm mã lệnh, địa chỉ I, địa chỉ II và địa chỉ III](public/kvant/1971-10/figures/scan-0003.jpg)
+![Hình 2: Biểu diễn nhị phân 45 bit của lệnh đầu tiên trong ô nhớ gồm mã lệnh, địa chỉ I, địa chỉ II và địa chỉ III](/public/kvant/1971-10/figures/scan-0003.jpg)
 
 Để thực hiện chương trình, cần nạp nó vào bộ nhớ, nạp các giá trị số vào những ô dành cho chúng và đưa vào bộ đếm lệnh địa chỉ $$4000$$ của ô bắt đầu chương trình.
 
@@ -190,7 +190,7 @@ $$\text{stop}$$
 
 Bạn hãy thử làm bài tập sau: lập một chương trình vòng lặp để tính lũy thừa tùy ý $$y = x^n$$, giả sử rằng số $$n$$ chưa biết trước được ghi trong một ô nhớ nào đó có thể là bất kỳ số nguyên dương nào.
 
-![Hình 3: Một phần biểu mẫu phân bổ bộ nhớ cho chương trình vòng lặp](public/kvant/1971-10/figures/scan-0005.jpg)
+![Hình 3: Một phần biểu mẫu phân bổ bộ nhớ cho chương trình vòng lặp](/public/kvant/1971-10/figures/scan-0005.jpg)
 
 Để máy có thể thực hiện chương trình, ta cần dịch chương trình sang ngôn ngữ máy, hay như người ta nói, *mã hóa* nó.
 
@@ -219,7 +219,7 @@ trong đó $$S_1 = \frac{1}{2}ABC$$ là quãng đường sóng trực tiếp đi
 
 Năng lượng của sóng đàn hồi khi truyền qua các lớp đá của Trái Đất bị hấp thụ một phần. Tỷ lệ năng lượng bị hấp thụ phụ thuộc vào tần số dao động của sóng. Khi nổ sẽ hình thành các sóng tần số hạ âm (dưới $$16\ \text{Hz}$$) và âm thanh (từ $$16\ \text{Hz}$$ đến $$20\,000\ \text{Hz}$$). Các sóng ở những tần số này bị các lớp đá hấp thụ tương đối ít, và chính điều đó quyết định việc sử dụng chúng trong thăm dò địa chấn.
 
-![Hình 4: Sơ đồ nguyên lý của thăm dò địa chấn](public/kvant/1971-10/figures/scan-0007.jpg)
+![Hình 4: Sơ đồ nguyên lý của thăm dò địa chấn](/public/kvant/1971-10/figures/scan-0007.jpg)
 
 Thăm dò địa chấn được áp dụng thành công để nghiên cứu cấu trúc đáy biển. Nhưng các vụ nổ trong nước lại nguy hiểm đối với đời sống sinh vật biển và gây thiệt hại không thể khắc phục cho nguồn lợi thủy sản. Vì vậy trong thăm dò địa chấn trên biển, người ta buộc phải cho nổ thưa và cách xa nhau, điều đó gây khó khăn cho việc thu thập số liệu chi tiết về cấu trúc của một vùng nào đó.
 
@@ -231,7 +231,7 @@ Trong những năm gần đây đã phát triển một phương pháp nghiên c
 
 Phóng điện xảy ra nếu ta nối một nguồn điện áp cao vào hai điện cực nhúng trong nước. Nguồn đó có thể là một bộ tụ điện được nạp tới điện áp cao. Giữa hai điện cực sẽ bùng phát một hồ quang điện với dòng điện vài chục nghìn ampe. Bộ tụ điện khi đó phóng điện, và năng lượng tích trữ trong nó, đạt tới vài chục kilôjun, được giải phóng dưới dạng nhiệt và ánh sáng trong một khoảng thời gian ngắn (bằng khoảng $$0{,}00015\ \text{giây}$$) trong không gian giữa các điện cực. Năng lượng này đủ lớn và tương đương với năng lượng giải phóng khi nổ vài gam trinitrotoluen (TNT — một trong những chất nổ phổ biến nhất). Nhiệt lượng tỏa ra khiến chất lỏng trong khoảng giữa hai điện cực nhanh chóng hóa hơi; hơi giãn nở và kích thích sóng trong nước giống như khi nổ một lượng thuốc nổ trong đất. Sóng này truyền đi mọi phía trong nước. Tới đáy biển, sóng bị phản xạ một phần và hướng lên mặt nước. Phần kia của sóng xuyên sâu vào lớp đá đáy biển rồi lại bị phản xạ một phần tại ranh giới giữa các lớp đá. Các sóng phản xạ từ đáy biển và từ các lớp đáy được thiết bị thu ghi lại.
 
-![Hình 5: Sơ đồ hoạt động của tàu thám hiểm địa âm với nguồn phát tia lửa điện, bộ tụ điện, dây cáp thu tín hiệu và sóng tới, sóng phản xạ](public/kvant/1971-10/figures/scan-0008.jpg)
+![Hình 5: Sơ đồ hoạt động của tàu thám hiểm địa âm với nguồn phát tia lửa điện, bộ tụ điện, dây cáp thu tín hiệu và sóng tới, sóng phản xạ](/public/kvant/1971-10/figures/scan-0008.jpg)
 
 Bây giờ ta hãy dành vài phút đứng trên boong một con tàu thám hiểm đang tiến hành thăm dò địa âm. Con tàu có lắp đặt thiết bị thăm dò (hình 5) chạy chậm dọc theo mặt cắt địa chất cần khảo sát. Phía sau đuôi tàu có một sợi cáp thả xuống nước, ở đầu cáp cách mặt nước chừng một mét có gắn hai điện cực. Cứ mỗi $$10$$ giây, từ bộ tụ điện cao áp đặt trên tàu, một xung điện áp cao được cấp vào hai điện cực và giữa chúng lóe lên một tia chớp nhỏ. Có thể cảm nhận một cú giật khá rõ vào thân tàu, và sóng âm lao xuống đáy qua khối nước.
 
@@ -239,7 +239,7 @@ Các sóng phản xạ trên mặt biển được thu bởi một thiết bị 
 
 Theo dây cáp nối thiết bị thu với tàu, các xung điện đi tới bộ khuếch đại, và sau khi qua bộ khuếch đại sẽ được máy tự ghi ghi lại. Trong máy tự ghi đặt một dải giấy điện nhạy rộng. Ở mép trên của dải giấy có một «ngòi bút». Khi sóng âm từ vụ phóng điện bắt đầu hành trình xuống đáy, ngòi bút bắt đầu chuyển động ngang qua dải giấy về phía mép dưới, tựa như lặp lại theo tỷ lệ thu nhỏ chuyển động của sóng. Và khi các sóng phản xạ quay về tới dây cáp thu rồi qua bộ khuếch đại truyền tới ngòi bút, ngòi bút sẽ để lại trên giấy nhạy những chấm tương ứng với các lớp đá mà sóng âm đã gặp trên đường đi.
 
-![Hình 6: Minh họa sự hình thành hình ảnh mặt cắt địa chất bằng các dòng chấm trên giấy điện nhạy](public/kvant/1971-10/figures/scan-0009.jpg)
+![Hình 6: Minh họa sự hình thành hình ảnh mặt cắt địa chất bằng các dòng chấm trên giấy điện nhạy](/public/kvant/1971-10/figures/scan-0009.jpg)
 
 Trước lần phóng điện tiếp theo, ngòi bút quay trở lại phía trên, giấy được kéo nhích lên một chút, và máy tự ghi lại sẵn sàng ghi nhận các sóng phản xạ mới.
 
@@ -261,7 +261,7 @@ Cũng giống như trong nhiều lĩnh vực hoạt động khác của con ngư
 
 Nhà luyện kim người Anh, ngài William Roberts-Austen, trong một thí nghiệm đơn giản đã đo sự khuếch tán của vàng vào chì. Ông gắn một đĩa vàng mỏng lên đầu một hình trụ bằng chì nguyên chất dài một inch ($$1\ \text{inch} \approx 2{,}5\ \text{cm}$$), đặt hình trụ này vào lò duy trì nhiệt độ khoảng $$200^\circ\text{C}$$ và giữ trong lò suốt $$10$$ ngày. Sau đó ông cắt hình trụ thành những đĩa mỏng và đo lượng vàng đã khuếch tán vào từng lát cắt của chì. Kết quả cho thấy, một lượng vàng hoàn toàn đo được đã đi xuyên qua cả hình trụ tới tận đầu «tinh khiết»; theo chiều ngược lại, chì cũng khuếch tán vào sâu bên trong đĩa vàng (hình 7). Roberts-Austen phát hiện ra rằng khi được đun nóng và ép chặt vào nhau, một kim loại sẽ khuếch tán vào kim loại kia.
 
-![Hình 7: Minh họa thí nghiệm khuếch tán đầu tiên của Roberts-Austen giữa vàng và chì kèm đồ thị nồng độ vàng theo khoảng cách từ mép trên](public/kvant/1971-10/figures/scan-0011.jpg)
+![Hình 7: Minh họa thí nghiệm khuếch tán đầu tiên của Roberts-Austen giữa vàng và chì kèm đồ thị nồng độ vàng theo khoảng cách từ mép trên](/public/kvant/1971-10/figures/scan-0011.jpg)
 
 Từ góc độ cấu tạo nguyên tử của vật chất, tính thấm qua nhau của các vật rắn chẳng có gì là kỳ lạ. Ngày nay chúng ta hiểu rõ rằng ngay cả vật rắn đặc nhất cũng chỉ là một tập hợp các nguyên tử liên kết với nhau khá lỏng lẻo. Trong các tinh thể tạo nên kim loại, các nguyên tử nằm trong một mạng tinh thể cố định tại những vị trí xác định, khó bị xê dịch ra khỏi đó. Tuy nhiên, không hề tồn tại những mạng tinh thể lý tưởng và lấp đầy hoàn toàn. Trong chúng luôn có một số lượng nhất định các nút khuyết, hay «lỗ trống», nơi các nguyên tử khuếch tán có thể «nhảy vào». Khi nhảy sang một nút khuyết nào đó, nguyên tử để lại phía sau một nút khuyết mới. Một nguyên tử lân cận lại có thể chuyển vào nút khuyết này; cứ như thế, bằng những dịch chuyển liên tiếp của các nguyên tử trong mạng, một nguyên tử có thể đi xuyên qua cả tinh thể (hình 8).
 
@@ -269,7 +269,7 @@ Từ góc độ cấu tạo nguyên tử của vật chất, tính thấm qua nh
 
 Trong thí nghiệm của Roberts-Austen, ở $$200^\circ\text{C}$$ các nguyên tử vàng dao động đủ mạnh để bắt đầu nhảy vào các nút khuyết của mạng tinh thể (điều tương tự cũng xảy ra với các nguyên tử chì). Cuối cùng, nếu thí nghiệm được tiến hành đủ lâu, các nguyên tử vàng sẽ phân bố đồng đều khắp hình trụ chì. Có thể nêu một phép tương tự rất đơn giản: nếu bỏ vào hộp chứa đầy bi trắng vài viên bi đen rồi lắc hộp đủ lâu, các viên bi đen sẽ phân bố đều lẫn trong các viên bi trắng.
 
-![Hình 8: Cơ chế di chuyển của nguyên tử vàng trong mạng tinh thể chì nhờ một nút khuyết duy nhất qua 6 bước liên tiếp](public/kvant/1971-10/figures/scan-0012.jpg)
+![Hình 8: Cơ chế di chuyển của nguyên tử vàng trong mạng tinh thể chì nhờ một nút khuyết duy nhất qua 6 bước liên tiếp](/public/kvant/1971-10/figures/scan-0012.jpg)
 
 Sự khuếch tán của các nguyên tử trong một kim loại nguyên chất (cái gọi là «tự khuếch tán») có thể đo được bằng cách sử dụng một phần rất nhỏ các nguyên tử phóng xạ của chính nguyên tố đó. Chẳng hạn, để đo tốc độ tự khuếch tán trong đồng, cần mạ điện một lượng nhỏ đồng vị phóng xạ của đồng lên đầu một hình trụ đồng thường và nung nóng hình trụ tới một nhiệt độ xác định nào đó. Sau một khoảng thời gian đủ để sự khuếch tán diễn ra, mẫu được cắt thành các lát mỏng và người ta dùng ống đếm Geiger để đo độ phóng xạ của từng lát cắt liên tiếp. Các số liệu này cho phép tính ra tốc độ khuếch tán.
 
@@ -279,13 +279,13 @@ Tuy nhiên, nguyên tử của nguyên tố phi kim có kích thước nhỏ hơ
 
 Ở dạng đơn giản nhất, thép là hợp kim của cacbon và sắt. Tính chất của thép thay đổi tùy thuộc vào hàm lượng cacbon trong hợp kim. Thép có hàm lượng cacbon thấp (chẳng hạn khoảng một phần tư phần trăm) không bền lắm và dễ rèn. Tăng hàm lượng cacbon làm cho thép bền hơn nhưng giòn hơn. Một chi tiết máy như bánh răng truyền động cần có bề mặt cứng để chống mài mòn, đồng thời phần lõi bên trong phải đủ đàn hồi để không bị gãy khi chịu va đập đột ngột. Những tính chất đó đạt được nhờ quá trình gọi là *tôi bề mặt* (thấm cacbon). Miếng kim loại được nung nóng và giữ trong khí giàu cacbon, chẳng hạn khí mêtan. Các nguyên tử cacbon từ khí khuếch tán chậm vào thép (hình 9). Sau vài giờ, chúng xâm nhập tới độ sâu cỡ một phần mười hai inch. Bề mặt, hay «lớp vỏ», của miếng thép sau xử lý như vậy chứa khoảng $$1{,}2\%$$ cacbon, trong khi phần bên trong chỉ chứa đúng một phần tư phần trăm (hình 10).
 
-![Hình 9: Sự khuếch tán của nguyên tử cacbon vào mạng tinh thể sắt diễn ra qua các khoảng trống giữa các nguyên tử mà không phụ thuộc vào nút khuyết](public/kvant/1971-10/figures/scan-0013.jpg)
+![Hình 9: Sự khuếch tán của nguyên tử cacbon vào mạng tinh thể sắt diễn ra qua các khoảng trống giữa các nguyên tử mà không phụ thuộc vào nút khuyết](/public/kvant/1971-10/figures/scan-0013.jpg)
 
 Hiểu biết về các quá trình xảy ra khi nguyên tử khuếch tán vào kim loại có thể giúp chúng ta nghiên cứu cấu trúc bên trong của kim loại. Nói chung, một miếng kim loại được cấu tạo từ những tinh thể nhỏ, hay «hạt». Cấu trúc bên trong của từng hạt riêng lẻ rất đều đặn — nó là một mạng tinh thể gần như lý tưởng với một số nút khuyết hoặc những sai lệch nhỏ không đáng kể. Nhưng xét toàn thể thì các hạt không tạo thành một cấu trúc có trật tự. Sự sắp xếp tương đối giữa chúng hoàn toàn ngẫu nhiên. Rất hiếm khi mặt của một hạt áp khít vào mặt hạt kia sao cho sự sắp xếp đều đặn của các nguyên tử ở hạt này trông như sự nối tiếp của các nguyên tử ở hạt khác. Thông thường, các mặt hạt này tạo với nhau một góc lệch nào đó gọi là «góc lệch hướng». Các nguyên tử nằm ở vùng ranh giới giữa hai hạt bị cả hai tinh thể hút về phía mình và cuối cùng rơi vào một trong hai tinh thể. Kết quả là trong vùng này xuất hiện mức độ mất trật tự nguyên tử lớn hơn so với bên trong hạt. Các nguyên tử khuếch tán đi qua các vùng ranh giới như thế nhanh hơn nhiều so với đi qua mạng tinh thể đều đặn của chính hạt đó. Người ta biết rõ rằng các nguyên tử kim loại khuếch tán nhanh hơn nhiều trong kim loại hạt mịn — nơi dày đặc các ranh giới hạt — so với kim loại cấu tạo từ các tinh thể lớn.
 
 M. Achter và R. Smoluchowski đã làm một thí nghiệm nhằm làm rõ ảnh hưởng của góc lệch hướng giữa các hạt lên tốc độ khuếch tán. Họ chế tạo một hình trụ đồng gồm các tinh thể dạng sợi lớn xếp sao cho các mặt phẳng mạng tinh thể tạo với nhau những góc nhất định. Vào đầu mẫu đồng này người ta hàn một hợp kim đồng–bạc và nung nóng toàn bộ lên tới nhiệt độ $$675^\circ\text{C}$$. Sau $$10$$ ngày, họ cắt các lát mỏng từ hình trụ và soi dưới kính hiển vi để đánh giá mức độ khuếch tán của bạc theo khoảng cách tới chỗ hàn. Kết quả cho thấy bạc khuếch tán nhanh hơn dọc theo vùng ranh giới giữa các hạt so với bên trong hạt. Qua một số vùng ranh giới có lượng bạc đi qua nhiều hơn một chút so với các vùng khác. Đo các góc lệch hướng ứng với từng vùng ranh giới, Achter và Smoluchowski phát hiện ra những mối liên hệ rất có quy luật. Trong trường hợp góc lệch hướng nhỏ hơn $$20^\circ$$, sự khuếch tán dọc theo ranh giới hạt không nhanh hơn so với xuyên qua hạt. Đối với những vùng có góc lệch hướng trên $$20^\circ$$, tốc độ khuếch tán ở vùng đó tăng lên, đạt cực đại tại góc $$45^\circ$$, sau đó lại giảm xuống. Góc $$45^\circ$$ là một góc lệch hướng tối ưu nào đó. Nếu một phần của mạng tinh thể đối xứng bị xoay đi một góc $$90^\circ$$ so với phần còn lại, thì các hàng nguyên tử của nó lại trở thành sự nối tiếp của các hàng nguyên tử mạng còn lại, và ta lại có một cấu trúc lý tưởng.
 
-![Hình 10: Phân bố hàm lượng cacbon, ảnh vi cấu trúc và đồ thị độ bền của thép tôi bề mặt theo khoảng cách tính từ bề mặt](public/kvant/1971-10/figures/scan-0014.jpg)
+![Hình 10: Phân bố hàm lượng cacbon, ảnh vi cấu trúc và đồ thị độ bền của thép tôi bề mặt theo khoảng cách tính từ bề mặt](/public/kvant/1971-10/figures/scan-0014.jpg)
 
 Cơ chế khuếch tán qua nút khuyết trong kim loại mới chỉ được xác lập vững chắc cách đây khoảng $$20$$ năm nhờ các thí nghiệm của E. Kirkendall tại Đại học Wayne. Kirkendall quyết định kiểm chứng một giả thuyết vốn là nền tảng của mọi công trình lý thuyết và thực nghiệm về khuếch tán trong chất rắn. Cho rằng tinh thể là một cấu trúc lý tưởng, các nhà lý thuyết từng tin rằng nếu một số lượng nguyên tử nhất định khuếch tán theo chiều này, thì cũng đúng bấy nhiêu nguyên tử chuyển động theo chiều ngược lại để bảo toàn tính lý tưởng và liên tục của cấu trúc tinh thể.
 
@@ -311,7 +311,7 @@ Trong tạp chí của chúng tôi (xem «Kvant» № 3, 1970, tr. 21), chúng t
 
 Đối với bộ lát cho trên hình dưới đây, các phép biến hình giữ nguyên nó sẽ là phép quay quanh điểm $$O$$ một góc $$60^\circ$$ và phép đối xứng qua đường thẳng $$l$$. Bạn còn có thể chỉ ra những phép biến hình nào khác không làm thay đổi bộ lát này?
 
-![Hình 11: Bộ lát phẳng gồm các đa giác màu với tâm quay O góc 60 độ và trục đối xứng l](public/kvant/1971-10/figures/scan-0015.jpg)
+![Hình 11: Bộ lát phẳng gồm các đa giác màu với tâm quay O góc 60 độ và trục đối xứng l](/public/kvant/1971-10/figures/scan-0015.jpg)
 
 Một bộ lát thuộc loại hoàn toàn khác bạn có thể thấy trong bức vẽ của họa sĩ Hà Lan Escher (xem trang bìa). Bộ lát này đáng chú ý ở chỗ một trong những phép biến hình giữ nguyên nó là phép phóng đại gấp đôi mọi khoảng cách so với tâm (phép vị tự / đồng dạng). Vì vậy, nói một cách chặt chẽ, trên bức vẽ có vô hạn con thằn lằn nhỏ dần về phía tâm. Bạn hãy thử nghĩ ra những bộ lát khác không đổi qua phép đồng dạng.
 
@@ -523,9 +523,9 @@ Nếu ta xoay con quay khi mặt cầu hướng xuống dưới, nó vừa quay 
 
 Lấy một bánh đà lớn (ví dụ một bánh xe đạp) có thể quay tự do quanh một trục nằm ngang cứng.
 
-![Hình 12: Con quay Thomson với các kích thước tính bằng milimét (đường kính 35 mm, chiều cao phần cầu 30 mm, chiều dài cán 10 mm)](public/kvant/1971-10/figures/scan-0021.jpg)
+![Hình 12: Con quay Thomson với các kích thước tính bằng milimét (đường kính 35 mm, chiều cao phần cầu 30 mm, chiều dài cán 10 mm)](/public/kvant/1971-10/figures/scan-0021.jpg)
 
-![Hình 13: Bốn giai đoạn liên tiếp khi con quay Thomson tự nghiêng và lật ngược để đứng quay trên cán cầm](public/kvant/1971-10/figures/scan-0022.jpg)
+![Hình 13: Bốn giai đoạn liên tiếp khi con quay Thomson tự nghiêng và lật ngược để đứng quay trên cán cầm](/public/kvant/1971-10/figures/scan-0022.jpg)
 
 Sau khi cho bánh đà quay tít, ta thử nắm hai tay vào trục và xoay nó trong mặt phẳng thẳng đứng (như mũi tên màu xanh lá trên hình 14). Ta sẽ cảm thấy một lực cản đáng kể đối với chuyển động xoay này. Bánh đà đang quay có xu hướng bảo toàn mômen động lượng của mình (cả về độ lớn lẫn hướng, tức là bảo toàn vận tốc góc quay và hướng của trục quay; xem thêm bài viết của A. K. Kikoin «Chuyển động quay của các vật», «Kvant» № 1, 1971). Ta hãy dùng lực mạnh hơn. Kỳ lạ thay, ta sẽ không thu được chuyển động xoay như dự kiến và hướng dự kiến. Trục bánh xe không xoay trong mặt phẳng thẳng đứng như ta muốn, mà xoay trong *mặt phẳng nằm ngang* theo hướng mũi tên màu đỏ.
 
@@ -533,9 +533,9 @@ Dẫu vậy, điều này chỉ bất ngờ ở cái nhìn đầu tiên. Như ch
 
 Nếu ta cũng xoay trục như vậy trong trường hợp bánh đà quay theo chiều ngược lại, thì trục vẫn sẽ quay trong mặt phẳng nằm ngang, nhưng theo chiều ngược lại.
 
-![Hình 14: Thí nghiệm tác dụng cặp lực làm xoay trục bánh xe đạp đang quay và hướng dịch chuyển thực tế của trục trong mặt phẳng nằm ngang](public/kvant/1971-10/figures/scan-0022.jpg)
+![Hình 14: Thí nghiệm tác dụng cặp lực làm xoay trục bánh xe đạp đang quay và hướng dịch chuyển thực tế của trục trong mặt phẳng nằm ngang](/public/kvant/1971-10/figures/scan-0022.jpg)
 
-![Hình 15: Biểu diễn vectơ lực F, mômen lực M, mômen động lượng Iω và độ biến thiên Δ(Iω) của bánh đà](public/kvant/1971-10/figures/scan-0022.jpg)
+![Hình 15: Biểu diễn vectơ lực F, mômen lực M, mômen động lượng Iω và độ biến thiên Δ(Iω) của bánh đà](/public/kvant/1971-10/figures/scan-0022.jpg)
 
 Sự lệch đi của trục một vật đang quay nhanh theo phương vuông góc với mặt phẳng tác dụng của các lực quay được gọi là *hiện tượng tiến động*.
 
@@ -557,15 +557,15 @@ Cần lưu ý rằng sự tiến động của trục con quay đã tồn tại 
 
 Ngoài mômen của ngẫu lực $$P$$ và $$N$$, lên con quay còn tác dụng mômen của lực ma sát $$F_{\text{ms}}$$ đối với khối tâm của con quay. Hình 17 cho thấy đầu nhọn phóng đại của con quay. Nếu điểm tiếp xúc của đầu nhọn với mặt phẳng không nằm trên trục quay của con quay (con quay đã nghiêng), thì mômen của lực ma sát nằm trong mặt phẳng hình vẽ và hướng về phía đường thẳng đứng. Độ biến thiên mômen động lượng của con quay do mômen lực ma sát gây ra cũng hướng về phía trục; do đó nhờ ma sát mà trục con quay có xu hướng chiếm vị trí thẳng đứng. Có thể dễ dàng kiểm chứng điều này nếu ta thả cho con quay quay ở tư thế nghiêng. Sau một thời gian, trục của nó sẽ dựng thẳng đứng. Mômen của các lực ma sát hướng về đường thẳng đứng (quy tắc cái vặn nút chai), do đó độ biến thiên mômen động lượng của con quay cũng hướng về đường thẳng đứng, và trục con quay cố gắng dựng vuông góc với mặt phẳng quay.
 
-![Hình 16: Hiện tượng tiến động của con quay đĩa thông thường dưới tác dụng của ngẫu lực P và N](public/kvant/1971-10/figures/scan-0023.jpg)
+![Hình 16: Hiện tượng tiến động của con quay đĩa thông thường dưới tác dụng của ngẫu lực P và N](/public/kvant/1971-10/figures/scan-0023.jpg)
 
-![Hình 17: Đầu nhọn phóng đại của con quay, điểm tiếp xúc, lực ma sát và mômen lực ma sát hướng về phía đường thẳng đứng](public/kvant/1971-10/figures/scan-0023.jpg)
+![Hình 17: Đầu nhọn phóng đại của con quay, điểm tiếp xúc, lực ma sát và mômen lực ma sát hướng về phía đường thẳng đứng](/public/kvant/1971-10/figures/scan-0023.jpg)
 
-![Hình 18: Vị trí trọng tâm O' của con quay Thomson khi bị nghiêng so với tâm hình học O](public/kvant/1971-10/figures/scan-0024.jpg)
+![Hình 18: Vị trí trọng tâm O' của con quay Thomson khi bị nghiêng so với tâm hình học O](/public/kvant/1971-10/figures/scan-0024.jpg)
 
-![Hình 19: Quả cầu buộc dây quay nhanh quanh trục thẳng đứng vươn lên cao minh họa sự nâng trọng tâm](public/kvant/1971-10/figures/scan-0024.jpg)
+![Hình 19: Quả cầu buộc dây quay nhanh quanh trục thẳng đứng vươn lên cao minh họa sự nâng trọng tâm](/public/kvant/1971-10/figures/scan-0024.jpg)
 
-![Hình 20: Điểm tựa chuyển từ A sang B khi cán con quay chạm mặt bàn](public/kvant/1971-10/figures/scan-0024.jpg)
+![Hình 20: Điểm tựa chuyển từ A sang B khi cán con quay chạm mặt bàn](/public/kvant/1971-10/figures/scan-0024.jpg)
 
 Như vậy, lên con quay bị nghiêng có hai mômen lực tác dụng: mômen của ngẫu lực phản lực mặt tựa – trọng lực và mômen của lực ma sát. Chuyển động của con quay luôn diễn ra khi có mặt đồng thời cả hai mômen này.
 
@@ -575,7 +575,7 @@ Con quay không dừng lại ở tư thế nằm ngang mà theo quán tính vư�
 
 Từ những lập luận trên có thể thấy rằng ta có được hành vi kỳ lạ đến thế của con quay Thomson chính là nhờ lực ma sát. Thật vậy, nếu không có lực ma sát thì sau khi đập cán xuống mặt phẳng, con quay sẽ quay trở lại tư thế nằm ngang và cứ quay như thế chừng nào vận tốc góc còn đủ lớn. Rồi sau đó dưới tác dụng của mômen trọng lực, nó sẽ quay trở về tư thế ban đầu (hình 13).
 
-![Hình 21: Vết xoắn ốc trên con quay Thomson quay trên mặt phẳng phủ phấn mỏng nhìn từ dưới và nhìn từ bên cạnh](public/kvant/1971-10/figures/scan-0025.jpg)
+![Hình 21: Vết xoắn ốc trên con quay Thomson quay trên mặt phẳng phủ phấn mỏng nhìn từ dưới và nhìn từ bên cạnh](/public/kvant/1971-10/figures/scan-0025.jpg)
 
 Với con quay Thomson có thể làm một thí nghiệm thú vị. Nếu thả con quay quay trên một mặt phẳng phủ một lớp phấn (bột) mỏng, phấn sẽ để lại trên bề mặt con quay một dấu vết — quỹ đạo của điểm tiếp xúc giữa con quay và mặt phẳng. Dấu vết này được thể hiện trên hình 21. Đường vạch trên con quay cuộn lại theo hình xoắn ốc, nhưng tại đường xích đạo của quả cầu nó bắt đầu xoắn ngược lại. Tại sao điều này xảy ra? Định luật bảo toàn mômen động lượng đòi hỏi con quay phải quay theo *cùng một chiều*, cả ở tư thế ban đầu lẫn ở tư thế bị lật ngược. Giả sử ta quay con quay theo chiều kim đồng hồ (nếu nhìn từ trên xuống). Nếu con quay cứ lật ngược mà không ngừng quay quanh trục của chính mình thì khi đã lộn ngược, nó sẽ quay *ngược chiều kim đồng hồ*. Vì vậy, để định luật bảo toàn mômen động lượng được thỏa mãn, tại một thời điểm nào đó con quay phải ngừng quay quanh trục đi qua cán của nó, rồi bắt đầu quay theo chiều ngược lại. Căn cứ vào hình 21, điều này xảy ra đúng vào lúc con quay nằm ngang.
 
@@ -633,7 +633,7 @@ Nhưng khi bay đến nửa đường, cần phải bắt đầu hãm phanh. S�
 
 Ta hãy khoan dọc theo phương gia tốc một cái giếng xuyên qua tâm của vật thể khối lượng lớn có dạng hình cầu. Gia tốc rơi tự do sẽ thay đổi theo khoảng cách tới tâm quả cầu. Ký hiệu gia tốc trên bề mặt quả cầu là $$a_0$$, bán kính quả cầu là $$r_0$$. Ta vẽ đồ thị gia tốc $$a$$ theo khoảng cách $$r$$ tính từ tâm quả cầu (xem hình 22; bài toán này được phân tích chi tiết trong bài viết «Những chuyển động tương tự» của Ya. A. Smorodinsky, và sự phụ thuộc của lực hút vào khoảng cách tới tâm quả cầu đã được tìm thấy trong lời giải bài toán F43, «Kvant» № 5, 1971).
 
-![Hình 22: Đồ thị sự phụ thuộc của gia tốc rơi tự do a theo khoảng cách r tính từ tâm quả cầu khối lượng lớn bán kính r_0](public/kvant/1971-10/figures/scan-0027.jpg)
+![Hình 22: Đồ thị sự phụ thuộc của gia tốc rơi tự do a theo khoảng cách r tính từ tâm quả cầu khối lượng lớn bán kính r_0](/public/kvant/1971-10/figures/scan-0027.jpg)
 
 Trong khoảng từ $$-r_0$$ đến $$r_0$$ (tức là bên trong quả cầu), gia tốc rơi tự do thay đổi theo quy luật
 
@@ -695,7 +695,7 @@ Tôi làm một chiếc bình bằng kính tấm dày dài khoảng $$50\ \text{
 
 Để làm chất lỏng có chiết suất cao, có trọng lượng riêng lớn hơn nước nhưng nhỏ hơn dung dịch phèn, tôi dùng hỗn hợp glyxêrin với rượu $$85\%$$. Tỷ lệ thích hợp của hỗn hợp dễ dàng tìm được bằng thực nghiệm. Hỗn hợp phải nổi trên dung dịch phèn và chìm trong nước. Nó được đưa vào giữa hai lớp chất lỏng nhờ ống nhỏ giọt. Độ dày của lớp này khoảng $$3\ \text{cm}$$.
 
-![Hình 23: Hình dạng ống nhỏ giọt dùng để đưa cẩn thận các lớp chất lỏng vào bình](public/kvant/1971-10/figures/scan-0030.jpg)
+![Hình 23: Hình dạng ống nhỏ giọt dùng để đưa cẩn thận các lớp chất lỏng vào bình](/public/kvant/1971-10/figures/scan-0030.jpg)
 
 Cả ba dung dịch đều cần được axit hóa bằng vài giọt axit sunfuric và làm phát quang bằng cách thêm quinin. Sự chênh lệch sức căng bề mặt giữa các lớp có thể gây phiền toái: khi rút ống nhỏ giọt ra, nó có thể kéo theo hỗn hợp glyxêrin và rượu đi lên xuyên qua lớp nước. Khi đó toàn bộ các lớp sẽ bị phá vỡ. Để tránh điều này, người ta thêm rượu vào nước; cũng có thể thêm nước vào hỗn hợp glyxêrin. Ống nhỏ giọt phải được rút ra từ từ và thật nghiêng để chất lỏng nặng kịp được rửa trôi trước khi ống chạm tới mặt thoáng.
 
@@ -707,11 +707,11 @@ Giáo sư Everett trong bài báo của mình đã chỉ ra rằng một chùm t
 
 Tôi chưa từng thấy ai mô tả thí nghiệm này, mặc dù Exner khẳng định rằng mắt của một số loài côn trùng hoạt động theo cách tương tự: cơ quan thị giác gồm một vật thể hình trụ trong suốt mà trục của nó có chiết suất cao; càng rời xa trục thì mật độ quang học giảm dần liên tục.
 
-![Hình 24: Tia sáng chuyển động theo đường hình sin trong lớp chất lỏng có chiết suất biến đổi](public/kvant/1971-10/figures/scan-0030.jpg)
+![Hình 24: Tia sáng chuyển động theo đường hình sin trong lớp chất lỏng có chiết suất biến đổi](/public/kvant/1971-10/figures/scan-0030.jpg)
 
-![Hình 25: Quỹ đạo hình sin của tia sáng với góc tới khác](public/kvant/1971-10/figures/scan-0030.jpg)
+![Hình 25: Quỹ đạo hình sin của tia sáng với góc tới khác](/public/kvant/1971-10/figures/scan-0030.jpg)
 
-![Hình 26: Chùm tia sáng song song hội tụ rồi lại phân kỳ liên tiếp trong môi trường chiết suất biến đổi](public/kvant/1971-10/figures/scan-0030.jpg)
+![Hình 26: Chùm tia sáng song song hội tụ rồi lại phân kỳ liên tiếp trong môi trường chiết suất biến đổi](/public/kvant/1971-10/figures/scan-0030.jpg)
 
 Những ảo ảnh sa mạc thu nhỏ tuyệt đẹp mà tôi từng thấy trên vỉa hè thành phố San Francisco đã gợi cho tôi ý tưởng tái tạo hiện tượng này ở quy mô nhỏ trong giảng đường. Dù tôi đã mô tả ngắn gọn các thí nghiệm loại này, nay tôi xin mô tả lại chi tiết hơn.
 
@@ -721,15 +721,15 @@ Cần rắc lên các tấm một lớp cát dày để loại bỏ sự phản 
 
 Giữa bầu trời và sa mạc cần đặt một dãy núi nhỏ cắt bằng bìa cứng. Các đỉnh núi riêng lẻ nên cao từ $$1$$ đến $$2\ \text{cm}$$, còn các thung lũng giữa chúng chỉ hơi nhô lên một chút so với mặt sa mạc. Sơ đồ bố trí chung được thể hiện trên hình 27.
 
-![Hình 27: Sơ đồ bố trí thí nghiệm sa mạc nhân tạo với gương phản chiếu bầu trời, dãy núi bằng bìa cứng và các tấm kim loại đun nóng bằng đèn gas](public/kvant/1971-10/figures/scan-0031.jpg)
+![Hình 27: Sơ đồ bố trí thí nghiệm sa mạc nhân tạo với gương phản chiếu bầu trời, dãy núi bằng bìa cứng và các tấm kim loại đun nóng bằng đèn gas](/public/kvant/1971-10/figures/scan-0031.jpg)
 
 Sau đó các tấm được đun nóng bằng các đèn khò gas; thỉnh thoảng cần di chuyển các đèn để việc đun nóng được đều.
 
 Nếu bây giờ ta nhìn dọc theo sa mạc cao hơn mặt cát một chút, ta sẽ thấy dãy núi hiện rõ trên nền trời: khi nhiệt độ tăng lên, trước dãy núi bắt đầu hình thành một mặt hồ, và sau vài khoảnh khắc xuất hiện ảnh lộn ngược của các đỉnh núi, tựa như in bóng dưới mặt nước. Nếu nhìn thấp xuống thêm một chút, chân núi hoàn toàn biến mất trong mặt hồ trong suốt mà lúc này trông như đã tràn bờ. Những cảnh tượng đó được thể hiện trên hình 28, trong đó người ta chụp lại ảo ảnh có thật trong sa mạc nhân tạo. Bức ảnh thứ nhất cho thấy cảnh phía trên các tấm còn nguội, bức ảnh thứ hai — mặt hồ giả với các đỉnh núi soi bóng dưới nước, và bức ảnh thứ ba — sự biến mất của phần chân dãy núi. Để tăng hiệu ứng, người ta đã cắm thêm vào cát hai hoặc ba cây cọ cắt bằng giấy.
 
-![Hình 28: Ba ảnh chụp ảo ảnh sa mạc nhân tạo: (trên) khi tấm còn nguội, (giữa) mặt hồ giả phản chiếu đỉnh núi, (dưới) chân dãy núi biến mất](public/kvant/1971-10/figures/scan-0031.jpg)
+![Hình 28: Ba ảnh chụp ảo ảnh sa mạc nhân tạo: (trên) khi tấm còn nguội, (giữa) mặt hồ giả phản chiếu đỉnh núi, (dưới) chân dãy núi biến mất](/public/kvant/1971-10/figures/scan-0031.jpg)
 
-![Hình 29: Ảnh chụp tức thời cơn lốc xoáy nhỏ tạo ra từ hơi amoni clorua trên tấm kim loại nung nóng](public/kvant/1971-10/figures/scan-0032.jpg)
+![Hình 29: Ảnh chụp tức thời cơn lốc xoáy nhỏ tạo ra từ hơi amoni clorua trên tấm kim loại nung nóng](/public/kvant/1971-10/figures/scan-0032.jpg)
 
 Trong sa mạc nóng bức, kích thước theo phương thẳng đứng của các vật thể có thể bị phóng to. Nếu dẹp dãy núi đi và đặt ở đầu xa của sa mạc một viên bi đá cẩm thạch nhỏ, thì ở một vị trí mắt nhất định đường viền tròn sẽ biến thành hình elip, còn nếu hạ mắt xuống thấp hơn thì hình ảnh sẽ co lại thành một đoạn thẳng và cuối cùng biến mất. Sự tăng kích thước trong trường hợp này do ta đồng thời quan sát được cả ảnh thật lẫn ảnh phản xạ bị dịch lệch nhau. Tôi từng quan sát thấy một hiện tượng tương tự trên mặt hồ: khi nước ấm còn không khí lạnh, những mảng tuyết bên bờ đối diện (quá nhỏ để phân biệt bằng mắt ở độ cao vài mét trên mặt hồ) trở nên thấy rất rõ nếu hạ mình xuống sát mép nước.
 
@@ -763,7 +763,7 @@ thì các tam thức bậc hai $$x^2 + p_1 x + q_1$$ và $$x^2 + p_2 x + q_2$$ �
 
 $$A_1 B_1 \cdot A_2 B_2 \cdot \dots \cdot A_n B_n = A_1 D_1 \cdot A_2 D_2 \cdot \dots \cdot A_n D_n.$$
 
-![Hình 1: Đa giác lồi A1A2A3A4A5 với các điểm B_i, D_i trên các cạnh và các hình bình hành có đường chéo đồng quy](public/kvant/1971-10/figures/scan-0033.jpg)
+![Hình 1: Đa giác lồi A1A2A3A4A5 với các điểm B_i, D_i trên các cạnh và các hình bình hành có đường chéo đồng quy](/public/kvant/1971-10/figures/scan-0033.jpg)
 
 b) Chứng minh rằng với tam giác, mệnh đề đảo cũng đúng: giả sử trên cạnh $$A_1 A_2$$ chọn các điểm $$B_1$$ và $$D_2$$, trên cạnh $$A_2 A_3$$ chọn các điểm $$B_2$$ và $$D_3$$, trên cạnh $$A_3 A_1$$ chọn các điểm $$B_3$$ và $$D_1$$ sao cho
 
@@ -799,9 +799,9 @@ c) Chứng minh khẳng định tương tự nếu cho phép đồng thời đ�
 
 *G. L. Kotkin*
 
-![Hình 2: Hệ con lắc kép AB có quả nặng M và BC có quả nặng m, điểm treo A dao động ngang](public/kvant/1971-10/figures/scan-0034.jpg)
+![Hình 2: Hệ con lắc kép AB có quả nặng M và BC có quả nặng m, điểm treo A dao động ngang](/public/kvant/1971-10/figures/scan-0034.jpg)
 
-![Hình 3: Mặt cắt ngang lòng đường đua xe đạp](public/kvant/1971-10/figures/scan-0034.jpg)
+![Hình 3: Mặt cắt ngang lòng đường đua xe đạp](/public/kvant/1971-10/figures/scan-0034.jpg)
 
 **Ф119.** Vào con lắc $$AB$$ mang quả cầu khối lượng $$M$$ người ta treo thêm con lắc $$BC$$ mang quả cầu khối lượng $$m$$ (hình 2). Điểm $$A$$ dao động theo phương ngang với chu kỳ $$T$$. Tìm chiều dài sợi dây $$BC$$, nếu biết rằng sợi dây $$AB$$ luôn luôn giữ phương thẳng đứng. *(Lớp 10)*
 
@@ -813,7 +813,7 @@ c) Chứng minh khẳng định tương tự nếu cho phép đồng thời đ�
 
 **Ф121.** Trong một bình kín có một cục nước đá khối lượng $$M$$ nổi trên mặt nước, bên trong cục đá có đóng băng một viên bi chì khối lượng $$m$$. Cần cung cấp một nhiệt lượng bằng bao nhiêu để viên bi bắt đầu chìm? Biết khối lượng riêng của chì là $$11{,}3\text{ g/cm}^3$$, khối lượng riêng của nước đá là $$0{,}9\text{ g/cm}^3$$, nhiệt nóng chảy riêng của nước đá là $$80\text{ cal/g}$$. Nhiệt độ nước trong bình là $$0^\circ\text{C}$$. *(Lớp 8)*
 
-![Hình 4: Ba vật m1, m2, m3 trên mặt phẳng ngang không ma sát, vật giữa có vận tốc v](public/kvant/1971-10/figures/scan-0034.jpg)
+![Hình 4: Ba vật m1, m2, m3 trên mặt phẳng ngang không ma sát, vật giữa có vận tốc v](/public/kvant/1971-10/figures/scan-0034.jpg)
 
 **Ф122.** Ba vật có khối lượng $$m_1, m_2$$ và $$m_3$$ có thể trượt không ma sát trên một mặt phẳng nằm ngang (hình 4), trong đó $$m_1 \gg m_2$$ và $$m_2 \ll m_3$$. Hãy xác định các vận tốc cực đại mà hai vật ngoài cùng có thể đạt được, nếu tại thời điểm ban đầu chúng đứng yên, còn vật ở giữa có vận tốc $$v$$. Coi các va chạm là hoàn toàn đàn hồi. *(Lớp 9)*
 
@@ -835,9 +835,9 @@ Nhận xét rằng các chân đường cao $$K$$ (của $$PK$$) và $$H$$ (củ
 
 2) Đường tròn $$c$$ không có điểm chung với đường thẳng $$l$$. Khi đó không khó chứng minh rằng góc nhọn nội tiếp chắn cung $$KH$$ bằng $$90^\circ - \angle PMQ$$. Thật vậy, với mọi vị trí của điểm $$M$$, ít nhất một trong hai điểm $$K$$ hoặc $$H$$ nằm trên cạnh của tam giác $$PQM$$ chứ không nằm trên phần kéo dài của cạnh đó; giả sử là $$H$$. Khi đó $$\angle KHP = 90^\circ - \angle QMP = \angle KPM = 90^\circ - \angle KMP$$. Như vậy, dây cung $$KH$$ càng nhỏ khi góc $$QMP$$ càng lớn (hình 1).
 
-![Hình 5: Đường tròn đường kính PQ cắt PM và QM tại K và H](public/kvant/1971-10/figures/scan-0035.jpg)
+![Hình 5: Đường tròn đường kính PQ cắt PM và QM tại K và H](/public/kvant/1971-10/figures/scan-0035.jpg)
 
-![Hình 6: Đường tròn đi qua P, Q tiếp xúc đường thẳng l tại M, C là giao điểm của PQ và l](public/kvant/1971-10/figures/scan-0035.jpg)
+![Hình 6: Đường tròn đi qua P, Q tiếp xúc đường thẳng l tại M, C là giao điểm của PQ và l](/public/kvant/1971-10/figures/scan-0035.jpg)
 
 Bài toán quy về việc: tìm trên đường thẳng $$l$$ điểm $$M$$ sao cho góc $$PMQ$$ lớn nhất. Không khó đoán rằng điểm $$M$$ phải có tính chất: đường tròn đi qua ba điểm $$P, Q, M$$ tiếp xúc với đường thẳng $$l$$. Để dựng điểm $$M$$, cần (trong trường hợp đoạn thẳng $$PQ$$ không song song với đường thẳng $$l$$) từ giao điểm $$C$$ của $$PQ$$ và $$l$$ đặt trên đường thẳng $$l$$ các đoạn thẳng $$CM_1 = CM_2 = \sqrt{CP \cdot CQ}$$, sau đó trong hai điểm $$M_1$$ và $$M_2$$ chọn điểm mà góc $$M_i C P$$ nhọn (hoặc vuông). Việc chứng minh rằng chính tại điểm này góc $$PMQ$$ đạt cực đại gần như hiển nhiên và dành lại cho bạn đọc tự thực hiện (xem thêm chi tiết trong sách của N. B. Vasiliev và V. L. Gutenmacher «Đường thẳng và đường cong», tủ sách «Thư viện trường phổ thông Toán–Lý», NXB «Nauka», 1969, tr. 76–78) (hình 2).
 
@@ -849,9 +849,9 @@ Thật lạ là nhiều bạn đọc gửi thư về đã quên mất một tron
 
 *b) Hãy cắt một tam giác bằng sáu đường thẳng thành các mảnh sao cho từ đó có thể ghép được bảy tam giác bằng nhau.*
 
-![Hình 7: Tam giác ABC với các điểm E, F, G và tam giác KLM ở giữa](public/kvant/1971-10/figures/scan-0036.jpg)
+![Hình 7: Tam giác ABC với các điểm E, F, G và tam giác KLM ở giữa](/public/kvant/1971-10/figures/scan-0036.jpg)
 
-![Hình 8: Cắt tam giác ABC thành 13 mảnh và ghép lại thành 7 tam giác bằng nhau](public/kvant/1971-10/figures/scan-0036.jpg)
+![Hình 8: Cắt tam giác ABC thành 13 mảnh và ghép lại thành 7 tam giác bằng nhau](/public/kvant/1971-10/figures/scan-0036.jpg)
 
 a) Ký hiệu diện tích tam giác có các đỉnh $$X, Y, Z$$ là $$s(XYZ)$$. Dựa vào việc tỉ số diện tích các tam giác có cùng đường cao (hoặc cùng đáy) bằng tỉ số các đáy (tương ứng là các đường cao), ta không khó chứng minh rằng
 
@@ -905,7 +905,7 @@ Rất nhiều bạn đọc đã tìm được công thức này (hoặc các cô
 
 *Người ta đặt thợ kim hoàn làm một chiếc nhẫn vàng có bề rộng $$h$$, có dạng một vật thể giới hạn bởi mặt cầu tâm $$O$$ và mặt trụ bán kính $$r$$ có trục đi qua điểm $$O$$ (hình 4). Người thợ đã làm chiếc nhẫn như vậy nhưng chọn $$r$$ quá nhỏ. Người thợ sẽ phải thêm bao nhiêu vàng nếu cần tăng $$r$$ lên $$k$$ lần mà vẫn giữ nguyên bề rộng $$h$$?*
 
-![Hình 9: Chiếc nhẫn vàng hình vành cầu có bề rộng h và đường kính trong 2r](public/kvant/1971-10/figures/scan-0037.jpg)
+![Hình 9: Chiếc nhẫn vàng hình vành cầu có bề rộng h và đường kính trong 2r](/public/kvant/1971-10/figures/scan-0037.jpg)
 
 Không khó chứng minh rằng thể tích của *vành cầu* — vật thể tạo thành khi quay viên phân cung $$AB$$ quanh một đường kính $$MN$$ không cắt viên phân đó — bằng $$\frac{\pi}{6} AB^2 \cdot A_1 B_1$$, trong đó $$A_1 B_1$$ là hình chiếu của dây cung $$AB$$ lên đường kính $$MN$$. Công thức này được trình bày, chẳng hạn, trong sách của J. Hadamard «Hình học sơ cấp», phần II, chương IV, mục 500.
 
@@ -915,7 +915,7 @@ Thể tích của chiếc nhẫn bằng $$\frac{\pi}{6} h^3$$, tức là không 
 
 *Lưới các đường vẽ trên hình 5 (xem thêm bìa «Kvant» № 2, 1971) gồm các đường tròn đồng tâm bán kính $$1, 2, 3, 4, \dots$$ tâm $$O$$, đường thẳng $$l$$ đi qua $$O$$, và tất cả các tiếp tuyến với các đường tròn song song với $$l$$. Toàn bộ mặt phẳng bị các đường này chia thành các ô được tô xen kẽ kiểu bàn cờ. Trong chuỗi các điểm màu hồng chỉ ra trên hình, hai điểm kề nhau bất kỳ là hai đỉnh đối diện của một ô tối màu. Chứng minh rằng tất cả các điểm của một chuỗi vô hạn như vậy nằm trên cùng một parabol (do đó toàn bộ hình vẽ trông như được dệt từ các parabol vàng và tối màu).*
 
-![Hình 10: Lưới các đường tròn đồng tâm và các đường thẳng song song tạo thành các chuỗi điểm nằm trên parabol](public/kvant/1971-10/figures/scan-0038.jpg)
+![Hình 10: Lưới các đường tròn đồng tâm và các đường thẳng song song tạo thành các chuỗi điểm nằm trên parabol](/public/kvant/1971-10/figures/scan-0038.jpg)
 
 Chọn đường thẳng $$l$$ làm trục $$Ox$$, điểm $$O$$ làm gốc của hệ tọa độ vuông góc như trên hình 5. Đơn vị tỷ lệ đã cho trong đề bài. Lưới các đường thẳng và đường tròn nói đến gồm các đường tròn bán kính $$n$$ tâm $$O$$ (phương trình $$x^2 + y^2 = n^2$$) và các đường thẳng $$y = m$$, với $$m, n$$ là các số nguyên bất kỳ và $$n > 0$$. Như vậy, mỗi giao điểm (hoặc tiếp điểm) của các đường này — mỗi «nút» $$(x, y)$$ trên lưới — tương ứng với một cặp giá trị xác định $$n = \sqrt{x^2 + y^2}$$ và $$m = y$$. Nhận thấy rằng khi chuyển từ một điểm màu hồng sang điểm màu hồng kế tiếp, cả $$m$$ và $$n$$ đều thay đổi 1 đơn vị sao cho hiệu của chúng $$n - m = \sqrt{x^2 + y^2} - y$$ không đổi; hiệu này đối với tất cả các điểm màu hồng đều bằng $$6$$.
 
@@ -962,7 +962,7 @@ Trong số này chúng tôi đăng lời giải của các bài toán **Ф75–�
 
 *Một pit-tông có diện tích $$S$$ được nối bản lề với một vòng trượt $$C$$ trượt không ma sát trên đòn bẩy $$AB$$ (hình 6). Chiều dài đòn bẩy là $$L$$. Cần tác dụng lên đòn bẩy một lực nhỏ nhất bằng bao nhiêu để áp suất trong chất lỏng tăng thêm $$\Delta p$$?*
 
-![Hình 11: Pit-tông diện tích S nối bản lề với vòng trượt C trên đòn bẩy AB dài L nghiêng góc alpha](public/kvant/1971-10/figures/scan-0040.jpg)
+![Hình 11: Pit-tông diện tích S nối bản lề với vòng trượt C trên đòn bẩy AB dài L nghiêng góc alpha](/public/kvant/1971-10/figures/scan-0040.jpg)
 
 Để áp suất trong chất lỏng tăng thêm $$\Delta p$$, lực tác dụng lên cần pit-tông phải tăng thêm $$\Delta p \cdot S$$. Điều đó có nghĩa là lực tác dụng lên vòng trượt $$C$$ từ phía đòn bẩy phải tăng thêm $$N = \frac{\Delta p S}{\cos \alpha}$$; lực này vuông góc với đòn bẩy vì không có ma sát giữa đòn bẩy và vòng trượt. Bản thân đòn bẩy ở trạng thái cân bằng. Do đó tổng mômen các lực tác dụng lên nó đối với trục quay đi qua điểm $$A$$ phải bằng không, tức là mômen của lực $$N$$ do vòng trượt tác dụng lên đòn bẩy phải bằng mômen của lực $$F$$ tác dụng lên đòn bẩy.
 
@@ -982,7 +982,7 @@ Lời giải đúng do I. Altunin (Mogilev), E. Kuleshov (Rechitsa, tỉnh Gomel
 
 *Một chiếc vòng nặng có các nan hoa không khối lượng nằm trong mặt phẳng thẳng đứng và có thể quay quanh trục nằm ngang đi qua tâm. Trên vành của nó gắn một quả cầu nhỏ có khối lượng bằng khối lượng của chính chiếc vòng. Chu kỳ dao động của hệ là bao nhiêu? Chu kỳ đó sẽ thay đổi như thế nào nếu: a) đưa chiếc vòng này lên Mặt Trăng? b) nhúng nó vào trong một chất lỏng mà ở đó nó chuyển động không ma sát?*
 
-![Hình 12: So sánh dao động con lắc toán học chiều dài R và chiếc vòng có gắn quả cầu cùng khối lượng](public/kvant/1971-10/figures/scan-0041.jpg)
+![Hình 12: So sánh dao động con lắc toán học chiều dài R và chiếc vòng có gắn quả cầu cùng khối lượng](/public/kvant/1971-10/figures/scan-0041.jpg)
 
 Ta hãy dùng phép tương tự (bạn đọc có thể làm quen với phương pháp này qua bài viết của Ia. A. Smorodinsky «Những chuyển động tương tự» ở số 8 của tạp chí năm nay). Hãy so sánh với một con lắc toán học có chiều dài $$R$$.
 
@@ -1006,7 +1006,7 @@ Tại mọi góc lệch khỏi vị trí cân bằng, vận tốc của quả c�
 
 $$T = 2\pi \sqrt{\frac{2R}{g}}.$$
 
-![Hình 13: Phân tích trọng lực mg và thành phần tiếp tuyến F kéo con lắc về vị trí cân bằng](public/kvant/1971-10/figures/scan-0042.jpg)
+![Hình 13: Phân tích trọng lực mg và thành phần tiếp tuyến F kéo con lắc về vị trí cân bằng](/public/kvant/1971-10/figures/scan-0042.jpg)
 
 Cũng có thể tiếp cận bài toán này theo một cách khác. Nếu con lắc toán học lệch khỏi vị trí cân bằng một góc $$\alpha$$, thì lực kéo nó về vị trí cân bằng là thành phần tiếp tuyến của trọng lực (hình 8):
 
@@ -1030,9 +1030,9 @@ Lời giải đúng do S. Ivanov (Moskva), G. Zaitsev (Gagra), A. Proskuriakov (
 
 *Một thanh hình hộp chữ nhật có chiều cao lớn hơn rất nhiều so với chiều dài và chiều rộng, đứng trên một mặt phẳng ngang. Làm thế nào để xác định hệ số ma sát giữa thanh và mặt phẳng nếu chỉ có duy nhất một dụng cụ đo là chiếc thước kẻ?*
 
-![Hình 14: Khối chữ nhật chịu lực kéo ngang F ở độ cao h](public/kvant/1971-10/figures/scan-0043.jpg)
+![Hình 14: Khối chữ nhật chịu lực kéo ngang F ở độ cao h](/public/kvant/1971-10/figures/scan-0043.jpg)
 
-![Hình 15: Khối chữ nhật nghiêng góc alpha chịu lực F dọc trục, phản lực N và lực ma sát F_mp](public/kvant/1971-10/figures/scan-0043.jpg)
+![Hình 15: Khối chữ nhật nghiêng góc alpha chịu lực F dọc trục, phản lực N và lực ma sát F_mp](/public/kvant/1971-10/figures/scan-0043.jpg)
 
 Làm một vòng thòng lọng bằng sợi chỉ, luồn vào thanh và kéo theo phương ngang (hình 9). Nếu sợi chỉ được luồn gần mặt phẳng ngang thì thanh sẽ trượt. Nếu ta nâng dần sợi chỉ lên dọc theo thanh, thì đến một độ cao $$h_0$$ nào đó so với mặt phẳng, thanh sẽ không trượt nữa mà bắt đầu lật. Khi đó lực kéo $$F$$ bằng lực ma sát:
 
@@ -1064,7 +1064,7 @@ Không khó thấy rằng khi $$k > \operatorname{tg} \alpha$$ thì không thể
 
 *Người ta đưa rất chậm $$20\text{ g}$$ khí hêli đựng trong xilanh có pit-tông từ trạng thái I ($$P_1 = 4{,}1\text{ atm}, V_1 = 32\text{ l}$$) sang trạng thái II ($$P_2 = 15{,}5\text{ atm}, V_2 = 9\text{ l}$$). Hỏi khí đạt tới nhiệt độ lớn nhất bằng bao nhiêu trong quá trình này, nếu đồ thị phụ thuộc của áp suất theo thể tích là một đường thẳng (hình 11)?*
 
-![Hình 16: Đồ thị P(V) với đường thẳng I–II tiếp xúc với một đường đẳng nhiệt](public/kvant/1971-10/figures/scan-0044.jpg)
+![Hình 16: Đồ thị P(V) với đường thẳng I–II tiếp xúc với một đường đẳng nhiệt](/public/kvant/1971-10/figures/scan-0044.jpg)
 
 Vẽ lên đồ thị một lưới các đường đẳng nhiệt — các hypebol $$PV = \frac{m}{\mu} RT = \text{const}$$. Nhiệt độ khí càng cao thì đỉnh hypebol càng xa gốc tọa độ. Do đó rõ ràng trong quá trình I–II, khí đạt nhiệt độ cực đại tại trạng thái mà đường hypebol tương ứng không cắt đoạn thẳng I–II mà chỉ tiếp xúc với nó.
 
@@ -1296,9 +1296,9 @@ Tìm các nghiệm thực của các hệ phương trình:
 
 Vấn đề đi qua hết bàn cờ thông thường bằng các quân cờ khác được giải quyết đơn giản hơn nhiều. Chẳng hạn, đối với quân xe, một lộ trình như vậy được vẽ trên hình 1. Ở đây quân xe đạt mục tiêu của mình bằng 14 lần rẽ dọc đường. Hãy chứng minh rằng không thể giảm số lần rẽ này xuống được nữa.
 
-![Hình 17: Đường đi hở của quân xe đi qua 64 ô bàn cờ với 14 lần rẽ](public/kvant/1971-10/figures/scan-0049.jpg)
+![Hình 17: Đường đi hở của quân xe đi qua 64 ô bàn cờ với 14 lần rẽ](/public/kvant/1971-10/figures/scan-0049.jpg)
 
-![Hình 18: Đường đi khép kín của quân xe trên bàn cờ 8×8](public/kvant/1971-10/figures/scan-0049.jpg)
+![Hình 18: Đường đi khép kín của quân xe trên bàn cờ 8×8](/public/kvant/1971-10/figures/scan-0049.jpg)
 
 Lộ trình nói trên (nhân tiện, cũng phù hợp cho cả quân hậu và quân vua) không khép kín. Tuy nhiên có thể đề xuất một lộ trình khép kín (hình 2). Ở đây quân xe nếu muốn từ ô kết thúc hành trình là a2 có thể quay trở lại ô xuất phát a1. Hãy tự kiểm chứng rằng trên bàn cờ có kích thước lẻ (chẳng hạn $$7 \times 7$$ hoặc $$9 \times 9$$), không tồn tại đường đi khép kín cho quân xe nữa.
 
@@ -1308,9 +1308,9 @@ Bây giờ chúng ta chuyển sang một trong những lớp bài toán toán h�
 
 *Hãy xếp lên bàn cờ 8 quân hậu sao cho không có hai quân nào đe dọa nhau.* (Tất nhiên, dưới góc độ cờ vua, hai quân cùng màu không thể đe dọa nhau, nhưng chúng ta dùng thuật ngữ truyền thống.)
 
-![Hình 19: Một cách xếp 8 quân hậu không ăn nhau trên bàn cờ 8×8](public/kvant/1971-10/figures/scan-0049.jpg)
+![Hình 19: Một cách xếp 8 quân hậu không ăn nhau trên bàn cờ 8×8](/public/kvant/1971-10/figures/scan-0049.jpg)
 
-![Hình 20: Thế cờ đối xứng gương của hình 3 qua đường nét đứt](public/kvant/1971-10/figures/scan-0050.jpg)
+![Hình 20: Thế cờ đối xứng gương của hình 3 qua đường nét đứt](/public/kvant/1971-10/figures/scan-0050.jpg)
 
 Trên hình 3 vẽ một trong các lời giải có thể của bài toán, còn tổng cộng có tất cả 92 lời giải. Người ta cũng đã chứng minh rằng cả 92 lời giải đều thu được từ 12 thế cơ bản bằng cách lấy đối xứng gương và xoay bàn cờ đi $$90^\circ, 180^\circ$$ và $$270^\circ$$. Chẳng hạn, khi lấy đối xứng gương (qua đường nét đứt) thế cờ đã cho, ta nhận được một thế cờ khác thỏa mãn yêu cầu (hình 4). (Bài toán này được giải chi tiết trong sách của L. Ia. Okunev «Các bài toán tổ hợp trên bàn cờ», ONTI NKTP Liên Xô, 1936.)
 
@@ -1325,7 +1325,7 @@ Số thứ nhất trong lý thuyết đồ thị được gọi là *số ổn �
 
 Nếu xem bàn cờ như một nhà tù (mong các kỳ thủ thứ lỗi cho phép so sánh này), trong đó các ô là các phòng giam, còn các cột dọc, hàng ngang và đường chéo là các hành lang, thì làm «lính gác» tự nhiên nhất là các quân hậu có thể quan sát theo mọi hướng bất kỳ.
 
-![Hình 21: Cách xếp 5 quân hậu canh giữ toàn bộ 64 ô bàn cờ](public/kvant/1971-10/figures/scan-0050.jpg)
+![Hình 21: Cách xếp 5 quân hậu canh giữ toàn bộ 64 ô bàn cờ](/public/kvant/1971-10/figures/scan-0050.jpg)
 
 Hóa ra chỉ cần 5 quân hậu là hoàn toàn đủ để canh giữ toàn bộ «nhà tù» bàn cờ (hình 5). Thực chất chúng ta đã xác định được số ổn định ngoài của quân hậu bằng 5 (không khó chứng minh rằng bốn lính gác là chưa đủ). Người ta đã chứng minh rằng có 4860 cách xếp 5 quân hậu làm lính gác. Nhân tiện, trong ví dụ của chúng tôi các quân hậu còn có thêm một tính chất thú vị: bản thân chúng không đe dọa lẫn nhau.
 
@@ -1335,33 +1335,33 @@ Nếu đặt lên bàn cờ 9 quân hậu thì ít nhất hai trong số đó s�
 
 Các bài toán của chúng ta giải đặc biệt dễ dàng đối với quân xe — có lẽ vì bản tính thẳng thắn của nó. Cần 8 quân xe làm lính gác; chỉ cần xếp chúng dọc theo một hàng ngang hoặc cột dọc bất kỳ. Cũng không khó chỉ ra rằng số ổn định trong của quân xe bằng 8, và số cách xếp tương ứng là $$8!$$ — số hoán vị của 8 phần tử ($$n! = 1 \cdot 2 \cdot \dots \cdot n$$; xem chẳng hạn bài viết của N. Ia. Vilenkin «Tổ hợp», «Kvant» № 1, 1971). Thế cờ trên hình 6 thỏa mãn cả hai yêu cầu.
 
-![Hình 22: Cách xếp 8 quân xe vừa không ăn nhau vừa kiểm soát toàn bộ bàn cờ](public/kvant/1971-10/figures/scan-0051.jpg)
+![Hình 22: Cách xếp 8 quân xe vừa không ăn nhau vừa kiểm soát toàn bộ bàn cờ](/public/kvant/1971-10/figures/scan-0051.jpg)
 
 Hãy chứng minh rằng nếu các quân xe được đánh số (tức là phân biệt với nhau) thì có tới $$(8!)^2$$ cách xếp cần thiết. Trên bàn cờ kích thước $$n \times n$$, các số này tương ứng là $$n!$$ và $$(n!)^2$$.
 
 Đối với quân tượng, để kiểm soát toàn bộ bàn cờ cũng cần số lượng đúng bằng quân xe — 8 (hình 7). Tuy nhiên số quân tượng có thể xếp sao cho không ăn nhau lại gần gấp đôi quân xe — 14 (hình 8). Để chứng minh, hãy xét các đường chéo đi lên từ trái sang phải (trên hình 8 là các đường nét đứt); có tổng cộng 15 đường chéo như vậy. Trên mỗi đường chỉ có thể đặt nhiều nhất một quân tượng vì chúng không được đe dọa nhau. Do đó tổng số quân tượng không vượt quá 15. Nhưng cũng không thể xếp đúng 15 quân tượng: hai đường chéo ngoài cùng chỉ gồm một ô duy nhất. Vậy số cần tìm không lớn hơn 14. Một lời giải được vẽ trên hình 8. Lập luận tương tự cho thấy trên bàn cờ kích thước $$n \times n$$ không thể xếp quá $$2n - 2$$ quân tượng.
 
-![Hình 23: Cách xếp 8 quân tượng kiểm soát toàn bộ bàn cờ](public/kvant/1971-10/figures/scan-0051.jpg)
+![Hình 23: Cách xếp 8 quân tượng kiểm soát toàn bộ bàn cờ](/public/kvant/1971-10/figures/scan-0051.jpg)
 
-![Hình 24: Cách xếp 14 quân tượng không ăn nhau trên bàn cờ 8×8](public/kvant/1971-10/figures/scan-0051.jpg)
+![Hình 24: Cách xếp 14 quân tượng không ăn nhau trên bàn cờ 8×8](/public/kvant/1971-10/figures/scan-0051.jpg)
 
 Hãy chứng minh rằng số cách xếp tượng hợp lệ trên một bàn cờ bất kỳ là bình phương của một số.
 
 Bây giờ hãy chuyển sang quân mã. Đặt 32 quân mã chỉ vào các ô trắng hoặc chỉ vào các ô đen, ta được một cách xếp mà chúng không ăn nhau. Ta chứng minh 32 là số ổn định trong của quân mã. Để làm điều đó, chia bàn cờ thành 8 hình chữ nhật bằng nhau (hình 9). Dễ nhận thấy một quân mã đặt trong một hình chữ nhật tấn công đúng một ô khác trong chính hình chữ nhật đó, và với hai quân mã khác nhau thì hai ô bị tấn công cũng khác nhau. Vì mỗi hình chữ nhật có 8 ô nên bên trong nó có thể xếp nhiều nhất 4 quân mã không ăn nhau, và tổng số không vượt quá $$4 \times 8 = 32$$. Hãy chứng minh rằng chỉ có đúng hai cách xếp nói trên — các quân mã chỉ đứng trên các ô trắng hoặc chỉ đứng trên các ô đen.
 
-![Hình 25: Chia bàn cờ thành 8 hình chữ nhật bằng nhau để chứng minh số ổn định trong của quân mã là 32](public/kvant/1971-10/figures/scan-0052.jpg)
+![Hình 25: Chia bàn cờ thành 8 hình chữ nhật bằng nhau để chứng minh số ổn định trong của quân mã là 32](/public/kvant/1971-10/figures/scan-0052.jpg)
 
-![Hình 26: Cách xếp 12 quân mã kiểm soát toàn bộ bàn cờ](public/kvant/1971-10/figures/scan-0052.jpg)
+![Hình 26: Cách xếp 12 quân mã kiểm soát toàn bộ bàn cờ](/public/kvant/1971-10/figures/scan-0052.jpg)
 
 Số ổn định ngoài của quân mã bằng 12 (hình 10).
 
 Bây giờ hãy xét quân vua. Không khó kiểm tra rằng không thể xếp quá 16 quân vua không đứng cạnh nhau (tức là không đe dọa nhau) (hình 11). Số ổn định ngoài của quân vua bằng 9 (hình 12). Trong mỗi một trong 9 hình chữ nhật đánh dấu trên hình 12 có một ô mà chỉ quân vua đứng trên ô của chính hình chữ nhật đó mới có thể đe dọa tới được. Do đó để tất cả các ô đều bị kiểm soát, trong mỗi một trong 9 phần phải có ít nhất một quân vua, vậy số cần tìm bằng 9.
 
-![Hình 27: Cách xếp 16 quân vua không ăn nhau trên bàn cờ](public/kvant/1971-10/figures/scan-0052.jpg)
+![Hình 27: Cách xếp 16 quân vua không ăn nhau trên bàn cờ](/public/kvant/1971-10/figures/scan-0052.jpg)
 
-![Hình 28: Cách xếp 9 quân vua kiểm soát toàn bộ bàn cờ](public/kvant/1971-10/figures/scan-0052.jpg)
+![Hình 28: Cách xếp 9 quân vua kiểm soát toàn bộ bàn cờ](/public/kvant/1971-10/figures/scan-0052.jpg)
 
-![Hình 29: Cách xếp 32 quân tốt thỏa mãn cả hai điều kiện](public/kvant/1971-10/figures/scan-0052.jpg)
+![Hình 29: Cách xếp 32 quân tốt thỏa mãn cả hai điều kiện](/public/kvant/1971-10/figures/scan-0052.jpg)
 
 Rõ ràng hai quân tốt không thể đồng thời đe dọa lẫn nhau. Tuy nhiên nếu trong câu hỏi 1 (tr. 50) thay cụm từ «đe dọa lẫn nhau» bằng «ít nhất một quân đe dọa quân kia» và cho phép tốt đứng trên hàng ngang thứ nhất thì hai câu hỏi 1 và 2 cũng trở nên hợp lệ đối với quân tốt. Đáp số là 32, và cách xếp các quân tốt trên hình 13 thỏa mãn cả hai yêu cầu.
 
@@ -1560,7 +1560,7 @@ Vòng một được tổ chức theo hình thức gửi bài qua thư. Tất c�
 
 **1.** Rõ ràng mỗi một trong tám phần bị cắt ở góc hình lập phương là một hình chóp tam giác đều có các góc giữa các cạnh bên đều là góc vuông (hình 1).
 
-![Hình 30: Hình chóp tam giác đều EABC bị cắt ở đỉnh hình lập phương](public/kvant/1971-10/figures/scan-0059.jpg)
+![Hình 30: Hình chóp tam giác đều EABC bị cắt ở đỉnh hình lập phương](/public/kvant/1971-10/figures/scan-0059.jpg)
 
 Nếu ký hiệu cạnh đáy của hình chóp là $$b$$, thì $$AD = \frac{b\sqrt{3}}{2}$$, $$OD = \frac{b\sqrt{3}}{6}$$, $$CD = \frac{b}{2}$$, và theo định lý Pitago chiều cao hình chóp là $$EO = \frac{b\sqrt{6}}{6}$$. Diện tích đáy bằng $$\frac{b^2 \sqrt{3}}{4}$$. Do đó thể tích mỗi hình chóp như vậy bằng $$\frac{b^3 \sqrt{2}}{24}$$, và thể tích khối thu được sau khi cắt tám hình chóp từ hình lập phương là
 
@@ -1568,9 +1568,9 @@ $$a^3 - \frac{b^3 \sqrt{2}}{3}. \quad (1)$$
 
 Vì theo đề bài phần còn lại của mỗi mặt lập phương phải là đa giác đều nên có hai lời giải: chúng có thể là hình bát giác đều hoặc hình vuông (hình 2a, 2b).
 
-![Hình 31: Khối đa diện khi các mặt còn lại là hình bát giác đều](public/kvant/1971-10/figures/scan-0059.jpg)
+![Hình 31: Khối đa diện khi các mặt còn lại là hình bát giác đều](/public/kvant/1971-10/figures/scan-0059.jpg)
 
-![Hình 32: Khối đa diện khi các mặt còn lại là hình vuông](public/kvant/1971-10/figures/scan-0059.jpg)
+![Hình 32: Khối đa diện khi các mặt còn lại là hình vuông](/public/kvant/1971-10/figures/scan-0059.jpg)
 
 Trong trường hợp đầu $$b = a(\sqrt{2} - 1)$$, từ (1) sau khi biến đổi ta nhận được
 
@@ -1620,7 +1620,7 @@ $$\cos^2 A + \cos^2 B + \cos^2 C > 1,$$
 
 **5.** Phần lớn thí sinh giải bài này bằng cách xét đường tròn phụ (xem «Kvant» № 1, 1971). Tuy nhiên bài toán có một lời giải ngắn gọn hơn (của Galina Averbukh, lớp 10B trường số 200, và Aleksei Vodovozov, lớp 10A trường số 569).
 
-![Hình 33: Tam giác ABC có trung tuyến BD, phân giác BE và đường cao BF chia góc B thành bốn phần bằng nhau](public/kvant/1971-10/figures/scan-0060.jpg)
+![Hình 33: Tam giác ABC có trung tuyến BD, phân giác BE và đường cao BF chia góc B thành bốn phần bằng nhau](/public/kvant/1971-10/figures/scan-0060.jpg)
 
 Giả sử trong tam giác $$ABC$$ (hình 3), trung tuyến $$BD$$, phân giác $$BE$$ và đường cao $$BF$$ chia góc $$B$$ thành bốn phần bằng nhau, mỗi phần là $$\alpha$$. Khi đó
 
@@ -1688,7 +1688,7 @@ Việc dùng máy tính tổ chức kỳ thi Olympic toán là giai đoạn kế
 
 **1.** Hãy đánh số tất cả các ô của bàn cờ $$3 \times 3$$ (trừ ô trung tâm mà quân mã không thể đi tới) theo thứ tự quân mã đi qua (hình 1a) và xét sơ đồ hỗ trợ hình 1b.
 
-![Hình 34: Đánh số các ô trên bàn cờ 3×3 theo thứ tự bước nhảy của quân mã và sơ đồ liên kết](public/kvant/1971-10/figures/scan-0062.jpg)
+![Hình 34: Đánh số các ô trên bàn cờ 3×3 theo thứ tự bước nhảy của quân mã và sơ đồ liên kết](/public/kvant/1971-10/figures/scan-0062.jpg)
 
 **2.** Xét một dải rộng 2 ô chạy dọc theo mép bàn cờ. Hãy kiểm chứng rằng quân mã có thể đi qua mọi ô của dải này mỗi ô đúng một lần (có thể bắt đầu từ ô bất kỳ của dải). Chia toàn bộ bàn cờ thành những dải như vậy và bắt đầu đường đi từ ô trung tâm.
 
@@ -1696,7 +1696,7 @@ Việc dùng máy tính tổ chức kỳ thi Olympic toán là giai đoạn kế
 
 **4.** Ký hiệu số ô cần tìm là $$N(n)$$. Dễ kiểm tra trực tiếp rằng $$N(0) = 1, N(1) = 8, N(2) = 33$$. Khi $$n = 3$$, quân mã có thể đi tới tất cả các ô trắng của hình bát giác có bốn ô trắng trên mỗi cạnh vẽ trên hình 2 (ô xuất phát ở tâm). Hãy chứng minh bằng phương pháp quy nạp toán học rằng với mọi $$n \ge 3$$, các ô cần tìm lấp kín không hở toàn bộ các ô cùng màu của hình bát giác tương ứng. Đếm số ô này ta được: $$N(n) = 17n^2 + 4n + 1$$ với $$n \ge 3$$.
 
-![Hình 35: Hình bát giác gồm các ô cờ mà quân mã đi tới sau 3 bước](public/kvant/1971-10/figures/scan-0062.jpg)
+![Hình 35: Hình bát giác gồm các ô cờ mà quân mã đi tới sau 3 bước](/public/kvant/1971-10/figures/scan-0062.jpg)
 
 **5.** Hai số $$m$$ và $$n$$ phải nguyên tố cùng nhau và ít nhất một trong hai số phải là số lẻ.
 
@@ -1718,7 +1718,7 @@ Việc dùng máy tính tổ chức kỳ thi Olympic toán là giai đoạn kế
 
 Việc sử dụng năng lượng nguyên tử vì mục đích hòa bình gắn liền mật thiết với việc chế tạo các lò phản ứng hạt nhân. Lò phản ứng là trái tim của mọi nhà máy điện nguyên tử hay động cơ nguyên tử. Bên trong nó diễn ra phản ứng dây chuyền phân hạch hạt nhân có điều khiển và giải phóng năng lượng nguyên tử. Hiện nay người ta đã xây dựng rất nhiều loại lò phản ứng hạt nhân khác nhau.
 
-![Hình 36: Ảnh các con tem bưu chính in hình lò phản ứng hạt nhân của Liên Xô, CHDC Đức, Tiệp Khắc, Romania, Nam Tư, Pháp và Canada](public/kvant/1971-10/figures/scan-0063.jpg)
+![Hình 36: Ảnh các con tem bưu chính in hình lò phản ứng hạt nhân của Liên Xô, CHDC Đức, Tiệp Khắc, Romania, Nam Tư, Pháp và Canada](/public/kvant/1971-10/figures/scan-0063.jpg)
 
 Lò phản ứng hạt nhân đầu tiên vì mục đích hòa bình được xây dựng tại Liên Xô ở nhà máy điện nguyên tử Obninsk, đi vào hoạt động năm 1954. Nhân sự kiện này, tháng Giêng năm 1956 Liên Xô đã phát hành bộ tem gồm ba con tem. Trên một trong số đó in hình phần trên của lò phản ứng (xem ảnh).
 
@@ -1748,11 +1748,11 @@ Làm thế nào chỉ bằng việc quan sát chỉ số trên bảng đèn cùn
 
 **2.** Trên tường treo thẳng đứng một chiếc gương. Mép dưới của gương ở độ cao $$1\text{ m}$$ so với sàn nhà. Cần phải đứng cách tường một khoảng bằng bao nhiêu để nhìn thấy đôi giày của mình trong gương? Coi rằng mắt người ở độ cao $$1{,}5\text{ m}$$ so với sàn nhà.
 
-![Hình 37: Minh họa bài 2 — Chiếc gương treo tường mép dưới cao 1 m, mắt người cao 1,5 m](public/kvant/1971-10/figures/scan-0064_a.jpg)
+![Hình 37: Minh họa bài 2 — Chiếc gương treo tường mép dưới cao 1 m, mắt người cao 1,5 m](/public/kvant/1971-10/figures/scan-0064_a.jpg)
 
 **3.** Có $$77$$ chiếc điện thoại. Liệu có thể nối từng cặp chúng với nhau sao cho mỗi chiếc đều được nối đúng với $$13$$ chiếc khác hay không?
 
-![Hình 38: Minh họa bài 3 — Chàng trai giữa 77 chiếc điện thoại nối cặp](public/kvant/1971-10/figures/scan-0064_a.jpg)
+![Hình 38: Minh họa bài 3 — Chàng trai giữa 77 chiếc điện thoại nối cặp](/public/kvant/1971-10/figures/scan-0064_a.jpg)
 
 **4.** Chứng minh rằng tích của bốn số nguyên liên tiếp cộng thêm $$1$$ luôn là một số chính phương.
 

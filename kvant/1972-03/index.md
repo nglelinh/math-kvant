@@ -44,7 +44,7 @@ Nguồn lưu trữ bản gốc tiếng Nga: [Архив журнала «Ква�
 
 *A. Einstein · Lịch sử khoa học · Trang 1–5*
 
-![Hình 1: Chân dung Isaac Newton (1642–1727)](public/kvant/1972-03/figures/scan-0002.jpg)
+![Hình 1: Chân dung Isaac Newton (1642–1727)](/public/kvant/1972-03/figures/scan-0002.jpg)
 
 *Tháng 3 năm 1972 tròn 245 năm ngày mất của nhà vật lý và toán học vĩ đại người Anh Isaac Newton. Nhân dịp này, chúng tôi đăng tải một bài viết ngắn của một nhà vật lý vĩ đại khác — Albert Einstein, xuất bản năm 1927. Bài viết được trích đăng với một vài rút gọn nhỏ. Toàn văn bài viết bằng tiếng Nga được in trong tập bốn bộ tuyển tập các công trình khoa học của Einstein (nhà xuất bản Nauka, 1967).*
 
@@ -58,9 +58,9 @@ Hãy thử thâm nhập đôi chút vào "phòng thí nghiệm" tư duy của Ne
 
 Newton đặt ra câu hỏi tổng quát: vận tốc của một vật tự do thay đổi như thế nào dưới tác dụng của một lực cho trước bất kỳ? Đây là một bài toán tổng quát hơn nhiều so với bài toán Galilei đã xét, bởi lẽ lực tác dụng có thể thay đổi một cách tùy ý cả về độ lớn lẫn hướng theo thời gian. Câu trả lời cho bài toán này gắn liền với việc xét một chuyển động bất kỳ; nó phải chứa đựng định luật chuyển động tổng quát. Bài toán đó có thể được giải nhờ bài toán vật rơi tự do dưới tác dụng của trọng lực mà Galilei đã giải quyết, nhưng nó đòi hỏi một công cụ toán học mới do chính Newton tạo ra dành riêng cho mục đích này, đó là: phép tính vi phân và tích phân. Có thể ví Newton với một nhà thơ mà những vần thơ tinh tế đến mức chỉ có thể viết bằng một ngôn ngữ mới do chính nhà thơ sáng tạo ra.
 
-![Hình 2: Hình 1 - Biểu diễn vectơ vận tốc trên đoạn đường PQ](public/kvant/1972-03/figures/scan-0004.jpg)
+![Hình 2: Hình 1 - Biểu diễn vectơ vận tốc trên đoạn đường PQ](/public/kvant/1972-03/figures/scan-0004.jpg)
 
-![Hình 3: Hình 2 - Biểu diễn vectơ gia tốc từ hiệu hai vectơ vận tốc L và M](public/kvant/1972-03/figures/scan-0004.jpg)
+![Hình 3: Hình 2 - Biểu diễn vectơ gia tốc từ hiệu hai vectơ vận tốc L và M](/public/kvant/1972-03/figures/scan-0004.jpg)
 
 Thực chất, vận tốc của một vật chuyển động được xem như chất điểm là gì? Hãy hình dung một chuyển động bất kỳ của vật đó.
 
@@ -130,7 +130,7 @@ Sáng hôm sau, khi quan thủ quỹ rầu rĩ lê bước đến chỗ vị tư
 
 $$f_1(1) = 0.$$
 
-![Hình 4: Hình 1 - Mặt cắt dọc cầu thang của pharaoh gồm 9 bậc với kích thước tính bằng đêximét](public/kvant/1972-03/figures/scan-0007.jpg)
+![Hình 4: Hình 1 - Mặt cắt dọc cầu thang của pharaoh gồm 9 bậc với kích thước tính bằng đêximét](/public/kvant/1972-03/figures/scan-0007.jpg)
 
 Công thức
 
@@ -194,9 +194,9 @@ $$f_3(4) = \min\{\boxed{f_2(2) + 1 \times 1}, \; (f_2(3) + 0)\} = \min\{\boxed{0
 
 Suy ra khi đắp 4 bậc để còn lại 3 bậc, cần kết thúc bậc mới thứ hai tại bậc cũ thứ hai.
 
-![Hình 5: Hình 2 - Thay hai bậc thang đầu tiên bằng một bậc thang mới](public/kvant/1972-03/figures/scan-0008.jpg)
+![Hình 5: Hình 2 - Thay hai bậc thang đầu tiên bằng một bậc thang mới](/public/kvant/1972-03/figures/scan-0008.jpg)
 
-![Hình 6: Hình 3 - Thay ba bậc thang đầu tiên bằng hai bậc thang mới](public/kvant/1972-03/figures/scan-0008.jpg)
+![Hình 6: Hình 3 - Thay ba bậc thang đầu tiên bằng hai bậc thang mới](/public/kvant/1972-03/figures/scan-0008.jpg)
 
 Đi tiếp:
 
@@ -226,7 +226,7 @@ $$(f_3(6) + 1{,}2 \times 4 + 1 \times 7), \; \boxed{f_3(7) + 3 \times 1}, \; (f_
 
 $$= \min\{(0 + 61{,}8), \; (1 + 35{,}8), \; (5{,}5 + 23{,}8), \; (8{,}5 + 11{,}8), \; \boxed{14{,}1 + 3}, \; (24{,}3 + 0)\} = 17{,}1.$$
 
-![Hình 7: Hình 4 - Phương án tối ưu thay bốn bậc thang bằng hai bậc thang](public/kvant/1972-03/figures/scan-0009.jpg)
+![Hình 7: Hình 4 - Phương án tối ưu thay bốn bậc thang bằng hai bậc thang](/public/kvant/1972-03/figures/scan-0009.jpg)
 
 Nghĩa là tổng cộng cho chiếc cầu thang sẽ cần $$17{,}1 \times 10 = 171\text{ dm}^3$$ vàng. Còn bây giờ hãy tìm xem các bậc thang mới phải nằm ở đâu. Lưu ý rằng các phương án tối ưu ở mọi bước đều được đóng khung. Trong phương án tối ưu cuối cùng có chứa chi phí của ba bậc mới đầu tiên là $$f_3(7) = 14{,}1$$; nghĩa là bậc thứ ba phải kết thúc tại bậc cũ thứ 7. Bây giờ lùi lại một bước về phép tính $$f_3(7)$$, ta thấy trong $$f_3(7)$$ có chứa chi phí của hai bậc đầu tiên là $$f_2(4) = 5{,}5$$. Do đó, bậc thứ hai phải kết thúc tại bậc cũ thứ 4. Và cuối cùng, trong biểu thức của $$f_2(4)$$ có chứa $$f_1(2) = 4{,}5$$. Nghĩa là bậc thứ nhất của cầu thang mới phải kết thúc tại bậc thứ hai của cầu thang cũ. Cuối cùng, chiếc cầu thang ít tốn kém nhất được vẽ trên hình 5.
 
@@ -240,7 +240,7 @@ Giả sử cần đắp thêm một cầu thang có $$N$$ bậc sao cho nó còn
 
 $$g(S_1, S_2) + g(S_2, S_3) + \dots + g(S_{n-1}, S_n), \qquad S_n = N.$$
 
-![Hình 8: Hình 5 - Phương án cầu thang mới tối ưu gồm 4 bậc tốn ít vàng nhất](public/kvant/1972-03/figures/scan-0010.jpg)
+![Hình 8: Hình 5 - Phương án cầu thang mới tối ưu gồm 4 bậc tốn ít vàng nhất](/public/kvant/1972-03/figures/scan-0010.jpg)
 
 Đưa vào hàm
 
@@ -256,7 +256,7 @@ $$f_j(S_j) = \min_{S_{j-1}} \{ g(S_{j-1}, S_j) + f_{j-1}(S_{j-1}) \}.$$
 
 Đó chính là *phương trình R. Bellman*, nền tảng của quy hoạch động. Hãy nhìn kỹ lại các phép tính bằng số đã thực hiện, bạn sẽ thấy ta đã dùng nó ở mỗi bước.
 
-![Hình 9: Hình 6 - Phần diện tích đắp thêm khi bậc mới thứ j bắt đầu tại bậc cũ và kết thúc tại bậc cũ Sj](public/kvant/1972-03/figures/scan-0011.jpg)
+![Hình 9: Hình 6 - Phần diện tích đắp thêm khi bậc mới thứ j bắt đầu tại bậc cũ và kết thúc tại bậc cũ Sj](/public/kvant/1972-03/figures/scan-0011.jpg)
 
 Cần hiểu phương trình này như sau: để tìm cực tiểu, hãy gán cho $$S_j$$ mọi giá trị khả dĩ bắt đầu từ 1, và với mỗi giá trị đó hãy tìm rồi ghi nhớ giá trị $$S_{j-1}$$ đem lại giá trị nhỏ nhất cho $$f_j(S_j)$$. Sau đó, khi đi tới giá trị cuối cùng $$j = n$$, cần "đi lùi" quay trở lại và tìm tất cả các giá trị tối ưu $$S_j$$.
 
@@ -282,9 +282,9 @@ Tiếng giao tranh lúc dữ dội lại gần, lúc lắng xuống ra xa, nhưn
 
 "Phen này mình chết chắc rồi", quan thủ quỹ nghĩ thầm khi chăm chú nhìn vào bản đồ (hình 7).
 
-![Hình 10: Hình 7 - Sơ đồ các tuyến đường rút lui từ chiến trường 1 về sông Nin qua các điểm 2 đến 7](public/kvant/1972-03/figures/scan-0012.jpg)
+![Hình 10: Hình 7 - Sơ đồ các tuyến đường rút lui từ chiến trường 1 về sông Nin qua các điểm 2 đến 7](/public/kvant/1972-03/figures/scan-0012.jpg)
 
-![Hình 11: Hình 8 - Bước thứ nhất tìm đường từ điểm 1 đến các điểm 2, 3, 4](public/kvant/1972-03/figures/scan-0012.jpg)
+![Hình 11: Hình 8 - Bước thứ nhất tìm đường từ điểm 1 đến các điểm 2, 3, 4](/public/kvant/1972-03/figures/scan-0012.jpg)
 
 Chợt ông nảy ra một ý: "Mình có thể dùng lối suy nghĩ của vị tư tế cho chuyện này mà!"
 
@@ -296,9 +296,9 @@ Phân tích hình 10 cho thấy đường đi tốt nhất tốn 16 ngày và đ
 
 Lưu ý rằng ở giai đoạn cuối, quan thủ quỹ không còn quan tâm quân đội đã đến các điểm 3, 4 bằng cách nào nữa (hãy so sánh với bài toán cầu thang!). Tức là con đường tốt nhất tiếp theo không phụ thuộc vào việc ta đã đến một điểm nào đó bằng cách nào. Quy tắc chung này mang tên *nguyên lý tối ưu* và là nền tảng của quy hoạch động.
 
-![Hình 12: Hình 9 - Bước thứ hai xét các đường đi từ các điểm 2, 3, 4 và loại bỏ các đường dài hơn](public/kvant/1972-03/figures/scan-0012.jpg)
+![Hình 12: Hình 9 - Bước thứ hai xét các đường đi từ các điểm 2, 3, 4 và loại bỏ các đường dài hơn](/public/kvant/1972-03/figures/scan-0012.jpg)
 
-![Hình 13: Hình 10 - Bước cuối cùng xác định đường đi ngắn nhất 16 ngày qua các điểm 1, 2, 3, 5](public/kvant/1972-03/figures/scan-0013.jpg)
+![Hình 13: Hình 10 - Bước cuối cùng xác định đường đi ngắn nhất 16 ngày qua các điểm 1, 2, 3, 5](/public/kvant/1972-03/figures/scan-0013.jpg)
 
 ### Bài tập
 
@@ -326,7 +326,7 @@ Lưu ý rằng ở giai đoạn cuối, quan thủ quỹ không còn quan tâm q
    — Khoan đã, — Viktor phản bác. — Thứ nhất, chính em đề nghị mua kem đấy chứ. Thứ hai, giờ quy hoạch động sẽ giúp chúng ta. Anh mới học nó ở câu lạc bộ toán của trường.
    Và cậu nhanh chóng vẽ ra giấy sơ đồ các tuyến đường (hình 11). Viktor và Nina (cô bé mười tuổi) phải chọn con đường nào để đến nhà bà?
 
-![Hình 14: Hình 11 - Sơ đồ các tuyến giao thông của Viktor và Nina để đến nhà bà](public/kvant/1972-03/figures/scan-0013.jpg)
+![Hình 14: Hình 11 - Sơ đồ các tuyến giao thông của Viktor và Nina để đến nhà bà](/public/kvant/1972-03/figures/scan-0013.jpg)
 
 *Giá vé trên hình 11: taxi tuyến cố định — 10 côpếch, tàu điện ngầm — 5 côpếch, xe buýt — 5 côpếch, xe buýt điện — 4 côpếch, tàu điện — 3 côpếch.*
 
@@ -375,7 +375,7 @@ Có thể làm điều đó bằng cách nghiên cứu va chạm của các qu�
 
 Christiaan Huygens (1629–1695) đã làm đúng như vậy ngay trước khi Newton tìm ra các định luật của mình (các suy luận này chỉ xuất hiện trên sách báo sau khi Huygens qua đời, vào năm 1703 trong chuyên khảo *Về chuyển động của các vật và va chạm*. Nhưng các kết quả đã thu được từ năm 1652).
 
-![Hình 15: Hình 1 - Va chạm xuyên tâm đàn hồi giữa hai quả cầu khối lượng m chuyển động ngược chiều nhau với vận tốc v](public/kvant/1972-03/figures/scan-0015.jpg)
+![Hình 15: Hình 1 - Va chạm xuyên tâm đàn hồi giữa hai quả cầu khối lượng m chuyển động ngược chiều nhau với vận tốc v](/public/kvant/1972-03/figures/scan-0015.jpg)
 
 Huygens xét va chạm xuyên tâm giữa hai quả cầu đàn hồi có khối lượng bằng nhau.
 
@@ -473,11 +473,11 @@ Ban đầu, định lý thiết lập mối quan hệ giữa diện tích của 
 
 Ở phần dưới của hình, trên hai cạnh góc vuông của tam giác vuông (màu trắng) cũng chính hai hình vuông đó được dựng ra phía ngoài. Nhân tiện, ở một trong hai hình đó, tam giác tím–xanh lá được thay bằng tam giác đỏ–vàng có cùng diện tích. Bây giờ không khó để chỉ ra rằng hình tạo bởi hai hình vuông dựng trên hai cạnh góc vuông của tam giác vuông có diện tích bằng (đồng hợp với) hình vuông dựng trên cạnh huyền của tam giác đó. Để làm vậy ta lại thay một lần nữa hình thang xanh lá cùng tam giác tím bằng hình thang đỏ cộng tam giác vàng, và nhận thấy hình thu được khi ấy có diện tích bằng hình vuông dựng trên cạnh huyền của tam giác vuông đã cho. Như vậy định lý Pythagoras đã được chứng minh.
 
-![Hình 16: Hình 1 - Chứng minh định lý Pythagoras bằng cách cắt ghép đồng hợp hai hình vuông thành một hình vuông](public/kvant/1972-03/figures/scan-0019.jpg)
+![Hình 16: Hình 1 - Chứng minh định lý Pythagoras bằng cách cắt ghép đồng hợp hai hình vuông thành một hình vuông](/public/kvant/1972-03/figures/scan-0019.jpg)
 
-![Hình 17: Hình 2 - Cơ cấu bản lề quay tam giác vuông một góc 135 độ](public/kvant/1972-03/figures/scan-0019.jpg)
+![Hình 17: Hình 2 - Cơ cấu bản lề quay tam giác vuông một góc 135 độ](/public/kvant/1972-03/figures/scan-0019.jpg)
 
-![Hình 18: Hình 3 - Kết quả sau khi quay các tam giác quanh điểm bản lề tạo thành hình vuông trên cạnh huyền](public/kvant/1972-03/figures/scan-0019.jpg)
+![Hình 18: Hình 3 - Kết quả sau khi quay các tam giác quanh điểm bản lề tạo thành hình vuông trên cạnh huyền](/public/kvant/1972-03/figures/scan-0019.jpg)
 
 Còn đây là một chứng minh khác sử dụng tính đồng hợp (cắt ghép thành các phần bằng nhau). Trên hình 1, đoạn thẳng tô màu xanh lá bằng một trong hai cạnh góc vuông của tam giác vuông nằm ở phần dưới bản vẽ, còn tam giác đỏ là tam giác vuông cân. Sau khi chứng minh rằng góc giữa hai vết cắt — bên trái và bên dưới — là góc vuông, ta thấy từ các phần của hình đang xét (vốn là hợp của một hình vuông và một tam giác vuông cân) có thể ghép thành hoặc hai hình vuông, hoặc một hình vuông. Trong trường hợp thứ hai, cạnh của hình vuông bằng cạnh huyền của đúng tam giác vuông ẩn mình kia. Cơ cấu gắn bản lề trên hình 2 cho thấy một tam giác vuông bằng một nửa tam giác đỏ đã được cắt ra và quay quanh điểm "bản lề" một góc $$135^\circ$$. Trên hình 3 ta dùng các vết cắt của hình 1. Một lần nữa các tam giác tách ra được quay quanh các điểm bản lề mỗi tam giác một góc $$135^\circ$$.
 
@@ -485,9 +485,9 @@ Bạn sẽ dễ dàng tự tìm ra cách tiến hành chứng minh định lý t
 
 Hình học hiện đại ưa dùng phát biểu số học của định lý Pythagoras, tức là: nếu các cạnh của một tam giác vuông được đo bằng cùng một đơn vị, thì bình phương số biểu diễn cạnh huyền bằng tổng bình phương các số biểu diễn hai cạnh góc vuông. Nói ngắn gọn: bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông. Sau đây ta trình bày hai cách chứng minh dùng phát biểu này.
 
-![Hình 19: Hình 4 - Hình vẽ chứng minh của Bhaskara-Acharya với bốn tam giác vuông bằng nhau trong hình vuông cạnh c](public/kvant/1972-03/figures/scan-0020.jpg)
+![Hình 19: Hình 4 - Hình vẽ chứng minh của Bhaskara-Acharya với bốn tam giác vuông bằng nhau trong hình vuông cạnh c](/public/kvant/1972-03/figures/scan-0020.jpg)
 
-![Hình 20: Hình 5 - Chứng minh bằng ba tam giác vuông đồng dạng](public/kvant/1972-03/figures/scan-0020.jpg)
+![Hình 20: Hình 5 - Chứng minh bằng ba tam giác vuông đồng dạng](/public/kvant/1972-03/figures/scan-0020.jpg)
 
 Trên hình 4 là một hình vuông với bốn tam giác vuông bằng nhau được tách ra bên trong. Chính từ hình vẽ như thế nhà toán học Ấn Độ Bhaskara-Acharya đã xuất phát trong cách chứng minh của ông vào thế kỷ XII.
 
@@ -499,13 +499,13 @@ tức là $$c^2 = a^2 + b^2$$. Do đó, nếu một tam giác là tam giác vuô
 
 Trên hình 5, một trong ba tam giác vuông đã cho bao lấy hai tam giác kia. Cả ba tam giác đều đồng dạng từng đôi một. Đó chính là chìa khóa của phép chứng minh, vì diện tích các hình đồng dạng dựng tương ứng trên hai cạnh góc vuông và cạnh huyền của một tam giác vuông cho trước cũng lập thành đúng tỉ lệ như diện tích các hình vuông dựng trên hai cạnh góc vuông và cạnh huyền đó. Nói cách khác, nhờ hình vẽ ta thu được đẳng thức $$ka^2 + kb^2 = kc^2$$, trong đó $$a$$ và $$b$$ là hai cạnh góc vuông của tam giác bao ngoài, $$c$$ là cạnh huyền của nó, $$k$$ là số bằng tỉ số giữa diện tích tam giác bao ngoài và diện tích hình vuông dựng trên cạnh huyền của nó. Giản ước cả hai vế của đẳng thức cho $$k$$, ta thu được hệ quả là định lý Pythagoras.
 
-![Hình 21: Hình 6 - Tứ diện vuông với ba mặt là các tam giác vuông chung đỉnh](public/kvant/1972-03/figures/scan-0020.jpg)
+![Hình 21: Hình 6 - Tứ diện vuông với ba mặt là các tam giác vuông chung đỉnh](/public/kvant/1972-03/figures/scan-0020.jpg)
 
-![Hình 22: Hình 7 - Minh họa định lý Pappus xứ Alexandria với các hình bình hành trên ba cạnh tam giác](public/kvant/1972-03/figures/scan-0020.jpg)
+![Hình 22: Hình 7 - Minh họa định lý Pappus xứ Alexandria với các hình bình hành trên ba cạnh tam giác](/public/kvant/1972-03/figures/scan-0020.jpg)
 
-![Hình 23: Hình 8 - Hai tam giác bằng nhau có các cạnh tương ứng song song trong chứng minh định lý Pappus](public/kvant/1972-03/figures/scan-0021.jpg)
+![Hình 23: Hình 8 - Hai tam giác bằng nhau có các cạnh tương ứng song song trong chứng minh định lý Pappus](/public/kvant/1972-03/figures/scan-0021.jpg)
 
-![Hình 24: Hình 9 - Hai hình thang trên hai cạnh bên có tổng diện tích bằng hình thang trên cạnh đáy](public/kvant/1972-03/figures/scan-0021.jpg)
+![Hình 24: Hình 9 - Hai hình thang trên hai cạnh bên có tổng diện tích bằng hình thang trên cạnh đáy](/public/kvant/1972-03/figures/scan-0021.jpg)
 
 Có lẽ suốt nhiều thế kỷ kể từ khi định lý Pythagoras được phát hiện, không ít học sinh đã bị điểm kém vì những sai sót này nọ mắc phải trong lúc chứng minh. Nhưng chắc chắn còn hiểm hóc và nguy hiểm hơn về mặt đó là định lý đảo của nó, cái mà thực ra ta thường phải viện dẫn tới trong nhiều trường hợp mà học sinh lại cứ dẫn định lý Pythagoras. Đây là phát biểu của định lý đảo: *nếu đối với một tam giác có các cạnh $$a, b$$ và $$c$$ mà hệ thức $$a^2 + b^2 = c^2$$ đúng, thì tam giác đó là tam giác vuông, trong đó đối diện với cạnh $$c$$ là góc vuông.* Phép chứng minh không cần hình vẽ và tiến hành rất đơn giản. Thật vậy, giả sử ta có một tam giác mà các cạnh thỏa mãn hệ thức $$a^2 + b^2 = c^2$$. Ta dựng một tam giác vuông có hai cạnh góc vuông là $$a$$ và $$b$$. Khi đó theo định lý Pythagoras thuận, cạnh huyền của tam giác mới dựng sẽ bằng $$c = \sqrt{a^2 + b^2}$$. Suy ra nó bằng tam giác đã cho theo trường hợp ba cạnh, vì vậy tam giác đã cho phải là tam giác vuông.
 
@@ -539,11 +539,11 @@ Tưởng chừng như đã biết các định luật lực cản thì có thể
 
 Vậy vấn đề nằm ở đâu? Để giải thích sự phát âm của sợi dây, hóa ra những hình dung đơn giản về lực cản mà ta vừa xét là chưa đủ. Hãy thảo luận chi tiết hơn một số dạng dòng chảy của chất lỏng quanh một vật đứng yên (xét như vậy tiện hơn là xét vật chuyển động trong chất lỏng đứng yên, còn kết quả dĩ nhiên là như nhau).
 
-![Hình 25: Hình 1 - Dòng chảy tầng quanh hình trụ ở tốc độ nhỏ](public/kvant/1972-03/figures/scan-0023.jpg)
+![Hình 25: Hình 1 - Dòng chảy tầng quanh hình trụ ở tốc độ nhỏ](/public/kvant/1972-03/figures/scan-0023.jpg)
 
-![Hình 26: Hình 2 - Xuất hiện xoáy phía sau hình trụ khi tốc độ dòng tăng](public/kvant/1972-03/figures/scan-0023.jpg)
+![Hình 26: Hình 2 - Xuất hiện xoáy phía sau hình trụ khi tốc độ dòng tăng](/public/kvant/1972-03/figures/scan-0023.jpg)
 
-![Hình 27: Hình 3 - Chuỗi xoáy tuần hoàn Karman phía sau hình trụ](public/kvant/1972-03/figures/scan-0023.jpg)
+![Hình 27: Hình 3 - Chuỗi xoáy tuần hoàn Karman phía sau hình trụ](/public/kvant/1972-03/figures/scan-0023.jpg)
 
 Hãy nhìn vào hình 1. Đây là trường hợp tốc độ chất lỏng nhỏ. Các đường dòng uốn quanh hình trụ (hình vẽ thể hiện mặt cắt) và tiếp tục chảy êm ả phía sau nó. Dòng chảy như thế gọi là *dòng chảy tầng*. Lực cản trong trường hợp này phát sinh từ lực ma sát trong lòng chất lỏng — tức độ nhớt — và tỉ lệ với $$V$$. Vận tốc chất lỏng tại mọi vị trí, cũng như lực cản, đều không phụ thuộc vào thời gian (dòng chảy dừng). Trường hợp này không đáng quan tâm đối với chúng ta.
 
@@ -553,7 +553,7 @@ Và cuối cùng, trên hình 3 tốc độ dòng chảy tăng thêm một chút
 
 Hiện tượng sắp xếp đều đặn của các xoáy phía sau vật thể trong dòng chảy lần đầu được nhà vật lý Đức Bénard nghiên cứu bằng thực nghiệm vào đầu thế kỷ của chúng ta. Nhưng chỉ nhờ các công trình tiếp theo ngay sau đó của Kármán, dạng dòng chảy ban đầu tưởng rất kỳ lạ này mới nhận được lời giải thích. Mang tên nhà khoa học ấy, hệ thống các xoáy tuần hoàn hiện nay được gọi là *đường xoáy Kármán*.
 
-![Hình 28: Hình 4 - Cầu Tacoma ở Mỹ dao động dưới tác dụng của gió trước khi sập năm 1940](public/kvant/1972-03/figures/scan-0023.jpg)
+![Hình 28: Hình 4 - Cầu Tacoma ở Mỹ dao động dưới tác dụng của gió trước khi sập năm 1940](/public/kvant/1972-03/figures/scan-0023.jpg)
 
 Tuy nhiên, khi tốc độ tiếp tục tăng lên, các xoáy có ngày càng ít thời gian để lan tỏa ra một vùng rộng của chất lỏng. Vùng xoáy trở nên hẹp lại, các xoáy trộn lẫn vào nhau, và dòng chảy trở nên hỗn loạn, không đều đặn (*rối*). Thực ra ở những tốc độ rất lớn trong các thí nghiệm gần đây người ta phát hiện sự xuất hiện của một tính tuần hoàn mới nào đó, nhưng chi tiết về nó hiện vẫn chưa rõ.
 
@@ -579,35 +579,35 @@ Hành động của các dấu $$X$$ rất giống với hành động của đ�
 
 Biến thể đơn giản nhất của trò chơi là như sau: người đi trước đặt một dấu $$X$$, người đi sau đặt ba dấu $$O$$ vào ba ô trống bất kỳ, rồi người đi trước lại đặt thêm một dấu $$X$$ vào một ô trống kề với ô đã có dấu $$X$$, và người đi sau lại đặt thêm ba dấu $$O$$ vào các ô trống bất kỳ. Cứ tiếp tục như vậy, mỗi lần dấu $$X$$ được đặt vào ô trống kề với những ô đã có dấu $$X$$, còn dấu $$O$$ được đặt vào bất kỳ ô trống nào. Người đi trước cố đặt được càng nhiều dấu $$X$$ càng tốt, còn người đi sau tìm cách ngăn cản điều đó.
 
-![Hình 29: Hình 1 - Nước đi đầu tiên của O để chặn X](public/kvant/1972-03/figures/scan-0024.jpg)
+![Hình 29: Hình 1 - Nước đi đầu tiên của O để chặn X](/public/kvant/1972-03/figures/scan-0024.jpg)
 
-![Hình 30: Hình 2a và 2b - Tình huống và chiến lược chặn của O khi X đi về hướng đông nam](public/kvant/1972-03/figures/scan-0024.jpg)
+![Hình 30: Hình 2a và 2b - Tình huống và chiến lược chặn của O khi X đi về hướng đông nam](/public/kvant/1972-03/figures/scan-0024.jpg)
 
 Ở biến thể này, rất nhiều bạn đọc của chúng tôi đã giải được bài toán. Họ đã chỉ ra rằng người đi trước có thể đặt được không quá 7 dấu $$X$$. Trên hình 1 chỉ ra chiến lược của bên $$O$$ ở nước đi đầu tiên nhằm bảo đảm kết quả này. Thật vậy, sau nước đi đó, người đi trước chỉ có thể đặt dấu $$X$$ vào một trong năm ô. Không khó để thấy rằng chỉ khi đặt vào ô phía đông nam thì người đi trước mới có thể hy vọng khi đối phương chơi đúng sẽ đặt được bảy dấu $$X$$, bởi với nước đáp trả của bên $$O$$ trên hình 2, *a*, người đi trước chỉ còn hy vọng đặt được dấu $$X$$ vào các ô có đánh dấu chấm, trong đó ở hai ô có đánh dấu chấm đỏ thì chỉ đặt được nhiều nhất là một ô. Cách bên $$O$$ phải đặt vòng tròn tiếp theo được thể hiện rõ trên hình 2, *b*.
 
 Còn nếu người đi trước đặt dấu $$X$$ thứ hai vào một ô khác, thì sau nước đi của người đi sau sẽ xảy ra một trong các tình huống vẽ trên hình 3, khi đó chỉ còn lại 4 ô (cũng được đánh dấu chấm) để người đi trước có thể đặt dấu $$X$$ nếu bên $$O$$ chơi đúng. Chiến lược đó là cắt đứt mọi ô tiến lên từ dấu $$X$$ vừa đặt vào chỗ dấu chấm, tương tự như cách đã làm ở trường hợp đầu tiên (hình 2, *b*).
 
-![Hình 31: Hình 3 - Bốn trường hợp sau nước đi thứ hai của X và phản ứng của O](public/kvant/1972-03/figures/scan-0025.jpg)
+![Hình 31: Hình 3 - Bốn trường hợp sau nước đi thứ hai của X và phản ứng của O](/public/kvant/1972-03/figures/scan-0025.jpg)
 
-![Hình 32: Hình 4 - O chỉ đặt 2 quân mỗi lượt ngay sát X không thể ngăn X tiến lên](public/kvant/1972-03/figures/scan-0025.jpg)
+![Hình 32: Hình 4 - O chỉ đặt 2 quân mỗi lượt ngay sát X không thể ngăn X tiến lên](/public/kvant/1972-03/figures/scan-0025.jpg)
 
 Bây giờ hãy thử làm bài toán của bên $$O$$ khó hơn. Ta cho phép người đi sau ở mỗi lượt chỉ đặt không phải 3 dấu $$O$$ mà chỉ 2 dấu $$O$$. Điều thú vị là nếu ngay từ đầu bên $$O$$ cố gắng đặt các dấu $$O$$ vào những ô kề với các dấu $$X$$, thì người đi sau sẽ không thể ngăn cản được đà tiến của các dấu $$X$$. Hãy xem hình 4. Ở đây các dấu $$O$$ không thể ngăn các dấu $$X$$ tiến lên (các dấu màu đỏ — nước thứ nhất, màu đen — nước thứ hai, màu xanh lá — nước thứ ba).
 
 Điều đó thật dễ hiểu, bởi mỗi nước đi các dấu $$O$$ chỉ chắn được hai trong số ba ô hướng lên trên.
 
-![Hình 33: Hình 5 - Vùng đe dọa gồm 13 ô sau sáu nước đi của X hướng lên trên](public/kvant/1972-03/figures/scan-0025.jpg)
+![Hình 33: Hình 5 - Vùng đe dọa gồm 13 ô sau sáu nước đi của X hướng lên trên](/public/kvant/1972-03/figures/scan-0025.jpg)
 
-![Hình 34: Hình 6a và 6b - Chiến lược đặt xen kẽ của O để đẩy lùi đợt tấn công trực diện](public/kvant/1972-03/figures/scan-0025.jpg)
+![Hình 34: Hình 6a và 6b - Chiến lược đặt xen kẽ của O để đẩy lùi đợt tấn công trực diện](/public/kvant/1972-03/figures/scan-0025.jpg)
 
 Tưởng chừng như trong trường hợp này bên $$O$$ đã không thể bao vây được bên $$X$$, và càng không thể nếu ứng với mỗi dấu $$X$$ người đi sau chỉ đặt đúng một dấu $$O$$. Khẳng định sau cùng đó xuất hiện trong phần lớn thư bạn đọc gửi về.
 
 Thế còn nếu người đi sau thử tổ chức phòng thủ ở cách xa dấu $$X$$ đầu tiên thì sao? Liệu người đó có thể ít nhất ngăn cản các dấu $$X$$ tiến lên phía trên không? Hóa ra là có! Và ngay cả trong trường hợp ứng với mỗi dấu $$X$$ của người đi trước, người đi sau chỉ đáp trả bằng một dấu $$O$$ duy nhất. Ta gọi chiến lược này của người đi sau (cũng sẽ cần cho lời giải cuối cùng của bài toán) là "đẩy lùi cuộc tấn công trực diện".
 
-![Hình 35: Hình 7a và 7b - Hai tình huống còn lại sau nước đi thứ năm của X](public/kvant/1972-03/figures/scan-0026.jpg)
+![Hình 35: Hình 7a và 7b - Hai tình huống còn lại sau nước đi thứ năm của X](/public/kvant/1972-03/figures/scan-0026.jpg)
 
-![Hình 36: Hình 8 - Đòn tấn công vào góc đe dọa 25 ô ngoài hình vuông](public/kvant/1972-03/figures/scan-0026.jpg)
+![Hình 36: Hình 8 - Đòn tấn công vào góc đe dọa 25 ô ngoài hình vuông](/public/kvant/1972-03/figures/scan-0026.jpg)
 
-![Hình 37: Hình 9 - Hình vuông phòng thủ lớn bao quanh hình vuông trong cách nhau 6 ô và gia cố 11 quân O ở mỗi góc](public/kvant/1972-03/figures/scan-0026.jpg)
+![Hình 37: Hình 9 - Hình vuông phòng thủ lớn bao quanh hình vuông trong cách nhau 6 ô và gia cố 11 quân O ở mỗi góc](/public/kvant/1972-03/figures/scan-0026.jpg)
 
 Vậy ta đang cố ngăn các dấu $$X$$ vượt lên phía trên. Hãy xem hình 5. Tưởng chừng không thể không để dấu $$X$$ vượt lên trên đường nằm ngang, bởi sau sáu nước đi dấu $$X$$ có thể xuất hiện ở bất kỳ ô nào trong số 13 ô đánh dấu chấm, còn người đi sau trong thời gian đó chỉ đặt được 6 dấu $$O$$. Giờ hãy xem hình 6. Trò chơi bắt đầu, và qua mỗi nước đi dấu $$X$$ lại đe dọa ngày càng ít ô phía sau vạch ngang hơn.
 
@@ -651,15 +651,15 @@ Trong số 6 tạp chí "Kvant" năm 1971 đã đăng bài toán sau đây (bài
 
 Bài toán này có nhiều cách giải khác nhau. Tuy nhiên trước khi kể về lời giải của nó, hãy nói xem vì sao nó lại thú vị.
 
-![Hình 38: Hình 1 - Đa giác lồi với ba đường thẳng đỏ tạo thành tam giác bao quanh và ba đường thẳng xanh không thỏa mãn](public/kvant/1972-03/figures/scan-0028.jpg)
+![Hình 38: Hình 1 - Đa giác lồi với ba đường thẳng đỏ tạo thành tam giác bao quanh và ba đường thẳng xanh không thỏa mãn](/public/kvant/1972-03/figures/scan-0028.jpg)
 
 Trên hình 2 bạn thấy tam giác $$ABC$$ và ba tam giác nhỏ hơn $$Ab_1c_1, Ba_1c_2$$ và $$Ca_2b_2$$ đồng dạng với $$ABC$$ và thu được từ $$ABC$$ bằng các phép co (vị tự tâm tại đỉnh) về các điểm $$A, B$$ và $$C$$ — các đỉnh của tam giác ban đầu. Các tam giác $$Ab_1c_1, Ba_1c_2$$ và $$Ca_2b_2$$ không chỉ đồng dạng với $$ABC$$ mà còn *vị tự* với $$ABC$$, tức là *đồng dạng với $$ABC$$ và đặt song song với nó*. (Điều sau có nghĩa là các đoạn thẳng tương ứng, chẳng hạn trong hai tam giác đồng dạng $$ABC$$ và $$Ab_1c_1$$, nhất thiết phải song song với nhau.) Rõ ràng nếu các tam giác $$Ab_1c_1, Ba_1c_2$$ và $$Ca_2b_2$$ chỉ nhỏ hơn tam giác ban đầu $$ABC$$ một chút, thì chúng phủ kín hoàn toàn tam giác $$ABC$$.
 
 Trên hình 3 vẽ hình bình hành $$ABCD$$ và bốn hình bình hành nhỏ hơn $$Ab_1c_1d_1, Ba_1d_2c_2, Cb_2a_2d_3$$ và $$Da_3b_3c_3$$ thu được từ $$ABCD$$ bằng các phép co về các đỉnh $$A, B, C, D$$ của nó. Rõ ràng nếu bốn hình bình hành này chỉ nhỏ hơn hình bình hành ban đầu $$ABCD$$ một chút, thì chúng phủ kín hoàn toàn hình bình hành đó. Như vậy, *mọi tam giác đều có thể được phủ bằng ba tam giác nhỏ hơn và vị tự với nó, còn mọi hình bình hành đều có thể được phủ bằng bốn hình bình hành nhỏ hơn và vị tự với nó.*
 
-![Hình 39: Hình 2 - Phủ tam giác ABC bằng ba tam giác nhỏ hơn vị tự với nó](public/kvant/1972-03/figures/scan-0028.jpg)
+![Hình 39: Hình 2 - Phủ tam giác ABC bằng ba tam giác nhỏ hơn vị tự với nó](/public/kvant/1972-03/figures/scan-0028.jpg)
 
-![Hình 40: Hình 3 - Phủ hình bình hành ABCD bằng bốn hình bình hành nhỏ hơn vị tự với nó](public/kvant/1972-03/figures/scan-0029.jpg)
+![Hình 40: Hình 3 - Phủ hình bình hành ABCD bằng bốn hình bình hành nhỏ hơn vị tự với nó](/public/kvant/1972-03/figures/scan-0029.jpg)
 
 Hơn nữa, không khó để thấy rằng 3 là số nhỏ nhất các tam giác vị tự với tam giác $$ABC$$ cho trước có thể phủ được tam giác $$ABC$$, còn 4 là số nhỏ nhất các hình bình hành vị tự với hình bình hành $$ABCD$$ cho trước có thể phủ được hình bình hành $$ABCD$$. Thật vậy, nếu cạnh $$AB$$ của hình bình hành $$ABCD$$ bằng $$c$$, thì mọi đoạn thẳng thuộc $$ABCD$$ và song song với $$AB$$ đều không vượt quá $$c$$; do đó trong một hình bình hành vị tự với $$ABCD$$ và nhỏ hơn $$ABCD$$, mọi đoạn thẳng song song với $$AB$$ đều nhỏ hơn $$c$$. Từ đó suy ra cả hai đỉnh $$A$$ và $$B$$ của hình bình hành $$ABCD$$ không thể được phủ bởi cùng một hình bình hành vị tự và nhỏ hơn $$ABCD$$. Như vậy ta xác lập được rằng mỗi đỉnh của hình bình hành $$ABCD$$ đều phải được phủ bằng một hình bình hành riêng nhỏ hơn và vị tự với $$ABCD$$; do đó tổng số hình bình hành nhỏ hơn phủ $$ABCD$$ chắc chắn không nhỏ hơn 4 (bằng số đỉnh của $$ABCD$$). Cũng y như vậy ta xác lập được rằng tổng số tam giác nhỏ hơn và vị tự với $$ABC$$ phủ tam giác $$ABC$$ không thể nhỏ hơn 3 (vì mỗi đỉnh của $$ABC$$ phải được phủ bởi một tam giác riêng).
 
@@ -673,19 +673,19 @@ Chứng minh gốc của định lý Gohberg – Markus (thậm chí cho ngay c�
 
 Ta đã chứng minh rằng với mọi đa giác lồi $$M$$ khác hình bình hành, số đa giác vị tự với $$M$$ và nhỏ hơn $$M$$ dùng để phủ kín hoàn toàn $$M$$ không vượt quá 3. Cũng có thể chứng minh rằng với mọi đa giác như thế (không suy biến thành đoạn thẳng), con số đó đúng bằng 3 (xem bài tập 1 trang 32).
 
-![Hình 41: Hình 4a và 4b - Minh họa hình lồi và hình không lồi qua đường thẳng tựa l](public/kvant/1972-03/figures/scan-0030.jpg)
+![Hình 41: Hình 4a và 4b - Minh họa hình lồi và hình không lồi qua đường thẳng tựa l](/public/kvant/1972-03/figures/scan-0030.jpg)
 
 Bây giờ hãy quay lại bài toán **M89**. Sau đây là một trong những cách giải đơn giản nhất của nó. Nhận xét rằng *nếu đa giác lồi $$M$$ không phải tam giác và không phải hình bình hành, thì nó có hai cạnh không song song và không có chung đỉnh.* *(Chú thích: Nếu đa giác $$M$$ có năm cạnh trở lên thì điều đó suy ra từ việc không có đa giác lồi nào có từ ba cạnh trở lên đôi một song song; đối với tứ giác khác hình bình hành thì điều đó suy ra trực tiếp từ định nghĩa hình bình hành.)* Kéo dài hai cạnh đó đến giao điểm của chúng, ta thu được một đa giác lồi $$M_1$$ có số cạnh ít hơn $$M$$ và chứa $$M$$ (hình 6). Nếu đa giác $$M_1$$ này lại không phải tam giác và không phải hình bình hành, ta lại làm với nó như với $$M$$ — cứ thế cho tới khi thu được một *tam giác* hoặc *hình bình hành* chứa $$M$$, mà các cạnh rõ ràng thu được bằng cách kéo dài các cạnh của $$M$$.
 
 Nếu đa giác cuối cùng mà ta đạt tới trong quá trình biến đổi là một *tam giác*, thì bài toán **M89** coi như đã giải xong (hình 7). Còn nếu cuối cùng ta đi đến một hình bình hành $$ABCD$$, trong khi bản thân đa giác ban đầu $$M$$ không phải là hình bình hành, thì một trong các đỉnh $$A, B, C$$ và $$D$$ của hình bình hành sẽ không phải là đỉnh của $$M$$. Giả sử điểm $$A$$ không là đỉnh của $$M$$ (hình 8). Khi đó hãy xét đỉnh $$K$$ gần $$A$$ nhất thuộc đoạn $$AB$$, và cạnh $$KL$$ xuất phát từ đỉnh $$K$$ đó nhưng không nằm trên đường thẳng $$AB$$. Vì đa giác $$M$$ lồi và có một cạnh thuộc đoạn $$AD$$, nên cạnh $$KL$$ chỉ có thể đi như vẽ trên hình 8 (bởi toàn bộ đa giác $$M$$ phải nằm về một phía của $$KL$$). Nhưng trong trường hợp ấy, ba đường thẳng $$BC, CD$$ và $$KL$$ trùng với ba cạnh của đa giác $$M$$ sẽ xác định một tam giác thỏa mãn các điều kiện của bài toán **M89**.
 
-![Hình 42: Hình 5 - Chia đa giác M thành ba phần m1, m2, m3 từ điểm trong O và phủ bằng các phép co về A, B, C](public/kvant/1972-03/figures/scan-0031.jpg)
+![Hình 42: Hình 5 - Chia đa giác M thành ba phần m1, m2, m3 từ điểm trong O và phủ bằng các phép co về A, B, C](/public/kvant/1972-03/figures/scan-0031.jpg)
 
-![Hình 43: Hình 6 - Kéo dài hai cạnh không song song không chung đỉnh để giảm số cạnh của đa giác lồi](public/kvant/1972-03/figures/scan-0031.jpg)
+![Hình 43: Hình 6 - Kéo dài hai cạnh không song song không chung đỉnh để giảm số cạnh của đa giác lồi](/public/kvant/1972-03/figures/scan-0031.jpg)
 
-![Hình 44: Hình 7 - Kết quả quá trình thu gọn cạnh khi thu được tam giác bao quanh đa giác M](public/kvant/1972-03/figures/scan-0031.jpg)
+![Hình 44: Hình 7 - Kết quả quá trình thu gọn cạnh khi thu được tam giác bao quanh đa giác M](/public/kvant/1972-03/figures/scan-0031.jpg)
 
-![Hình 45: Hình 8 - Trường hợp thu gọn về hình bình hành ABCD với đỉnh A không thuộc M](public/kvant/1972-03/figures/scan-0031.jpg)
+![Hình 45: Hình 8 - Trường hợp thu gọn về hình bình hành ABCD với đỉnh A không thuộc M](/public/kvant/1972-03/figures/scan-0031.jpg)
 
 Vậy *đa giác duy nhất không tồn tại tam giác như yêu cầu là hình bình hành*.
 
@@ -747,7 +747,7 @@ từ đó
 
 $$y = f(a) - \frac{a - x}{a - x_0} f(a).$$
 
-![Hình 46: Hình minh họa - Đồ thị hàm số y bằng f của x trên đoạn a b cùng hai dây cung AC và BC](public/kvant/1972-03/figures/scan-0033.jpg)
+![Hình 46: Hình minh họa - Đồ thị hàm số y bằng f của x trên đoạn a b cùng hai dây cung AC và BC](/public/kvant/1972-03/figures/scan-0033.jpg)
 
 Để tìm tọa độ giao điểm của hai đường thẳng này, ta giải hệ phương trình
 
@@ -783,15 +783,15 @@ Tất cả những gì cần thiết chỉ là một bóng đèn sợi đốt s�
 
 Dây dẫn điện vào bóng đèn được luồn qua một ống thủy tinh ngắn. Dùng xi gắn (sáp niêm phong) gắn bóng đèn vào đầu ống (hình 1). Cần chú ý bảo đảm mối nối thật kín, nếu không nước sẽ lọt vào trong ống. Lên bóng đèn người ta dán năm hoặc sáu dải giấy bạc (giấy thiếc) cách nhau khoảng $$0{,}5\text{–}1\text{ mm}$$. Độ dày của các dải cũng xấp xỉ như vậy. Các dải được dán ở hai phía đối diện của bóng đèn. Ánh sáng đi qua khe giữa các dải này sẽ tạo nên các cột tia sáng. Số lượng dải, chiều rộng và vị trí của chúng để cho hiệu ứng tốt nhất rất dễ xác định bằng thực nghiệm.
 
-![Hình 47: Hình 1 - Sơ đồ gắn bóng đèn sợi đốt, dải giấy bạc và đĩa kim loại vào đầu ống thủy tinh](public/kvant/1972-03/figures/scan-0034.jpg)
+![Hình 47: Hình 1 - Sơ đồ gắn bóng đèn sợi đốt, dải giấy bạc và đĩa kim loại vào đầu ống thủy tinh](/public/kvant/1972-03/figures/scan-0034.jpg)
 
-![Hình 48: Hình 2 - Đặt bóng đèn trong bể kính chứa nước pha nhũ tương nhựa mastic](public/kvant/1972-03/figures/scan-0034.jpg)
+![Hình 48: Hình 2 - Đặt bóng đèn trong bể kính chứa nước pha nhũ tương nhựa mastic](/public/kvant/1972-03/figures/scan-0034.jpg)
 
 Dùng xi gắn hoặc bất kỳ loại keo nào không tan trong nước gắn một đĩa kim loại lên bầu bóng đèn. Đường kính của đĩa lớn hơn một chút so với đường kính bóng đèn; nó che ánh sáng chiếu thẳng từ bóng đèn và đóng vai trò đĩa tối của Mặt Trăng. Toàn bộ hệ thống được nhúng vào bể cá sao cho bóng đèn nằm ngang, còn đĩa kim loại nằm sát mặt kính trước của bể (hình 2). Sẽ rất hay nếu mắc thêm biến trở vào mạch điện của bóng đèn để có thể điều chỉnh cường độ sáng. Khi đóng điện, ta sẽ thấy một nhật hoa tuyệt đẹp do ánh sáng của bóng đèn bị tán xạ bởi các hạt mastic nhỏ lơ lửng trong nước. Dây tóc không đối xứng của bóng đèn tạo ra sự chiếu sáng không đều và càng làm tăng thêm hiệu ứng. Nếu các cột tia sáng quá sắc nét hoặc quá rộng, có thể dễ dàng khắc phục bằng cách thay đổi các dải giấy bạc.
 
 Tuy nhiên bức tranh nhật thực vẫn chưa hoàn hảo: màu "bầu trời" quá sáng và chói. Nếu thêm vào dung dịch một ít thuốc nhuộm màu xanh lam–lục, "bầu trời" sẽ mang sắc thái huyền bí và nhật hoa nổi bật rõ rệt hơn hẳn. Bằng cách thêm thuốc nhuộm, ta có thể làm cho "bầu trời" nhuốm màu đậm mà không hề làm thay đổi màu sắc của nhật hoa dù chỉ một chút. Điều này khá đáng ngạc nhiên vì cả màu "bầu trời" lẫn màu nhật hoa đều được tăng cường bằng cùng một biện pháp.
 
-![Hình 49: Hình 3 - Ảnh chụp hiện tượng nhật thực nhân tạo với nhật hoa phát sáng quanh đĩa tối](public/kvant/1972-03/figures/scan-0035.jpg)
+![Hình 49: Hình 3 - Ảnh chụp hiện tượng nhật thực nhân tạo với nhật hoa phát sáng quanh đĩa tối](/public/kvant/1972-03/figures/scan-0035.jpg)
 
 Thế là ta thu được một mô phỏng tuyệt đẹp của khí quyển quanh Mặt Trời: nhật hoa màu vàng nhạt với ánh xà cừ có cấu trúc rõ rệt. Có thể thấy những cột sáng mờ nhòa nhô ra và tan dần vào nền xanh lam–lục của "bầu trời". Nhờ ánh sáng không đều, ta thấy được không chỉ các cột sáng mà cả những vùng tối xen kẽ. Hiệu ứng càng rõ hơn nếu ta hơi nheo mắt lại.
 
@@ -960,7 +960,7 @@ Dấu hoa thị đánh dấu những bài toán khó hơn.
 
 *Murat Urtembaev, học sinh lớp 10 trường số 56, TP. Alma-Ata*
 
-![Hình 1: Tứ giác nội tiếp và các đường phân giác góc giữa phần kéo dài các cạnh đối cắt các cạnh tạo thành hình thoi màu hồng](public/kvant/1972-03/figures/scan-0038.jpg)
+![Hình 1: Tứ giác nội tiếp và các đường phân giác góc giữa phần kéo dài các cạnh đối cắt các cạnh tạo thành hình thoi màu hồng](/public/kvant/1972-03/figures/scan-0038.jpg)
 
 **M132.** Trên một đường tròn người ta viết $$n$$ số $$x_1, x_2, \ldots, x_n$$, mỗi số bằng $$(+1)$$ hoặc $$(-1)$$, sao cho tổng $$n$$ tích từng cặp số kề nhau bằng $$0$$ (như trong bài M93, tr. 42), và tổng quát hơn, với mỗi $$k = 1, 2, \ldots, n - 1$$, tổng $$n$$ tích từng cặp số cách nhau $$k$$ vị trí đều bằng $$0$$ (tức là $$x_1 x_3 + x_2 x_4 + \ldots = 0$$, $$x_1 x_4 + x_2 x_5 + \ldots = 0$$, v.v.); ví dụ với $$n = 4$$ được cho ở Hình 2.
 
@@ -970,13 +970,13 @@ b)* Có tồn tại một bộ $$n$$ số như vậy khi $$n = 16$$ hay không?
 
 *(Lời giải trọn vẹn cho câu hỏi: với những giá trị nào của $$n$$ thì tồn tại bộ số như vậy, hiện chúng tôi chưa biết.)*
 
-![Hình 2: Đường tròn ghi bốn số âm một, dương một, dương một, dương một](public/kvant/1972-03/figures/scan-0038.jpg)
+![Hình 2: Đường tròn ghi bốn số âm một, dương một, dương một, dương một](/public/kvant/1972-03/figures/scan-0038.jpg)
 
 **M133.** Một trong những sinh vật đa bào đơn giản nhất — loài tảo «volvox» — là một lớp vỏ hình cầu được ghép chủ yếu từ các tế bào hình thất giác, lục giác và ngũ giác (tức là những tế bào có bảy, sáu hoặc năm tế bào lân cận; tại mỗi «đỉnh» có ba tế bào gặp nhau, Hình 3). Có những cá thể sở hữu cả tế bào tứ giác lẫn bát giác, nhưng các nhà sinh học nhận thấy rằng nếu không có các tế bào «bất thường» đó (ít hơn năm hoặc nhiều hơn bảy cạnh), thì số tế bào ngũ giác luôn nhiều hơn số tế bào thất giác đúng $$12$$ tế bào (tổng số tế bào có thể lên tới vài trăm thậm chí vài nghìn). Bạn có thể giải thích sự kiện này được không?
 
 *V. Maresin*
 
-![Hình 3: Mô hình vỏ cầu của tảo volvox ghép từ các tế bào đa giác](public/kvant/1972-03/figures/scan-0039.jpg)
+![Hình 3: Mô hình vỏ cầu của tảo volvox ghép từ các tế bào đa giác](/public/kvant/1972-03/figures/scan-0039.jpg)
 
 **M134.** Tập hợp những điểm nào được lấp đầy bởi trọng tâm của các tam giác có ba đỉnh lần lượt nằm trên ba cạnh $$AB$$, $$BC$$ và $$AC$$ của một tam giác $$ABC$$ cho trước?
 
@@ -996,7 +996,7 @@ trong đó $$c_n$$ là một số nào đó (phụ thuộc vào $$n$$), và hãy
 
 *I. A. Zaitsev*
 
-![Hình 4: Thanh dài l đặt nghiêng trên sàn và treo bằng sợi dây dài l hợp góc 60 độ](public/kvant/1972-03/figures/scan-0039.jpg)
+![Hình 4: Thanh dài l đặt nghiêng trên sàn và treo bằng sợi dây dài l hợp góc 60 độ](/public/kvant/1972-03/figures/scan-0039.jpg)
 
 **F145.** Một khí lý tưởng ban đầu chuyển từ trạng thái $$1\ (P_1, V_1, T_1)$$ sang trạng thái $$2\ (P_2, V_1, T_2)$$. Sau đó từ trạng thái $$2$$ khí chuyển chậm và đoạn nhiệt (không trao đổi nhiệt) sang trạng thái $$3\ (P_3, V_3, T_3)$$. Biết rằng trong quá trình $$2 \to 3$$ khí thực hiện một công bằng đúng nhiệt lượng truyền cho khí trong quá trình $$1 \to 2$$. Hãy chứng minh $$T_3 = T_1$$. Biểu diễn các quá trình $$1 \to 2$$ và $$2 \to 3$$ trên mặt phẳng $$VT$$.
 
@@ -1064,11 +1064,11 @@ Tuy nhiên, để biết Petya có bao nhiêu ngày «nhàm chán» và bao nhi�
 
 **Bổ đề.** Trong các số tự nhiên nhỏ hơn $$N$$, số các số chia cho $$n$$ dư $$q$$ là $$\left[\frac{N - 1 - q}{n}\right] + 1$$ ($$q \ne 0$$). (Nhắc lại rằng $$\left[x\right]$$ ký hiệu phần nguyên của số $$x$$: số nguyên lớn nhất không vượt quá $$x$$.)
 
-![Hình 5: Ba sơ đồ trục số biểu diễn các ngày Petya đi tắm, đi cửa hàng và giải toán](public/kvant/1972-03/figures/scan-0041.jpg)
+![Hình 5: Ba sơ đồ trục số biểu diễn các ngày Petya đi tắm, đi cửa hàng và giải toán](/public/kvant/1972-03/figures/scan-0041.jpg)
 
-![Hình 6: Biểu đồ Venn biểu diễn số ngày của các tập hợp 90, 45, 30, 18, 15, 9, 6 và 3](public/kvant/1972-03/figures/scan-0041.jpg)
+![Hình 6: Biểu đồ Venn biểu diễn số ngày của các tập hợp 90, 45, 30, 18, 15, 9, 6 và 3](/public/kvant/1972-03/figures/scan-0041.jpg)
 
-![Hình 7: Biểu đồ Venn tô màu ghi số ngày chính xác trong từng vùng rời nhau gồm 24, 24, 12, 12, 6, 6, 3 và 3](public/kvant/1972-03/figures/scan-0041.jpg)
+![Hình 7: Biểu đồ Venn tô màu ghi số ngày chính xác trong từng vùng rời nhau gồm 24, 24, 12, 12, 6, 6, 3 và 3](/public/kvant/1972-03/figures/scan-0041.jpg)
 
 *Chứng minh bổ đề.* Những số chia cho $$n$$ dư $$q$$ là các số
 
@@ -1115,7 +1115,7 @@ Giả sử tồn tại một khối đa diện như vậy. Gọi $$\alpha_1, \al
 
 *Chú thích 1:* Tại chỗ này ta sử dụng tính lồi của khối đa diện. Như một số độc giả đã nhận xét, có thể dựng một khối đa diện không lồi có «lỗ» mà mỗi mặt là một tứ giác và tại mỗi đỉnh có bốn cạnh gặp nhau (xem Hình 6).
 
-![Hình 8: Khối đa diện không lồi có lỗ với mỗi mặt là tứ giác và mỗi đỉnh có bốn cạnh](public/kvant/1972-03/figures/scan-0042.jpg)
+![Hình 8: Khối đa diện không lồi có lỗ với mỗi mặt là tứ giác và mỗi đỉnh có bốn cạnh](/public/kvant/1972-03/figures/scan-0042.jpg)
 
 *Chú thích 2:* Về công thức Euler, có thể đọc trong cuốn sách: R. Courant và H. Robbins, *Toán học là gì?*, NXB «Prosveshchenie», 1967.
 
@@ -1131,9 +1131,9 @@ Do đó $$2C \ge 2(V + M)$$, tức là $$C \ge V + M$$, trong khi theo công th�
 
 *Trên bảng người ta vẽ một hình thang, kẻ đường trung bình $$EF$$ và hạ đường vuông góc $$OK$$ từ giao điểm $$O$$ của hai đường chéo xuống đáy lớn. Sau đó người ta xóa hình thang đi. Làm thế nào để khôi phục lại hình vẽ từ hai đoạn thẳng còn lại $$EF$$ và $$OK$$ (Hình 7)?*
 
-![Hình 9: Hai đoạn thẳng vuông góc EF và OK còn giữ lại trên bảng](public/kvant/1972-03/figures/scan-0042.jpg)
+![Hình 9: Hai đoạn thẳng vuông góc EF và OK còn giữ lại trên bảng](/public/kvant/1972-03/figures/scan-0042.jpg)
 
-![Hình 10: Các hình bình hành suy biến khi điểm O trùng trung điểm của đoạn thẳng EF](public/kvant/1972-03/figures/scan-0042.jpg)
+![Hình 10: Các hình bình hành suy biến khi điểm O trùng trung điểm của đoạn thẳng EF](/public/kvant/1972-03/figures/scan-0042.jpg)
 
 *Cách dựng hình thang.* Qua điểm $$K$$ kẻ đường thẳng $$l$$ song song với đoạn thẳng $$EF$$. Tìm trung điểm $$M$$ của đoạn $$EF$$. Tìm giao điểm $$N$$ của đường thẳng $$l$$ và đường thẳng $$OM$$. Dựng hình bình hành có ba đỉnh $$E$$, $$N$$, $$F$$ nhận đoạn $$EF$$ làm đường chéo; gọi đỉnh thứ tư của nó là $$P$$. Qua $$P$$ kẻ đường thẳng $$l'$$ song song với $$l$$. Qua điểm $$O$$ kẻ các đường thẳng song song với các cạnh của hình bình hành $$ENFP$$. Giao điểm của các đường thẳng này với hai đường thẳng $$l$$ và $$l'$$ chính là các đỉnh của hình thang cần dựng.
 
@@ -1147,15 +1147,15 @@ Một cách giải khác có thể thu được dựa trên nhận xét rằng g
 
 2. Điểm $$O$$ không nằm trên đoạn thẳng $$EF$$. Khi đó nghiệm là duy nhất. Tuy nhiên nếu hai đoạn thẳng vuông góc $$EF$$ và $$OK$$ được vẽ tùy ý (chứ không phải do «xóa» từ một hình thang có thật) thì phép dựng của ta không phải lúc nào cũng dẫn đến một hình thang.
 
-![Hình 11: Dựng hình thang ABCD khi điểm O nằm giữa EF và đáy nhỏ BC](public/kvant/1972-03/figures/scan-0043.jpg)
+![Hình 11: Dựng hình thang ABCD khi điểm O nằm giữa EF và đáy nhỏ BC](/public/kvant/1972-03/figures/scan-0043.jpg)
 
-![Hình 12: Dựng hình thang ABCD khi điểm O nằm giữa EF và đáy lớn AD](public/kvant/1972-03/figures/scan-0043.jpg)
+![Hình 12: Dựng hình thang ABCD khi điểm O nằm giữa EF và đáy lớn AD](/public/kvant/1972-03/figures/scan-0043.jpg)
 
-![Hình 13: Trường hợp suy biến thành tam giác khi OM bằng MN](public/kvant/1972-03/figures/scan-0043.jpg)
+![Hình 13: Trường hợp suy biến thành tam giác khi OM bằng MN](/public/kvant/1972-03/figures/scan-0043.jpg)
 
-![Hình 14: Hình thang tự cắt khi OM lớn hơn MN và điểm O nằm dưới đáy AD](public/kvant/1972-03/figures/scan-0044.jpg)
+![Hình 14: Hình thang tự cắt khi OM lớn hơn MN và điểm O nằm dưới đáy AD](/public/kvant/1972-03/figures/scan-0044.jpg)
 
-![Hình 15: Hình thang tự cắt khi OM lớn hơn MN và điểm O nằm phía trên đáy BC](public/kvant/1972-03/figures/scan-0044.jpg)
+![Hình 15: Hình thang tự cắt khi OM lớn hơn MN và điểm O nằm phía trên đáy BC](/public/kvant/1972-03/figures/scan-0044.jpg)
 
 Hình thang chỉ thu được khi đoạn $$OM$$ ngắn hơn đoạn $$MN$$ (Hình 9 a, b). Nếu $$OM$$ bằng $$MN$$ thì thu được một tam giác (Hình 10). Còn nếu $$OM$$ lớn hơn $$MN$$ thì thu được một «hình thang tự cắt» (Hình 11 a, b).
 
@@ -1268,7 +1268,7 @@ $$\frac{N_{\text{O}_2}}{N_{\text{He}}} = \frac{v_{\text{O}_2}}{v_{\text{He}}} \f
 
 *Từ một khẩu pháo người ta bắn hai loạt đạn, nghiêng nòng pháo ở các góc $$30^\circ$$ và $$40^\circ$$ so với phương ngang. Trong trường hợp nào các viên đạn sẽ rơi chụm hơn, nếu độ phân tán do ngắm bắn không chính xác chứ không phải do sai lệch vận tốc ban đầu? Bỏ qua sức cản không khí.*
 
-![Hình 16: Đồ thị phụ thuộc của tầm bay xa l theo góc bắn alpha với các khoảng lệch góc bằng nhau quanh 30 độ và 40 độ](public/kvant/1972-03/figures/scan-0046.jpg)
+![Hình 16: Đồ thị phụ thuộc của tầm bay xa l theo góc bắn alpha với các khoảng lệch góc bằng nhau quanh 30 độ và 40 độ](/public/kvant/1972-03/figures/scan-0046.jpg)
 
 Trước tiên hãy tìm sự phụ thuộc của tầm bay xa của đạn vào góc bắn. Ta viết các phương trình động học cho chuyển động của đạn. Nếu vận tốc ban đầu của đạn là $$v_0$$ và góc bắn là $$\alpha$$, thì theo phương thẳng đứng dọc trục $$y$$ đạn chuyển động với gia tốc $$a = -g$$ và vận tốc đầu $$v_{0y} = v_0 \sin \alpha$$. Do đó tọa độ $$y$$ của đạn xác định bởi phương trình:
 
@@ -1310,7 +1310,7 @@ $$P_B = P_A + \rho_{\text{h}} g h,$$
 
 trong đó $$h$$ là hiệu mức chất lỏng trong ống mao dẫn và trong bình, $$\rho_{\text{h}}$$ là khối lượng riêng của hơi.
 
-![Hình 17: Ống mao dẫn không thấm ướt đặt trong bình kín chứa chất lỏng với độ chênh mực h giữa A và B](public/kvant/1972-03/figures/scan-0047.jpg)
+![Hình 17: Ống mao dẫn không thấm ướt đặt trong bình kín chứa chất lỏng với độ chênh mực h giữa A và B](/public/kvant/1972-03/figures/scan-0047.jpg)
 
 Vì màng chất lỏng trong ống mao dẫn cân bằng dưới tác dụng của hai lực: lực căng bề mặt bằng $$2\pi r \sigma$$ ($$\sigma$$ là hệ số căng bề mặt, $$r$$ là bán kính mao dẫn) và lực áp suất chất lỏng ở độ sâu $$h$$ bằng $$\rho_{\text{l}} g h \cdot \pi r^2$$ ($$\rho_{\text{l}}$$ là khối lượng riêng chất lỏng), nên
 
@@ -1334,13 +1334,13 @@ Cũng có thể đi đến kết quả này từ những lập luận tổng qu�
 
 *Một vật khối lượng $$m$$ gắn vào thanh dài $$l$$. Đầu kia của thanh gắn bản lề vào một trục thẳng đứng. Hãy vẽ đồ thị gần đúng sự phụ thuộc của góc $$\alpha$$ hợp bởi thanh và phương thẳng đứng theo vận tốc góc quay $$\omega$$ của trục.*
 
-![Hình 18: Vật khối lượng m gắn vào thanh dài l quay quanh trục thẳng đứng với vận tốc góc omega](public/kvant/1972-03/figures/scan-0048.jpg)
+![Hình 18: Vật khối lượng m gắn vào thanh dài l quay quanh trục thẳng đứng với vận tốc góc omega](/public/kvant/1972-03/figures/scan-0048.jpg)
 
 Nếu quả cầu quay theo đường tròn và thanh hợp với phương thẳng đứng góc $$\alpha$$, thì gia tốc hướng tâm của quả cầu do hợp lực của trọng lực và lực căng thanh gây ra. Hợp lực này nằm ngang và bằng $$mg\operatorname{tg}\alpha$$ (Hình 14). Viết phương trình chuyển động của quả cầu:
 
 $$mg\operatorname{tg}\alpha = m\omega^2 R \quad \text{hay} \quad g\operatorname{tg}\alpha = \omega^2 l \sin\alpha.$$
 
-![Hình 19: Đồ thị phụ thuộc của góc lệch alpha theo vận tốc góc quay omega](public/kvant/1972-03/figures/scan-0048.jpg)
+![Hình 19: Đồ thị phụ thuộc của góc lệch alpha theo vận tốc góc quay omega](/public/kvant/1972-03/figures/scan-0048.jpg)
 
 Từ đó
 
@@ -1366,7 +1366,7 @@ Từ phương trình thứ nhất suy ra ba vectơ $$\mathbf{v}$$, $$\mathbf{v}_
 
 *Trong mạch điện vẽ ở Hình 16, vôn kế đo độ sụt thế trên điện trở $$R = 300\text{ k}\Omega$$. Điện trở của vôn kế phải bằng bao nhiêu để số chỉ của nó sai khác không quá $$2\%$$ so với giá trị thực $$u_R$$? Bỏ qua điện trở trong của nguồn.*
 
-![Hình 20: Sơ đồ mạch điện gồm nguồn E, điện trở R1 = 100 kΩ, R = 300 kΩ và vôn kế V mắc song song với R](public/kvant/1972-03/figures/scan-0049.jpg)
+![Hình 20: Sơ đồ mạch điện gồm nguồn E, điện trở R1 = 100 kΩ, R = 300 kΩ và vôn kế V mắc song song với R](/public/kvant/1972-03/figures/scan-0049.jpg)
 
 Khi không có vôn kế, hai điện trở $$R$$ và $$R_1$$ mắc nối tiếp. Do đó độ sụt thế trên điện trở $$R$$ bằng $$u_R = \frac{R}{R + R_1}E$$. Khi mắc vôn kế, nó sẽ đo độ sụt thế trên đoạn mạch gồm $$R$$ và điện trở vôn kế $$r$$ mắc song song. Vôn kế sẽ chỉ giá trị:
 
@@ -1801,13 +1801,13 @@ $$\begin{cases} \sqrt{x + y} + \sqrt{2x + 4y} = \sqrt{2} + 4, \\ \sqrt{x + 2y} -
 
 Nếu ta có nhiều chất điểm hay hạt, ta có thể nói đến xung lượng của hệ chất điểm. Nó bằng tổng vectơ các xung lượng của từng chất điểm riêng lẻ. Chẳng hạn, nếu ta có hai chất điểm, một có khối lượng $$m_1$$ và vận tốc $$\mathbf{v}_1$$, hai có khối lượng $$m_2$$ và vận tốc $$\mathbf{v}_2$$, thì xung lượng $$\mathbf{p}$$ của hệ hai chất điểm đó bằng tổng $$m_1\mathbf{v}_1 + m_2\mathbf{v}_2$$ (Hình 1). Điều quan trọng không được quên là xung lượng của các hạt phải cộng theo quy tắc vectơ, tức là cộng hình học (theo quy tắc tam giác hoặc quy tắc hình bình hành). Trong trường hợp vận tốc các hạt hướng dọc theo cùng một đường thẳng, xung lượng có thể cộng đại số. Khi đó xung lượng của các hạt chuyển động ngược chiều nhau phải lấy dấu trái ngược nhau.
 
-![Hình 21: Quy tắc tam giác cộng vectơ xung lượng của hai hạt m1 và m2](public/kvant/1972-03/figures/scan-0058.jpg)
+![Hình 21: Quy tắc tam giác cộng vectơ xung lượng của hai hạt m1 và m2](/public/kvant/1972-03/figures/scan-0058.jpg)
 
 Để tìm xung lượng của một vật có các điểm khác nhau chuyển động với vận tốc khác nhau, người ta chia tưởng tượng vật đó thành những phần nhỏ (trong giới hạn là vô cùng nhỏ) rồi cộng xung lượng của các phần đó lại. Hãy tìm theo cách đó xung lượng của một đĩa đồng chất quay quanh trục của nó. Rõ ràng ta luôn tìm được hai phần tử của đĩa có cùng khối lượng $$\Delta m$$ mà vận tốc dài có độ lớn bằng nhau và ngược chiều nhau (Hình 2). Tổng xung lượng của hai phần tử này rõ ràng bằng không. Mà vì luôn có thể chia đĩa thành từng cặp phần tử như vậy, suy ra xung lượng của cả đĩa bằng không.
 
-![Hình 22: Đĩa đồng chất quay quanh trục với cặp phần tử đối xứng có vận tốc bằng nhau và ngược chiều](public/kvant/1972-03/figures/scan-0059.jpg)
+![Hình 22: Đĩa đồng chất quay quanh trục với cặp phần tử đối xứng có vận tốc bằng nhau và ngược chiều](/public/kvant/1972-03/figures/scan-0059.jpg)
 
-![Hình 23: Đĩa lăn trên mặt phẳng ngang với vận tốc tâm v0 và vận tốc quay tương đối v1](public/kvant/1972-03/figures/scan-0059.jpg)
+![Hình 23: Đĩa lăn trên mặt phẳng ngang với vận tốc tâm v0 và vận tốc quay tương đối v1](/public/kvant/1972-03/figures/scan-0059.jpg)
 
 Sẽ khác nếu đĩa lăn trên mặt phẳng nằm ngang (Hình 3). Gọi vận tốc tâm đĩa là $$\mathbf{v}_0$$. Vận tốc của bất kỳ phần tử nhỏ $$\Delta m$$ nào của đĩa có thể biểu diễn bằng tổng vận tốc dài $$\mathbf{v}_1$$ do chuyển động quay quanh tâm đĩa (trong hệ quy chiếu gắn với tâm đĩa) và vận tốc $$\mathbf{v}_0$$ của chuyển động tịnh tiến: $$\mathbf{v} = \mathbf{v}_1 + \mathbf{v}_0$$. Xung lượng của đĩa bằng tổng xung lượng từng phần tử của nó, tức là
 
@@ -1819,7 +1819,7 @@ $$\mathbf{p} = \mathbf{v}_0 \sum \Delta m = M\mathbf{v}_0,$$
 
 trong đó $$M$$ là khối lượng của đĩa.
 
-![Hình 24: Quan hệ cộng vận tốc và xung lượng của một vật trong hai hệ quy chiếu A và B](public/kvant/1972-03/figures/scan-0059.jpg)
+![Hình 24: Quan hệ cộng vận tốc và xung lượng của một vật trong hai hệ quy chiếu A và B](/public/kvant/1972-03/figures/scan-0059.jpg)
 
 Xung lượng của vật phụ thuộc vào hệ quy chiếu. Giả sử trong hệ quy chiếu $$B$$, vật khối lượng $$m$$ chuyển động với vận tốc $$\mathbf{v}_B$$. Xung lượng của nó là $$\mathbf{p}_1 = m\mathbf{v}_B$$. Hệ quy chiếu $$B$$ chuyển động với vận tốc $$\mathbf{v}_0$$ so với hệ quy chiếu $$A$$. Để tìm xung lượng của vật trong hệ quy chiếu $$A$$, ta phải cộng thêm $$m\mathbf{v}_0$$ vào $$\mathbf{p}_1$$ — tích khối lượng vật với vận tốc của hệ quy chiếu $$B$$ đối với hệ quy chiếu $$A$$. Quy tắc này là hệ quả của việc vận tốc của một điểm trong hệ $$A$$ bằng tổng vận tốc của điểm đó trong hệ $$B$$ và vận tốc của hệ $$B$$ đối với hệ $$A$$ (Hình 4): $$\mathbf{v}_A = \mathbf{v}_B + \mathbf{v}_0$$. Từ đó
 
@@ -1831,7 +1831,7 @@ $$\mathbf{F} = m\mathbf{a} = m\frac{\Delta \mathbf{v}}{\Delta t} = \frac{\Delta(
 
 Nếu lực $$\mathbf{F}$$ tác dụng lên vật trong khoảng thời gian $$\Delta t$$ thì xung lượng của vật biến thiên một lượng $$\Delta(m\mathbf{v}) = \mathbf{F}\Delta t$$. Tích của lực $$\mathbf{F}$$ với thời gian tác dụng $$\Delta t$$ gọi là *xung lượng của lực*. Người ta nói rằng độ biến thiên xung lượng của vật bằng xung lượng của lực tác dụng lên nó.
 
-![Hình 25: Quả cầu khối lượng m va chạm đàn hồi tuyệt đối với tấm phẳng dưới góc alpha](public/kvant/1972-03/figures/scan-0059.jpg)
+![Hình 25: Quả cầu khối lượng m va chạm đàn hồi tuyệt đối với tấm phẳng dưới góc alpha](/public/kvant/1972-03/figures/scan-0059.jpg)
 
 Áp dụng dạng này của định luật II Newton, chẳng hạn ta tìm lực trung bình tác dụng lên một tấm phẳng khi quả cầu khối lượng $$m$$ bay với vận tốc $$v$$ hợp góc $$\alpha$$ với tấm va chạm đàn hồi tuyệt đối vào tấm (Hình 5). Thời gian va chạm giữa quả cầu và tấm là $$\tau$$.
 
@@ -1847,7 +1847,7 @@ Theo định luật III Newton, một lực có đúng độ lớn như vậy nh
 
 Nếu cùng một lực tác dụng lên hai vật trong cùng một khoảng thời gian thì xung lượng của hai vật biến thiên như nhau, không phụ thuộc vào khối lượng hay vận tốc ban đầu của chúng. Giả sử chẳng hạn hai hạt có khối lượng $$m$$ và $$2m$$ chuyển động như ở Hình 6, a — hạt thứ nhất ($$m$$) chuyển động với vận tốc $$v$$ theo phương vuông góc với phương chuyển động của hạt thứ hai ($$2m$$) có vận tốc $$2v$$. Đến một lúc nào đó hai lực bằng nhau bắt đầu tác dụng lên hai hạt trong cùng khoảng thời gian. Sau khi lực ngừng tác dụng, hạt khối lượng $$m$$ chuyển động với vận tốc $$2v$$ ngược chiều chuyển động ban đầu của nó. Hỏi hạt thứ hai chuyển động với vận tốc và theo hướng nào sau khi lực ngừng tác dụng?
 
-![Hình 26: Giản đồ vectơ độ biến thiên xung lượng của hai hạt khối lượng m và 2m](public/kvant/1972-03/figures/scan-0060.jpg)
+![Hình 26: Giản đồ vectơ độ biến thiên xung lượng của hai hạt khối lượng m và 2m](/public/kvant/1972-03/figures/scan-0060.jpg)
 
 Hãy tìm xung lượng của lực tác dụng lên mỗi hạt. Không được quên rằng xung lượng và độ biến thiên xung lượng là những đại lượng vectơ. Xung lượng của hạt thứ nhất đã đổi chiều và đổi độ lớn thành $$2mv$$. Độ biến thiên xung lượng của hạt thứ nhất là $$3mv$$ (Hình 6, b). Vì lực như vậy cũng tác dụng lên hạt thứ hai trong cùng khoảng thời gian nên xung lượng của hạt thứ hai cũng biến thiên một lượng $$3mv$$. Cộng xung lượng ban đầu của hạt thứ hai với độ biến thiên xung lượng, ta tìm được xung lượng của hạt khối lượng $$2m$$ trở thành $$5mv$$ và hợp góc $$\alpha = \operatorname{arctg}\frac{3}{4}$$ với phương chuyển động ban đầu của nó (xem Hình 6, b). Chia xung lượng của hạt cho khối lượng của nó, ta tìm được vận tốc của hạt khối lượng $$2m$$ sau khi lực ngừng tác dụng là $$2{,}5v$$.
 
@@ -1859,7 +1859,7 @@ Trong thời gian $$\Delta t$$, tàu va chạm với những vi thiên thạch l
 
 $$F = \frac{Mv}{\Delta t} = mnSv^2.$$
 
-![Hình 27: Tàu vũ trụ bay vào đám mây vi thiên thạch quét thể tích S nhân v nhân delta t](public/kvant/1972-03/figures/scan-0061.jpg)
+![Hình 27: Tàu vũ trụ bay vào đám mây vi thiên thạch quét thể tích S nhân v nhân delta t](/public/kvant/1972-03/figures/scan-0061.jpg)
 
 Theo định luật III Newton, một lực có đúng độ lớn như vậy nhưng ngược chiều tác dụng lên vỏ tàu. Do đó để khi bay vào đám mây thiên thạch vận tốc tàu không đổi, lực đẩy của động cơ phải tăng thêm $$mnSv^2 = 10^5\text{ N}$$.
 
@@ -1891,7 +1891,7 @@ $$\frac{m}{2}u_1\sin\alpha - \frac{m}{2}u_2\sin\beta = 0$$
 
 cho các thành phần xung lượng theo trục $$y$$.
 
-![Hình 28: Giản đồ vectơ xung lượng khi hạt nhân phân rã thành hai mảnh có khối lượng bằng nhau](public/kvant/1972-03/figures/scan-0061.jpg)
+![Hình 28: Giản đồ vectơ xung lượng khi hạt nhân phân rã thành hai mảnh có khối lượng bằng nhau](/public/kvant/1972-03/figures/scan-0061.jpg)
 
 Từ hai phương trình này ta tìm được:
 
@@ -1919,15 +1919,15 @@ Nếu hệ hạt hay hệ vật là cô lập và xung lượng của nó không
 
 Vì theo phương ngang không có lực nào tác dụng lên hệ thuyền – người nên vị trí khối tâm của nó phải giữ nguyên. Mà vị trí khối tâm của hệ được xác định bởi vị trí khối tâm thuyền và người (Hình 9). Giả sử ban đầu khoảng cách giữa khối tâm hệ ($$O_{\text{h}}$$) và khối tâm thuyền ($$O_{\text{t}}$$) là $$x$$.
 
-![Hình 29: Người đi từ đuôi lên mũi thuyền trong khi khối tâm chung O_h giữ nguyên vị trí](public/kvant/1972-03/figures/scan-0062.jpg)
+![Hình 29: Người đi từ đuôi lên mũi thuyền trong khi khối tâm chung O_h giữ nguyên vị trí](/public/kvant/1972-03/figures/scan-0062.jpg)
 
 Khi đó $$Mx = m\left(\frac{L}{2} - x\right)$$, suy ra $$x = \frac{m}{2(M + m)}L$$. Khi người đi từ đuôi thuyền đến giữa thuyền thì rõ ràng vị trí khối tâm của người trùng với vị trí khối tâm của hệ. Do đó vị trí khối tâm của thuyền cũng phải trùng với vị trí khối tâm của hệ, tức là thuyền phải dịch chuyển một đoạn $$x$$. Khi người tiếp tục đi lên mũi thuyền, thuyền lại dịch chuyển thêm đúng một đoạn $$x$$ nữa. Do vậy độ dịch chuyển toàn phần của thuyền là:
 
 $$l = 2x = \frac{m}{M + m}L.$$
 
-![Hình 30: Quả cầu khối lượng m va chạm đàn hồi dưới góc alpha với khối lập phương M trên sàn nhẵn](public/kvant/1972-03/figures/scan-0063.jpg)
+![Hình 30: Quả cầu khối lượng m va chạm đàn hồi dưới góc alpha với khối lập phương M trên sàn nhẵn](/public/kvant/1972-03/figures/scan-0063.jpg)
 
-![Hình 31: Quả cầu khối lượng m bắn dưới góc alpha vào xe chở cát M đang đứng yên](public/kvant/1972-03/figures/scan-0063.jpg)
+![Hình 31: Quả cầu khối lượng m bắn dưới góc alpha vào xe chở cát M đang đứng yên](/public/kvant/1972-03/figures/scan-0063.jpg)
 
 ### Bài tập
 
@@ -1963,7 +1963,7 @@ Dưới đây là hai đề ví dụ trong số các đề đã ra trong kỳ th
 
 2. Hai bình trụ thông nhau thẳng đứng chứa đầy nước và được đậy bằng hai pít-tông khối lượng $$M_1 = 2\text{ kg}$$ và $$M_2 = 3\text{ kg}$$ (Hình 1). Khi đặt lên pít-tông thứ nhất một quả cân khối lượng $$m = 1\text{ kg}$$ thì ở trạng thái cân bằng nó nằm thấp hơn pít-tông thứ hai $$h = 10\text{ cm}$$. Khi chuyển quả cân này sang pít-tông thứ hai thì pít-tông thứ hai lại nằm thấp hơn pít-tông thứ nhất $$10\text{ cm}$$. Hỏi hai pít-tông nằm ở vị trí như thế nào khi không có quả cân?
 
-![Hình 32: Hai bình trụ thông nhau chứa nước có pít-tông M1 và M2 cùng quả cân m đặt trên M1](public/kvant/1972-03/figures/scan-0064.jpg)
+![Hình 32: Hai bình trụ thông nhau chứa nước có pít-tông M1 và M2 cùng quả cân m đặt trên M1](/public/kvant/1972-03/figures/scan-0064.jpg)
 
 3*. Để xảy ra phản ứng hạt nhân giữa hai hạt $$\alpha$$, khoảng cách giữa chúng không được vượt quá $$r = 4 \cdot 10^{-13}\text{ cm}$$. Cần truyền cho một hạt $$\alpha$$ động năng tối thiểu $$E_{\min}$$ bằng bao nhiêu để nó có thể xảy ra phản ứng hạt nhân với một hạt $$\alpha$$ khác đang đứng yên ở rất xa hạt thứ nhất? Điện tích của hạt $$\alpha$$ bằng $$2e = 3{,}2 \cdot 10^{-19}\text{ C}$$.
 
@@ -2085,7 +2085,7 @@ Nhờ lý thuyết này có thể tính chính xác trong thời gian dài quỹ
 
 1. Giá thành loạt máy ban đầu là $$785$$ rúp, còn loạt máy thống nhất hóa theo cách tốt nhất là $$905$$ rúp (xem hình vẽ). Lời giải được xây dựng tương tự bài toán về cái cầu thang. Thật vậy, nếu trên trục tung ta đặt giá thành các máy thì tổng giá thành của cả loạt máy được biểu diễn bằng diện tích «cầu thang». Giá thành của loạt máy thống nhất hóa sẽ được biểu diễn bằng một «cầu thang» có ít bậc hơn, vẽ bằng đường nét đứt.
 
-![Hình 33: Biểu đồ bậc thang so sánh giá thành loạt máy ban đầu và loạt máy thống nhất hóa](public/kvant/1972-03/figures/scan-0069.jpg)
+![Hình 33: Biểu đồ bậc thang so sánh giá thành loạt máy ban đầu và loạt máy thống nhất hóa](/public/kvant/1972-03/figures/scan-0069.jpg)
 
 3. Viktor và Nina đủ ba mươi kopek nếu đi qua các điểm $$2, 3, 4$$.
 
@@ -2303,7 +2303,7 @@ trong đó thay $$a, b, c, d, e$$ bằng số thứ tự dòng tương ứng. Tr
 
 *A. V. Altykis · Góc nhà sưu tầm · Trang 72*
 
-![Hình 34: Bốn con tem bưu chính in chân dung Isaac Newton của Ba Lan, Yemen và Paraguay](public/kvant/1972-03/figures/scan-0072.jpg)
+![Hình 34: Bốn con tem bưu chính in chân dung Isaac Newton của Ba Lan, Yemen và Paraguay](/public/kvant/1972-03/figures/scan-0072.jpg)
 
 Năm nay đánh dấu 245 năm ngày mất của nhà vật lý và toán học thiên tài người Anh Isaac Newton. Ông sinh vào đúng năm Galilei qua đời. Ngay từ thời đi học Newton đã bộc lộ năng khiếu toán học phi thường. Năm 19 tuổi ông vào học Đại học Cambridge và ngay khi còn là sinh viên đã chứng minh định lý về sau được gọi là «định lý nhị thức Newton». Đến tuổi 24, Newton đã đặt nền móng cho những khám phá vĩ đại tương lai của mình: phép tính vi tích phân, vạn vật hấp dẫn, lý thuyết ánh sáng và màu sắc.
 
@@ -2319,7 +2319,7 @@ Cần lưu ý rằng ở Anh, quê hương của Newton, cho tới thời điể
 
 *Ban biên tập · Bìa 3 · Trang 72a*
 
-![Hình 35: Tranh minh họa sáu bài toán đố vui của chuyên mục Kvant dành cho học sinh nhỏ tuổi](public/kvant/1972-03/figures/scan-0072_a.jpg)
+![Hình 35: Tranh minh họa sáu bài toán đố vui của chuyên mục Kvant dành cho học sinh nhỏ tuổi](/public/kvant/1972-03/figures/scan-0072_a.jpg)
 
 1. Ba cô bạn thân ra ngoài mặc váy trắng, xanh lá và xanh dương. Giày của họ cũng có đúng ba màu đó. Biết rằng chỉ có Anya là màu váy và màu giày trùng nhau. Cả váy lẫn giày của Valya đều không phải màu trắng, Natasha đi giày xanh lá. Hãy xác định màu váy của từng bạn.
 
@@ -2339,7 +2339,7 @@ Cần lưu ý rằng ở Anh, quê hương của Newton, cho tới thời điể
 
 Giá $$30$$ kopek · Chỉ số $$70465$$ · **Kvant 3**
 
-![Hình 36: Sáu bước biến đổi diện tích bằng hình ảnh để chứng minh định lý Pythagoras](public/kvant/1972-03/figures/scan-0072_b.jpg)
+![Hình 36: Sáu bước biến đổi diện tích bằng hình ảnh để chứng minh định lý Pythagoras](/public/kvant/1972-03/figures/scan-0072_b.jpg)
 
 Các hình vẽ ghi lại các bước liên tiếp để chứng minh định lý Pythagoras. Lượng sơn đỏ cần dùng để tô kín hình vuông dựng trên cạnh huyền của tam giác vuông (hình 1) hóa ra vừa đúng bằng lượng sơn đỏ cần để tô kín hai hình vuông dựng trên hai cạnh góc vuông của tam giác đó (hình 6). Ở hình 2, hình vuông biến thành một hình có cùng diện tích trông giống một quyển sách đang mở, rồi sau đó dịch chuyển lên trên.
 

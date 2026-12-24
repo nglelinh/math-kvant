@@ -83,7 +83,7 @@ Nhà xuất bản «Nauka» · Tổng biên tập văn học Vật lý – Toán
 
 *G. M. Adelson-Velsky, I. N. Bernstein, M. L. Gerver · Toán học · Trang 2–8*
 
-![Hình 1: Minh họa hai kỳ thủ cờ vua ngồi đối diện nhau bên bàn cờ dưới dấu hỏi lớn](public/kvant/1972-08/figures/scan-0002.jpg)
+![Hình 1: Minh họa hai kỳ thủ cờ vua ngồi đối diện nhau bên bàn cờ dưới dấu hỏi lớn](/public/kvant/1972-08/figures/scan-0002.jpg)
 
 Bài toán được bàn đến trong bài viết này hoàn toàn không mang tính đặc thù cờ vua — thậm chí cũng không mang tính thể thao. Chẳng hạn, có thể phát biểu nó như sau: từ $$n$$ hòn đá có trọng lượng đôi một khác nhau, hãy chọn ra và sắp xếp theo thứ tự giảm dần $$k$$ hòn đá nặng nhất, chỉ sử dụng chiếc cân hai đĩa không quả cân, với số lần cân ít nhất. Và đây là một cách phát biểu có ý nghĩa toán học hoàn toàn thực tế: hãy lập chương trình cho máy tính điện tử để với số phép so sánh ít nhất, chọn ra từ $$n$$ số đôi một khác nhau $$k$$ số lớn nhất và sắp xếp chúng theo thứ tự giảm dần.*
 
@@ -350,9 +350,9 @@ Chia 20 kỳ thủ thành hai nhóm: nhóm thứ nhất 16 người, nhóm thứ
 
 Ở nhóm thứ hai, ta xác định người mạnh nhất $$C$$ theo hệ thống Olympic (3 ván). Trong đó $$C$$ thắng hai người.
 
-![Hình 2: Đồ thị quan hệ thắng thua giữa các kỳ thủ A, B, C, D, E, F sau ván đấu thứ 22](public/kvant/1972-08/figures/scan-0008.jpg)
+![Hình 2: Đồ thị quan hệ thắng thua giữa các kỳ thủ A, B, C, D, E, F sau ván đấu thứ 22](/public/kvant/1972-08/figures/scan-0008.jpg)
 
-![Hình 3: Đồ thị quan hệ thắng thua giữa các kỳ thủ A, B, C, E sau ván đấu thứ 24](public/kvant/1972-08/figures/scan-0008.jpg)
+![Hình 3: Đồ thị quan hệ thắng thua giữa các kỳ thủ A, B, C, E sau ván đấu thứ 24](/public/kvant/1972-08/figures/scan-0008.jpg)
 
 Ván tiếp theo (ván 22) ta tổ chức giữa $$B$$ và $$C$$. Nếu $$B$$ thắng, rõ ràng $$A$$ là nhà vô địch, $$B$$ là á quân, còn vị trí thứ ba là cuộc tranh chấp của năm người đã thua $$B$$. Với 4 ván còn lại, có thể tìm ra người đoạt giải ba trong số họ.
 
@@ -406,15 +406,15 @@ Hãy xác định xem áp suất một atmotphe vật lý tương ứng với ba
 
 Ai cũng quen thuộc với một thiết bị tạo áp suất «cao» — đó là chiếc bơm xe đạp. Nếu nối nó với ruột quả bóng chuyền và gắn thêm một dụng cụ đo áp suất (chẳng hạn áp kế ô tô), trước mắt chúng ta sẽ là mô hình của một thiết bị áp suất cao (Hình 4), gồm ba bộ phận chính: máy tạo áp suất (bơm), bình áp suất cao (buồng chứa) và áp kế đo áp suất đã tạo ra.
 
-![Hình 4: Ba bộ phận chính của hệ thống áp suất cao gồm bình áp suất cao, áp kế đo áp suất cao và máy tạo áp suất cao](public/kvant/1972-08/figures/scan-0010.jpg)
+![Hình 4: Ba bộ phận chính của hệ thống áp suất cao gồm bình áp suất cao, áp kế đo áp suất cao và máy tạo áp suất cao](/public/kvant/1972-08/figures/scan-0010.jpg)
 
-![Hình 5: Máy ép cơ học dùng trục vít](public/kvant/1972-08/figures/scan-0010.jpg)
+![Hình 5: Máy ép cơ học dùng trục vít](/public/kvant/1972-08/figures/scan-0010.jpg)
 
 Khi dùng tay đẩy piston vào xi-lanh bơm, ta tạo ra áp suất tương đối nhỏ: 2–3 atmotphe. Rõ ràng để tạo ra áp suất cao hơn, cần những lực lớn hơn khi di chuyển piston có cùng diện tích ($$F = P \cdot S$$, trong đó $$S$$ là diện tích piston). Trong máy ép cơ học, để thu được áp suất cao người ta dùng trục vít (Hình 5). Nhờ đó thu được lợi thế lớn về lực.
 
 Còn có thể đặt những lực lớn hơn nữa lên piston — và do đó thu được áp suất lớn hơn (hàng chục nghìn atmotphe) — nhờ máy ép thủy lực. Một máy tạo áp suất như vậy — gọi là *bộ khuếch đại áp suất* (multiplicator) — được vẽ ở Hình 6. Dưới piston lớn có đường kính $$D$$, người ta dùng bơm nén chất lỏng vào ở áp suất tương đối thấp ($$P_{\text{th}} = 100 \div 500\ \text{atmotphe}$$). Piston này với lực $$F = P_{\text{th}} \cdot S_{\text{th}} = P_{\text{th}} \frac{\pi D^2}{4}$$ đẩy piston có đường kính nhỏ hơn $$d$$ vào xi-lanh áp suất cao và nén chất lỏng trong đó tới áp suất $$P_{\text{c}}$$. Nếu bỏ qua lực ma sát, lực do piston lớn tạo ra luôn bằng lực mà áp suất cao đẩy piston nhỏ ra: $$F = P_{\text{c}} \frac{\pi d^2}{4}$$.
 
-![Hình 6: Sơ đồ bộ khuếch đại áp suất thủy lực (multiplicator)](public/kvant/1972-08/figures/scan-0010.jpg)
+![Hình 6: Sơ đồ bộ khuếch đại áp suất thủy lực (multiplicator)](/public/kvant/1972-08/figures/scan-0010.jpg)
 
 Cho hai biểu thức này bằng nhau:
 
@@ -428,7 +428,7 @@ $$P_{\text{c}} = \frac{D^2}{d^2} P_{\text{th}} = k P_{\text{th}}.$$
 
 Để tạo áp suất cao trong thể tích lớn, người ta dùng *máy nén* (compressor). Có thể hình dung máy nén như một chiếc bơm mà piston của nó được chuyển động bởi động cơ điện công suất lớn thông qua cơ cấu trục khuỷu – thanh truyền. Hình dáng chung của máy nén được chỉ ra trên Hình 7. Tại Liên Xô đã chế tạo được những máy nén độc đáo cho ra hàng chục lít chất lỏng mỗi giờ ở áp suất 10–16 nghìn atmotphe. Đặc điểm nổi bật của chúng là số hành trình piston mỗi phút lớn và tỷ số nén cao. Chỉ trong một hành trình piston, áp suất trong xi-lanh tăng từ 30 lên 16 000 atmotphe.
 
-![Hình 7: Ảnh chụp máy nén áp suất cao](public/kvant/1972-08/figures/scan-0011.jpg)
+![Hình 7: Ảnh chụp máy nén áp suất cao](/public/kvant/1972-08/figures/scan-0011.jpg)
 
 Khi nén khí, lúc đầu thể tích của nó giảm xấp xỉ tỷ lệ nghịch với áp suất. Ở áp suất cao, khối lượng riêng của khí trở nên gần bằng khối lượng riêng của chất lỏng ($$\rho \approx 1\ \text{g/cm}^3$$), khả năng chịu nén của chúng giảm đi và xuất hiện những sai lệch lớn so với định luật Boyle — Mariotte. Khí nén mang một năng lượng dự trữ khổng lồ. Khi bắn đại bác, áp suất cực đại của khí thuốc súng trong nòng pháo đạt 5–6 nghìn atmotphe. Một lít khí ở áp suất như vậy chứa năng lượng rất lớn.
 
@@ -438,15 +438,15 @@ Chất lỏng bị nén có năng lượng dự trữ nhỏ hơn và độ nén 
 
 Thiết bị đơn giản nhất để thu được áp suất cao trong chất rắn là *áp kế nén* (piezometer) vẽ trên Hình 8. Các piston hình trụ bằng hợp kim cứng được đẩy nhờ máy ép thủy lực vào bình áp suất cao gọi là *khuôn* (cối). Trong khuôn chứa một chất dẻo mềm (indi, chì hoặc bạc clorua), bên trong đó đặt mẫu nghiên cứu. Áp suất trong áp kế nén như vậy được xác định theo độ lớn lực tác dụng trên một đơn vị diện tích tiết diện ngang kênh áp kế nén. Áp suất cực đại có thể thu được trong thiết bị loại này được quyết định bởi giới hạn bền nén của các piston và thường không vượt quá 40–50 nghìn atmotphe.
 
-![Hình 8: Sơ đồ áp kế nén (piezometer)](public/kvant/1972-08/figures/scan-0012.jpg)
+![Hình 8: Sơ đồ áp kế nén (piezometer)](/public/kvant/1972-08/figures/scan-0012.jpg)
 
-![Hình 9: Thiết bị hình nón với lớp đệm tạo áp suất đỡ](public/kvant/1972-08/figures/scan-0012.jpg)
+![Hình 9: Thiết bị hình nón với lớp đệm tạo áp suất đỡ](/public/kvant/1972-08/figures/scan-0012.jpg)
 
 Để bảo vệ piston khỏi bị phá hủy, cần «nâng đỡ» chúng: tạo ra một áp suất đỡ lên mặt bên của chúng. Điều này dễ dàng đạt được trong thiết bị hình nón (Hình 9). Khi máy ép đẩy các piston hình nón vào khuôn, không chỉ môi trường làm việc và mẫu bên trong khuôn bị nén mà cả lớp đệm giữa miệng côn của khuôn và piston (trên hình vẽ màu đen) cũng bị nén. Các lực phát sinh khi đó tạo ra áp suất nâng đỡ lên mặt bên của piston.
 
 Những thiết bị như vậy cho phép thu được áp suất tới 70–100 nghìn atmotphe. Điểm yếu của kết cấu này chính là chiếc khuôn, phải chịu tải trọng cả từ áp suất cao bên trong lẫn từ các piston hình nón cũng đang có xu hướng làm căng vỡ khuôn. Các nhà khoa học và kỹ sư thiết kế đã tìm ra lối thoát độc đáo cho khó khăn này: nếu khuôn không chịu nổi thì hãy vứt bỏ nó đi và thay bằng thứ chịu được áp suất ấy — chính là những piston tương tự, cũng được đẩy vào bằng các máy ép thủy lực. Như vậy thiết bị sáu trục (hình lập phương) đã ra đời (Hình 10). Một khối lập phương bằng vật liệu dẻo, bên trong chứa mẫu nghiên cứu, bị nén bởi các piston — chày ép, mỗi chày ép lên một mặt của khối lập phương.
 
-![Hình 10: Thiết bị hình lập phương sáu trục](public/kvant/1972-08/figures/scan-0013.jpg)
+![Hình 10: Thiết bị hình lập phương sáu trục](/public/kvant/1972-08/figures/scan-0013.jpg)
 
 Giữa các piston — chày ép, cũng như trong thiết bị hình nón, người ta đặt các lớp đệm; khi nén, chúng tạo ra áp suất đỡ lên mặt bên của chày ép. Trong thiết bị loại này, giới hạn áp suất đạt được xuất phát từ sự phá hủy vật liệu chế tạo thiết bị.
 
@@ -454,17 +454,17 @@ Rõ ràng có thể đạt được áp suất cao hơn nữa bằng cách áp d
 
 Còn có thể thu được áp suất cao hơn nữa trong các lớp chất mỏng khi nén chúng giữa hai chiếc đe (Hình 11). Mẫu nghiên cứu dạng đĩa mỏng được đặt trong một vòng đá vôi — catlinit. Đá vôi có hệ số ma sát lớn và không cho chất bị nén trào ra ngoài thiết bị. Trong các thiết bị loại này chế tạo từ những vật liệu bền nhất, các nhà khoa học thu được áp suất tới 0,5 triệu atmotphe. Áp suất còn lớn hơn — lên tới 10–15 triệu atmotphe — thu được bằng các phương pháp động lực: nén vật chất bằng vụ nổ. Nếu bao quanh ống chứa chất nghiên cứu từ mọi phía bằng chất nổ, chẳng hạn thuốc nổ TNT (tol), và kích nổ từ bề mặt ngoài, mặt sóng nổ sẽ truyền vào tâm và sóng nổ sẽ nén ống mẫu từ mọi phía trong tích tắc đến những áp suất khổng lồ.
 
-![Hình 11: Thiết bị nén vật chất giữa hai đe](public/kvant/1972-08/figures/scan-0013.jpg)
+![Hình 11: Thiết bị nén vật chất giữa hai đe](/public/kvant/1972-08/figures/scan-0013.jpg)
 
 ### Đo áp suất
 
 Cách đơn giản nhất để đo áp suất là cân bằng áp suất cần đo bằng trọng lượng của một cột chất lỏng. Chất lỏng càng nặng thì chiều cao cột cần thiết để cân bằng cùng một áp suất càng nhỏ. Tuy nhiên, ngay cả việc sử dụng chất lỏng nặng nhất là thủy ngân (khối lượng riêng $$13{,}6\ \text{g/cm}^3$$) để đo áp suất hàng trăm atmotphe cũng dẫn tới chiều cao cột hàng trăm mét (hãy nhớ rằng $$0{,}76\ \text{m}$$ cột thủy ngân = 1 atmotphe). Một giải pháp độc đáo cho vấn đề này đã được D. I. Mendeleev đề xuất năm 1872. Áp kế của ông gồm nhiều nhánh chữ U nối tiếp nhau chứa thủy ngân và nước (Hình 12). Áp suất cần đo sẽ bằng tổng chiều cao các cột thủy ngân $$(H_1 + H_2 + H_3)$$ nhân với khối lượng riêng của thủy ngân, trừ đi tổng chiều cao các cột nước $$(h_1 + h_2)$$ nhân với khối lượng riêng của nước. Nhưng dù đã rút gọn kích thước đáng kể, một áp kế chính xác kiểu này dùng cho áp suất 200 atmotphe vẫn là một công trình đồ sộ gồm 9 nhánh, mỗi nhánh cao 18 mét.
 
-![Hình 12: Sơ đồ áp kế nhiều nhánh của Mendeleev](public/kvant/1972-08/figures/scan-0014.jpg)
+![Hình 12: Sơ đồ áp kế nhiều nhánh của Mendeleev](/public/kvant/1972-08/figures/scan-0014.jpg)
 
 Một loại dụng cụ đo áp suất khác là áp kế có piston tự do, vẽ sơ đồ trên Hình 13. Chất bị nén tìm cách đẩy piston chuyển động tự do trong xi-lanh thép. Áp suất này được cân bằng bởi trọng lượng của quả cân $$G$$, và khi biết diện tích piston $$S$$ ta có thể xác định áp suất cần đo $$P = \frac{G}{S}$$.
 
-![Hình 13: Sơ đồ áp kế có piston tự do](public/kvant/1972-08/figures/scan-0014.jpg)
+![Hình 13: Sơ đồ áp kế có piston tự do](/public/kvant/1972-08/figures/scan-0014.jpg)
 
 Hệ thức này đúng khi áp suất không quá lớn. Khi đo áp suất từ 10–25 nghìn atmotphe, phải tính đến sự nén biến dạng của piston, sự giãn rộng đường kính lỗ xi-lanh, sự tăng độ nhớt của chất lỏng rò rỉ qua khe hở và hàng loạt hiệu ứng khác. Công thức tính toán trở nên phức tạp hơn, cấu tạo áp kế cũng phức tạp hơn.
 
@@ -472,7 +472,7 @@ Kỷ lục đo áp suất cao bằng phương pháp này thuộc về các nhà 
 
 Để đo áp suất cao trong các thiết bị nhà máy và phòng thí nghiệm, người ta dùng các dụng cụ đơn giản hơn nhưng kém chính xác hơn, được hiệu chuẩn và kiểm tra dựa theo các thiết bị đo tuyệt đối. Phổ biến nhất là áp kế dùng lò xo ống. Nếu tạo áp suất trong một ống cong có tiết diện như ở Hình 14, ống đó sẽ bị duỗi thẳng ra một lượng tỷ lệ với áp suất. Đầu ống dịch chuyển kéo theo thanh răng và làm quay trục gắn kim chỉ thị. Các áp kế loại này được dùng tới 10–16 nghìn atmotphe.
 
-![Hình 14: Sơ đồ áp kế lò xo ống](public/kvant/1972-08/figures/scan-0015.jpg)
+![Hình 14: Sơ đồ áp kế lò xo ống](/public/kvant/1972-08/figures/scan-0015.jpg)
 
 Một dụng cụ thuận tiện cho việc đo từ xa là áp kế điện, sử dụng tính chất của dây manganin* là tăng điện trở tuyến tính theo áp suất. Nếu điện trở của cuộn dây manganin ở áp suất khí quyển là $$R_0$$, còn ở áp suất $$P_x$$ trở thành $$R_x$$, thì
 
@@ -488,7 +488,7 @@ Giả sử ta đã nghiên cứu tính chất vật lý của tinh thể natri c
 
 Để dễ lập luận, ta tách ra khỏi tinh thể một chuỗi các ion nằm cách nhau một khoảng $$a_0$$ ở áp suất khí quyển, và biểu diễn tương tác giữa chúng bằng những chiếc lò xo nối giữa chúng (Hình 15). Đặt tinh thể natri clorua vào bình thép và tạo áp suất $$P$$. Áp suất này sẽ nén tinh thể, các ion tiến lại gần nhau hơn và khoảng cách giữa chúng trở thành $$a_P$$, với $$a_P < a_0$$. Các ion trong chuỗi của ta cũng tiến lại gần nhau như vậy. Độ nén $$x = \frac{a_P}{a_0}$$ sẽ phụ thuộc vào áp suất đặt vào và «độ cứng» của các lò xo đại diện cho lực tương tác giữa các nguyên tử trong mô hình của ta: $$\frac{a_P}{a_0} = \frac{P}{E}$$.
 
-![Hình 15: Mô hình tinh thể NaCl và chuỗi ion có lò xo liên kết khi không nén và khi chịu áp suất P](public/kvant/1972-08/figures/scan-0015.jpg)
+![Hình 15: Mô hình tinh thể NaCl và chuỗi ion có lò xo liên kết khi không nén và khi chịu áp suất P](/public/kvant/1972-08/figures/scan-0015.jpg)
 
 Từ đây có thể xác định được áp suất:
 
@@ -504,7 +504,7 @@ Các nhà nghiên cứu đặt vào trong buồng áp suất cao những thiết
 
 Phạm vi các áp suất tồn tại trong tự nhiên, cũng như do con người tạo ra và sử dụng, được thể hiện trên Hình 16.
 
-![Hình 16: Biểu đồ thang áp suất tính bằng atm từ mặt đất tới tâm Mặt Trời cùng các quy trình công nghiệp và thiết bị tạo áp suất tương ứng](public/kvant/1972-08/figures/scan-0016.jpg)
+![Hình 16: Biểu đồ thang áp suất tính bằng atm từ mặt đất tới tâm Mặt Trời cùng các quy trình công nghiệp và thiết bị tạo áp suất tương ứng](/public/kvant/1972-08/figures/scan-0016.jpg)
 
 ## Các bài toán về bất đẳng thức {#bai-4}
 
@@ -530,7 +530,7 @@ $$\frac{2 - \sqrt{2 + \sqrt{2 + \dots + \sqrt{2}}}}{2 - \sqrt{2 + \sqrt{2 + \dot
 
 *Arthur Porges · Truyện khoa học viễn tưởng (Minh họa: E. Verlotsky) · Trang 17–22*
 
-![Hình 17: Simon Flagg ngồi bên bàn đối thoại cùng ác quỷ](public/kvant/1972-08/figures/scan-0017.jpg)
+![Hình 17: Simon Flagg ngồi bên bàn đối thoại cùng ác quỷ](/public/kvant/1972-08/figures/scan-0017.jpg)
 
 Sau vài tháng làm việc căng thẳng nghiên cứu vô số bản thảo cổ đã phai màu, Simon Flagg đã triệu hồi thành công ác quỷ. Vợ của Simon, một chuyên gia về thời Trung cổ, đã giúp ông một cách vô giá. Bản thân ông, chỉ là một nhà toán học thuần túy, không thể đọc được các văn bản tiếng Latinh, nhất là khi chúng lại đầy rẫy những thuật ngữ hiếm về quỷ học thế kỷ X. Nhạy cảm tuyệt vời của bà Flagg hóa ra lại vô cùng đúng lúc.
 
@@ -544,7 +544,7 @@ Sau những màn đọ sức ban đầu, Simon và ác quỷ ngồi vào bàn đ
 
 — Ta chỉ hỏi ngươi đúng một câu thôi, — Simon bắt đầu, và ác quỷ lập tức vui vẻ trở lại. — Ngươi phải trả lời câu hỏi đó trong vòng hai mươi bốn giờ. Nếu không làm được, ngươi phải trả ta một trăm nghìn đô la. Đó là một đòi hỏi khiêm tốn — ngươi vốn quen với những quy mô lớn hơn gấp bội rồi mà. Không có hàng tỷ đô la, không có nàng Helen thành Troy nào nằm trên tấm da hổ cả. Tất nhiên, nếu ta thắng, ngươi không được phép trả thù.
 
-![Hình 18: Simon Flagg chỉ tay vào đồng hồ 24 giờ và túi tiền 100.000 đô la](public/kvant/1972-08/figures/scan-0017.jpg)
+![Hình 18: Simon Flagg chỉ tay vào đồng hồ 24 giờ và túi tiền 100.000 đô la](/public/kvant/1972-08/figures/scan-0017.jpg)
 
 — Tưởng gì! — ác quỷ khịt mũi. — Thế còn phần đặt cược của ông?
 
@@ -554,7 +554,7 @@ Sau những màn đọ sức ban đầu, Simon và ác quỷ ngồi vào bàn đ
 
 — Rất tiếc, nhưng ta chỉ làm ăn bằng linh hồn thôi. Nô lệ thì ta có thừa rồi. Giá như ông biết loài người phục vụ ta không công và tận tâm đến mức nào, ông sẽ phải kinh ngạc đấy. Tuy nhiên, ta sẽ làm thế này. Nếu trong thời hạn đã định ta không thể trả lời câu hỏi của ông, ông sẽ nhận được không phải một trăm nghìn bèo bọt mà là bất kỳ số tiền nào — dĩ nhiên là không quá điên rồ. Ngoài ra, ta ban cho ông sức khỏe và hạnh phúc cho đến cuối đời. Còn nếu ta trả lời được câu hỏi của ông — chà, hậu quả thì ông biết rồi đấy. Đó là tất cả những gì ta có thể đề nghị.
 
-![Hình 19: Ác quỷ giơ lọ thuốc có nhãn Sức khỏe và Hạnh phúc](public/kvant/1972-08/figures/scan-0018.jpg)
+![Hình 19: Ác quỷ giơ lọ thuốc có nhãn Sức khỏe và Hạnh phúc](/public/kvant/1972-08/figures/scan-0018.jpg)
 
 Hắn rút từ không khí một điếu xì gà đang cháy và phì phèo.
 
@@ -578,7 +578,7 @@ Simon nhìn chằm chằm về phía trước, chẳng thấy gì cả. Những 
 
 — Không cần thiết phải làm thế đâu, — Simon vội vã nói.
 
-![Hình 20: Ác quỷ chìa ra cuộn giấy da ghi Hợp đồng](public/kvant/1972-08/figures/scan-0018.jpg)
+![Hình 20: Ác quỷ chìa ra cuộn giấy da ghi Hợp đồng](/public/kvant/1972-08/figures/scan-0018.jpg)
 
 Ông cầm lấy bản hợp đồng được đưa tới, kiểm tra xem mọi thứ có ổn không, rồi mở con dao gấp bỏ túi ra.
 
@@ -602,7 +602,7 @@ Ký tên mình bằng một nét gạch hoa mỹ, ác quỷ xoa tay, ném cho Si
 
 — Toán học à! — kẻ có đuôi hốt hoảng kêu lên. — Ông tưởng ta có thời gian để học mấy thứ đó sao? Ta có học *trivium* và *quadrivium*,* nhưng còn đại số thì... Nói thật đi, — hắn phẫn nộ nói thêm, — ra một câu hỏi như thế cho ta có hợp đạo đức không hả?
 
-![Hình 21: Ác quỷ giơ tay hốt hoảng khi nghe nhắc đến toán học](public/kvant/1972-08/figures/scan-0019.jpg)
+![Hình 21: Ác quỷ giơ tay hốt hoảng khi nghe nhắc đến toán học](/public/kvant/1972-08/figures/scan-0019.jpg)
 
 > *Chú thích trang 19:* Hai bậc học trong nền giáo dục thời Trung cổ. *Trivium* — ngữ pháp, tu từ học, biện chứng học; *quadrivium* (bậc nâng cao sau trivium) — số học, hình học, thiên văn học, lý thuyết âm nhạc. — *Chú thích của Ban biên tập.*
 
@@ -638,7 +638,7 @@ Ngay khoảnh khắc đó, vợ Simon bước vào.
 
 — Lại nghe lén bên cửa rồi! — Simon trách nhẹ bà.
 
-![Hình 22: Bà Flagg ghé tai nghe lén bên cánh cửa](public/kvant/1972-08/figures/scan-0020.jpg)
+![Hình 22: Bà Flagg ghé tai nghe lén bên cánh cửa](/public/kvant/1972-08/figures/scan-0020.jpg)
 
 — Tất nhiên rồi, — bà cất giọng nghẹn lại. — Và em muốn biết, anh yêu, câu hỏi này có thực sự khó không. Vì nếu không thì... Simon à, em thực sự kinh hãi quá!
 
@@ -656,7 +656,7 @@ Bà sửa lại cà vạt cho chồng.
 
 Bốn giờ sau, khi hai vợ chồng đang ngồi nghe bản giao hưởng số 3 của Brahms, ác quỷ lại xuất hiện.
 
-![Hình 23: Ác quỷ hớn hở ôm chồng sách Đại số, Lượng giác và Hình học phẳng](public/kvant/1972-08/figures/scan-0020.jpg)
+![Hình 23: Ác quỷ hớn hở ôm chồng sách Đại số, Lượng giác và Hình học phẳng](/public/kvant/1972-08/figures/scan-0020.jpg)
 
 — Ta đã học xong cơ bản về đại số, lượng giác và hình học phẳng rồi! — hắn đắc thắng tuyên bố.
 
@@ -682,7 +682,7 @@ Simon lắc đầu.
 
 — Ngươi vội quá rồi. Hình như ngươi chưa để ý tới những phương pháp nền tảng như giải tích vô cùng bé, phương trình vi phân và phép tính sai phân hữu hạn. Ngoài ra còn có...
 
-![Hình 24: Ác quỷ mệt mỏi ôm đầu trước các khái niệm giải tích vô cùng bé, phương trình vi phân và sai phân hữu hạn](public/kvant/1972-08/figures/scan-0021.jpg)
+![Hình 24: Ác quỷ mệt mỏi ôm đầu trước các khái niệm giải tích vô cùng bé, phương trình vi phân và sai phân hữu hạn](/public/kvant/1972-08/figures/scan-0021.jpg)
 
 — Chẳng lẽ cần tất cả những thứ đó sao? — ác quỷ thở dài.
 
@@ -710,7 +710,7 @@ Có tiếng xì xào vang lên. Một đám mây đỏ hình nấm bốc lên, t
 
 Im lặng, hắn ném tung xấp giấy xuống sàn và bắt đầu điên cuồng giẫm đạp lên chúng bằng đôi móng guốc chẻ đôi. Cuối cùng, khi đã cạn kiệt sức lực, ác quỷ bình tĩnh lại, một nụ cười cay đắng làm méo xệch miệng hắn.
 
-![Hình 25: Ác quỷ giận dữ giẫm đạp lên tập giấy nháp rơi vãi trên sàn](public/kvant/1972-08/figures/scan-0021.jpg)
+![Hình 25: Ác quỷ giận dữ giẫm đạp lên tập giấy nháp rơi vãi trên sàn](/public/kvant/1972-08/figures/scan-0021.jpg)
 
 — Ông thắng rồi, Simon, — ác quỷ thì thầm, nhìn nhà toán học với sự kính trọng không hề hằn học. — Ngay cả ta trong thời gian ngắn ngủi ấy cũng không thể học toán đến mức chinh phục được một bài toán khó đến thế. Càng đi sâu vào nó, mọi chuyện càng tệ hơn. Phép phân tích ra thừa số không duy nhất, các số lý tưởng — ôi thần Baal!.. Ông biết đấy, — hắn tâm sự đầy tin cậy, — ngay cả những nhà toán học giỏi nhất ở các hành tinh khác, những kẻ tiến xa hơn các ông nhiều, cũng chưa tìm ra lời giải. Chậc, có một gã cừ khôi trên Sao Thổ — hắn trông hơi giống một cây nấm đi cà kheo — nhẩm phương trình đạo hàm riêng trong đầu. Thế mà hắn cũng bó tay. — Ác quỷ thở dài. — Bảo trọng nhé!
 
@@ -726,13 +726,13 @@ Simon hôn chặt vợ mình. Nhưng bà, với vẻ mặt không hài lòng nh�
 
 — Ta quên ở đây... — hắn lẩm bẩm. — Ta cần... à!
 
-![Hình 26: Ác quỷ ngượng ngùng quay lại nhặt những tờ giấy nháp](public/kvant/1972-08/figures/scan-0022.jpg)
+![Hình 26: Ác quỷ ngượng ngùng quay lại nhặt những tờ giấy nháp](/public/kvant/1972-08/figures/scan-0022.jpg)
 
 Hắn cúi xuống đống giấy vương vãi và bắt đầu nâng niu nhặt lên, vuốt cho phẳng phiu. — Thứ này cuốn hút thật đấy, — hắn nói, tránh ánh mắt của Simon. — Không tài nào dứt ra được! Giá như ta chứng minh được một bổ đề nho nhỏ thôi! — Nhìn thấy trên mặt Simon bùng lên vẻ thích thú mãnh liệt, hắn cụp mắt xuống như muốn xin lỗi. — Nghe này, giáo sư, — ác quỷ lầm bầm, — ta không nghi ngờ gì là ông cũng đã bỏ công vì nó rồi. Ông đã thử dùng liên phân số chưa? Fermat chắc chắn đã dùng đến chúng, và... Xin bà vui lòng để hai chúng tôi ngồi riêng một lát.
 
 Câu cuối cùng hướng về phía bà Flagg. Ác quỷ ngồi xuống cạnh Simon, co đuôi dưới người rồi chỉ vào những tờ giấy chi chít các ký hiệu toán học.
 
-![Hình 27: Bà Flagg bưng khay cà phê bước ra ngoài khi Simon và ác quỷ chụm đầu thảo luận](public/kvant/1972-08/figures/scan-0022.jpg)
+![Hình 27: Bà Flagg bưng khay cà phê bước ra ngoài khi Simon và ác quỷ chụm đầu thảo luận](/public/kvant/1972-08/figures/scan-0022.jpg)
 
 Bà Flagg thở dài. Đang chìm trong suy nghĩ, ác quỷ bỗng nhiên trông rất quen thuộc với bà: hắn hầu như chẳng khác gì lão giáo sư Atkins, đồng nghiệp của chồng bà ở trường đại học. Chỉ cần hai nhà toán học bắt đầu đào sâu vào một bài toán hóc búa và quyến rũ nào đó, là họ sẽ...
 
@@ -834,7 +834,7 @@ nhỏ hơn 1 với số dấu căn chẵn và lớn hơn 1 với số dấu căn
 
 *A. D. Marlensky · Vật lý · Trang 26–31*
 
-![Hình 28: Minh họa đầu bài về sao chổi và các ngôi sao trên bầu trời đêm](public/kvant/1972-08/figures/scan-0026.jpg)
+![Hình 28: Minh họa đầu bài về sao chổi và các ngôi sao trên bầu trời đêm](/public/kvant/1972-08/figures/scan-0026.jpg)
 
 > *Trong số tháng Tư của tạp chí chúng ta có đăng bài báo của V. E. Belonuchkin và S. M. Kozel «Kính thiên văn quang học». Bài đó kể về cấu tạo của kính thiên văn, nguyên lý hoạt động và các đặc trưng quang học cơ bản của dụng cụ này. Trong bài viết dưới đây nói về khả năng của kính thiên văn quang học, về những thiên thể nào có thể quan sát được bằng kính thiên văn hiện đại và những thiên thể nào nằm ngoài tầm quan sát của chúng. Để hiểu rõ hơn bài viết này, độc giả cần đọc trước bài «Kính thiên văn quang học».*
 
@@ -884,19 +884,19 @@ Việc sử dụng ống nhòm và kính thiên văn mở rộng đáng kể kh�
 
 Nếu không tính đến hao hụt ánh sáng trong hệ quang học của kính thiên văn và một vài chi tiết tinh vi khác, độ xuyên sâu của kính thiên văn khi quan sát sao có thể tính gần đúng: chỉ cần xác định diện tích vật kính lớn hơn diện tích đồng tử mắt người bao nhiêu lần, rồi đổi kết quả ra cấp sao. Chẳng hạn, kính thiên văn học sinh có đường kính vật kính $$60\ \text{mm}$$ so với mắt (đường kính đồng tử $$6\ \text{mm}$$) thu được quang thông lớn hơn 100 lần, tương ứng với độ chênh lệch độ rọi của các ngôi sao cách nhau 5 cấp sao. Vì vậy, nếu mắt thường nhìn thấy chẳng hạn các ngôi sao cấp 6 thì qua kính thiên văn ta thấy được các ngôi sao tới cấp $$6 + 5 = 11$$.
 
-![Hình 29: Thang cấp sao từ cấp 34 đến -27 cùng vị trí của nhiều thiên thể và giới hạn quan sát của kính thiên văn mặt đất, ngoài khí quyển](public/kvant/1972-08/figures/scan-0028.jpg)
+![Hình 29: Thang cấp sao từ cấp 34 đến -27 cùng vị trí của nhiều thiên thể và giới hạn quan sát của kính thiên văn mặt đất, ngoài khí quyển](/public/kvant/1972-08/figures/scan-0028.jpg)
 
 Trên Hình 29 là thang cấp sao kèm cấp sao của một số thiên thể. Từ hình vẽ thấy rõ khả năng quan sát được mở rộng đến nhường nào khi sử dụng kính thiên văn.
 
 Tại đài thiên văn đặt gần làng Zelenchukskaya thuộc vùng Stavropol, người ta đang hoàn tất việc lắp đặt kính thiên văn phản xạ lớn nhất thế giới có đường kính gương $$6\ \text{m}$$ (Hình 30). Kính thiên văn này sẽ cho phép quan sát trực quan những ngôi sao gửi tới chúng ta lượng ánh sáng ít hơn $$\left(\frac{6000}{6}\right)^2 = 10^6$$ lần (15 cấp sao) so với các ngôi sao cấp 6 nhìn thấy bằng mắt thường, tức là nhìn thấy các ngôi sao cấp $$6 + 15 = 21$$.
 
-![Hình 30: Ảnh chụp kính thiên văn phản xạ đường kính 6 mét lớn nhất thế giới tại xưởng của nhà máy quang học](public/kvant/1972-08/figures/scan-0028.jpg)
+![Hình 30: Ảnh chụp kính thiên văn phản xạ đường kính 6 mét lớn nhất thế giới tại xưởng của nhà máy quang học](/public/kvant/1972-08/figures/scan-0028.jpg)
 
 Tuy nhiên, cấp sao 21 chưa phải là giới hạn độ xuyên sâu của kính thiên văn sáu mét. Khi dùng các nhũ tương ảnh đặc biệt với thời gian phơi sáng nhiều giờ, chiếc kính này có thể chụp được các ngôi sao mờ hơn 2–3 cấp nữa; còn với các phương pháp ghi nhận quang điện sử dụng bộ tích lũy, bộ khuếch đại và ống truyền hình, độ xuyên sâu của kính thiên văn còn có thể tăng thêm 2–3 cấp sao nữa.
 
 Độ xuyên sâu của kính thiên văn khi quan sát từ mặt đất bị giới hạn bởi việc quang thông từ các ngôi sao mờ trở nên không thể phân biệt được trên nền sáng mờ liên tục của khí quyển Trái Đất. Ngay cả trong đêm không mây tối nhất, khí quyển Trái Đất vẫn gửi xuống bề mặt đất từ mỗi giây cung vuông của thiên cầu những thông lượng năng lượng ánh sáng tương đương với bức xạ của ngôi sao cấp 22,4. Để minh họa khó khăn khi đo cấp sao trong những điều kiện đó, ở Hình 31 là đường ghi dòng quang điện thu được khi quan sát trên kính thiên văn phản xạ năm mét của Mỹ đặt trên núi Palomar.
 
-![Hình 31: Đường ghi dao động dòng quang điện khi các ngôi sao cấp 22, 23, 24 đi qua khe 0,1 mm đặt ở tiêu điểm kính thiên văn 5 mét](public/kvant/1972-08/figures/scan-0029.jpg)
+![Hình 31: Đường ghi dao động dòng quang điện khi các ngôi sao cấp 22, 23, 24 đi qua khe 0,1 mm đặt ở tiêu điểm kính thiên văn 5 mét](/public/kvant/1972-08/figures/scan-0029.jpg)
 
 Theo các tính toán, trong điều kiện nền sáng khí quyển, giới hạn lý thuyết về độ xuyên sâu của kính thiên văn sáu mét là các ngôi sao cấp 27. Nếu đưa kính thiên văn sáu mét ra ngoài khí quyển Trái Đất, khi không còn nền sáng khí quyển, giới hạn lý thuyết về độ xuyên sâu của nó có thể đẩy tới các ngôi sao cấp 34. Để hình dung thiết bị thu nhận khi đó phải đáp ứng những yêu cầu khắt khe đến thế nào, xin nêu rằng từ một ngôi sao cấp 34, trung bình mỗi giờ sẽ có chưa tới mười lượng tử ánh sáng khả kiến rơi vào chiếc gương sáu mét của kính thiên văn.
 
@@ -912,13 +912,13 @@ Nhưng thực tế không phải vậy. Do bản chất sóng của ánh sáng, 
 
 Đối với một kính thiên văn nhất định, kích thước góc của các đĩa nhiễu xạ ở mọi ngôi sao đều giống nhau và chỉ phụ thuộc vào đường kính vật kính của nó. (Có một vài hiệu chỉnh nhỏ khi tính tới màu sắc của ngôi sao, song chúng rất không đáng kể.)
 
-![Hình 32: Hình ảnh nhiễu xạ của nguồn sáng điểm trong kính thiên văn và đồ thị phân bố cường độ sáng phía trên](public/kvant/1972-08/figures/scan-0029.jpg)
+![Hình 32: Hình ảnh nhiễu xạ của nguồn sáng điểm trong kính thiên văn và đồ thị phân bố cường độ sáng phía trên](/public/kvant/1972-08/figures/scan-0029.jpg)
 
 Xin nhắc lại rằng ta gọi độ phân giải của kính thiên văn là đại lượng $$R = \frac{1}{\psi}$$, trong đó $$\psi$$ là khoảng cách góc nhỏ nhất giữa hai vật quan sát mà nhờ vật kính đó ta vẫn phân biệt được chúng tách rời nhau, tức là phân giải được. Mắt như một dụng cụ quang học cũng được đặc trưng bởi độ phân giải. Nhiều thực nghiệm đã xác định rằng khoảng cách góc nhỏ nhất giữa hai vật để mắt còn phân giải được là 1–2 phút cung. Khi quan sát các ngôi sao mờ, góc giới hạn tăng lên vài lần. Chẳng hạn, với thị lực bình thường có thể nhận thấy bên cạnh sao Mizar — ngôi sao ở giữa tay cầm gàu chòm Đại Hùng — có ngôi sao mờ Alcor* (Hình 33). Còn việc xác định tính chất sao đôi của sao $$\varepsilon$$ Lyrae (Hình 34) bằng mắt thường là không thể. Khoảng cách góc giữa Mizar và Alcor là $$11'48''$$, còn giữa hai thành phần $$\varepsilon_1$$ và $$\varepsilon_2$$ Lyrae là $$3'28''$$. Việc dùng kính thiên văn mở rộng đáng kể khả năng phát hiện các sao bội.
 
 > *Chú thích trang 30:* Dịch từ tiếng Ả Rập, «Mizar» nghĩa là «Ngựa», còn «Alcor» là «Kỵ sĩ».
 
-![Hình 33: Sao Mizar và Alcor trong chòm Đại Hùng khi quan sát bằng mắt thường, ống nhòm và kính thiên văn](public/kvant/1972-08/figures/scan-0030.jpg)
+![Hình 33: Sao Mizar và Alcor trong chòm Đại Hùng khi quan sát bằng mắt thường, ống nhòm và kính thiên văn](/public/kvant/1972-08/figures/scan-0030.jpg)
 
 Kích thước góc của các hình ảnh nhiễu xạ nói chung rất nhỏ; để nhìn thấy chúng, cần dùng những thị kính cho độ bội giác sao cho kích thước góc các chi tiết của hình ảnh quan sát được lớn hơn góc phân giải của mắt người.
 
@@ -930,7 +930,7 @@ $$\psi_0 = 0{,}85\alpha = \frac{12''}{D\ (\text{cm})}. \qquad (2)$$
 
 Do đó, góc $$\psi_0$$ đặc trưng cho độ phân giải của một kính thiên văn tốt.
 
-![Hình 34: Sao kép epsilon 1 và epsilon 2 Lyrae khi quan sát bằng mắt thường, ống nhòm và kính thiên văn](public/kvant/1972-08/figures/scan-0031.jpg)
+![Hình 34: Sao kép epsilon 1 và epsilon 2 Lyrae khi quan sát bằng mắt thường, ống nhòm và kính thiên văn](/public/kvant/1972-08/figures/scan-0031.jpg)
 
 Khi độ phân giải thực tế của kính thiên văn xác định theo các sao đôi không đạt tới giá trị $$\frac{1}{\psi_0}$$, điều đó có thể do hai nguyên nhân: khuyết tật của hệ quang học và sự bất ổn của khí quyển.
 
@@ -1239,9 +1239,9 @@ Hãy dán các dải thủy tinh lên tờ giấy, chừa lại giữa các dả
 
 Bạn đã có hình khai triển của một hình lăng trụ (hình 1). Hãy cuộn nó thành lăng trụ; để lăng trụ không bị bung ra, hãy khoét trên hai miếng bìa các lỗ có hình dạng đúng bằng thiết diện vuông góc của lăng trụ rồi lồng hai miếng bìa vào lăng trụ (hình 2). Bằng cách thay đổi các miếng bìa, chúng ta đồng thời thay đổi được hình dạng của lăng trụ. Chiếc kính vạn hoa đã sẵn sàng! Bây giờ hãy áp một hình nào đó vào một đầu của kính vạn hoa (thông thường trong kính vạn hoa người ta đặt các mảnh thủy tinh màu ở vị trí này) rồi nhìn vào đầu kia. Bạn sẽ thấy một bức tranh giống như hình trên trang bìa thứ nhất. Bức tranh đó hình thành như thế nào?
 
-![Hình 1: Hình khai triển của kính vạn hoa gồm các dải thủy tinh dán song song trên giấy dày](public/kvant/1972-08/figures/scan-0041.jpg)
+![Hình 1: Hình khai triển của kính vạn hoa gồm các dải thủy tinh dán song song trên giấy dày](/public/kvant/1972-08/figures/scan-0041.jpg)
 
-![Hình 2: Kính vạn hoa tự chế dạng lăng trụ cố định bằng hai miếng bìa cứng có khoét lỗ thiết diện](public/kvant/1972-08/figures/scan-0041.jpg)
+![Hình 2: Kính vạn hoa tự chế dạng lăng trụ cố định bằng hai miếng bìa cứng có khoét lỗ thiết diện](/public/kvant/1972-08/figures/scan-0041.jpg)
 
 ### Đường đi của tia sáng trong kính vạn hoa
 
@@ -1251,13 +1251,13 @@ Nhân tiện, hình 3 giải thích vì sao dùng dải gương thường lại 
 
 Nếu lắp gương thường vào kính vạn hoa, tia phản xạ thứ hai sẽ xuất hiện và gây ra những méo mó đến mức chẳng thể phân biệt được gì, đặc biệt khi xảy ra phản xạ nhiều lần trong các gương. Bởi vì tia thứ nhất và tia thứ hai bị lệch nhau và tạo ra các ảnh bị dịch chuyển tương đối với nhau. Khi phản xạ trong kính thường, tia thứ hai hầu như không xuất hiện — nó bị mặt sau hấp thụ. Thích hợp nhất cho chúng ta là gương có lớp phản xạ ở mặt trước, giống như loại gương dùng trong kính thiên văn phản xạ.
 
-![Hình 3: Khi phản xạ trong gương thường, ta nhìn thấy ba hình ảnh bút chì do tia sáng phản xạ nhiều lần giữa hai mặt kính](public/kvant/1972-08/figures/scan-0042.jpg)
+![Hình 3: Khi phản xạ trong gương thường, ta nhìn thấy ba hình ảnh bút chì do tia sáng phản xạ nhiều lần giữa hai mặt kính](/public/kvant/1972-08/figures/scan-0042.jpg)
 
 Hãy nhắc lại rằng sự phản xạ của tia sáng trên gương tuân theo định luật "góc tới bằng góc phản xạ", cụ thể là tia phản xạ, tia tới và pháp tuyến với mặt phẳng gương tại điểm tới cùng nằm trong một mặt phẳng (hình 4), trong đó $$\angle \alpha = \angle \beta$$.
 
 Ta hãy thử tìm cách dựng các hình ảnh thu được trong kính vạn hoa. Giả sử trước kính vạn hoa đặt một bức tranh phẳng (để đơn giản, ta loại bỏ các ảnh khối ba chiều), sao cho mặt phẳng của bức tranh này là một thiết diện vuông góc của lăng trụ; ta gọi nó là *mặt phẳng ảnh* (picture plane).
 
-![Hình 4: Minh họa định luật góc tới bằng góc phản xạ với góc α bằng góc β](public/kvant/1972-08/figures/scan-0042.jpg)
+![Hình 4: Minh họa định luật góc tới bằng góc phản xạ với góc α bằng góc β](/public/kvant/1972-08/figures/scan-0042.jpg)
 
 Hình lăng trụ cắt mặt phẳng ảnh theo một đa giác lồi; đa giác này sẽ đóng vai trò trung tâm trong mọi lập luận tiếp theo — ta gọi nó là *đa giác cơ sở*. Như vậy, ta có mặt phẳng ảnh $$K$$ và trong đó là đa giác cơ sở $$M$$; làm thế nào để mô tả về mặt hình học các phép phản xạ qua các mặt của lăng trụ?
 
@@ -1265,19 +1265,19 @@ Hãy bắt đầu với phản xạ một lần. Nếu ta nhìn vào kính vạn
 
 **Bài toán 1.** Lấy điểm $$A_1$$ là ảnh đối xứng hình học của điểm $$A$$ qua cạnh $$R$$ (xem hình 5a), tức là $$AP \perp R$$, $$AP = PA_1$$. Hãy chứng minh rằng điểm $$A_1$$ thỏa mãn khái niệm vật lý "ảnh của điểm $$A$$ qua gương $$\pi$$". Điều này có nghĩa là: với mọi điểm quan sát $$T$$, kẻ đường thẳng $$TA_1$$. Gọi $$O$$ là giao điểm của nó với mặt phẳng $$\pi$$. Nối $$O$$ với $$A$$. Cần chứng minh rằng: a) $$\angle TOS = \angle POA$$ (góc tới bằng góc phản xạ); b) $$OA = OA_1$$ (điểm $$A_1$$ cách $$T$$ cùng một khoảng với đường đi của ánh sáng từ $$A$$ đến $$T$$ "tính cả qua gương").
 
-![Hình 5: Dựng ảnh của điểm A qua gương phẳng π với ảnh A1 đối xứng qua cạnh R](public/kvant/1972-08/figures/scan-0043.jpg)
+![Hình 5: Dựng ảnh của điểm A qua gương phẳng π với ảnh A1 đối xứng qua cạnh R](/public/kvant/1972-08/figures/scan-0043.jpg)
 
 Khẳng định của bài toán 1 đúng cho mọi điểm thuộc đa giác cơ sở, vì vậy qua một lần phản xạ trên gương, ảnh $$M'$$ của toàn bộ đa giác cơ sở $$M$$ nằm trong mặt phẳng ảnh $$K$$ và thu được bằng phép đối xứng đa giác cơ sở $$M$$ qua cạnh $$R$$; theo cách dựng, ảnh tại bất kỳ điểm nào cũng không phụ thuộc vào điểm quan sát $$T$$.
 
 Bây giờ ta xét phản xạ hai lần trong gương như hai lần phản xạ một lần liên tiếp. Để làm điều này, ta "hạ xuống" mặt phẳng ảnh, tức là lấy hình chiếu của điểm $$T$$ và tia $$AOT$$ lên mặt phẳng ảnh (hình 5b). Không khó để chứng minh rằng đối với các hình chiếu, mọi định luật phản xạ trên gương vẫn được thỏa mãn ($$OA = OA_1$$, $$\angle TOS = \angle POA$$). Về sau ta chỉ làm việc với các hình chiếu, vì vậy ta vẫn ký hiệu hình chiếu của điểm $$T$$ bằng chữ $$T$$.
 
-![Hình 6: Hình chiếu của hình 5a lên mặt phẳng ảnh K](public/kvant/1972-08/figures/scan-0043.jpg)
+![Hình 6: Hình chiếu của hình 5a lên mặt phẳng ảnh K](/public/kvant/1972-08/figures/scan-0043.jpg)
 
 Trên hình 6, tia sáng xuất phát từ điểm $$A$$ trước tiên phản xạ ở gương $$R_1$$ (ta ký hiệu giống nhau cho cả mặt gương lẫn cạnh tương ứng của đa giác cơ sở), sau đó phản xạ ở gương $$R_2$$ và chỉ sau đó mới đi tới điểm $$T$$ — mắt ta. Ta có cảm giác tia sáng phát ra từ điểm $$A_2$$ — ảnh của điểm $$A$$. Điểm $$A_2$$ thu được như sau: vì tia sáng phản xạ trước ở cạnh $$R_1$$, ta lấy đối xứng điểm $$A$$ qua cạnh $$R_1$$ được điểm $$A_1$$ (hình 6). Sau đó, tia sáng như thể xuất phát từ $$A_1$$ phản xạ ở cạnh $$R_2$$ — ta lấy đối xứng điểm $$A_1$$ qua cạnh $$R_2$$ được điểm $$A_2$$, chính là ảnh của điểm $$A$$ qua hai lần phản xạ ở các cạnh $$R_1$$ và $$R_2$$.
 
 Tuy nhiên ta cũng có thể lập luận theo cách khác. Đằng sau cạnh $$R_2$$ ta thấy ảnh của đa giác cơ sở — đa giác $$M'$$, trong đó có điểm $$A'$$ là ảnh của điểm $$A$$ qua cạnh $$R_2$$. Đa giác $$M'$$ có cạnh $$R_1'$$ là ảnh của gương (cạnh) $$R_1$$ qua gương $$R_2$$. Và hóa ra, ta có thể coi ảnh $$R_1'$$ của gương $$R_1$$ là một gương thực sự và lấy đối xứng điểm $$A'$$ qua $$R_1'$$ để thu được cùng một ảnh $$A_2$$. Để thấy rõ điều này, hãy chú ý rằng hình 6 đối xứng qua đường thẳng $$R_2$$.
 
-![Hình 7: Hình học của phép phản xạ hai lần trong gương trên hình chiếu xuống mặt phẳng ảnh](public/kvant/1972-08/figures/scan-0044.jpg)
+![Hình 7: Hình học của phép phản xạ hai lần trong gương trên hình chiếu xuống mặt phẳng ảnh](/public/kvant/1972-08/figures/scan-0044.jpg)
 
 Như vậy, đa giác $$M'$$ có vai trò bình đẳng với đa giác cơ sở $$M$$, còn cạnh $$R_1'$$ là một mặt gương bình đẳng. Lấy đối xứng $$M'$$ qua cạnh $$R_1'$$, ta thu được đa giác $$M''$$, tương ứng với phản xạ qua hai gương $$R_1$$ và $$R_2$$. Không khó hiểu rằng ta có thể tiếp tục lấy đối xứng qua các cạnh của đa giác $$M''$$ và bằng cách đó thu được các ảnh tiếp theo của đa giác cơ sở $$M$$.
 
@@ -1289,25 +1289,25 @@ Cho một đa giác (cơ sở) $$M$$ với các cạnh $$R_1, R_2, \dots$$ Bên 
 
 Ta lưu ý một tình huống đặc biệt. Khi "đi dạo" trên mặt phẳng ảnh, ta có thể quay trở lại một vị trí mà ta đã từng ghé qua. Ở vị trí đó đã có ảnh của, chẳng hạn, điểm $$A$$ thuộc đa giác cơ sở, và giờ ta lại đưa tới chính vị trí đó ảnh của có thể là một điểm $$B$$ khác thuộc đa giác cơ sở.
 
-![Hình 8: Cách các đa giác phản xạ lấp đầy mặt phẳng ảnh và sự chồng lấn tại điểm X](public/kvant/1972-08/figures/scan-0044.jpg)
+![Hình 8: Cách các đa giác phản xạ lấp đầy mặt phẳng ảnh và sự chồng lấn tại điểm X](/public/kvant/1972-08/figures/scan-0044.jpg)
 
 Chẳng hạn, trên hình 7, đa giác cơ sở được vẽ bằng màu đen, một dãy các phép đối xứng được vẽ bằng màu đỏ, còn dãy khác bằng màu xanh lam. Tại điểm $$X$$ chúng chồng lên nhau. Nảy sinh câu hỏi: tại điểm $$X$$ ta sẽ nhìn thấy hai ảnh hay một ảnh, và nếu là một thì là ảnh nào?
 
 Trước hết hãy giải quyết câu hỏi sau: từ những điểm nào trong không gian (bên trong kính vạn hoa!) ta có thể nhìn thấy ảnh $$A_1$$ của điểm $$A$$ (hình 8)? Câu trả lời rất rõ ràng: cần sao cho tia sáng đi từ điểm $$A$$ tới mắt ta có thể phản xạ trên mặt gương đã chọn, tức là tia sáng đi "từ điểm $$A_1$$ tới mắt ta" phải cắt cạnh đa giác tương ứng với mặt gương đó. Do đó, từ một số điểm trong kính vạn hoa ta nhìn thấy ảnh $$A_1$$, còn từ các điểm khác thì không. Nhưng điểm $$A_1$$ là một điểm trên mặt phẳng ảnh; vậy từ các vị trí khác ta sẽ nhìn thấy gì tại đó? Rõ ràng là ảnh của một điểm nào đó thuộc đa giác cơ sở, nhưng được phản xạ qua một mặt gương khác.
 
-![Hình 9: Vùng nhìn thấy của ảnh A1 khi quan sát qua gương](public/kvant/1972-08/figures/scan-0045.jpg)
+![Hình 9: Vùng nhìn thấy của ảnh A1 khi quan sát qua gương](/public/kvant/1972-08/figures/scan-0045.jpg)
 
 Chẳng hạn, lấy hai gương đặt nghiêng với nhau một góc $$150^\circ$$. Xét hình chiếu của chúng lên mặt phẳng ảnh (hình 9). Từ vị trí $$T_1$$, tại điểm $$X$$ ta nhìn thấy ảnh của điểm $$A$$ (phản xạ qua cạnh $$R_1$$). Nhưng từ vị trí $$T_2$$, cũng tại điểm $$X$$ ấy ta lại nhìn thấy ảnh của điểm $$B$$ (phản xạ qua cạnh $$R_2$$), bởi vì đường thẳng nối $$T_2$$ với $$X$$ cắt cạnh $$R_2$$.
 
-![Hình 10: Từ các vị trí quan sát T1 và T2 khác nhau, tại cùng điểm X lại nhìn thấy ảnh của hai điểm khác nhau A và B](public/kvant/1972-08/figures/scan-0045.jpg)
+![Hình 10: Từ các vị trí quan sát T1 và T2 khác nhau, tại cùng điểm X lại nhìn thấy ảnh của hai điểm khác nhau A và B](/public/kvant/1972-08/figures/scan-0045.jpg)
 
 Rõ ràng, đối với phản xạ nhiều lần cũng vậy: ta cần nối điểm quan sát $$T_2$$ với điểm $$X$$ mà ta đang nhìn bằng một đoạn thẳng, và lấy dãy các phép đối xứng của đa giác cơ sở phủ lên đoạn thẳng $$TX$$. Điểm $$A$$ thuộc đa giác cơ sở rơi vào $$X$$ theo dãy đó sẽ là ảnh hiện ra tại $$X$$, còn các phép đối xứng được thực hiện qua chính những cạnh mà đoạn $$TX$$ cắt qua. Với một điểm quan sát khác, có thể thu được một dãy đối xứng khác và một ảnh khác.
 
 Điều này có thể dẫn tới hậu quả gì? Đó là nếu xét đến việc ta không nhìn vào kính vạn hoa từ một điểm duy nhất mà từ cả một vùng (đồng tử của mắt, ống kính máy ảnh), thì tại cùng một điểm ta có thể thấy ảnh của hai điểm khác nhau thuộc đa giác cơ sở chồng lên nhau. Trên hình 10a là ảnh chụp bên trong kính vạn hoa khi mở hết khẩu độ ống kính: ở một vài chỗ các ảnh bị chồng lấn. Nhưng nếu khép nhỏ khẩu độ (thu hẹp lỗ ánh sáng gần như thành một "điểm"), thì tại mỗi điểm chỉ còn lại duy nhất một ảnh (hình 10b). Trong trường hợp này ta "nhìn" như thể từ một điểm.
 
-![Hình 11: Ảnh chụp trong kính vạn hoa khi mở hết khẩu độ ống kính, xuất hiện hiện tượng chồng lấn ảnh](public/kvant/1972-08/figures/scan-0046.jpg)
+![Hình 11: Ảnh chụp trong kính vạn hoa khi mở hết khẩu độ ống kính, xuất hiện hiện tượng chồng lấn ảnh](/public/kvant/1972-08/figures/scan-0046.jpg)
 
-![Hình 12: Ảnh chụp trong kính vạn hoa khi khép khẩu độ ống kính, hiện tượng chồng lấn biến mất](public/kvant/1972-08/figures/scan-0046.jpg)
+![Hình 12: Ảnh chụp trong kính vạn hoa khi khép khẩu độ ống kính, hiện tượng chồng lấn biến mất](/public/kvant/1972-08/figures/scan-0046.jpg)
 
 Như vậy, ta gần như đã khảo sát xong cách tạo ảnh trên mặt phẳng ảnh, chỉ có điều hóa ra ảnh đó còn phụ thuộc vào vị trí đặt mắt. Vì thế ta đưa ra định nghĩa sau.
 
@@ -1347,7 +1347,7 @@ Một khi đã có ít nhất một điều kiện mà mọi kính vạn hoa đ�
 
 Bây giờ ta quay trở lại với sự tương đương giữa tính đúng về mặt vật lý và tính đúng về mặt toán học của kính vạn hoa. Ta gọi kính vạn hoa là *đúng tại các góc* nếu mọi cặp hai gương (xem như kéo dài vô hạn) tạo thành một góc của nó đều là một kính vạn hoa đúng. Ta sẽ chứng minh sự tương đương theo sơ đồ dưới đây, trong đó các mũi tên có nghĩa là từ khẳng định này suy ra khẳng định kia.
 
-![Hình 13: Sơ đồ chứng minh sự tương đương giữa tính đúng vật lý và toán học tại góc và toàn cục](public/kvant/1972-08/figures/scan-0047.jpg)
+![Hình 13: Sơ đồ chứng minh sự tương đương giữa tính đúng vật lý và toán học tại góc và toàn cục](/public/kvant/1972-08/figures/scan-0047.jpg)
 
 Từ sơ đồ này suy ra rằng bất kỳ một tính đúng nào cũng kéo theo tất cả các tính đúng còn lại. Như vậy, khi tìm được mọi kính vạn hoa đúng về mặt toán học tại các góc, ta đồng thời tìm được mọi kính vạn hoa đúng (theo mọi nghĩa).
 
@@ -1365,13 +1365,13 @@ Ta hãy chứng minh tính đúng đắn của sơ đồ:
 
 Như vậy, chúng ta đã hiểu rõ nguyên lý hoạt động của kính vạn hoa. Ảnh chụp hình ảnh bên trong một số kính vạn hoa được giới thiệu ở các hình 11–14.
 
-![Hình 14: Ảnh chụp thực tế hoa văn bên trong kính vạn hoa](public/kvant/1972-08/figures/scan-0048.jpg)
+![Hình 14: Ảnh chụp thực tế hoa văn bên trong kính vạn hoa](/public/kvant/1972-08/figures/scan-0048.jpg)
 
-![Hình 15: Ảnh chụp thực tế bên trong kính vạn hoa với các điểm ảnh lặp lại](public/kvant/1972-08/figures/scan-0048.jpg)
+![Hình 15: Ảnh chụp thực tế bên trong kính vạn hoa với các điểm ảnh lặp lại](/public/kvant/1972-08/figures/scan-0048.jpg)
 
-![Hình 16: Ảnh chụp thực tế bên trong kính vạn hoa cho thấy các đường phân chia ảnh](public/kvant/1972-08/figures/scan-0048.jpg)
+![Hình 16: Ảnh chụp thực tế bên trong kính vạn hoa cho thấy các đường phân chia ảnh](/public/kvant/1972-08/figures/scan-0048.jpg)
 
-![Hình 17: Ảnh chụp thực tế hoa văn đối xứng bên trong kính vạn hoa](public/kvant/1972-08/figures/scan-0049.jpg)
+![Hình 17: Ảnh chụp thực tế hoa văn đối xứng bên trong kính vạn hoa](/public/kvant/1972-08/figures/scan-0049.jpg)
 
 Các bạn hãy thử xác định xem những kính vạn hoa này có đúng hay không. Trên nhiều bức ảnh trong số đó, ta có thể xác định được máy ảnh đã chụp từ điểm nào. Các tia sáng không thể phản xạ đúng tại đỉnh góc (cạnh bên của kính vạn hoa), vì vậy từ mỗi đỉnh góc xuất phát một đường phân chia — nơi thứ tự phản xạ thay đổi. Ở một bên đường này, tia sáng đến mắt theo một dãy phản xạ; ở bên kia theo một dãy khác. Nếu kéo dài các đường này vào bên trong đa giác cơ sở, tất cả chúng sẽ cắt nhau tại đúng một điểm ngay dưới vị trí đặt ống kính chụp. Trong các kính vạn hoa đúng, dọc theo các đường này hình ảnh liền mạch với nhau; còn trong các kính vạn hoa không đúng, trên chúng xuất hiện chỗ "gãy khúc".
 
@@ -1403,7 +1403,7 @@ $$BG = \frac{2}{\frac{1}{a} + \frac{1}{b}}.$$
 
 Các bạn hãy tự chứng minh những khẳng định này.
 
-![Hình 18: Hình thang ngoại tiếp ABCD với đáy trên a, đáy dưới b, đường cao BH và đoạn HG vuông góc với AB](public/kvant/1972-08/figures/scan-0049.jpg)
+![Hình 18: Hình thang ngoại tiếp ABCD với đáy trên a, đáy dưới b, đường cao BH và đoạn HG vuông góc với AB](/public/kvant/1972-08/figures/scan-0049.jpg)
 
 Và bây giờ chỉ cần liếc nhìn hình vẽ một cái là thấy ngay giữa các số trung bình có các bất đẳng thức sau:
 
@@ -1420,13 +1420,13 @@ Thật vậy, $$AB$$ và $$BH$$ là đường xiên và đường vuông góc h�
 
 Khi quan sát sự nhiễu xạ ánh sáng qua một lỗ tròn khoét trên màn chắn không trong suốt, ta có thể nhận thấy một loạt quy luật hết sức thú vị (phương pháp quan sát nhiễu xạ ánh sáng qua lỗ tròn được trình bày trong bài viết của G. I. Kosourov "Quả cầu thay cho thấu kính", «Kvant» số 9 năm 1970). Nếu khoảng cách từ lỗ đến mặt phẳng quan sát nhỏ, hình ảnh nhiễu xạ là một họ các vòng sáng và tối đồng tâm, ở tâm có thể là chấm sáng hoặc chấm tối. Hãy tăng dần khoảng cách giữa lỗ và mặt phẳng quan sát. Tính chất chung của hình ảnh vẫn giữ nguyên, nhưng ở tâm lần lượt xuất hiện luân phiên chấm sáng và chấm tối. Khi tăng khoảng cách đến mặt phẳng quan sát lên lớn hơn nữa, ở tâm hình ảnh nhiễu xạ xuất hiện một chấm sáng và khi tiếp tục đưa ra xa hơn nữa thì ở tâm vẫn luôn là chấm sáng (hình 1).
 
-![Hình 19: Phân bố độ rọi khi ánh sáng nhiễu xạ qua lỗ tròn tại các khoảng cách tăng dần từ a đến d](public/kvant/1972-08/figures/scan-0050.jpg)
+![Hình 19: Phân bố độ rọi khi ánh sáng nhiễu xạ qua lỗ tròn tại các khoảng cách tăng dần từ a đến d](/public/kvant/1972-08/figures/scan-0050.jpg)
 
 Tất cả các quy luật này đều có thể giải thích bằng phương pháp dựng các đới Fresnel.
 
 Giả sử nguồn sáng điểm $$S$$ nằm ở vô cực, sao cho tới màn $$E_1$$ có khoét lỗ tròn là một sóng ánh sáng phẳng song song với mặt phẳng màn (hình 2). Ta cần đánh giá độ rọi tại điểm chính giữa $$A$$ của hình ảnh nhiễu xạ thu được trên màn $$E_2$$.
 
-![Hình 20: Dựng các đới Fresnel trên lỗ tròn của màn E1 đối với điểm quan sát A trên màn E2](public/kvant/1972-08/figures/scan-0051.jpg)
+![Hình 20: Dựng các đới Fresnel trên lỗ tròn của màn E1 đối với điểm quan sát A trên màn E2](/public/kvant/1972-08/figures/scan-0051.jpg)
 
 Ta chia toàn bộ diện tích lỗ tròn thành các đới hình vành khăn sao cho các khoảng cách $$AB_1, AB_2, \dots, AB_k$$ thỏa mãn điều kiện:
 
@@ -1458,7 +1458,7 @@ Nhưng đó chỉ là trường hợp lý tưởng. Trên thực tế, các són
 
 Vì lỗ tròn tạo ra ảnh, ta có quyền đưa vào cho nó những khái niệm tương tự như khi nghiên cứu thấu kính lý tưởng. Ta gọi *quang tâm* $$O$$ của lỗ tròn là tâm của nó, còn *trục chính* $$X$$ là đường thẳng đi qua quang tâm của lỗ và vuông góc với mặt phẳng màn chắn không trong suốt $$E$$ (hình 3).
 
-![Hình 21: Các tiêu điểm thật và ảo của lỗ tròn trên trục chính X theo tiêu chuẩn Rayleigh](public/kvant/1972-08/figures/scan-0052.jpg)
+![Hình 21: Các tiêu điểm thật và ảo của lỗ tròn trên trục chính X theo tiêu chuẩn Rayleigh](/public/kvant/1972-08/figures/scan-0052.jpg)
 
 Giả sử chiếu vào lỗ tròn khoét trên màn chắn $$E$$ một sóng ánh sáng phẳng từ nguồn điểm $$S$$ nằm ở vô cực. Ta hãy tìm các điểm trên trục chính là nơi đặt tâm ảnh của nguồn sáng.
 
@@ -1498,9 +1498,9 @@ $$N = \frac{500\lambda}{D^2}. \qquad (4)$$
 
 Giả sử bước sóng ánh sáng là $$\lambda = 6 \cdot 10^{-4}\text{ mm}$$ và chọn hai giá trị đường kính lỗ: $$D_1 = 0,1\text{ mm}$$ và $$D_2 = 0,2\text{ mm}$$. Thay các giá trị này vào công thức (4), ta được độ bội giác cực đại có thể đạt được với lỗ đường kính $$0,1\text{ mm}$$ là $$30$$, còn với lỗ đường kính $$0,2\text{ mm}$$ là $$7,5$$!
 
-![Hình 22: Sơ đồ dùng lỗ tròn trên màn E làm kính lúp đặt sát mắt quan sát lưới R](public/kvant/1972-08/figures/scan-0053.jpg)
+![Hình 22: Sơ đồ dùng lỗ tròn trên màn E làm kính lúp đặt sát mắt quan sát lưới R](/public/kvant/1972-08/figures/scan-0053.jpg)
 
-![Hình 23: Ảnh lưới ô vuông 0,5 × 0,5 mm qua ba lỗ đường kính 0,2; 0,3 và 0,4 mm ở các khoảng cách 140 mm, 30 mm và 10 mm](public/kvant/1972-08/figures/scan-0053.jpg)
+![Hình 23: Ảnh lưới ô vuông 0,5 × 0,5 mm qua ba lỗ đường kính 0,2; 0,3 và 0,4 mm ở các khoảng cách 140 mm, 30 mm và 10 mm](/public/kvant/1972-08/figures/scan-0053.jpg)
 
 Điều này có thể kiểm chứng ngay. Hãy dùng kim chọc lên một mảnh giấy bạc thiếc một dãy lỗ có đường kính giảm dần. Cần làm thật cẩn thận. Các lỗ phải gần như tròn, để làm vậy hãy xoay nhẹ mũi kim khi chọc thủng giấy bạc.
 
@@ -1514,11 +1514,11 @@ Hãy thử làm thí nghiệm với tất cả các lỗ bạn đã tạo ra.
 
 Trên hình 6 trình bày sơ đồ quang học của ống ngắm "lỗ kim", trong đó "vật kính" là một lỗ tròn chọc trên mảnh giấy bạc, còn thị kính là một kính lúp có tiêu cự khoảng $$2\text{–}5\text{ cm}$$. Độ sáng của "vật kính" ở ống ngắm này rất nhỏ, vì vậy qua nó chỉ có thể quan sát các vật rất sáng, chẳng hạn dây tóc bóng đèn dây tóc.
 
-![Hình 24: Sơ đồ quang học ống ngắm lỗ kim dài 500 mm với vật kính là lỗ tròn trên màn E và thị kính là kính lúp L](public/kvant/1972-08/figures/scan-0054.jpg)
+![Hình 24: Sơ đồ quang học ống ngắm lỗ kim dài 500 mm với vật kính là lỗ tròn trên màn E và thị kính là kính lúp L](/public/kvant/1972-08/figures/scan-0054.jpg)
 
 Sau khi làm chiếc ống ngắm "lỗ kim", bạn sẽ phát hiện ra rằng nó có thể dùng làm cả kính hiển vi lẫn kính viễn vọng! Để ống ngắm "lỗ kim" hoạt động như kính hiển vi, chỉ cần đưa vật lại gần "vật kính" của nó. Nếu vật ở xa "vật kính", ống ngắm hoạt động như kính viễn vọng (hình 7).
 
-![Hình 25: Ảnh dây tóc bóng đèn điện qua ống ngắm lỗ kim khi cách vật kính 2 m và khi cách 60 mm](public/kvant/1972-08/figures/scan-0054.jpg)
+![Hình 25: Ảnh dây tóc bóng đèn điện qua ống ngắm lỗ kim khi cách vật kính 2 m và khi cách 60 mm](/public/kvant/1972-08/figures/scan-0054.jpg)
 
 ### Tiêu điểm thật và tiêu điểm ảo của lỗ tròn
 
@@ -1526,11 +1526,11 @@ Sau khi đã khẳng định lỗ tròn hoạt động như thấu kính hội t
 
 Lỗ tròn khoét trên màn chắn không trong suốt $$E_1$$ tạo ra ảnh thật ngược chiều $$R_1$$ và ảnh ảo cùng chiều $$R_2$$ của vật $$R$$ (hình 8). Nhờ thấu kính $$L$$, ta có thể thu được ảnh của cả hai ảnh này trên màn trắng $$E_2$$.
 
-![Hình 26: Sơ đồ tạo ảnh thật ngược chiều R1 và ảnh ảo cùng chiều R2 của vật R qua lỗ tròn trên màn E1](public/kvant/1972-08/figures/scan-0055.jpg)
+![Hình 26: Sơ đồ tạo ảnh thật ngược chiều R1 và ảnh ảo cùng chiều R2 của vật R qua lỗ tròn trên màn E1](/public/kvant/1972-08/figures/scan-0055.jpg)
 
 Có thể dùng dây tóc phát sáng của bóng đèn điện làm vật $$R$$. Đặt bóng đèn vào trong hộp, trên một thành hộp khoét lỗ đường kính $$40\text{–}80\text{ mm}$$. Cách đèn khoảng một mét đặt một màn chắn không trong suốt (chẳng hạn tấm gỗ dán) có lỗ đường kính khoảng $$10\text{ mm}$$. Lỗ này được che bằng mảnh giấy bạc có chọc lỗ nhỏ (màn $$E_1$$). Có thể dùng thấu kính $$L$$ có tiêu cự $$5\text{–}10\text{ cm}$$. Màn trắng $$E_2$$ (tờ giấy trắng dày) đặt cách màn $$E_1$$ từ $$1\text{–}2\text{ m}$$.
 
-![Hình 27: Ảnh chụp trên màn trắng E2 ứng với ảnh thật ngược chiều, ảnh sắc nét của chính lỗ tròn và ảnh ảo cùng chiều](public/kvant/1972-08/figures/scan-0055.jpg)
+![Hình 27: Ảnh chụp trên màn trắng E2 ứng với ảnh thật ngược chiều, ảnh sắc nét của chính lỗ tròn và ảnh ảo cùng chiều](/public/kvant/1972-08/figures/scan-0055.jpg)
 
 Lúc đầu hãy đưa thấu kính $$L$$ ra xa màn $$E_1$$ một khoảng lớn hơn tổng tiêu cự của lỗ tròn và của thấu kính, rồi dịch dần nó lại gần màn $$E_1$$. Trên màn trắng $$E_2$$, bạn sẽ lần lượt quan sát thấy ảnh của ảnh thật $$R_1$$ do lỗ tạo ra (hình 9, a), tiếp theo là ảnh sắc nét của chính lỗ trên màn $$E_1$$ (hình 9, b), và cuối cùng là ảnh của ảnh ảo $$R_2$$ do lỗ tạo ra (hình 9, c). Trong trường hợp đầu, trên màn $$E_2$$ bạn thu được ảnh cùng chiều của vật $$R$$, còn trong trường hợp cuối là ảnh ngược chiều.
 
@@ -1596,7 +1596,7 @@ Chứng minh rằng trên mỗi dòng của bảng, tất cả các số đều 
 
 *L. P. Bakanina*
 
-![Hình 28: Bút chì tiết diện lục giác được đẩy dọc theo mặt phẳng nằm ngang (bài F168)](public/kvant/1972-08/figures/scan-0057.jpg)
+![Hình 28: Bút chì tiết diện lục giác được đẩy dọc theo mặt phẳng nằm ngang (bài F168)](/public/kvant/1972-08/figures/scan-0057.jpg)
 
 **F169.** Để liên lạc vũ trụ tầm xa, người ta sử dụng một vệ tinh thể tích $$V = 100\text{ m}^3$$ chứa đầy không khí ở điều kiện chuẩn. Một mảnh thiên thạch xuyên thủng vỏ vệ tinh tạo ra một lỗ diện tích $$S = 1\text{ cm}^2$$. Hãy ước lượng thời gian để áp suất bên trong vệ tinh thay đổi $$1\%$$. Coi nhiệt độ khí không đổi. Hằng số khí phổ quát bằng $$8,3\text{ J/(K}\cdot\text{mol)}$$. (Lớp 9.)
 
@@ -1606,19 +1606,19 @@ Chứng minh rằng trên mỗi dòng của bảng, tất cả các số đều 
 
 *V. G. Averin*
 
-![Hình 29: Lớp plasma bề dày x với các electron bị dịch chuyển theo phương pháp tuyến một khoảng x (bài F170)](public/kvant/1972-08/figures/scan-0057.jpg)
+![Hình 29: Lớp plasma bề dày x với các electron bị dịch chuyển theo phương pháp tuyến một khoảng x (bài F170)](/public/kvant/1972-08/figures/scan-0057.jpg)
 
 **F171.** Trên mặt bàn ngang nhẵn người ta dựng thẳng đứng một quả tạ tay gồm thanh nhẹ gắn hai quả cầu nhỏ giống hệt nhau ở hai đầu (hình 3). Bằng một cú đánh, người ta truyền cho quả cầu trên vận tốc $$v$$ theo phương ngang. Với chiều dài cực đại nào $$l$$ của quả tạ thì quả cầu dưới lập tức rời khỏi mặt bàn? (Lớp 8, 9.)
 
 *A. R. Zilberman*
 
-![Hình 30: Quả tạ tay dựng thẳng đứng trên mặt bàn ngang nhẵn chịu tác dụng vận tốc ngang v ở quả cầu trên (bài F171)](public/kvant/1972-08/figures/scan-0057.jpg)
+![Hình 30: Quả tạ tay dựng thẳng đứng trên mặt bàn ngang nhẵn chịu tác dụng vận tốc ngang v ở quả cầu trên (bài F171)](/public/kvant/1972-08/figures/scan-0057.jpg)
 
 **F172.** Một thanh dẫn được treo nằm ngang bằng hai sợi dây nhẹ trong từ trường đều thẳng đứng có cảm ứng từ $$B = 1\text{ T}$$ (xem hình 4). Chiều dài thanh $$l = 0,2\text{ m}$$, khối lượng $$m = 10\text{ g}$$, chiều dài dây treo $$l_1 = 0,1\text{ m}$$. Vào hai điểm treo dây người ta mắc một tụ điện điện dung $$C = 100\text{ }\mu\text{F}$$ đã tích điện đến hiệu điện thế $$U = 100\text{ V}$$. a) Xác định góc lệch cực đại của hệ so với vị trí cân bằng sau khi tụ phóng điện, coi quá trình phóng điện diễn ra trong thời gian rất ngắn. b) Xác định điện dung $$C_1$$ của tụ điện mà khi nó phóng điện thì hệ lệch một góc $$\alpha = 3^\circ$$, nếu biết khi phóng điện từ tụ $$C_0 = 10\text{ }\mu\text{F}$$ tích đến cùng hiệu điện thế thì góc lệch là $$\alpha_0 = 2^\circ$$. (Lớp 10.)
 
 *V. V. Svetozarov*
 
-![Hình 31: Thanh dẫn treo trên hai dây dẫn trong từ trường đều thẳng đứng nối với tụ điện (bài F172)](public/kvant/1972-08/figures/scan-0057.jpg)
+![Hình 31: Thanh dẫn treo trên hai dây dẫn trong từ trường đều thẳng đứng nối với tụ điện (bài F172)](/public/kvant/1972-08/figures/scan-0057.jpg)
 
 ## Lời giải các bài toán mục «Задачник "Кванта"» {#bai-17}
 
@@ -1632,7 +1632,7 @@ Chứng minh rằng trên mỗi dòng của bảng, tất cả các số đều 
 
 *Lời giải.* Ta gọi là *hợp lệ* những hình vuông có phần tô đen chiếm không quá $$\frac{4}{5}$$ và không ít hơn $$\frac{1}{5}$$ diện tích. Lấy $$n$$ đủ lớn sao cho tồn tại một hình vuông cạnh $$2^n$$ (theo các đường kẻ ô) chứa toàn bộ các ô đen và diện tích các ô đen nhỏ hơn $$\frac{1}{5}$$ diện tích hình vuông đó. Ta chia hình vuông này thành $$4$$ hình vuông bằng nhau. Rõ ràng mỗi hình vuông con đều có phần tô đen nhỏ hơn $$\frac{4}{5}$$. Những hình vuông nào có phần tô đen không nhỏ hơn $$\frac{1}{5}$$ thì là hợp lệ (ta giữ lại). Các hình vuông còn lại có phần tô đen nhỏ hơn $$\frac{1}{5}$$, và ta lại chia mỗi hình đó thành $$4$$ hình vuông bằng nhau, cứ tiếp tục như vậy (hình 1).
 
-![Hình 32: Chia hình vuông cạnh 2^n thành các hình vuông hợp lệ có tỷ lệ ô đen từ 1/5 đến 4/5 (M110)](public/kvant/1972-08/figures/scan-0058.jpg)
+![Hình 32: Chia hình vuông cạnh 2^n thành các hình vuông hợp lệ có tỷ lệ ô đen từ 1/5 đến 4/5 (M110)](/public/kvant/1972-08/figures/scan-0058.jpg)
 
 Sau lần chia thứ $$n - 2$$, ta sẽ thu được một số hình vuông hợp lệ với nhiều kích thước khác nhau cùng các hình vuông kích thước $$2 \times 2$$, mỗi hình có phần tô đen nhỏ hơn $$\frac{4}{5}$$. Những hình vuông $$2 \times 2$$ nào chứa ít nhất một ô đen thì đã được tô ít nhất $$\frac{1}{4}$$, do đó đều hợp lệ. Các hình vuông $$2 \times 2$$ còn lại không chứa ô đen nào; vì vậy mọi ô đen đều rơi vào các hình vuông hợp lệ, và phép phủ cần tìm đã được xây dựng xong.
 
@@ -1644,7 +1644,7 @@ Bài toán cho phép mở rộng sang không gian ba chiều, khi thay $$\frac{1
 
 *Lời giải.* Ký hiệu hình đã cho là $$F$$, diện tích của nó là $$S$$. Xét hình $$F_1$$ thu được bằng cách tịnh tiến $$F$$ một đoạn $$0,001$$ theo hướng $$1$$ song song với cạnh hình vuông. Hình $$F_2$$ là $$F$$ tịnh tiến một đoạn $$0,001$$ theo hướng $$2$$ hợp với hướng $$1$$ một góc $$60^\circ$$ (hình 2, a). Hai hình $$F_1$$ và $$F$$ không có điểm chung. Thật vậy, giả sử điểm $$A$$ vừa thuộc $$F$$ vừa thuộc $$F_1$$, tức là $$A$$ thu được bằng cách tịnh tiến một điểm $$B$$ nào đó của $$F$$ một đoạn $$0,001$$. Khi đó khoảng cách giữa $$A$$ và $$B$$ bằng $$0,001$$, trái giả thiết. Tương tự, $$F$$ không giao với $$F_2$$ và $$F_1$$ không giao với $$F_2$$. Cả ba hình đều có cùng diện tích $$S$$ và nằm trong hình vuông cạnh $$1,001$$. Vì thế $$3S < 1,001^2$$, suy ra $$S < 0,335$$.
 
-![Hình 33: Các vectơ tịnh tiến 1–6 để đánh giá diện tích hình F (M111)](public/kvant/1972-08/figures/scan-0059.jpg)
+![Hình 33: Các vectơ tịnh tiến 1–6 để đánh giá diện tích hình F (M111)](/public/kvant/1972-08/figures/scan-0059.jpg)
 
 Đánh giá này có thể làm chặt hơn một chút (ở chữ số thập phân thứ ba hoặc thứ tư) nhờ khảo sát kỹ phần của $$F$$ gần biên hình vuông. Tuy nhiên, ta sẽ chứng minh một đánh giá tốt hơn nhiều: $$S < 0,287$$.
 
@@ -1678,7 +1678,7 @@ Do đó mọi $$s + 1$$ bảng đều phụ thuộc tuyến tính, và bây gi�
 
 Tìm $$n + m - 1$$ bảng độc lập tuyến tính rất đơn giản (xem hình 3): lấy các bảng $$A_{k, 1}$$ ($$k = 2, 3, \dots, m$$) có các phần tử $$a_{k, j} = 1$$ và các phần tử còn lại bằng $$0$$; các bảng $$A_{1, l}$$ ($$l = 2, 3, \dots, n - 1$$) có $$a_{j, l} = 1$$ và các phần tử còn lại bằng $$0$$; và bảng $$A_{1, 1}$$ có $$a_{1, 1} = 1$$, $$a_{1, j} = 0$$, $$a_{i, 1} = 0$$ với $$i, j > 1$$, còn $$a_{i, j} = -1$$ với $$i, j > 1$$. Bạn đọc dễ dàng tự kiểm tra rằng các bảng này độc lập tuyến tính. Bài toán được giải xong.
 
-![Hình 34: Các bảng cơ sở A_{k,1}, A_{1,l} và A_{1,1} độc lập tuyến tính trong lời giải bài M112](public/kvant/1972-08/figures/scan-0060.jpg)
+![Hình 34: Các bảng cơ sở A_{k,1}, A_{1,l} và A_{1,1} độc lập tuyến tính trong lời giải bài M112](/public/kvant/1972-08/figures/scan-0060.jpg)
 
 ### M113
 
@@ -1698,7 +1698,7 @@ Lặp lại lập luận trên, ta thấy tất cả các chữ số của $$a_n
 
 $$x_1 x_2 + x_2 x_3 + \dots + x_{n-1} x_n + x_n x_1. \qquad (1)$$
 
-![Hình 35: Sắp xếp n số x_1, x_2, ..., x_n trên vòng tròn (M114)](public/kvant/1972-08/figures/scan-0061.jpg)
+![Hình 35: Sắp xếp n số x_1, x_2, ..., x_n trên vòng tròn (M114)](/public/kvant/1972-08/figures/scan-0061.jpg)
 
 Ta chứng minh rằng mỗi khi đổi chỗ hai số kề nhau $$x_i$$ và $$x_{i+1}$$ hợp lệ thì tổng (1) tăng ngặt. Thật vậy, điều kiện để đổi chỗ được là $$(x_{i-1} - x_{i+2})(x_i - x_{i+1}) < 0$$, tương đương với:
 
@@ -1732,7 +1732,7 @@ Bài toán này xuất hiện lần đầu trong một công trình của nhà �
 a) chu vi không nhỏ hơn một nửa chu vi của $$M$$ ($$n \ge 3$$);
 b) diện tích không nhỏ hơn một nửa diện tích của $$M$$ ($$n \ge 4$$).
 
-![Hình 36: Đa giác lồi M và đa giác tạo bởi các trung điểm cạnh của M (M116)](public/kvant/1972-08/figures/scan-0061.jpg)
+![Hình 36: Đa giác lồi M và đa giác tạo bởi các trung điểm cạnh của M (M116)](/public/kvant/1972-08/figures/scan-0061.jpg)
 
 *Lời giải.* Gọi $$A_1 A_2 \dots A_n$$ là đa giác $$M$$, $$B_k$$ là trung điểm cạnh $$A_{k-1} A_k$$ (chỉ số lấy theo môđun $$n$$), $$S, S'$$ là diện tích và $$P, P'$$ là chu vi của $$A_1 \dots A_n$$ và $$B_1 \dots B_n$$ tương ứng; $$n \ge 4$$.
 
@@ -1740,7 +1740,7 @@ Nhận xét rằng đường chéo $$A_{k-1} A_{k+1}$$ cắt khỏi đa giác ta
 a) $$A_{k-1} A_{k+1} = 2 B_k B_{k+1}$$;
 b) $$S(\triangle A_{k-1} A_k A_{k+1}) = 4 S(\triangle B_k A_k B_{k+1})$$.
 
-![Hình 37: Tam giác A_{k-1}A_kA_{k+1} và các giao điểm C_k, C_{k+1} với hai đường chéo kề bên (M116)](public/kvant/1972-08/figures/scan-0062.jpg)
+![Hình 37: Tam giác A_{k-1}A_kA_{k+1} và các giao điểm C_k, C_{k+1} với hai đường chéo kề bên (M116)](/public/kvant/1972-08/figures/scan-0062.jpg)
 
 Rõ ràng, trong các đường chéo $$A_{j-1} A_{j+1}$$ ($$j \neq k$$), chỉ có đúng hai đường chéo cắt tam giác $$A_{k-1} A_k A_{k+1}$$ là $$A_{k-2} A_k$$ và $$A_k A_{k+2}$$, tại các điểm $$C_k$$ và $$C_{k+1}$$ trên cạnh $$A_{k-1} A_{k+1}$$ theo thứ tự đó (nên hai đoạn $$A_{k-1} C_k$$ và $$C_{k+1} A_{k+1}$$ không chồng lên nhau).
 
@@ -1748,7 +1748,7 @@ Từ đó (các tổng lấy theo $$k = 1, \dots, n$$):
 a) $$2P' = 2\sum B_k B_{k+1} = \sum A_{k-1} A_{k+1} > \sum A_{k-1} C_k + \sum C_{k+1} A_{k+1} = \sum (A_{k-1} C_k + C_k A_k) > \sum A_{k-1} A_k = P$$ (bất đẳng thức tam giác cho $$\triangle C_k A_{k-1} A_k$$, xem hình 7), suy ra $$P' > \frac{P}{2}$$.
 b) $$4(S - S') = 4\sum S(\triangle B_k A_k B_{k+1}) = \sum S(\triangle A_{k-1} A_k A_{k+1}) \le 2S$$ (vì các tam giác $$A_{k-1} A_k A_{k+1}$$ không phủ bất kỳ điểm nào của đa giác quá hai lớp), suy ra $$S' \ge \frac{S}{2}$$. Dấu bằng ở b) chỉ xảy ra khi $$n = 4$$; ở a) chỉ xảy ra khi $$n = 3$$.
 
-![Hình 38: Các đoạn xanh lam A_{k-1}C_k và C_kA_k trong bất đẳng thức tam giác (M116)](public/kvant/1972-08/figures/scan-0062.jpg)
+![Hình 38: Các đoạn xanh lam A_{k-1}C_k và C_kA_k trong bất đẳng thức tam giác (M116)](/public/kvant/1972-08/figures/scan-0062.jpg)
 
 Lời giải đúng cả hai phần a) và b) đã được gửi về từ nhiều bạn đọc: A. Merkuryev và A. Koldobsky (Leningrad), M. Rozov và A. Chernyak (Minsk), M. Illarionov, A. Glushko và V. Korenyako (Voronezh), V. Shikhman, I. Shparlinsky và M. Kolodochkin (Moskva), B. Khafizov (Bogatye Saby, CHXHCNTT Tatar), E. Turkevich (Chernovtsy), L. Pugach và S. Lyagushin (Dnepropetrovsk), A. Tsanava (Tbilisi), A. Ryabkin (Rechitsa, tỉnh Gomel), A. Gordienko (Poltavchenskoe, vùng Krasnodar), A. Smirnov (Gorky), V. Malychenko (Slavyansk-na-Kubani), N. Chernov (Krivoi Rog), A. Makrichev (Lvov), A. Zhumadildaev (Alma-Ata), S. Malevankin (Feodosiya), G. Filkovsky (Baku), V. Chukhin (Volzhsk, CHXHCNTT Mari), Yu. Kisin (Staraya Russa).
 
@@ -1764,7 +1764,7 @@ Nếu bổ đề đó đúng, ta sẽ kết luận rằng ốc sên không thể
 
 Khó khăn thứ nhất là hiểu rằng giả thiết không mâu thuẫn với việc ốc sên không bò đúng $$t$$ mét. Với $$t = 2,5$$, nhiều bạn đọc đã vẽ đồ thị (hình 8) cho thấy cách bố trí các người quan sát và chuyển động của ốc sên sao cho trong $$2,5$$ phút nó bò được tới $$4\text{ m}$$.
 
-![Hình 39: Đồ thị quãng đường theo thời gian của ốc sên trong 2,5 phút bò được 4 mét (M117)](public/kvant/1972-08/figures/scan-0063.jpg)
+![Hình 39: Đồ thị quãng đường theo thời gian của ốc sên trong 2,5 phút bò được 4 mét (M117)](/public/kvant/1972-08/figures/scan-0063.jpg)
 
 Nhờ hình 8, dễ thấy rằng có thể sắp xếp các người quan sát và chuyển động của ốc sên sao cho trong $$t$$ phút (với $$t > 1$$), ốc sên bò được $$2(t - 1)\text{ m}$$ nếu $$t$$ nguyên, và $$2[t]\text{ m}$$ nếu $$t$$ không nguyên.
 
@@ -1776,7 +1776,7 @@ Họ con $$\{a_1, a_2, \dots, a_k\}$$ vẫn phủ kín toàn bộ đoạn $$[0, 
 
 Phần thứ ba là tìm quãng đường *cực tiểu*. Ta vẫn xét nhóm người quan sát lẻ $$a_1, a_3, \dots$$. Vì mọi khe hở giữa hai người quan sát lẻ liên tiếp đều nhỏ hơn $$1$$ (nếu không thì người quan sát chẵn chen giữa không đủ lấp kín khe hở), nên số người quan sát lẻ phải lớn hơn $$\left[\frac{t}{2}\right]$$. Điều đó có nghĩa là ốc sên không thể đi ít hơn $$\left[\frac{t}{2}\right] + 1$$ mét. Đây cũng là đáp số của câu hỏi thứ hai. Hình 9 chỉ ra cách ốc sên chuyển động để đạt được giá trị cực tiểu này.
 
-![Hình 40: Đồ thị quãng đường theo thời gian để ốc sên đạt quãng đường cực tiểu trong 2,5 phút (M117)](public/kvant/1972-08/figures/scan-0064.jpg)
+![Hình 40: Đồ thị quãng đường theo thời gian để ốc sên đạt quãng đường cực tiểu trong 2,5 phút (M117)](/public/kvant/1972-08/figures/scan-0064.jpg)
 
 *Bài tập.* Hãy thử phát biểu lại cho đúng bổ đề nêu ở đoạn đầu tiên của lời giải.
 
@@ -1790,11 +1790,11 @@ Phần thứ ba là tìm quãng đường *cực tiểu*. Ta vẫn xét nhóm ng
 
 Phần thứ nhất khá hiển nhiên. Hình 10 chỉ ra cách đi hết đường diềm khi $$t = 0$$ ($$n = 1$$). Bằng cách chèn thêm mỗi lần bốn khối $$2 \times 4$$ như trên hình 11, ta thu được đường đi cần tìm với mọi $$t$$ (hình 12 minh họa trường hợp $$t = 1$$).
 
-![Hình 41: Đường đi quân mã qua đường diềm rộng 2 ô khi n = 1, t = 0 (M118)](public/kvant/1972-08/figures/scan-0064.jpg)
+![Hình 41: Đường đi quân mã qua đường diềm rộng 2 ô khi n = 1, t = 0 (M118)](/public/kvant/1972-08/figures/scan-0064.jpg)
 
-![Hình 42: Khối 2×4 dùng để chèn mở rộng đường đi quân mã (M118)](public/kvant/1972-08/figures/scan-0064.jpg)
+![Hình 42: Khối 2×4 dùng để chèn mở rộng đường đi quân mã (M118)](/public/kvant/1972-08/figures/scan-0064.jpg)
 
-![Hình 43: Đường đi quân mã khi t = 1 với bốn khối màu xanh được chèn vào (M118)](public/kvant/1972-08/figures/scan-0064.jpg)
+![Hình 43: Đường đi quân mã khi t = 1 với bốn khối màu xanh được chèn vào (M118)](/public/kvant/1972-08/figures/scan-0064.jpg)
 
 Để chứng minh phần thứ hai khó hơn, ta dùng bổ đề sau (đúng với mọi tập hữu hạn $$G$$ các ô trên bàn cờ vô hạn):
 
@@ -1810,19 +1810,19 @@ Xét ba trường hợp: 1) $$n = 4t$$; 2) $$n = 4t + 2$$; 3) $$n = 4t + 3$$.
 
 Trường hợp dễ nhất là 3), $$n = 4t + 3$$. Chia đường diềm thành hai tập con $$A_1$$ và $$A_2$$ như trên hình 13 (vẽ cho $$t = 0$$; với $$t > 0$$ chèn thêm các khối ở hình 11). Dễ thấy từ $$A_1$$ không thể đi một nước mã tới $$A_2$$, áp dụng bổ đề với $$k = 2, m = g$$.
 
-![Hình 44: Phân hoạch đường diềm khi n = 4t + 3 thành hai tập con A1 và A2 không thông nhau (M118)](public/kvant/1972-08/figures/scan-0065.jpg)
+![Hình 44: Phân hoạch đường diềm khi n = 4t + 3 thành hai tập con A1 và A2 không thông nhau (M118)](/public/kvant/1972-08/figures/scan-0065.jpg)
 
 Trong hai trường hợp còn lại, ta gọi các ô không thuộc tập con nào là *ô trung lập* (ký hiệu chữ $$Z$$).
 - Trường hợp 1) ($$n = 4t$$): Với $$t > 0$$, chọn $$8$$ ô trung lập như hình 14; chúng chia phần còn lại thành $$10$$ tập con không thông nhau ($$k = 10, g - m = 8 < 9$$). Với $$t = 0$$, xem hình 15.
 - Trường hợp 2) ($$n = 4t + 2$$): Tương tự, với $$t > 0$$ có $$12$$ ô trung lập và $$14$$ tập con (hình 16); với $$t = 0$$ xem hình 17.
 
-![Hình 45: Chọn 8 ô trung lập Z và 10 tập con khi n = 4t với t > 0 (M118)](public/kvant/1972-08/figures/scan-0065.jpg)
+![Hình 45: Chọn 8 ô trung lập Z và 10 tập con khi n = 4t với t > 0 (M118)](/public/kvant/1972-08/figures/scan-0065.jpg)
 
-![Hình 46: Chọn ô trung lập Z và các tập con khi n = 4t với t = 0 (M118)](public/kvant/1972-08/figures/scan-0065.jpg)
+![Hình 46: Chọn ô trung lập Z và các tập con khi n = 4t với t = 0 (M118)](/public/kvant/1972-08/figures/scan-0065.jpg)
 
-![Hình 47: Chọn 12 ô trung lập Z và 14 tập con khi n = 4t + 2 với t > 0 (M118)](public/kvant/1972-08/figures/scan-0065.jpg)
+![Hình 47: Chọn 12 ô trung lập Z và 14 tập con khi n = 4t + 2 với t > 0 (M118)](/public/kvant/1972-08/figures/scan-0065.jpg)
 
-![Hình 48: Chọn ô trung lập Z và các tập con khi n = 4t + 2 với t = 0 (M118)](public/kvant/1972-08/figures/scan-0065.jpg)
+![Hình 48: Chọn ô trung lập Z và các tập con khi n = 4t + 2 với t = 0 (M118)](/public/kvant/1972-08/figures/scan-0065.jpg)
 
 Bài toán M118 là một trường hợp riêng của bài toán tìm *đường đi Hamilton* trên một đồ thị. Trong trường hợp tổng quát, cho tới nay vẫn chưa có thuật toán đơn giản nào để xây dựng hoặc kiểm tra sự tồn tại của đường đi Hamilton trên một đồ thị bất kỳ.
 
@@ -1838,7 +1838,7 @@ Bây giờ ta trình bày chứng minh thuần túy toán học, dựa trên b�
 
 Lấy một trục $$l$$ tùy ý và mặt phẳng $$\pi \perp l$$. Chiếu tất cả các mặt của khối đa diện lên $$\pi$$ và các vectơ tương ứng lên trục $$l$$. Nếu mặt có diện tích $$S$$ và vectơ pháp tuyến ngoài hợp với trục $$l$$ một góc $$\alpha$$, thì hình chiếu của vectơ lên trục $$l$$ là $$S \cos\alpha$$, còn diện tích hình chiếu của mặt lên $$\pi$$ là $$\lvert S \cos\alpha \rvert$$. Ta gọi các mặt có $$\cos\alpha \ge 0$$ là *mặt trên* (hình 18, a) và các mặt có $$\cos\alpha < 0$$ là *mặt dưới* (hình 18, b).
 
-![Hình 49: Hình chiếu các mặt trên và mặt dưới của khối đa diện lồi lên mặt phẳng Π (M119)](public/kvant/1972-08/figures/scan-0066.jpg)
+![Hình 49: Hình chiếu các mặt trên và mặt dưới của khối đa diện lồi lên mặt phẳng Π (M119)](/public/kvant/1972-08/figures/scan-0066.jpg)
 
 Xét đa giác là hình chiếu toàn bộ khối đa diện lên $$\pi$$. Vì khối đa diện lồi, mỗi đường thẳng song song với $$l$$ cắt khối đa diện tại đúng một điểm thuộc mặt trên và một điểm thuộc mặt dưới. Do đó, đa giác hình chiếu này vừa được lát kín bởi hình chiếu của tất cả các mặt trên, vừa được lát kín bởi hình chiếu của tất cả các mặt dưới. Vì vậy tổng giá trị tuyệt đối các số $$S \cos\alpha$$ dương bằng tổng giá trị tuyệt đối các số $$S \cos\alpha$$ âm, tức là tổng tất cả các $$S \cos\alpha$$ bằng $$0$$.
 
@@ -1892,7 +1892,7 @@ $$\frac{a_{l+1} + a_{l+2} + \dots + a_k}{k - l} > \frac{a_1 + a_2 + \dots + a_n}
 
 Cụ thể, với $$k = n$$ tìm được $$l = n_1$$ sao cho trung bình cộng của các số từ $$a_{n_1 + 1}$$ đến $$a_n$$ lớn hơn $$A$$. Tiếp tục lấy $$k = n_1$$, tìm được $$l = n_2$$ ($$0 \le n_2 < n_1$$) sao cho trung bình cộng từ $$a_{n_2 + 1}$$ đến $$a_{n_1}$$ lớn hơn $$A$$; cứ tiếp tục như vậy cho tới khi gặp $$n_{r+1} = 0$$ (hình 19).
 
-![Hình 50: Chia dãy số a_1, ..., a_n thành các đoạn liên tiếp đều có trung bình cộng lớn hơn A (M121)](public/kvant/1972-08/figures/scan-0067.jpg)
+![Hình 50: Chia dãy số a_1, ..., a_n thành các đoạn liên tiếp đều có trung bình cộng lớn hơn A (M121)](/public/kvant/1972-08/figures/scan-0067.jpg)
 
 Khi đó ta chia dãy đã cho thành các nhóm liên tiếp mà ở mỗi nhóm trung bình cộng đều lớn hơn $$A$$, nên tổng tất cả các số lớn hơn $$nA$$, mâu thuẫn với định nghĩa $$A = \frac{a_1 + \dots + a_n}{n}$$.
 
@@ -1928,9 +1928,9 @@ Khi đầu kín nằm trên mặt thoáng một đoạn $$x$$ (hình 20), từ t
 
 $$F = F_1 - F_2 = \rho g x S.$$
 
-![Hình 51: Ống thủy ngân được kéo thẳng đứng lên khỏi mặt thoáng một đoạn x (F131)](public/kvant/1972-08/figures/scan-0069.jpg)
+![Hình 51: Ống thủy ngân được kéo thẳng đứng lên khỏi mặt thoáng một đoạn x (F131)](/public/kvant/1972-08/figures/scan-0069.jpg)
 
-![Hình 52: Đồ thị lực kéo F phụ thuộc vào độ cao x của đầu kín ống (F131)](public/kvant/1972-08/figures/scan-0069.jpg)
+![Hình 52: Đồ thị lực kéo F phụ thuộc vào độ cao x của đầu kín ống (F131)](/public/kvant/1972-08/figures/scan-0069.jpg)
 
 Công thức này chỉ đúng khi $$P \ge 0$$, tức là $$x \le x_1 = \frac{P_0}{\rho g} = 0,76\text{ m}$$. Khi $$x > x_1$$ thì $$P = 0$$ (bỏ qua áp suất hơi thủy ngân), nên lực kéo giữ không đổi $$F = P_0 S$$.
 
@@ -1948,7 +1948,7 @@ $$-N_1 \cos\alpha + N_2 \cos\alpha + F_1 \sin\alpha + F_2 \sin\alpha = 0,$$
 
 $$N_1 \sin\alpha + N_2 \sin\alpha + F_1 \cos\alpha - F_2 \cos\alpha - mg = 0.$$
 
-![Hình 53: Hình trụ quay cân bằng giữa hai mặt phẳng cố định nghiêng góc 2α (F132)](public/kvant/1972-08/figures/scan-0069.jpg)
+![Hình 53: Hình trụ quay cân bằng giữa hai mặt phẳng cố định nghiêng góc 2α (F132)](/public/kvant/1972-08/figures/scan-0069.jpg)
 
 Thay $$F_1 = k N_1, F_2 = k N_2$$ rồi chia hai phương trình cho $$\cos\alpha$$:
 
@@ -1972,7 +1972,7 @@ Theo định luật III Newton, các lực do hình trụ tác dụng lên hai m
 
 $$T \sin\alpha = m \omega^2 x, \qquad T \cos\alpha - mg = 0.$$
 
-![Hình 54: Dây xích kim loại khép kín quay đều quanh trục máy ly tâm (F133)](public/kvant/1972-08/figures/scan-0070.jpg)
+![Hình 54: Dây xích kim loại khép kín quay đều quanh trục máy ly tâm (F133)](/public/kvant/1972-08/figures/scan-0070.jpg)
 
 Khử $$T$$ từ hai phương trình, ta được:
 
@@ -1992,7 +1992,7 @@ và góc $$\gamma$$ hợp với hướng chuyển động của tấm bảng th�
 
 $$\tan\gamma = \frac{u \sin\alpha}{u \cos\alpha + 2v}. \qquad (2)$$
 
-![Hình 55: Phân tích vận tốc quả cầu trước và sau va chạm đàn hồi với tấm bảng trong hai hệ quy chiếu (F134a)](public/kvant/1972-08/figures/scan-0070.jpg)
+![Hình 55: Phân tích vận tốc quả cầu trước và sau va chạm đàn hồi với tấm bảng trong hai hệ quy chiếu (F134a)](/public/kvant/1972-08/figures/scan-0070.jpg)
 
 Nếu ban đầu quả cầu bay ra xa tấm bảng, chỉ xảy ra va chạm khi $$u \cos\alpha < v$$, và khi đó ta thay $$u \cos\alpha$$ bằng $$-u \cos\alpha$$ trong các công thức trên.
 
@@ -2000,7 +2000,7 @@ b) Khi tấm bảng chuyển động theo hướng hợp với mặt phẳng c�
 
 $$u' = \sqrt{u^2 + 4v^2 \sin^2\beta + 4uv \cos\alpha \sin\beta}, \qquad \tan\gamma = \frac{u \sin\alpha}{u \cos\alpha + 2v \sin\beta}.$$
 
-![Hình 56: Phân tích vận tốc khi tấm bảng chuyển động hợp góc β với mặt phẳng của nó (F134b)](public/kvant/1972-08/figures/scan-0071.jpg)
+![Hình 56: Phân tích vận tốc khi tấm bảng chuyển động hợp góc β với mặt phẳng của nó (F134b)](/public/kvant/1972-08/figures/scan-0071.jpg)
 
 ### F135
 
@@ -2030,7 +2030,7 @@ Trong bài toán này, điện trường do hai bản gây ra ở khoảng giữ
 
 $$E' = \frac{4q}{2Cd} - \frac{q}{2Cd} = \frac{3}{2} \frac{q}{Cd}.$$
 
-![Hình 57: Điện trường tổng hợp giữa hai bản tụ phẳng tích điện +q và +4q (F136)](public/kvant/1972-08/figures/scan-0072.jpg)
+![Hình 57: Điện trường tổng hợp giữa hai bản tụ phẳng tích điện +q và +4q (F136)](/public/kvant/1972-08/figures/scan-0072.jpg)
 
 Do đó hiệu điện thế giữa hai bản tụ bằng:
 
@@ -2062,7 +2062,7 @@ Tòa soạn đã nhận được hơn 170 lá thư gửi lời giải các bài 
 
 Và thật sự thì — tại sao? Học sinh nào cũng sẽ trả lời: vì chúng ta ấn xuống sàn, còn sàn đẩy lại chúng ta, hai lực bằng nhau theo định luật III Newton. Nhưng sàn nhà đâu có học định luật Newton — làm sao nó biết mình phải đẩy lại với đúng một lực bằng như thế? Phản lực xuất hiện bằng cách nào? Tại sao sàn nhà chịu được tải trọng? Vì sao vật liệu lại có độ bền? Tại sao có những vật rắn bền hơn những vật khác? Tại sao đồ vật lại bị gãy? Vì sao thép thì dẻo dai còn thủy tinh thì giòn? Các khái niệm độ bền, độ dẻo dai, độ giòn có nghĩa là gì? — Đó là những câu hỏi mở đầu cuốn sách *"Tại sao chúng ta không bị rơi xuyên qua sàn nhà?"* của J. Gordon (bản dịch tiếng Anh sang tiếng Nga của S. T. Mileyko, lời tựa của viện sĩ Yu. N. Rabotnov, NXB «Mir», Moskva, 1971, 272 trang, giá 64 kopek).
 
-![Hình 58: Bìa cuốn sách Tại sao chúng ta không bị rơi xuyên qua sàn nhà của J. Gordon](public/kvant/1972-08/figures/scan-0074.jpg)
+![Hình 58: Bìa cuốn sách Tại sao chúng ta không bị rơi xuyên qua sàn nhà của J. Gordon](/public/kvant/1972-08/figures/scan-0074.jpg)
 
 Viện sĩ Yu. N. Rabotnov viết trong lời tựa bản dịch: *"Viết một cuốn sách phổ biến về độ bền của vật liệu và kết cấu là việc rất khó. Lĩnh vực khoa học này ít phô trương, không có những ý tưởng giật gân hay các khám phá làm say mê trí tưởng tượng của tất cả mọi người. Khi một máy bay phản lực mới cất cánh hay một con tàu vũ trụ bay lên Mặt Trăng, điều đó ai cũng hiểu và thấy thú vị; nhưng ít ai hình dung rằng những thành tựu kỹ thuật kỳ diệu của những năm gần đây phần lớn gắn liền với việc vượt qua một khó khăn căn bản — làm cho kết cấu bền chắc hơn. Loài người đã phải giải quyết bài toán độ bền suốt cả lịch sử tồn tại của mình, nhưng trước kia chỉ làm bằng cách mò mẫm, theo kinh nghiệm. Ngày nay, khoa học về độ bền là một ngành khoa học lớn và phân nhánh rộng rãi, nghiên cứu tính chất vật liệu và nguyên lý tạo ra chúng ở một mặt, và việc sử dụng hợp lý vật liệu trong kết cấu ở mặt kia. Hai mặt đó gắn bó chặt chẽ với nhau."*
 
@@ -2084,11 +2084,11 @@ Trong chất rắn kết tinh, vai trò tác nhân tập trung ứng suất do c
 
 Mặt Trời gửi tới Trái Đất không chỉ ánh sáng khả kiến. Nó còn là nguồn phát nhiều bức xạ điện từ không nhìn thấy và các dòng hạt mang điện. Những bức xạ này ảnh hưởng mạnh mẽ đến trạng thái khí quyển, gây ra cực quang, bão từ, sự suy giảm sóng vô tuyến và nhiều hiệu ứng khác. Hoạt động của Mặt Trời biến thiên tuần hoàn với chu kỳ $$11$$ năm. Năm Địa vật lý Quốc tế (từng được giới thiệu bằng bộ tem trong «Kvant» số 2) diễn ra vào thời kỳ hoạt động Mặt Trời đặc biệt mạnh. Để so sánh những số liệu khi đó với các quan sát trong thời kỳ hoạt động Mặt Trời yếu, các nhà khoa học quyết định lặp lại chương trình nghiên cứu quốc tế quy mô lớn. Trong các năm 1964–1965, người ta đã tổ chức *"Năm Quốc tế Mặt Trời yên tĩnh"* (IQSY / МГСС). Nhiều quốc gia tham gia chương trình này đã phát hành các con tem bưu chính đặc biệt kỷ niệm sự kiện.
 
-![Hình 59: Khối tem CHDC Đức vẽ vành đai bức xạ Trái Đất, cùng ba tem Hungary và bốn tem Mông Cổ kỷ niệm Năm Quốc tế Mặt Trời yên tĩnh 1964–1965](public/kvant/1972-08/figures/scan-0076.jpg)
+![Hình 59: Khối tem CHDC Đức vẽ vành đai bức xạ Trái Đất, cùng ba tem Hungary và bốn tem Mông Cổ kỷ niệm Năm Quốc tế Mặt Trời yên tĩnh 1964–1965](/public/kvant/1972-08/figures/scan-0076.jpg)
 
 Trên đây chúng tôi giới thiệu tem của một số nước xã hội chủ nghĩa kỷ niệm Năm Quốc tế Mặt Trời yên tĩnh. Ở trang 77 phía trên là bộ tem Liên Xô và ba trong số sáu con tem của Ba Lan, cùng một khối tem bưu chính của CHDC Đức. Ở trang 76 là một khối tem khác của CHDC Đức vẽ vành đai bức xạ Trái Đất, cùng ba tem Hungary và bốn tem Mông Cổ.
 
-![Hình 60: Ba tem Liên Xô, ba tem Ba Lan và khối tem CHDC Đức kỷ niệm Năm Quốc tế Mặt Trời yên tĩnh 1964–1965](public/kvant/1972-08/figures/scan-0077.jpg)
+![Hình 60: Ba tem Liên Xô, ba tem Ba Lan và khối tem CHDC Đức kỷ niệm Năm Quốc tế Mặt Trời yên tĩnh 1964–1965](/public/kvant/1972-08/figures/scan-0077.jpg)
 
 ## Đáp số, chỉ dẫn, lời giải {#bai-20}
 
@@ -2146,7 +2146,7 @@ $$\frac{1}{a} + \frac{1}{b} = \frac{1}{x},$$
 
 với $$x$$ thuộc hai tập hợp điểm (2) và (3).
 
-![Hình 61: Hiệu quang trình δ1 và δ2 đối với nguồn sáng S và ảnh S' qua lỗ tròn (Đáp số bài 1 «Lỗ tròn làm thấu kính»)](public/kvant/1972-08/figures/scan-0078.jpg)
+![Hình 61: Hiệu quang trình δ1 và δ2 đối với nguồn sáng S và ảnh S' qua lỗ tròn (Đáp số bài 1 «Lỗ tròn làm thấu kính»)](/public/kvant/1972-08/figures/scan-0078.jpg)
 
 **2.** "Tiêu điểm tốt nhất" của lỗ nằm ở vô cực ($$x = \infty$$). Dùng công thức ở bài 1 ta thu được ảnh tốt nhất của vật do lỗ tạo ra nằm ở $$b = -a$$, tức là trùng với chính vật. Ảnh tốt nhất này là một phân bố độ rọi nhiễu xạ.
 
@@ -2164,7 +2164,7 @@ Khi tăng khoảng cách từ vật tới "vật kính", hiệu quang trình c�
 
 **5.** Khi nhìn vào kính lúp, mắt thường điều tiết ở vô cực nên tiêu diện trước $$N$$ của kính lúp được tạo ảnh lên võng mạc. Sơ đồ thí nghiệm cho ở hình 2. Đặt kính lúp tiêu cự $$5\text{–}10\text{ cm}$$ trước mắt, cầm mảnh giấy bạc có chọc lỗ cách mắt một cánh tay giữa mắt và kính lúp rồi nhìn qua lỗ và kính lúp về phía bóng đèn cách vài mét. Đưa dần mảnh giấy bạc lại gần kính lúp: bạn sẽ lần lượt thấy ảnh thật của dây tóc đèn do lỗ tạo ra, sau đó là chính lỗ tròn (khi nằm tại tiêu diện trước của kính lúp), và cuối cùng là ảnh ảo của dây tóc đèn.
 
-![Hình 62: Sơ đồ quang học thí nghiệm đơn giản quan sát đồng thời ảnh thật và ảnh ảo qua lỗ tròn và kính lúp (Đáp số bài 5)](public/kvant/1972-08/figures/scan-0079.jpg)
+![Hình 62: Sơ đồ quang học thí nghiệm đơn giản quan sát đồng thời ảnh thật và ảnh ảo qua lỗ tròn và kính lúp (Đáp số bài 5)](/public/kvant/1972-08/figures/scan-0079.jpg)
 
 ### Cho ghi chú «Hình thang ngoại tiếp và các trung bình» (xem tr. 49)
 
@@ -2198,7 +2198,7 @@ $$\frac{1}{BG} = \frac{AB}{BH^2} = \frac{\frac{1}{2}(AD + BC)}{AD \cdot BC} = \f
 
 **1.** Bài toán có một lời giải hình học thú vị dựa trên định lý Pythagoras. Hình 3 minh họa cho $$n = 3$$. Độ dài đường gấp khúc màu đỏ là vế trái bất đẳng thức, độ dài đường chéo là vế phải. Dấu bằng xảy ra khi và chỉ khi $$x_1 = x_3 = \dots = x_{2n-1}$$, $$x_2 = x_4 = \dots = x_{2n}$$ và $$x_1 + x_2 = 1$$ (khi đó đường gấp khúc trùng với đường chéo).
 
-![Hình 63: Minh họa hình học bất đẳng thức cho trường hợp n = 3 bằng định lý Pythagoras](public/kvant/1972-08/figures/scan-0080.jpg)
+![Hình 63: Minh họa hình học bất đẳng thức cho trường hợp n = 3 bằng định lý Pythagoras](/public/kvant/1972-08/figures/scan-0080.jpg)
 
 **2.** Chỉ cần xác định dấu của bất đẳng thức giữa $$\sqrt[3]{10} - 2$$ và $$3 - \sqrt{8}$$. Dùng đồng nhất thức:
 
@@ -2236,17 +2236,17 @@ Trên tập gồm ba phần tử $$\{0, 1, 2\}$$, định nghĩa phép toán $$*
 
 **2.** Trên hình bên, các thành phố được biểu diễn bằng các chấm, các con đường nối chúng bằng các đoạn thẳng (không có đường nào khác ngoài các đường vẽ trên hình). Hãy tìm đường đi ngắn nhất từ thành phố $$A$$ đến thành phố $$B$$ sao cho số thành phố trung gian đi qua là một số chẵn (do đó đường thẳng đi trực tiếp từ $$A$$ đến $$B$$ không hợp lệ vì đi qua số lẻ thành phố).
 
-![Hình 64: Mạng lưới đường đi nối các thành phố giữa A và B (bài 2 Kvant dành cho học sinh nhỏ tuổi)](public/kvant/1972-08/figures/scan-0080_a.jpg)
+![Hình 64: Mạng lưới đường đi nối các thành phố giữa A và B (bài 2 Kvant dành cho học sinh nhỏ tuổi)](/public/kvant/1972-08/figures/scan-0080_a.jpg)
 
 **3.** Khi thầy giáo bước vào lớp, trực nhật đang xóa bài ghi của tiết trước mà thầy định dùng lại. Ngăn trực nhật lại, thầy nhờ em khôi phục các chữ số đã bị xóa từ những chữ số còn lại. Liệu có làm được không?
 
-![Hình 65: Phép chia đặt cột dọc bị xóa một phần chữ số trên bảng đen (bài 3 Kvant dành cho học sinh nhỏ tuổi)](public/kvant/1972-08/figures/scan-0080_a.jpg)
+![Hình 65: Phép chia đặt cột dọc bị xóa một phần chữ số trên bảng đen (bài 3 Kvant dành cho học sinh nhỏ tuổi)](/public/kvant/1972-08/figures/scan-0080_a.jpg)
 
 **4.** Hai người bạn đứng ở dưới chân thang cuốn tàu điện ngầm. Họ muốn đếm số bậc thang nằm giữa lối vào và lối ra, nhưng đếm các bậc đang chuyển động thật không dễ và họ nhanh chóng bị nhầm. Thế là hai bạn dùng một cách đáng tin cậy hơn nhiều: hai người cùng bước lên thang cuốn một lúc; trong thời gian người này bước $$2$$ bậc thì người kia bước $$1$$ bậc (không ai bước nhảy cách bậc). Khi lên tới đỉnh thang, người bước nhanh hơn đã đi $$28$$ bước, còn người kia chỉ đi $$21$$ bước. Hỏi thang cuốn có tất cả bao nhiêu bậc (từ dưới lên trên)?
 
 *Yu. Kaazik*
 
-![Hình 66: Hai người bạn cùng bước lên thang cuốn tàu điện ngầm với vận tốc bước khác nhau (bài 4 Kvant dành cho học sinh nhỏ tuổi)](public/kvant/1972-08/figures/scan-0080_a.jpg)
+![Hình 66: Hai người bạn cùng bước lên thang cuốn tàu điện ngầm với vận tốc bước khác nhau (bài 4 Kvant dành cho học sinh nhỏ tuổi)](/public/kvant/1972-08/figures/scan-0080_a.jpg)
 
 ## Bài toán Maxwell {#bai-22}
 
@@ -2258,7 +2258,7 @@ Nhà vật lý lý thuyết xuất sắc người Anh James Clerk Maxwell (1831�
 
 *Bên trong một tam giác lấy một điểm tùy ý (hình 1) và nối nó với ba đỉnh. Chứng minh rằng nếu dựng một tam giác có ba cạnh song song với ba đoạn thẳng ấy, rồi qua ba đỉnh của nó kẻ các đường thẳng lần lượt song song với ba cạnh tương ứng của tam giác ban đầu (hình 2), thì ba đường thẳng đó đồng quy tại một điểm như trên hình vẽ.*
 
-![Hình 67: Ba hình minh họa 1, 2 và 3 cho bài toán Maxwell về tính đồng quy của ba đường thẳng](public/kvant/1972-08/figures/scan-0080_b.jpg)
+![Hình 67: Ba hình minh họa 1, 2 và 3 cho bài toán Maxwell về tính đồng quy của ba đường thẳng](/public/kvant/1972-08/figures/scan-0080_b.jpg)
 
 Ta hãy chứng minh điều này. Trên hình 3, ta vẽ các đường tròn ngoại tiếp của ba tam giác nhỏ hợp thành tam giác ban đầu. Tam giác có đỉnh là tâm của ba đường tròn này có các cạnh vuông góc với ba đoạn thẳng ban đầu. Tam giác mới này đồng dạng với tam giác ở hình 2, và các đoạn thẳng kẻ qua đỉnh của nó cũng nghiêng với các cạnh theo đúng góc tương ứng như các đoạn thẳng cùng màu trên hình 2. Bởi vì ba đoạn thẳng này đồng quy tại tâm đường tròn ngoại tiếp tam giác ban đầu, nên ba đoạn thẳng trên hình 2 cũng phải đồng quy tại một điểm. Chứng minh hoàn tất.
 

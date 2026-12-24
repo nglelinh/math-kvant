@@ -99,11 +99,11 @@ Chúng ta bắt đầu bằng một bài toán rất quen thuộc:
 
 Câu trả lời là: «Không»; để chứng minh, chỉ cần xét cách tô màu thông thường của bàn cờ vua (hình 1). Mỗi quân domino đặt lên bàn cờ phủ đúng hai ô vuông sẽ che một ô sáng và một ô tối, còn $$n$$ quân domino che $$n$$ ô vuông sáng và $$n$$ ô vuông tối, tức là số ô mỗi màu bằng nhau. Nhưng bàn cờ vua vẽ ở hình 1 chứa nhiều ô tối hơn ô sáng. Do đó không thể phủ kín nó bằng các quân domino.
 
-![Hình 1: Bàn cờ vua 8x8 bị cắt bỏ hai ô góc đối diện](public/kvant/1972-11/figures/scan-0004.jpg)
+![Hình 1: Bàn cờ vua 8x8 bị cắt bỏ hai ô góc đối diện](/public/kvant/1972-11/figures/scan-0004.jpg)
 
-![Hình 2: Các dạng polymino đơn giản nhất gồm monomino, domino, trimino thẳng, trimino góc vuông, tetramino thẳng, tetramino vuông, T-tetramino, Г-tetramino và tetramino xiên](public/kvant/1972-11/figures/scan-0004.jpg)
+![Hình 2: Các dạng polymino đơn giản nhất gồm monomino, domino, trimino thẳng, trimino góc vuông, tetramino thẳng, tetramino vuông, T-tetramino, Г-tetramino và tetramino xiên](/public/kvant/1972-11/figures/scan-0004.jpg)
 
-![Hình 3: Cách tô màu bàn cờ 8x8 bằng ba màu a, b, c cùng các trục đối xứng x và y](public/kvant/1972-11/figures/scan-0004.jpg)
+![Hình 3: Cách tô màu bàn cờ 8x8 bằng ba màu a, b, c cùng các trục đối xứng x và y](/public/kvant/1972-11/figures/scan-0004.jpg)
 
 Chúng ta vẫn sử dụng bàn cờ vua thông thường kích thước $$8 \times 8$$ làm «sân chơi», nhưng sẽ tổng quát hóa domino thành «polymino» — và các định lý của chúng ta sẽ bao quát tất cả các loại polymino đơn giản nhất được mô tả ở hình 2. Chính xác hơn: ta định nghĩa một $$n$$-mino là tập hợp $$n$$ ô vuông của bàn cờ vua được ghép lại «theo nguyên tắc quân xe», nghĩa là một quân xe đặt ở bất kỳ ô nào của $$n$$-mino đều có thể di chuyển sau một số hữu hạn nước đi tới bất kỳ ô nào khác của cùng $$n$$-mino đó.
 
@@ -117,13 +117,13 @@ Như vậy, ta thiết lập được rằng để có thể phủ kín bàn c�
 
 *Như vậy, điều kiện cần và đủ để có thể phủ bàn cờ vua bằng một monomino và 21 trimino thẳng là monomino phải phủ một trong các ô được tô màu trên hình 4.*
 
-![Hình 4: Bốn ô vuông b duy nhất thỏa mãn điều kiện đối xứng để đặt monomino](public/kvant/1972-11/figures/scan-0005.jpg)
+![Hình 4: Bốn ô vuông b duy nhất thỏa mãn điều kiện đối xứng để đặt monomino](/public/kvant/1972-11/figures/scan-0005.jpg)
 
-![Hình 5: Cách phủ phần còn lại của bàn cờ 8x8 bằng 21 trimino thẳng khi monomino đặt ở một ô được tô](public/kvant/1972-11/figures/scan-0005.jpg)
+![Hình 5: Cách phủ phần còn lại của bàn cờ 8x8 bằng 21 trimino thẳng khi monomino đặt ở một ô được tô](/public/kvant/1972-11/figures/scan-0005.jpg)
 
-![Hình 6: Minh họa chứng minh quy nạp cách phủ bàn cờ kích thước 2 mũ n nhân 2 mũ n bằng một monomino và các trimino góc vuông](public/kvant/1972-11/figures/scan-0005.jpg)
+![Hình 6: Minh họa chứng minh quy nạp cách phủ bàn cờ kích thước 2 mũ n nhân 2 mũ n bằng một monomino và các trimino góc vuông](/public/kvant/1972-11/figures/scan-0005.jpg)
 
-![Hình 7: Cách phủ bàn cờ vua 8x8 bằng các tetramino thẳng, vuông, T-tetramino và Г-tetramino](public/kvant/1972-11/figures/scan-0005.jpg)
+![Hình 7: Cách phủ bàn cờ vua 8x8 bằng các tetramino thẳng, vuông, T-tetramino và Г-tetramino](/public/kvant/1972-11/figures/scan-0005.jpg)
 
 Cho đến nay chúng ta chỉ mới làm việc với các «chứng minh không tồn tại». Kết quả tiếp theo có tính chất ngược lại: *bất kể monomino chiếm ô nào trên bàn cờ vua, các ô còn lại đều có thể phủ kín bằng 21 trimino góc vuông.*
 
@@ -144,7 +144,7 @@ Nếu ít nhất một trong hai số $$m, n$$ chia hết cho $$k$$, thì bàn c
 
 Giả sử không có số nào trong hai số $$m, n$$ chia hết cho $$k$$, nhưng bàn cờ $$m \times n$$ vẫn lát kín được bằng $$k$$-mino thẳng. Ta tô màu bàn cờ bằng $$k$$ màu theo lối đường chéo, thay đổi màu tuần hoàn: màu thứ 1, thứ 2, ..., thứ $$k$$, thứ 1, thứ 2, ... (hình 8).
 
-![Hình 8: Cách tô màu đường chéo bàn cờ với k = 3](public/kvant/1972-11/figures/scan-0006.jpg)
+![Hình 8: Cách tô màu đường chéo bàn cờ với k = 3](/public/kvant/1972-11/figures/scan-0006.jpg)
 
 Bàn cờ được tô màu theo cách này có một tính chất thú vị: bất kể một $$k$$-mino thẳng được đặt trên bàn cờ như thế nào, theo chiều ngang hay chiều dọc, nó đều phủ đúng một ô của mỗi trong $$k$$ màu. Vậy theo giả thiết, bàn cờ được phủ kín bằng các $$k$$-mino thẳng, mà mỗi $$k$$-mino phủ số lượng bằng nhau các ô mỗi màu (mỗi màu một ô); do đó, toàn bộ bàn cờ chứa số lượng bằng nhau các ô của mỗi trong $$k$$ màu.
 
@@ -186,7 +186,7 @@ $$n = kq_2 + r_2; \quad 0 < r_2 < k.$$
 
 Tô màu bàn cờ bằng $$k$$ màu theo cách sau: cột thứ 1 — màu thứ 1, cột thứ 2 — màu thứ 2, ..., cột thứ $$k$$ — màu thứ $$k$$, cột thứ $$(k+1)$$ — màu thứ 1, v.v., cột thứ $$m$$ — màu thứ $$r_1$$ (hình 9).
 
-![Hình 9: Cách tô màu bàn cờ theo cột với k = 4](public/kvant/1972-11/figures/scan-0007.jpg)
+![Hình 9: Cách tô màu bàn cờ theo cột với k = 4](/public/kvant/1972-11/figures/scan-0007.jpg)
 
 Bàn cờ tô màu theo cách này có tính chất sau: nếu đặt $$k$$-mino thẳng theo chiều dọc, nó sẽ phủ $$k$$ ô cùng một màu, còn nếu đặt theo chiều ngang — nó phủ đúng một ô mỗi màu. Theo giả thiết, bàn cờ được lát kín bằng $$k$$-mino; do đó
 
@@ -218,7 +218,7 @@ $$n \equiv r_2 \pmod{k}; \quad 0 < r_2 < k.$$
 
 Ta nói rằng một $$k$$-mino «mọc ra từ cột thứ $$l$$» nếu nó nằm theo chiều ngang và bắt đầu ở cột thứ $$l$$ (hình 10).
 
-![Hình 10: Minh họa k-mino nằm ngang mọc ra từ cột thứ l](public/kvant/1972-11/figures/scan-0007.jpg)
+![Hình 10: Minh họa k-mino nằm ngang mọc ra từ cột thứ l](/public/kvant/1972-11/figures/scan-0007.jpg)
 
 Ký hiệu $$t_l$$ là số lượng $$k$$-mino mọc ra từ cột thứ $$l$$. Theo giả thiết, bàn cờ được lát kín bằng $$k$$-mino; do đó
 
@@ -236,7 +236,7 @@ Mặt khác, rõ ràng là $$k$$-mino mọc ra từ cột thứ $$(kq+1)$$ sẽ 
 
 Đối với các bài toán tiếp theo, chúng ta sẽ cần một «hệ tọa độ» trên bàn cờ: ta đánh số các hàng và các cột của bàn cờ (xem hình 11).
 
-![Hình 11: Hệ tọa độ (x, y) trên bàn cờ chữ nhật m nhân n](public/kvant/1972-11/figures/scan-0008.jpg)
+![Hình 11: Hệ tọa độ (x, y) trên bàn cờ chữ nhật m nhân n](/public/kvant/1972-11/figures/scan-0008.jpg)
 
 Bây giờ mỗi ô được xác định bởi một cặp số $$(x, y)$$, trong đó $$x$$ và $$y$$ tương ứng là số thứ tự của hàng và cột chứa ô đó.
 
@@ -244,7 +244,7 @@ Bây giờ mỗi ô được xác định bởi một cặp số $$(x, y)$$, tro
 
 Khi $$k = 1$$, hiển nhiên $$M$$ trùng với tập hợp tất cả các ô của bàn cờ. Giả sử $$k = 2$$. Giả sử từ hình chữ nhật cắt bỏ một ô và hình $$F$$ thu được lát kín được bằng domino; khi đó $$(mn - 1)$$ là số chẵn, do đó $$m$$ và $$n$$ lẻ. Ta tô màu bàn cờ đã cho theo kiểu bàn cờ vua. Để xác định, ta coi rằng ở góc dưới bên trái là ô màu đen (hình 12).
 
-![Hình 12: Tô màu bàn cờ vua trên lưới m nhân n với ô đen ở góc dưới bên trái](public/kvant/1972-11/figures/scan-0008.jpg)
+![Hình 12: Tô màu bàn cờ vua trên lưới m nhân n với ô đen ở góc dưới bên trái](/public/kvant/1972-11/figures/scan-0008.jpg)
 
 Bất kể quân domino đặt như thế nào, nó phủ một ô trắng và một ô đen; do đó, trong hình $$F$$ số ô đen và ô trắng bằng nhau. Trong toàn bộ bàn cờ, số ô đen nhiều hơn số ô trắng đúng một ô, vì vậy ô bị cắt bỏ chỉ có thể là ô đen.
 
@@ -252,9 +252,9 @@ Tập hợp các ô đen trong hệ tọa độ của chúng ta được viết 
 
 Các hình 13 và 14 minh họa khả năng lát kín trong trường hợp cắt bỏ một ô đen tùy ý.
 
-![Hình 13: Cách lát bàn cờ bằng domino khi m và n cùng đồng dư 1 mod 2 và ô cắt có x và y cùng đồng dư 1 mod 2](public/kvant/1972-11/figures/scan-0008.jpg)
+![Hình 13: Cách lát bàn cờ bằng domino khi m và n cùng đồng dư 1 mod 2 và ô cắt có x và y cùng đồng dư 1 mod 2](/public/kvant/1972-11/figures/scan-0008.jpg)
 
-![Hình 14: Cách lát bàn cờ bằng domino khi m và n cùng đồng dư 1 mod 2 và ô cắt có x và y cùng đồng dư 0 mod 2](public/kvant/1972-11/figures/scan-0008.jpg)
+![Hình 14: Cách lát bàn cờ bằng domino khi m và n cùng đồng dư 1 mod 2 và ô cắt có x và y cùng đồng dư 0 mod 2](/public/kvant/1972-11/figures/scan-0008.jpg)
 
 Như vậy, khi $$m \equiv n \equiv 1 \pmod{2}$$, tập hợp $$M$$ các ô đặt khéo trùng với tập hợp các ô $$(x, y)$$ sao cho $$x \equiv y \pmod{2}$$; nếu ít nhất một trong hai số $$m, n$$ là bội của $$2$$, thì bàn cờ $$m \times n$$ không có ô đặt khéo nào.
 
@@ -302,9 +302,9 @@ Trong các trường hợp còn lại, bàn cờ $$m \times n$$ không có ô đ
 
 Các hình 15 và 16 cho thấy nếu $$m \equiv n \equiv 1 \pmod{k}$$, thì bất kỳ ô $$(x, y)$$ nào thỏa mãn $$x \equiv y \equiv 1 \pmod{k}$$ đều là ô đặt khéo; còn nếu $$m \equiv n \equiv -1 \pmod{k}$$, thì bất kỳ ô $$(x, y)$$ nào thỏa mãn $$x \equiv y \equiv 0 \pmod{k}$$ đều là ô đặt khéo.
 
-![Hình 15: Cách lát bàn cờ bằng k-mino thẳng khi m đồng dư n đồng dư 1 mod k và x đồng dư y đồng dư 1 mod k](public/kvant/1972-11/figures/scan-0009.jpg)
+![Hình 15: Cách lát bàn cờ bằng k-mino thẳng khi m đồng dư n đồng dư 1 mod k và x đồng dư y đồng dư 1 mod k](/public/kvant/1972-11/figures/scan-0009.jpg)
 
-![Hình 16: Cách lát bàn cờ bằng k-mino thẳng khi m đồng dư n đồng dư trừ 1 mod k và x đồng dư y đồng dư 0 mod k](public/kvant/1972-11/figures/scan-0009.jpg)
+![Hình 16: Cách lát bàn cờ bằng k-mino thẳng khi m đồng dư n đồng dư trừ 1 mod k và x đồng dư y đồng dư 0 mod k](/public/kvant/1972-11/figures/scan-0009.jpg)
 
 Như vậy, bài toán đã được giải.
 
@@ -325,9 +325,9 @@ trong đó $$r = 1$$ nếu $$m \equiv n \equiv 1 \pmod{k}$$, và $$r = -1$$ nế
 
 Nhưng có thể làm tăng số lượng những ô như vậy! Hãy dán một cặp cạnh đối diện của bàn cờ: ta sẽ thu được một *hình trụ kẻ ô* (hình 17).
 
-![Hình 17: Bàn cờ kẻ ô hình trụ thu được bằng cách dán hai cạnh đối diện](public/kvant/1972-11/figures/scan-0010.jpg)
+![Hình 17: Bàn cờ kẻ ô hình trụ thu được bằng cách dán hai cạnh đối diện](/public/kvant/1972-11/figures/scan-0010.jpg)
 
-![Hình 18: Bàn cờ kẻ ô hình xuyến thu được bằng cách dán hai đáy của hình trụ](public/kvant/1972-11/figures/scan-0010.jpg)
+![Hình 18: Bàn cờ kẻ ô hình xuyến thu được bằng cách dán hai đáy của hình trụ](/public/kvant/1972-11/figures/scan-0010.jpg)
 
 **Bài toán 3.** *a) Từ bàn cờ chữ nhật kẻ ô $$m \times n$$ người ta dán thành một hình trụ. Hãy tìm tập hợp tất cả các ô đặt khéo của hình trụ đối với $$k$$-mino thẳng.*
 
@@ -341,7 +341,7 @@ Bàn cờ kẻ ô hình xuyến còn có những ưu điểm khác nữa. Để 
 
 **Bài toán 4.** *a) Tìm tất cả các số tự nhiên $$n$$ sao cho bàn cờ vuông $$n \times n$$ có thể lát kín bằng trimino góc vuông vẽ ở hình 19.*
 
-![Hình 19: Trimino góc vuông, cách lát hình chữ nhật 2 nhân 3 và hình chữ nhật 5 nhân 9](public/kvant/1972-11/figures/scan-0011.jpg)
+![Hình 19: Trimino góc vuông, cách lát hình chữ nhật 2 nhân 3 và hình chữ nhật 5 nhân 9](/public/kvant/1972-11/figures/scan-0011.jpg)
 
 *б) Tìm tất cả các số tự nhiên $$n$$ sao cho bàn cờ hình xuyến dán từ bàn cờ vuông kẻ ô $$n \times n$$ có thể lát kín bằng trimino vẽ ở hình 19.*
 
@@ -351,7 +351,7 @@ Hình chữ nhật kích thước $$2 \times 3$$ tất nhiên lát được bằ
 
 Hãy chứng minh rằng hình vuông $$3 \times 3$$ không thể lát được bằng trimino của chúng ta. Còn về bàn cờ hình xuyến dán từ hình vuông $$n \times n$$, nó có thể lát được bằng trimino với mọi $$n$$ chia hết cho $$3$$.
 
-![Hình 20: Cách lát bàn cờ hình xuyến 3 nhân 3 bằng ba trimino góc vuông](public/kvant/1972-11/figures/scan-0011.jpg)
+![Hình 20: Cách lát bàn cờ hình xuyến 3 nhân 3 bằng ba trimino góc vuông](/public/kvant/1972-11/figures/scan-0011.jpg)
 
 Để chứng minh sự kiện này, ta chỉ còn phải chỉ ra rằng bàn cờ hình xuyến $$3 \times 3$$ lát được bằng trimino. Hình 22 cho thấy khả năng của cách lát đó (khi dán thành hình xuyến, các ô màu đỏ sẽ ghép lại tạo thành một trimino đúng dạng yêu cầu).
 
@@ -370,7 +370,7 @@ Hãy chứng minh rằng hình vuông $$3 \times 3$$ không thể lát được 
 **5.** *a) Từ bàn cờ chữ nhật kẻ ô $$m \times n$$ người ta dán thành một hình trụ. Với điều kiện nào nó có thể lát kín bằng $$k$$-mino thẳng?*
 *б) Nếu $$m \neq n$$, thì từ bàn cờ $$m \times n$$ có thể dán thành hai hình trụ khác nhau. Có thể xảy ra trường hợp một trong hai hình trụ lát được bằng $$k$$-mino thẳng, còn hình kia thì không không?*
 
-![Hình 21: Cách uốn và dán dải chữ nhật có kẻ ô hai mặt thành dải Möbius](public/kvant/1972-11/figures/scan-0011.jpg)
+![Hình 21: Cách uốn và dán dải chữ nhật có kẻ ô hai mặt thành dải Möbius](/public/kvant/1972-11/figures/scan-0011.jpg)
 
 **6.** *Một bàn cờ chữ nhật (có kẻ ô ở cả hai mặt) được uốn cong và dán lại như chỉ ra trên hình 23. Ta thu được một dải Möbius.*
 *a) Với điều kiện nào dải Möbius dán từ bàn cờ $$m \times n$$ có thể lát kín bằng $$k$$-mino thẳng?*
@@ -390,23 +390,23 @@ Hóa ra có một mối liên hệ đáng kinh ngạc giữa bức tranh hùng v
 
 Sự đều đặn đáng kinh ngạc trong cấu tạo của các bông tuyết, đặc biệt dễ đập vào mắt khi quan sát chúng ở các nước phương bắc, cũng là đối tượng chú ý của những người quan sát trước đây. Tuy nhiên chỉ đến cuối thế kỷ trước, sự kiện này mới được quan sát có hệ thống, sau đó trở thành đối tượng phân loại. Điều cực kỳ đáng kinh ngạc và bí ẩn là sự giống nhau hoàn toàn giữa cả sáu nhánh trong bất kỳ bông tuyết nào, đồng thời lại có sự khác biệt khổng lồ trong cấu tạo của các bông tuyết khác nhau. Một vài ví dụ về chúng được trình bày ở hình 1.
 
-![Hình 22: Các ví dụ về hình dạng đa dạng và đối xứng sáu cánh của bông tuyết](public/kvant/1972-11/figures/scan-0012.jpg)
+![Hình 22: Các ví dụ về hình dạng đa dạng và đối xứng sáu cánh của bông tuyết](/public/kvant/1972-11/figures/scan-0012.jpg)
 
 Trong thời gian gần đây, sự sắp xếp của các nguyên tử và phân tử trong tinh thể băng và tuyết đã trở thành đối tượng cực kỳ hấp dẫn đối với các nhà hóa học và vật lý. Điều này dễ hiểu, vì các chất đã biết trên bề mặt Trái Đất một nửa được tạo thành từ oxy, trong đó hai hợp chất của nó với hydro — nước $$\text{H}_2\text{O}$$ và hydroxyl $$\text{OH}$$ — đóng vai trò nền tảng trong vô số quá trình trong tự nhiên.
 
 Những nét chính của cấu trúc tinh thể băng thường đã được làm sáng tỏ nhờ các phương pháp nghiên cứu tia X cách đây khoảng mười lăm năm. Các nguyên tử oxy trong tinh thể băng được sắp xếp giống như các quả cầu vẽ trên hình 2. Cấu trúc nhìn chung là lục giác (trong một trong các mặt phẳng, các nguyên tử oxy tạo thành các lục giác đều).
 
-![Hình 23: Mô hình sắp xếp các nguyên tử oxy trong tinh thể băng thường (a) và cấu tạo gấp nếp của một lớp (b)](public/kvant/1972-11/figures/scan-0013.jpg)
+![Hình 23: Mô hình sắp xếp các nguyên tử oxy trong tinh thể băng thường (a) và cấu tạo gấp nếp của một lớp (b)](/public/kvant/1972-11/figures/scan-0013.jpg)
 
 Nỗ lực đầu tiên nhằm giải thích về mặt vật lý cái gọi là tính dẻo của băng đã được Tyndall và Huxley thực hiện năm 1857. Cơ sở của lời giải thích là hiện tượng đáng chú ý do Faraday quan sát: các mảnh băng đặt tiếp xúc nhau sẽ đông dính lại. Sự đông dính này xảy ra ngay cả khi tiếp xúc nhẹ nhất trong trường hợp các mảnh nằm trong nước (hình 3). Faraday nói rằng các phân tử nước chuyển từ thể lỏng sang thể rắn dễ dàng hơn nhiều khi chúng được bao quanh bởi một khối đã đông đặc đáng kể. Lớp nước mỏng gần chỗ tiếp xúc của hai mảnh đông đặc lại và gắn kết chúng với nhau, ngay cả khi nó không thể tự đóng băng nếu ở xa khối băng. Theo quan điểm đó, sự đóng băng không chỉ phụ thuộc vào nhiệt độ mà còn phụ thuộc vào điều kiện xung quanh. Tương tự, hơi nước bên trong một vết nứt, tức là giữa hai bề mặt, sẽ ngưng tụ và biến thành băng dễ dàng hơn nhiều so với ở nơi thoáng đãng, nơi chỉ có thể tiếp xúc với một bề mặt băng.
 
-![Hình 24: Hiện tượng hai mảnh băng đặt tiếp xúc nhẹ trong nước đông dính lại với nhau do Faraday quan sát](public/kvant/1972-11/figures/scan-0013.jpg)
+![Hình 24: Hiện tượng hai mảnh băng đặt tiếp xúc nhẹ trong nước đông dính lại với nhau do Faraday quan sát](/public/kvant/1972-11/figures/scan-0013.jpg)
 
 Băng chịu ứng suất sẽ bị nứt. Tyndall và Huxley giả thiết rằng các vết nứt được «chữa lành» nhờ sự lắng đọng của hơi hoặc chất lỏng từ các phần băng xung quanh. Do đó khối băng có thể thích nghi với hình dạng lòng sông băng và nhìn chung sông băng giống như đang chảy.
 
 Năm 1860, James Thomson đưa ra một lời giải thích khác cho hiện tượng này. Thừa nhận sự kiện do Faraday quan sát, nhưng Thomson lại bác bỏ lời giải thích trước đây của ông; ông quy sự gắn kết các mảnh băng với nhau cho tác dụng của áp suất mà các mảnh băng gây ra lên nhau. Thật vậy, nếu nước giãn nở khi đóng băng, thì bất kỳ áp suất nào — vì cản trở sự giãn nở đó — cũng phải cản trở sự đóng băng, và điều này tương đương với việc hạ thấp điểm đóng băng. Do đó ở $$0^\circ$$ băng dưới áp suất phải tan chảy. Điều này thực tế quan sát được trong thí nghiệm. Nếu đặt một vật nhọn nào đó, chẳng hạn mũi dao, lên một mảnh băng, thì mũi nhọn lún sâu vào trong không phải vì băng bị cắt hay vỡ vụn, mà vì băng tan chảy dưới áp suất. Theo Thomson, khi ép hai mảnh băng lại với nhau, tại chỗ tiếp xúc phải xảy ra sự tan chảy; nước tạo thành bị đẩy ra ngoài và đóng băng trở lại ở đâu đó gần đó vì nó không còn chịu áp suất nữa.
 
-![Hình 25: Thí nghiệm của Faraday năm 1860 với các đĩa băng phẳng-lồi nổi trên nước để loại trừ tác dụng mao dẫn](public/kvant/1972-11/figures/scan-0014.jpg)
+![Hình 25: Thí nghiệm của Faraday năm 1860 với các đĩa băng phẳng-lồi nổi trên nước để loại trừ tác dụng mao dẫn](/public/kvant/1972-11/figures/scan-0014.jpg)
 
 Tyndall trình diễn hiệu ứng đông dính của các mảnh băng như sau. Băng được đập thành những mảnh nhỏ, sau đó đem ép trong một khuôn đặc biệt. Kết quả là thu được một khối băng trong suốt gắn liền. Bằng cách đó, khi chịu áp suất vài trăm kilôgam trên $$1\ \text{cm}^2$$, từ bột băng có thể chế tạo ra các chén băng và những vật dụng có hình dạng khác nhau.
 
@@ -418,7 +418,7 @@ Mặc dù vậy, cả nguyên lý của Faraday lẫn nguyên lý của Thomson 
 
 Nhiều năm sau, những vấn đề này lại được McConnel nêu lên; ông từng sống thời gian dài tại Davos ở Thụy Sĩ. Một số thí nghiệm sơ bộ đã dẫn ông tới kết luận rằng bí mật về tính dẻo của băng chỉ có thể giải thích được khi nghiên cứu tính chất của các đơn tinh thể băng. Đa số các dạng băng, đặc biệt là băng nhân tạo và khối băng sông băng, thực chất là một tập hợp gồm các tinh thể nhỏ riêng lẻ (hình 5). Các đơn tinh thể đủ lớn đã được McConnel cắt ra từ lớp băng hình thành trên mặt hồ hoặc trong một bình hở. Trong các thí nghiệm của McConnel, các biến dạng đàn hồi và dẻo được nghiên cứu trong những điều kiện sau:
 
-![Hình 26: Sơ đồ khối băng là tập hợp gồm nhiều tinh thể nhỏ riêng lẻ](public/kvant/1972-11/figures/scan-0015.jpg)
+![Hình 26: Sơ đồ khối băng là tập hợp gồm nhiều tinh thể nhỏ riêng lẻ](/public/kvant/1972-11/figures/scan-0015.jpg)
 
 1. Mẫu được lấy dưới dạng tấm dài $$10\text{–}15\ \text{cm}$$, rộng và dày khoảng $$2\text{–}3\ \text{cm}$$, đặt trên hai giá đỡ sao cho bề mặt tự nhiên của băng hướng lên trên.
 2. Cùng mẫu đó được xoay một góc vuông sao cho «mặt hồ» trở thành thẳng đứng.
@@ -426,7 +426,7 @@ Nhiều năm sau, những vấn đề này lại được McConnel nêu lên; ô
 
 Trong trường hợp thứ nhất, mẫu bị uốn cong như một thanh thông thường (hình 6). Trong trường hợp thứ hai, biến dạng có cùng bản chất như trường hợp thứ nhất nhưng nhỏ hơn đáng kể về độ lớn. Trong trường hợp thứ ba, biến dạng mang một tính chất hoàn toàn đặc thù (hình 7), cho thấy lần này có sự chuyển động dọc theo một số mặt phẳng trượt nào đó.
 
-![Hình 27: Các thí nghiệm biến dạng của McConnel trên đơn tinh thể băng và mô hình trượt các tấm kính gắn bằng dầu nhớt](public/kvant/1972-11/figures/scan-0015.jpg)
+![Hình 27: Các thí nghiệm biến dạng của McConnel trên đơn tinh thể băng và mô hình trượt các tấm kính gắn bằng dầu nhớt](/public/kvant/1972-11/figures/scan-0015.jpg)
 
 Sự trượt của các tấm kính đặt thẳng đứng nối với nhau bằng dầu hoặc một môi trường nhớt khác (hình 8) đóng vai trò là một mô hình tốt cho kiểu biến dạng này. Mô hình đó minh họa hiện tượng khá chính xác. Trong trường hợp thứ ba, quá trình biến dạng tiếp diễn liên tục và kéo dài vô hạn định, tức là biến dạng mang tính *dẻo*. Ngược lại, trong hai trường hợp đầu, biến dạng mang tính *đàn hồi*, vì nó không thay đổi theo thời gian và tỉ lệ với tải trọng.
 
@@ -454,7 +454,7 @@ Toàn bộ vấn đề có thể được xem xét dưới ánh sáng của chí
 
 Theo lời giải thích này, sự đa dạng lớn về hình dạng bông tuyết dựa trên sự tồn tại của hai quá trình đối lập: sự tăng trưởng nhanh của các nhánh dẫn tới hình dạng lông vũ, và sự đặc lại ở vùng trung tâm của cấu trúc lông vũ đó. Trong quá trình thứ nhất, sự tăng trưởng chiếm ưu thế hơn sự thăng hoa nhiều hơn so với quá trình thứ hai, nên hai quá trình khác nhau về mức độ hơn là về bản chất. Hình dạng của mỗi bông tuyết kể cho chúng ta nghe về những biến đổi của điều kiện khí quyển mà nó đã trải qua.
 
-![Hình 28: Các dạng tinh thể băng thu được trong thí nghiệm gồm dạng lông vũ (hình 9), lăng trụ lục giác đặc (hình 10) và dạng khi bắt đầu tan chảy hoặc thăng hoa (hình 11)](public/kvant/1972-11/figures/scan-0018.jpg)
+![Hình 28: Các dạng tinh thể băng thu được trong thí nghiệm gồm dạng lông vũ (hình 9), lăng trụ lục giác đặc (hình 10) và dạng khi bắt đầu tan chảy hoặc thăng hoa (hình 11)](/public/kvant/1972-11/figures/scan-0018.jpg)
 
 Sự tăng trưởng chậm hơn nữa của các tinh thể băng có thể được thực hiện nếu giữ băng ở nhiệt độ ngay dưới nhiệt độ đóng băng ở một phần của bình đã hút chân không và để nó thăng hoa lên một tấm kim loại đặt ở phần khác của bình được duy trì ở nhiệt độ thấp hơn đáng kể. Các tinh thể mang hình dạng lăng trụ lục giác.
 
@@ -474,7 +474,7 @@ Mọi máy tính đều được cấu tạo từ một số lượng (rất l�
 
 Giả sử, ví dụ, cần «báo» cho máy con số 19. Để làm điều này, trước hết gán cho số 19 một mã xác định dưới dạng dãy các số không và số một: $$010011$$ (chú thích: Mã này tất nhiên không gì khác hơn là biểu diễn của số 19 trong hệ đếm nhị phân; xem, ví dụ, bài viết của R. S. Guter «Máy tính và hệ đếm» trong «Kvant» № 9, 1971). Sau đó mã này được đục lên một băng giấy đặc biệt (băng đục lỗ): tại những vị trí cần thiết trên băng người ta đục các lỗ. Cuối cùng, băng được đưa vào máy, và máy căn cứ theo các lỗ trên băng sẽ chuyển các phần tử của ô nhớ dành cho số này sang trạng thái yêu cầu. Quá trình được vẽ sơ đồ trên hình 1.
 
-![Hình 29: Sơ đồ mã hóa số 19 thành mã nhị phân 010011 trên băng đục lỗ và nạp vào ô nhớ của máy tính](public/kvant/1972-11/figures/scan-0020.jpg)
+![Hình 29: Sơ đồ mã hóa số 19 thành mã nhị phân 010011 trên băng đục lỗ và nạp vào ô nhớ của máy tính](/public/kvant/1972-11/figures/scan-0020.jpg)
 
 Dễ dàng hình dung việc chuẩn bị băng tốn bao nhiêu thời gian, và cả quá trình sẽ nhọc nhằn đến mức nào khi cần cung cấp cho máy một lượng lớn dữ liệu. Làm thế nào để đơn giản hóa và tự động hóa việc truyền dữ liệu? Chẳng lẽ không thể đưa cho máy thông tin cần thiết ở dạng thông thường (ví dụ, dưới dạng văn bản in), giao phó việc mã hóa cho chính máy tính? Về nguyên tắc, tất nhiên là có thể. Nhưng để làm điều đó, máy tính phải biết cách phân biệt tất cả các ký hiệu («chữ cái») của «bảng chữ cái» dùng để tạo nên văn bản tương ứng.
 
@@ -482,7 +482,7 @@ Bất chấp vẻ ngoài có vẻ đơn giản, bài toán *nhận dạng* chữ
 
 Trước hết hãy xét một văn bản chỉ gồm hai «chữ cái» — số không và số chín. Vùng chiếm bởi một chữ cái được chia thành các ô nhỏ; một số ô sẽ bị tô đậm (dù chỉ một phần), các ô khác sẽ không bị tô (xem hình 2).
 
-![Hình 30: Lưới chia ô dùng để phân biệt chữ số 0 và chữ số 9 với vùng quan sát được khoanh viền đậm](public/kvant/1972-11/figures/scan-0020.jpg)
+![Hình 30: Lưới chia ô dùng để phân biệt chữ số 0 và chữ số 9 với vùng quan sát được khoanh viền đậm](/public/kvant/1972-11/figures/scan-0020.jpg)
 
 Trong vùng của chữ cái, ta chọn ra một khu vực xác định để máy «xem xét» từng ô một (trên hình 2, vùng quan sát được chọn có đường viền đậm).
 
@@ -496,7 +496,7 @@ Ví dụ, khi thêm số ba vào bên cạnh số không và số chín, chúng 
 
 Trong trường hợp có nhiều chữ cái và hình dáng mỗi chữ cái được quy định chặt chẽ (ví dụ, lấy toàn bộ chữ cái của phông máy chữ theo một mẫu xác định), có thể tiến hành theo cách khác. Máy tính được cung cấp trước các «mẫu chuẩn» của tất cả các chữ cái mà nó cần phân biệt. Để làm điều này, máy tính «ghi nhớ» những ô nào trong vùng chữ cái phải được tô đậm và những ô nào không. Ví dụ, mẫu chuẩn của chữ «н» có thể được ghi vào 10 ô nhớ liên tiếp như chỉ ra trên hình 3.
 
-![Hình 31: Biểu diễn mẫu chuẩn của chữ н trên lưới ô và lưu trữ trong 10 ô nhớ liên tiếp](public/kvant/1972-11/figures/scan-0021.jpg)
+![Hình 31: Biểu diễn mẫu chuẩn của chữ н trên lưới ô và lưu trữ trong 10 ô nhớ liên tiếp](/public/kvant/1972-11/figures/scan-0021.jpg)
 
 Tất cả các mẫu chuẩn khác cũng được nạp vào bộ nhớ của máy theo cách tương tự. Trong quá trình đọc, mỗi chữ cái được đọc đều được kiểm tra lần lượt với tất cả các mẫu chuẩn. Khi kiểm tra với từng mẫu chuẩn, máy so sánh nội dung của từng ô (tô đậm hay không tô) với trạng thái của phần tử tương ứng trong ô nhớ và đếm tổng số «sai khác». Sau khi so sánh với tất cả các mẫu chuẩn, máy chọn mẫu có số sai khác nhỏ nhất; mã của chữ cái được chọn được ghi vào ô nhớ tiếp theo, và máy chuyển sang đọc chữ cái kế tiếp.
 
@@ -508,7 +508,7 @@ Tất nhiên, điều đáng mong muốn là buộc máy tính nhận dạng đ�
 
 Để hình dung rõ hơn những vấn đề nảy sinh ở đây và cách tiếp cận lời giải của chúng, hãy dừng lại ở ví dụ đơn giản là một văn bản viết tay ghi bằng bảng chữ Morse. Trong trường hợp này luôn chỉ có hai ký hiệu: «chấm» và «gạch» (chưa kể các độ dài khoảng cách khác nhau giữa các ký hiệu và nhóm ký hiệu). Khó khăn chính nằm ở chỗ một số «chấm» của người đánh tín hiệu Morse này có thể dài hơn một số «gạch» của người khác. Vì lý do này, không thể trang bị trước cho máy một quy định chính xác kiểu: mọi dấu có độ dài nhỏ hơn số $$l$$ cho trước phải được coi là chấm, mọi dấu còn lại — là gạch. Tuy nhiên, có thể làm sao cho dựa vào một đoạn văn bản đủ dài của cùng một người đánh điện, máy sẽ *tự* xác định con số ranh giới $$l$$ đó. Bởi vì với mọi nhân viên điện báo, độ dài của tất cả
 
-![Hình 32: Đoạn văn bản mã Morse viết tay kèm số đo độ dài từng dấu trên lưới ô](public/kvant/1972-11/figures/scan-0021.jpg)
+![Hình 32: Đoạn văn bản mã Morse viết tay kèm số đo độ dài từng dấu trên lưới ô](/public/kvant/1972-11/figures/scan-0021.jpg)
 
  các dấu chấm đều gần với một số xác định $$l_1$$, còn độ dài của tất cả các dấu gạch đều gần với một số xác định $$l_2$$. Nếu tìm được hai số $$l_1$$ và $$l_2$$ này rồi đặt $$l = \frac{l_1 + l_2}{2}$$, ta có thể kỳ vọng rằng hầu hết mọi dấu chấm đều ngắn hơn $$l$$, và hầu hết mọi dấu gạch đều dài hơn $$l$$. Để xác định các số $$l_1$$ và $$l_2$$, máy «xem lướt» qua một đoạn văn bản đủ lớn và ghi nhận độ dài của tất cả các dấu xuất hiện trong đó. Chẳng hạn, đối với văn bản minh họa trên hình 4 (chú thích in gốc ghi nhầm «hình 2»; mọi độ dài được làm tròn đến số nguyên gần nhất), máy phát hiện rằng dấu có độ dài $$1$$ xuất hiện 4 lần, độ dài $$2$$ — 3 lần, độ dài $$3$$ — 1 lần, độ dài $$4$$ — 3 lần, độ dài $$5$$ — 1 lần:
 
@@ -540,7 +540,7 @@ Chuyển về nhà nghỉ ngoại ô vào mùa hè, Dorofey Martyanych Dubodumov
 
 *Ban biên tập · Giới thiệu tạp chí · Trang 22–23*
 
-![Hình 33: Các hình ảnh tiêu biểu từ tạp chí Trái Đất và Vũ trụ gồm bìa số 1 kỷ niệm Johannes Kepler, mô phỏng hố đen, tàu Soyuz-11 tiếp cận trạm quỹ đạo Salyut, hố va chạm Popigai ở Siberia và sông băng dao động Medvezhy](public/kvant/1972-11/figures/scan-0023.jpg)
+![Hình 33: Các hình ảnh tiêu biểu từ tạp chí Trái Đất và Vũ trụ gồm bìa số 1 kỷ niệm Johannes Kepler, mô phỏng hố đen, tàu Soyuz-11 tiếp cận trạm quỹ đạo Salyut, hố va chạm Popigai ở Siberia và sông băng dao động Medvezhy](/public/kvant/1972-11/figures/scan-0023.jpg)
 
 *Chú thích ảnh trang 22:*
 
@@ -633,7 +633,7 @@ $$\mu^2 = \frac{c + v}{c - v} \approx \frac{2}{1 - \frac{v}{c}}.$$
 
 Thay giá trị vận tốc $$v$$ tìm được ở trên vào đây, ta tìm được $$\mu = 4 \cdot 10^5$$. Bây giờ có thể xác định các đại lượng $$\tau, t, x$$. Chúng bằng: $$\tau = 3{,}9 \cdot 10^7\ \text{s} \approx 12\ \text{năm}$$, $$t = 6 \cdot 10^{12}\ \text{s} \approx 2 \cdot 10^5\ \text{năm}$$, $$x = 1{,}8 \cdot 10^{23}\ \text{cm} \approx 2 \cdot 10^5\ \text{năm ánh sáng}$$.
 
-![Hình 34: Sơ đồ chuyến bay tới tinh vân Andromeda gồm giai đoạn tăng tốc, bay tự do theo quán tính và giảm tốc](public/kvant/1972-11/figures/scan-0027.jpg)
+![Hình 34: Sơ đồ chuyến bay tới tinh vân Andromeda gồm giai đoạn tăng tốc, bay tự do theo quán tính và giảm tốc](/public/kvant/1972-11/figures/scan-0027.jpg)
 
 Như vậy, trong ví dụ của chúng ta, tàu photon chuyển động với gia tốc không đổi $$a = 10\ \text{m/s}^2$$ sau 12 năm sẽ đạt vận tốc $$0{,}999\,999\,999\,987\,5\,c$$ và đi được xấp xỉ một phần mười chặng đường tới tinh vân Andromeda. Tiếp tục chuyển động theo quán tính với vận tốc không đổi $$v$$, khoảng 1,6 triệu năm sau theo đồng hồ Trái Đất nó sẽ ở cách mục tiêu $$200\,000$$ năm ánh sáng. Vì độ co giãn thời gian tương đối tính ở vận tốc này bằng $$5 \cdot 10^{-6}$$, nên thời gian riêng của con tàu trôi qua kể từ lúc tắt động cơ sẽ là $$5 \cdot 10^{-6} \times 1{,}6 \cdot 10^6 = 8\ \text{năm}$$. Giả sử tại thời điểm này các phi hành gia bật lại động cơ để triệt tiêu vận tốc đã có. Và giả sử gia tốc (giảm tốc) vẫn bằng $$g$$. Rõ ràng, để giảm vận tốc về không, cần đúng 12 năm như trước và quãng đường đi được vẫn bằng quãng đường lúc tăng tốc: $$2 \cdot 10^5$$ năm ánh sáng. Tổng thời gian bay một chiều theo đồng hồ các phi hành gia là: $$12 + 8 + 12 = 32\ \text{năm}$$ (hình 1).
 
@@ -641,7 +641,7 @@ Nếu tăng gia tốc lên 10 lần, thời lượng bay tăng tốc giảm xu�
 
 Trong ví dụ vừa phân tích, con tàu tăng tốc tới một vận tốc $$v$$ gần bằng tốc độ ánh sáng, sau đó tiếp tục phần lớn chặng đường theo quán tính. Đây không phải cách du hành tốt nhất. Bởi vì động cơ tàu photon hoạt động càng lâu, vận tốc con tàu đạt được ở cuối đoạn tích cực của quỹ đạo càng cao. Do đó, thời gian bay tối thiểu đạt được khi con tàu chuyển động với gia tốc không đổi đến nửa chặng đường, rồi sau đó bắt đầu hãm phanh với cùng gia tốc (giảm tốc) đó, sao cho ở cuối chặng đường vận tốc của con tàu bằng không. Các bạn có thể tự kiểm chứng tính đúng đắn của nhận định này bằng cách sử dụng các công thức nêu trên.
 
-![Hình 35: Sơ đồ chuyến bay khứ hồi có quay về Trái Đất gồm các giai đoạn tăng tốc và giảm tốc ở cả hai chiều đi và về](public/kvant/1972-11/figures/scan-0028.jpg)
+![Hình 35: Sơ đồ chuyến bay khứ hồi có quay về Trái Đất gồm các giai đoạn tăng tốc và giảm tốc ở cả hai chiều đi và về](/public/kvant/1972-11/figures/scan-0028.jpg)
 
 Cho đến đây ta chỉ quan tâm đến thời gian bay. Bây giờ hãy suy nghĩ về công suất cần thiết. Giả sử con tàu chuyển động theo cách tối ưu mô tả ở trên với gia tốc không đổi đến nửa chặng đường và giảm tốc trên nửa còn lại. Trên đường về, mọi thứ lặp lại theo đúng thứ tự đó (hình 2). Giả sử gia tốc của con tàu là $$g$$, khối lượng cuối cùng là 10 tấn, cự ly bay là $$1\,000$$ năm ánh sáng (rất gần nếu so với tinh vân Andromeda!). Khối lượng ban đầu của con tàu là bao nhiêu? Năng lượng tương đương với khối lượng này bằng bao nhiêu? Công suất động cơ là bao nhiêu?
 
@@ -669,7 +669,7 @@ $$P_c = \frac{PA}{4\pi R^2}\ \text{W}.$$
 
 Đặt $$R = 10^5$$ năm ánh sáng, bằng đường kính Ngân Hà của chúng ta, và giả sử $$A = 10^4\ \text{m}^2$$ (những kính thiên văn vô tuyến như vậy đã có trên Trái Đất). Khi đó công suất tín hiệu sẽ bằng $$2{,}4 \cdot 10^{-14}\ \text{W}$$. Tín hiệu như vậy hoàn toàn có thể ghi nhận được nhờ thiết bị thu có độ nhạy cao. Nghĩa là, bất kể người nhận nằm ở đâu trong phạm vi Ngân Hà, họ đều có thể ghi nhận được tín hiệu do chúng ta gửi đi. Đồng thời máy phát có thể hoạt động liên tục suốt cả một năm trước khi chúng ta dùng hết nguồn năng lượng hiện có ($$10^{40}\ \text{erg}$$). Trong thời gian đó nó có thể truyền đi $$10^{14}\text{–}10^{15}$$ bit thông tin. Để so sánh, ta lưu ý rằng một trang văn bản in chứa xấp xỉ $$10^4$$ bit thông tin. Do đó, ta có thể truyền đi một văn bản có dung lượng $$10^{10}\text{–}10^{11}$$ trang. Đó là cả một thư viện — hàng chục triệu tập sách, mỗi tập $$1\,000$$ trang.
 
-![Hình 36: Tín hiệu giả định nhận được từ vũ trụ gồm năm chuỗi xung liên tiếp kèm khoảng cách giữa các xung tính theo độ dài một xung](public/kvant/1972-11/figures/scan-0029.jpg)
+![Hình 36: Tín hiệu giả định nhận được từ vũ trụ gồm năm chuỗi xung liên tiếp kèm khoảng cách giữa các xung tính theo độ dài một xung](/public/kvant/1972-11/figures/scan-0029.jpg)
 
 Giờ thì các bạn hãy quyết định xem cách nào tốt hơn: bay tới nơi chẳng biết nơi nào, hay gửi lời chào vô tuyến tới tất cả những ai có thể nghe thấy.
 
@@ -741,7 +741,7 @@ Tuy nhiên, người ta cũng có thể rơi vào Mặt Trời bằng các độ
 
 Vào tháng 5 năm 1727, trong một ngày xuân ấm áp, một chàng trai hai mươi tuổi rảo bước trên đại lộ «Nevskaya Perspektiva». Chàng vừa từ Basel (Thụy Sĩ) tới sau khi nhận học vị đầu tiên của mình.
 
-![Hình 37: Chân dung nhà toán học Leonhard Euler (1707–1783)](public/kvant/1972-11/figures/scan-0032.jpg)
+![Hình 37: Chân dung nhà toán học Leonhard Euler (1707–1783)](/public/kvant/1972-11/figures/scan-0032.jpg)
 
 Ngay từ năm 1721, nhà toán học nổi tiếng Johann Bernoulli, giáo sư Đại học Basel, đã nhận thấy năng lực phi thường của cậu sinh viên mười bốn tuổi. Trong suốt nhiều năm, chàng trai trẻ Leonhard Euler dành mỗi ngày thứ Bảy tại nhà Bernoulli. Cũng thời gian ấy, chàng kết bạn với hai người con trai của thầy — Nikolaus và Daniel, sau này đều là giáo sư của Viện Hàn lâm Petersburg.
 
@@ -779,7 +779,7 @@ Trên «bản đồ» toán học hiện đại, tên tuổi Euler xuất hiện
 
 Đối với mọi đa diện «đơn» tùy ý (tức là đa diện không có «lỗ thủng»), *định lý Euler* luôn đúng: nếu ký hiệu số đỉnh là $$V$$, số mặt là $$F$$ và số cạnh là $$E$$, thì $$V + F - E = 2$$. (Ví dụ, với hình lập phương hoặc hình hộp $$V = 8, F = 6, E = 12$$; với lăng trụ lục giác («bút chì») $$V = 12, F = 8, E = 18$$; với hình chóp đáy tứ giác $$V = 5, F = 5, E = 8$$). Định lý tuyệt đẹp này (cùng bài toán nổi tiếng về «những cây cầu ở Königsberg», cũng do Euler giải) về thực chất đã đặt nền móng cho một ngành toán học mới — tôpô học (chú thích: Xem chi tiết hơn trong R. Courant và H. Robbins, «Toán học là gì?», M., «Prosveshchenie», 1967, chương V, đặc biệt mục § 1).
 
-![Hình 38: Tam giác ABC với trực tâm O và các điểm Euler K, M, L là trung điểm các đoạn nối trực tâm với các đỉnh](public/kvant/1972-11/figures/scan-0034.jpg)
+![Hình 38: Tam giác ABC với trực tâm O và các điểm Euler K, M, L là trung điểm các đoạn nối trực tâm với các đỉnh](/public/kvant/1972-11/figures/scan-0034.jpg)
 
 Các hàm lượng giác liên hệ với hàm mũ của đối số ảo bằng các *công thức Euler*:
 
@@ -811,7 +811,7 @@ Tại sao mặt nước tạo ra ảnh giống gương? Và tại sao nó không
 
 Tốt nhất là bắt đầu tìm lời giải đáp cho tất cả những câu hỏi đó như sau — hãy tắt đèn trong phòng tắm rồi chiếu đèn pin lên mặt nước. Phía trước đèn pin tốt nhất nên gắn một ống bìa các-tông dài khoảng 30 xentimét. Nếu ai không tìm được ống làm sẵn, có thể tự làm bằng cách cuộn vài tờ giấy lại rồi dán mép bằng băng keo.
 
-![Hình 39: Đèn pin gắn ống bìa các-tông dài khoảng 30 cm tạo chùm tia sáng gần như song song chiếu xuống mặt nước](public/kvant/1972-11/figures/scan-0035.jpg)
+![Hình 39: Đèn pin gắn ống bìa các-tông dài khoảng 30 cm tạo chùm tia sáng gần như song song chiếu xuống mặt nước](/public/kvant/1972-11/figures/scan-0035.jpg)
 
 Trong một chiếc ống như vậy, đèn pin sẽ cho chùm sáng gần như không phân kỳ, như chỉ ra trên hình 1. Hãy chiếu chùm sáng này xuống mặt nước và quan sát xem chuyện gì xảy ra với nó.
 
@@ -823,7 +823,7 @@ Hãy quan sát kỹ góc mà chùm sáng đập xuống mặt nước, rồi th�
 
 Hãy thử thay đổi độ nghiêng của chùm sáng. Hình 2 minh họa một số trường hợp phản xạ điển hình. Nếu chùm sáng tới mặt nước với một góc nhỏ như trên hình 2, *a*, sự phản xạ từ mặt nước diễn ra dưới đúng góc nhỏ đó. Còn nếu góc giữa chùm sáng và mặt nước lớn hơn, như trên hình 2, *б*, tia phản xạ rời mặt nước cũng dưới một góc lớn hơn. Còn nếu chùm sáng chiếu gần như thẳng đứng xuống dưới, như trên hình 2, *в*, nó phản xạ gần như thẳng đứng lên trên.
 
-![Hình 40: Ba trường hợp điển hình của phản xạ ánh sáng trên mặt nước phẳng với góc tới tăng dần từ a đến c](public/kvant/1972-11/figures/scan-0036.jpg)
+![Hình 40: Ba trường hợp điển hình của phản xạ ánh sáng trên mặt nước phẳng với góc tới tăng dần từ a đến c](/public/kvant/1972-11/figures/scan-0036.jpg)
 
 Bây giờ hãy hướng chùm sáng xiên vào mặt nước sao cho trên tường tạo thành một đốm sáng. Khi đó mặt nước cần hơi gợn nhẹ (ta chạm ngón tay xuống nước vài lần). Chuyện gì sẽ xảy ra với đốm sáng phản xạ sắc nét trên tường? Nhìn kìa, nó giãn rộng ra, trở nên nhòe đi, méo mó, rung rinh và chao đảo.
 
@@ -835,13 +835,13 @@ Như vậy, chỉ những bề mặt phẳng nhẵn mới có thể tạo ra s�
 
 
 
-![Hình 41: Khi mặt nước gợn sóng, các tia sáng phản xạ tán xạ ra nhiều hướng khiến đốm sáng trên tường giãn rộng và rung lắc](public/kvant/1972-11/figures/scan-0037.jpg)
+![Hình 41: Khi mặt nước gợn sóng, các tia sáng phản xạ tán xạ ra nhiều hướng khiến đốm sáng trên tường giãn rộng và rung lắc](/public/kvant/1972-11/figures/scan-0037.jpg)
 
 Tại sao trên mặt nước lại tạo thành ảnh gương? Giả sử có ai đó nhìn xuống mặt nước, cố gắng thấy ảnh phản xạ của vật nhỏ $$A$$ (hình 4). Trên hình vẽ, mắt $$Б$$ của người quan sát được vẽ phóng to đáng kể — điều này giúp hiểu rõ hơn chuyện gì xảy ra với ánh sáng. Giả sử các tia sáng mặt trời chiếu vào vật $$A$$ và bị vật phản xạ.
 
 Nói chung, các vật thể không nhẵn phẳng như mặt nước yên lặng hay mặt gương. Nói chặt chẽ, chỉ cần trên bề mặt vật có những chỗ lồi lõm cỡ $$1/25\,000$$ xentimét thôi cũng đã đủ để phản xạ ánh sáng theo mọi hướng. Hãy hình dung vật $$A$$ có những chỗ lồi lõm như vậy. Xét ví dụ các tia nắng $$B$$ và $$\Gamma$$ phản xạ từ vật. Chúng rời khỏi mặt nước như chỉ ra bằng các chữ cái $$Д$$ và $$E$$, và cuối cùng đi vào mắt $$Б$$.
 
-![Hình 42: Sơ đồ đường đi của các tia sáng B, Γ từ vật A phản xạ tại mặt nước thành Д, E vào mắt Б tạo ảnh ảo Ж ở dưới mặt nước](public/kvant/1972-11/figures/scan-0037.jpg)
+![Hình 42: Sơ đồ đường đi của các tia sáng B, Γ từ vật A phản xạ tại mặt nước thành Д, E vào mắt Б tạo ảnh ảo Ж ở dưới mặt nước](/public/kvant/1972-11/figures/scan-0037.jpg)
 
 Hãy để ý xem hai tia $$B$$ và $$\Gamma$$ phân kỳ mạnh đến mức nào khi đi xiên về phía mặt nước. Sau khi phản xạ trên mặt nước, mỗi tia theo một góc riêng, chúng tiếp tục phân kỳ cho tới khi đi vào mắt. Mắt không thể biết được thực ra các tia sáng đến từ đâu. Nó có cảm giác như chúng xuất phát từ điểm $$Ж$$ nằm thấp hơn mặt nước. Nói cách khác, mắt nhìn thấy hình ảnh giống vật, hay *ảnh*, của vật nằm ở bên dưới mặt nước.
 
@@ -865,7 +865,7 @@ Thế nếu rút bớt chiếc que ra khỏi nước một chút thì sao? Khi �
 
 Bây giờ hãy rút hẳn chiếc que ra khỏi nước — nó hoàn toàn thẳng như trước. Chỗ bị gập đã duỗi thẳng hoàn toàn.
 
-![Hình 43: Chiếc que thẳng đặt nghiêng trong nước có vẻ bị bẻ gãy hướng lên trên tại mặt phân cách](public/kvant/1972-11/figures/scan-0038.jpg)
+![Hình 43: Chiếc que thẳng đặt nghiêng trong nước có vẻ bị bẻ gãy hướng lên trên tại mặt phân cách](/public/kvant/1972-11/figures/scan-0038.jpg)
 
 Các bạn hẳn thấy rõ rằng chiếc que hoàn toàn không hề bị cong vào lúc nhúng vào nước, cũng không duỗi thẳng ra khi ta nhấc khỏi nước. Nếu ai còn nghi ngờ, cứ sờ thử phần «bị cong» của chiếc que đang nằm trong nước. Khi chạm vào nó hoàn toàn thẳng. Ở đây rõ ràng có một ảo giác quang học nào đó khiến ta nhìn thấy điều trên thực tế không tồn tại. Ảnh trong gương cũng chính là một dạng ảo giác như vậy: những vật tưởng như nằm sau gương thực ra lại ở một nơi khác.
 
@@ -875,9 +875,9 @@ Làm tối phòng tắm càng nhiều càng tốt, sau đó hướng đèn pin x
 
 Có lẽ vài bạn sẽ thấy hơi bối rối vì chiếc que trong nước dường như cong lên trên, còn chùm tia sáng lại cong xuống dưới. Nếu bạn chưa để ý điều này, hãy xem kỹ lại sự khác nhau giữa hình 5 và hình 6.
 
-![Hình 44: Chùm tia sáng chiếu xiên từ không khí vào nước bị khúc xạ gập xuống dưới tại mặt nước](public/kvant/1972-11/figures/scan-0039.jpg)
+![Hình 44: Chùm tia sáng chiếu xiên từ không khí vào nước bị khúc xạ gập xuống dưới tại mặt nước](/public/kvant/1972-11/figures/scan-0039.jpg)
 
-![Hình 45: Sơ đồ giải thích ảo giác que thẳng АБ bị bẻ cong lên thành Д do tia sáng từ Б bị gãy khúc tại Г khi đi từ nước ra không khí vào mắt В](public/kvant/1972-11/figures/scan-0039.jpg)
+![Hình 45: Sơ đồ giải thích ảo giác que thẳng АБ bị bẻ cong lên thành Д do tia sáng từ Б bị gãy khúc tại Г khi đi từ nước ra không khí vào mắt В](/public/kvant/1972-11/figures/scan-0039.jpg)
 
 Mâu thuẫn này chỉ là bề ngoài, và rất dễ giải thích nếu phân tích kỹ chuyện gì xảy ra với ánh sáng đi *từ* nước ra. Trên hình 7 vẽ chiếc que thẳng $$АБ$$ đúng như nó tồn tại trong thực tế. Ánh sáng phản xạ từ đầu $$Б$$ của chiếc que đi vào mắt người quan sát đặt trên mặt nước. Nhưng khi đi từ nước ra không khí, tia sáng xuất phát từ $$Б$$ không đi theo đường thẳng mà bị bẻ gãy tại điểm $$\Gamma$$, và hiển nhiên đi theo đường $$БГВ$$ vì nó lọt vào mắt người quan sát.
 
@@ -947,11 +947,11 @@ chia hết cho $$p$$.
 
 *A. G. Geyn*
 
-![Hình 1: Tam giác ABC với các tam giác cân AB1C, BA1C, AC1B dựng trên các cạnh và ba đường vuông góc từ A, B, C xuống B1C1, C1A1, A1B1 đồng quy](public/kvant/1972-11/figures/scan-0041.jpg)
+![Hình 1: Tam giác ABC với các tam giác cân AB1C, BA1C, AC1B dựng trên các cạnh và ba đường vuông góc từ A, B, C xuống B1C1, C1A1, A1B1 đồng quy](/public/kvant/1972-11/figures/scan-0041.jpg)
 
 **M175\*.** a) Mỗi cạnh của một tam giác đều được chia thành $$m$$ phần bằng nhau, và qua các điểm chia người ta kẻ các đường thẳng song song với các cạnh, cắt tam giác thành $$m^2$$ tam giác nhỏ. Trong số các đỉnh của các tam giác thu được, cần đánh dấu $$N$$ đỉnh sao cho không có hai đỉnh được đánh dấu $$A$$ và $$B$$ nào có đoạn thẳng $$AB$$ song song với bất kỳ cạnh nào của tam giác lớn (trên Hình 2 là $$m = 6$$). Giá trị lớn nhất có thể của $$N$$ (theo $$m$$ cho trước) là bao nhiêu?
 
-![Hình 2: Lưới tam giác đều cạnh chia thành m = 6 phần với các đỉnh được đánh dấu màu hồng](public/kvant/1972-11/figures/scan-0041.jpg)
+![Hình 2: Lưới tam giác đều cạnh chia thành m = 6 phần với các đỉnh được đánh dấu màu hồng](/public/kvant/1972-11/figures/scan-0041.jpg)
 
 b) Chia mỗi cạnh của một tứ diện đều thành $$m$$ phần bằng nhau, và qua các điểm chia kẻ các mặt phẳng song song với các mặt của tứ diện. Trong số các đỉnh của các đa diện thu được, ta đánh dấu $$N$$ đỉnh sao cho không có hai đỉnh được đánh dấu nào nằm trên đường thẳng song song với một trong các mặt. Giá trị lớn nhất có thể của $$N$$ là bao nhiêu?
 
@@ -984,7 +984,7 @@ thỏa mãn điều kiện $$0 \le x_i \le m$$ (với mọi $$i = 1, 2, \ldots, 
 ## Lời giải các bài toán M129–M134 {#bai-11}
 *Nhiều tác giả · Задачник «Кванта» — Решения · Trang 42–48*
 
-![Hình 3: Tranh minh họa bài toán rót sữa M129 gồm xô sữa 12 lít, hai bình 5 lít và 7 lít cùng chú bò](public/kvant/1972-11/figures/scan-0043.jpg)
+![Hình 3: Tranh minh họa bài toán rót sữa M129 gồm xô sữa 12 lít, hai bình 5 lít và 7 lít cùng chú bò](/public/kvant/1972-11/figures/scan-0043.jpg)
 
 Trong số này chúng tôi đăng lời giải các bài toán **M129–M134**.
 
@@ -1046,11 +1046,11 @@ Nghĩa là có thể tìm được số $$c$$ sao cho $$\dfrac{a}{c}$$ và $$\df
 
 Hóa ra các bảng biểu thị thứ tự rót nước của chúng ta có thể diễn giải hình học rất tiện lợi (Hình 1, 2).
 
-![Hình 4: Hai lưới tọa độ a và b biểu diễn trình tự các lần rót sữa bằng các mũi tên màu đỏ và xanh lam](public/kvant/1972-11/figures/scan-0044.jpg)
+![Hình 4: Hai lưới tọa độ a và b biểu diễn trình tự các lần rót sữa bằng các mũi tên màu đỏ và xanh lam](/public/kvant/1972-11/figures/scan-0044.jpg)
 
 *Hình 1. Trạng thái khi trong bình thứ nhất có $$x$$ lít và trong bình thứ hai có $$y$$ lít được cho tương ứng với điểm có tọa độ $$(x, y)$$, còn trình tự các lần rót được biểu diễn bằng các mũi tên đỏ và xanh lam — mũi tên đỏ chỉ các lần rót từ bình này sang bình kia, còn mũi tên xanh lam chỉ các lần rót có sử dụng bình chứa. Hình a tương ứng với các bảng 1 và 2, hình b — với bảng 3.*
 
-![Hình 5: Mặt phẳng tọa độ Oxy chia thành các hình chữ nhật a nhân b với tia màu đỏ đi qua các đỉnh mạng](public/kvant/1972-11/figures/scan-0044.jpg)
+![Hình 5: Mặt phẳng tọa độ Oxy chia thành các hình chữ nhật a nhân b với tia màu đỏ đi qua các đỉnh mạng](/public/kvant/1972-11/figures/scan-0044.jpg)
 
 *Hình 2. Lưu ý rằng nếu cắt mặt phẳng vẽ ở đây thành các hình chữ nhật $$a \times b$$ (theo các đường đen) và chồng khít tất cả các hình chữ nhật đó lên nhau sao cho chúng chứa các đoạn của tia đỏ đi xuống sang phải (hoặc đi lên sang trái), ta sẽ thu được hình 1b (tương ứng là 1a) (các đoạn màu xanh lam xuất hiện tại các vết cắt).*
 
@@ -1069,7 +1069,7 @@ Ta chứng minh rằng không thể đặt nhiều điểm hơn.
 
 Trước hết nhận xét (điều này đúng cho cả bài toán phẳng và bài toán không gian) rằng nếu $$A_i$$ và $$A_j$$ là hai điểm bất kỳ trong số $$n$$ điểm $$A_1, A_2, \ldots, A_n$$ thỏa mãn điều kiện bài toán, thì tất cả các điểm này phải thuộc tập hợp những điểm $$M$$ sao cho đồng thời $$\angle MA_iA_j \le 90^\circ$$ và $$\angle MA_jA_i \le 90^\circ$$. Tập hợp này là dải nằm giữa hai đường thẳng (trong không gian — hai mặt phẳng) đi qua các điểm $$A_i$$ và $$A_j$$ và vuông góc với đoạn thẳng $$A_iA_j$$ (Hình 3); dưới đây ta sẽ ký hiệu dải này là $$\Pi_{ij}$$.
 
-![Hình 6: Dải Pi_ij giữa hai đường thẳng vuông góc với đoạn thẳng AiAj đi qua Ai và Aj](public/kvant/1972-11/figures/scan-0045.jpg)
+![Hình 6: Dải Pi_ij giữa hai đường thẳng vuông góc với đoạn thẳng AiAj đi qua Ai và Aj](/public/kvant/1972-11/figures/scan-0045.jpg)
 
 Nếu xét bao lồi $$V$$ của $$n$$ điểm đã cho — đa giác (đa diện) lồi nhỏ nhất chứa tất cả các điểm đó — thì mọi điểm $$A_1, A_2, \ldots, A_n$$ đều phải nằm trên biên của tập $$V$$; không điểm nào có thể nằm bên trong $$V$$: vì $$V$$ nằm trong mỗi dải $$\Pi_{ij}$$.
 
@@ -1092,13 +1092,13 @@ Ta chứng minh ba khẳng định sau:
 
 Chứng minh 1°. Khi tịnh tiến theo $$\overrightarrow{A_iA_j}$$, dải $$\Pi_{ij}$$ chuyển thành một dải mới không có điểm trong chung với nó — hai dải này chỉ có một mặt phẳng biên chung. Mà $$V$$ nằm trong $$\Pi_{ij}$$, nên 1° càng đúng hơn.
 
-![Hình 7: Các đa diện V, Vi, Vj thu được bằng các phép tịnh tiến theo vectơ](public/kvant/1972-11/figures/scan-0045.jpg)
+![Hình 7: Các đa diện V, Vi, Vj thu được bằng các phép tịnh tiến theo vectơ](/public/kvant/1972-11/figures/scan-0045.jpg)
 
 2° suy ra ngay từ 1°: chỉ cần lưu ý rằng $$V_j$$ thu được từ $$V_i$$ bằng phép tịnh tiến theo vectơ $$\overrightarrow{A_iA_j}$$ (Hình 4).
 
 3° suy ra từ một tính chất tổng quát hơn: nếu $$A, B, C$$ là ba điểm của một đa diện lồi $$W$$ và $$W'$$ là đa diện thu được từ $$W$$ bằng phép vị tự tâm $$A$$ tỉ số $$2$$, thì đỉnh thứ tư $$D$$ của hình bình hành $$ABDC$$ (tức là điểm thu được từ $$C$$ bằng phép tịnh tiến theo vectơ $$\overrightarrow{AB}$$) thuộc $$W'$$. Tính chất này dễ chứng minh: điểm $$K$$ biến thành $$D$$ qua phép vị tự là trung điểm của đoạn $$AD$$ — đồng thời là trung điểm của đoạn $$BC$$, do đó nó thuộc $$W$$ (vì $$W$$ lồi), suy ra $$D$$ thuộc $$W'$$ (Hình 5).
 
-![Hình 8: Đa giác lồi W và hình bình hành ABDC với điểm K là trung điểm của AD và BC](public/kvant/1972-11/figures/scan-0045.jpg)
+![Hình 8: Đa giác lồi W và hình bình hành ABDC với điểm K là trung điểm của AD và BC](/public/kvant/1972-11/figures/scan-0045.jpg)
 
 Vậy các khẳng định 2° và 3° đã được chứng minh. Giả sử $$v$$ là thể tích của đa diện $$V$$. Khi đó thể tích của mỗi $$V_i$$ cũng bằng $$v$$, còn thể tích của $$V'$$ bằng $$8v$$. Từ 2° và 3° hiển nhiên suy ra $$nv \le 8v$$, từ đó $$n \le 8$$.
 
@@ -1114,9 +1114,9 @@ Nếu bạn đọc nào tiến được xa hơn trong việc giải các câu h�
 
 Ta sẽ giải bài toán dựa vào định lý quen thuộc về góc giữa hai cát tuyến (Hình 6). Các ký hiệu được thể hiện rõ trên Hình 7. Vì $$PN$$ và $$QK$$ là các đường phân giác, nên
 
-![Hình 9: Hai sơ đồ về góc phi giữa hai cát tuyến của đường tròn](public/kvant/1972-11/figures/scan-0046.jpg)
+![Hình 9: Hai sơ đồ về góc phi giữa hai cát tuyến của đường tròn](/public/kvant/1972-11/figures/scan-0046.jpg)
 
-![Hình 10: Tứ giác nội tiếp có các đường phân giác PN và QK cắt các cạnh tại K, L, M, N tạo thành hình thoi](public/kvant/1972-11/figures/scan-0046.jpg)
+![Hình 10: Tứ giác nội tiếp có các đường phân giác PN và QK cắt các cạnh tại K, L, M, N tạo thành hình thoi](/public/kvant/1972-11/figures/scan-0046.jpg)
 
 $$\alpha_6 - \alpha_1 = \alpha_5 - \alpha_2,$$
 
@@ -1137,7 +1137,7 @@ suy ra tổng các cung ở mỗi vế của đẳng thức cuối bằng một 
 *a) Chứng minh rằng $$n$$ là bình phương của một số nguyên.*
 *b) Có tồn tại một bộ $$n$$ số như vậy khi $$n = 16$$ hay không?*
 
-![Hình 11: Đường tròn có 4 số +1, +1, +1, -1 minh họa trường hợp n = 4](public/kvant/1972-11/figures/scan-0046.jpg)
+![Hình 11: Đường tròn có 4 số +1, +1, +1, -1 minh họa trường hợp n = 4](/public/kvant/1972-11/figures/scan-0046.jpg)
 
 Ta chứng minh $$n$$ là bình phương của một số nguyên. Đặt $$m = x_1 + x_2 + \ldots + x_n$$. Khi đó $$m$$ là số nguyên, và
 
@@ -1191,7 +1191,7 @@ Chúng tôi chưa biết đáp số cho câu hỏi c), nhưng có vẻ như các
 
 *Một trong những sinh vật đa bào đơn giản nhất — tảo «volvox» — là một lớp vỏ hình cầu được ghép chủ yếu từ các tế bào hình thất giác, lục giác và ngũ giác (tức là các tế bào có bảy, sáu hoặc năm tế bào lân cận; tại mỗi «đỉnh» gặp nhau ba tế bào — Hình 9). Có những cá thể có cả tế bào «phi tiêu chuẩn» (có cả tế bào tứ giác và bát giác), nhưng các nhà sinh vật học nhận thấy rằng nếu không có các tế bào «phi tiêu chuẩn» như vậy (ít hơn năm hoặc nhiều hơn bảy cạnh) thì số tế bào ngũ giác luôn lớn hơn số tế bào thất giác đúng $$12$$ (tổng số tế bào có thể lên tới vài trăm thậm chí vài nghìn). Bạn có thể giải thích điều này không?*
 
-![Hình 12: Mô hình vỏ cầu của tảo tập đoàn volvox gồm các tế bào hình ngũ giác, lục giác và thất giác](public/kvant/1972-11/figures/scan-0048.jpg)
+![Hình 12: Mô hình vỏ cầu của tảo tập đoàn volvox gồm các tế bào hình ngũ giác, lục giác và thất giác](/public/kvant/1972-11/figures/scan-0048.jpg)
 
 Khẳng định của bài toán suy ra từ công thức Euler. (Về công thức Euler, xem «Kvant» № 4, 1972, tr. 31 hoặc Courant và Robbins «Toán học là gì?», Moskva, «Prosveshcheniye», 1967.) Thật vậy, ký hiệu số đỉnh của volvox là $$B$$, số cạnh là $$P$$, và số mặt có $$i$$ đỉnh là $$\Gamma_i$$. Khi đó theo công thức Euler
 
@@ -1209,17 +1209,17 @@ Theo giả thiết không có mặt phi tiêu chuẩn, tức là $$\Gamma_3 = \G
 
 Ta sẽ tiện lợi khi xét không chỉ các tam giác thông thường mà cả các tam giác suy biến. Trước hết ta chứng minh mọi điểm của lục giác màu xanh (Hình 10) đều là trọng tâm của một tam giác nội tiếp. Để làm điều đó ta cần bổ đề sau.
 
-![Hình 13: Tam giác ABC và lục giác màu xanh tạo bởi các đoạn chia ba các cạnh](public/kvant/1972-11/figures/scan-0048.jpg)
+![Hình 13: Tam giác ABC và lục giác màu xanh tạo bởi các đoạn chia ba các cạnh](/public/kvant/1972-11/figures/scan-0048.jpg)
 
 **Bổ đề.** *Nếu điểm $$O_1$$ là trọng tâm của tam giác nội tiếp $$K_1L_1M_1$$, và điểm $$O_2$$ là trọng tâm của tam giác nội tiếp $$K_2L_2M_2$$, thì với mọi điểm trên đoạn thẳng $$O_1O_2$$ đều tồn tại một tam giác nội tiếp nhận điểm đó làm trọng tâm.*
 
 **Chứng minh.** Ta dùng cách diễn giải cơ học của khái niệm trọng tâm. Giả sử điểm $$O_3$$ thuộc đoạn $$O_1O_2$$. Khi đó có thể đặt các quả nặng $$p_1$$ và $$p_2$$ vào $$O_1$$ và $$O_2$$ sao cho $$O_3$$ là trọng tâm của chúng. Bây giờ đặt các quả nặng $$\dfrac{p_1}{3}$$ vào các đỉnh của tam giác $$K_1L_1M_1$$, và các quả nặng $$\dfrac{p_2}{3}$$ vào các đỉnh của tam giác $$K_2L_2M_2$$ (Hình 11). Trọng tâm của sáu quả nặng này trùng với $$O_3$$. Mặt khác, nó cũng là trọng tâm của ba quả nặng $$\dfrac{p_1 + p_2}{3}$$ đặt tại các đỉnh của tam giác $$K_3L_3M_3$$, trong đó $$K_3, L_3, M_3$$ lần lượt là trọng tâm của các cặp quả nặng $$\dfrac{p_1}{3}, \dfrac{p_2}{3}$$ đặt tại $$(K_1, K_2)$$, $$(L_1, L_2)$$ và $$(M_1, M_2)$$. Từ hai tam giác $$K_1L_1M_1$$, $$K_2L_2M_2$$ và điểm $$O_3$$ bất kỳ trên đoạn $$O_1O_2$$, ta đã dựng được tam giác $$K_3L_3M_3$$ có trọng tâm là $$O_3$$. Bổ đề đã được chứng minh.
 
-![Hình 14: Minh họa bổ đề trọng tâm với các tam giác K1L1M1, K2L2M2 và K3L3M3](public/kvant/1972-11/figures/scan-0049.jpg)
+![Hình 14: Minh họa bổ đề trọng tâm với các tam giác K1L1M1, K2L2M2 và K3L3M3](/public/kvant/1972-11/figures/scan-0049.jpg)
 
 Bây giờ dễ dàng chứng minh mọi điểm của lục giác màu xanh đều là trọng tâm của một tam giác nội tiếp nào đó. Thật vậy, chỉ cần chứng minh điều này cho các đỉnh của nó, rồi áp dụng bổ đề — từ các đỉnh ta chuyển sang biên, sau đó sang mọi điểm bên trong. Với các đỉnh, những tam giác như vậy dựng rất dễ: đó là các tam giác có các đỉnh nằm ở đỉnh của tam giác gốc và có hai đỉnh chập làm một.
 
-![Hình 15: Tam giác KLM với trọng tâm O giả sử nằm bên trong tam giác AB1C1](public/kvant/1972-11/figures/scan-0049.jpg)
+![Hình 15: Tam giác KLM với trọng tâm O giả sử nằm bên trong tam giác AB1C1](/public/kvant/1972-11/figures/scan-0049.jpg)
 
 Còn lại phải chứng minh rằng các điểm nằm bên trong các tam giác $$AB_1C_1, A_1BC_2, A_2B_2C$$ không thể là trọng tâm của các tam giác nội tiếp. Thật vậy, giả sử với một điểm $$O$$ nào đó trong tam giác $$AB_1C_1$$ tìm được tam giác $$KLM$$ nhận nó làm trọng tâm (Hình 12). Nhưng khi đó $$O$$ chia đoạn $$KN$$ theo tỉ lệ $$1:2$$, điều này là không thể.
 
@@ -1234,7 +1234,7 @@ Trong số này chúng tôi đăng lời giải các bài toán **Ф148–Ф152*
 
 *Một hạt nhân khối lượng $$M$$ đang bay với vận tốc $$v$$ thì phân rã thành hai mảnh giống hệt nhau. Nội năng của hạt nhân là $$E_1$$, nội năng của mỗi mảnh là $$E_2$$ ($$E_1 > 2E_2$$). Xác định góc lớn nhất có thể giữa vectơ vận tốc của một trong hai mảnh và vectơ $$v$$.*
 
-![Hình 16: Giản đồ vectơ vận tốc v, v1, v' khi góc alpha đạt cực đại](public/kvant/1972-11/figures/scan-0049.jpg)
+![Hình 16: Giản đồ vectơ vận tốc v, v1, v' khi góc alpha đạt cực đại](/public/kvant/1972-11/figures/scan-0049.jpg)
 
 Trong hệ quy chiếu gắn với khối tâm của hạt nhân và chuyển động đối với Trái Đất với vận tốc $$v$$, hai mảnh bay về hai phía ngược nhau với cùng độ lớn vận tốc. Động năng của các mảnh này bằng hiệu giữa nội năng của hạt nhân và nội năng của các mảnh. Nếu vận tốc mỗi mảnh là $$v_1$$, thì
 
@@ -1270,7 +1270,7 @@ Như vậy lực tương tác giữa hai quả cầu tỉ lệ với $$\dfrac{1}
 
 $$\frac{F_1}{F_2} = \frac{\frac{4\alpha q^2 r}{R^5}}{\frac{4\alpha q^2 r}{(2R)^5}} = 2^5 = 32.$$
 
-![Hình 17: Hai quả cầu nhỏ cách nhau R, quả thứ hai bị phân cực với điện tích -q' và +q' cách nhau 2r](public/kvant/1972-11/figures/scan-0050.jpg)
+![Hình 17: Hai quả cầu nhỏ cách nhau R, quả thứ hai bị phân cực với điện tích -q' và +q' cách nhau 2r](/public/kvant/1972-11/figures/scan-0050.jpg)
 
 ### Ф150
 
@@ -1292,7 +1292,7 @@ $$2\pi = (\omega'' - \omega')t,$$
 
 $$t = \frac{2\pi}{\omega'' - \omega'} = \frac{2\pi}{\omega_3 - \omega_1} = \frac{T_1 T_3}{T_1 - T_3}.$$
 
-![Hình 18: Ba sơ đồ a, b, c chuyển động quay của ngôi sao З, hành tinh П và vệ tinh С trong các hệ quy chiếu khác nhau](public/kvant/1972-11/figures/scan-0051.jpg)
+![Hình 18: Ba sơ đồ a, b, c chuyển động quay của ngôi sao З, hành tinh П và vệ tinh С trong các hệ quy chiếu khác nhau](/public/kvant/1972-11/figures/scan-0051.jpg)
 
 Rõ ràng lần che khuất tiếp theo xảy ra khi ngôi sao quay góc $$2\varphi$$, rồi $$3\varphi$$, v.v. Nếu với một số nguyên $$N$$ nào đó, $$N\varphi$$ bằng bội số nguyên của $$2\pi$$, thì lần che khuất thứ $$N$$ sẽ rơi đúng vào điểm ban đầu. Vậy nếu $$N\varphi = 2\pi m$$, tức là nếu số $$\dfrac{\varphi}{2\pi}$$ biểu diễn được dưới dạng phân số tối giản
 
@@ -1324,7 +1324,7 @@ Góc $$1$$ bằng góc $$2$$ (so le trong) và bằng góc $$3$$ (theo định l
 
 Không khó chứng minh rằng các tia đi tới gương $$II$$ hướng vào «nguồn ảo» $$S_2$$, sau khi phản xạ, nếu không có thấu kính sẽ cắt nhau tại điểm $$S_3$$ nằm trên trục chính cách giao tuyến hai gương $$2F$$, tức là cách thấu kính một khoảng $$F$$.
 
-![Hình 19: Đường đi của các tia sáng qua thấu kính và hai gương phẳng I, II tạo với nhau góc 90 độ](public/kvant/1972-11/figures/scan-0052.jpg)
+![Hình 19: Đường đi của các tia sáng qua thấu kính và hai gương phẳng I, II tạo với nhau góc 90 độ](/public/kvant/1972-11/figures/scan-0052.jpg)
 
 Điểm $$S_3$$ là nguồn ảo đối với thấu kính. Ta tìm ảnh $$S_4$$ của nó. Viết lại công thức thấu kính:
 
@@ -1380,7 +1380,7 @@ Khi giải các bài toán tính khoảng cách giữa hai đường thẳng ch�
 
 Nếu hai đường thẳng chéo nhau $$a$$ và $$b$$ vuông góc với nhau (trường hợp 1), thì cách đơn giản nhất là qua một trong hai đường thẳng chéo nhau dựng mặt phẳng $$\alpha$$ vuông góc với đường thẳng kia (Hình 1: từ một điểm $$M$$ tùy ý trên đường thẳng $$a$$ hạ đường vuông góc $$OM$$ xuống đường thẳng $$b$$; mặt phẳng $$\alpha$$ xác định bởi hai đường thẳng cắt nhau $$a$$ và $$MO$$, vì $$b \perp a$$ theo giả thiết và $$b \perp OM$$ theo cách dựng, suy ra $$b \perp \alpha$$ theo dấu hiệu tổng quát về đường thẳng vuông góc với mặt phẳng). Sau đó từ giao điểm $$O$$ của mặt phẳng $$\alpha$$ và đường thẳng $$b$$ hạ đường vuông góc $$ON$$ xuống đường thẳng $$a$$; $$ON$$ là khoảng cách cần tìm.
 
-![Hình 20: Mặt phẳng alpha chứa đường thẳng a và vuông góc với đường thẳng b tại O, đoạn vuông góc chung ON](public/kvant/1972-11/figures/scan-0053.jpg)
+![Hình 20: Mặt phẳng alpha chứa đường thẳng a và vuông góc với đường thẳng b tại O, đoạn vuông góc chung ON](/public/kvant/1972-11/figures/scan-0053.jpg)
 
 **Ví dụ 1.** *Xác định khoảng cách giữa đường chéo của hình lập phương cạnh $$a$$ và đường chéo của một mặt bên chéo nhau với nó.*
 
@@ -1388,7 +1388,7 @@ Nếu hai đường thẳng chéo nhau $$a$$ và $$b$$ vuông góc với nhau (t
 
 $$OK = \frac{a\sqrt{6}}{6}.$$
 
-![Hình 21: Hình lập phương ABCDA1B1C1D1 với hai đường chéo chéo nhau B1D và D1C, đoạn vuông góc chung OK](public/kvant/1972-11/figures/scan-0053.jpg)
+![Hình 21: Hình lập phương ABCDA1B1C1D1 với hai đường chéo chéo nhau B1D và D1C, đoạn vuông góc chung OK](/public/kvant/1972-11/figures/scan-0053.jpg)
 
 Trước khi chuyển sang các ví dụ tiếp theo, ta chứng minh một định lý biểu thị mối liên hệ giữa các góc của một góc tam diện có hai mặt vuông góc với nhau.
 
@@ -1400,7 +1400,7 @@ $$\cos\beta = \frac{SO}{SM}, \qquad \cos\gamma = \frac{SN}{SO}.$$
 
 Nhân hai đẳng thức này lại: $$\cos\beta \cdot \cos\gamma = \dfrac{SN}{SM}$$, và tìm $$\cos\alpha$$ từ $$\triangle SNM$$: $$\cos\alpha = \dfrac{SN}{SM}$$. Từ đó $$\cos\alpha = \cos\beta \cdot \cos\gamma$$. Định lý đã được chứng minh.
 
-![Hình 22: Góc tam diện SABC có hai mặt phẳng ASB và BSC vuông góc với nhau](public/kvant/1972-11/figures/scan-0054.jpg)
+![Hình 22: Góc tam diện SABC có hai mặt phẳng ASB và BSC vuông góc với nhau](/public/kvant/1972-11/figures/scan-0054.jpg)
 
 **Ví dụ 2.** *Mọi cạnh của một lăng trụ tam giác đều bằng $$a$$. Một trong các cạnh bên hợp với hai cạnh đáy kề nó các góc cùng bằng $$\alpha$$. Xác định khoảng cách giữa cạnh bên này và cạnh đáy chéo nhau với nó.*
 
@@ -1418,19 +1418,19 @@ $$KD = \frac{a}{2}\sqrt{-\frac{\cos 3\alpha}{\cos\alpha}},$$
 
 trong đó $$\dfrac{\pi}{6} < \alpha < \dfrac{5\pi}{6}$$.
 
-![Hình 23: Lăng trụ tam giác ABCA1B1C1 với cạnh bên AA1, cạnh đáy BC và đoạn vuông góc chung DK](public/kvant/1972-11/figures/scan-0054.jpg)
+![Hình 23: Lăng trụ tam giác ABCA1B1C1 với cạnh bên AA1, cạnh đáy BC và đoạn vuông góc chung DK](/public/kvant/1972-11/figures/scan-0054.jpg)
 
 Bây giờ xét trường hợp khi hai đường thẳng chéo nhau không vuông góc với nhau. Vì trong các bài toán tính toán không cần thiết phải dựng đường vuông góc chung của hai đường thẳng chéo nhau đã cho mà chỉ cần xác định khoảng cách giữa chúng, nên chỉ cần qua một trong hai đường thẳng chéo nhau $$b$$ (Hình 5) dựng mặt phẳng $$\alpha$$ song song với đường thẳng thứ hai $$a$$, và tìm khoảng cách $$MN$$ từ một điểm $$M$$ tùy ý trên đường thẳng $$a$$ đến mặt phẳng $$\alpha$$; nó bằng độ dài đoạn vuông góc chung $$OO_1$$ của hai đường thẳng chéo nhau đã cho. Nếu ta còn dựng thêm qua đường thẳng $$a$$ mặt phẳng $$\beta$$ song song với $$\alpha$$, thì $$OO_1$$ sẽ bằng khoảng cách từ điểm $$P$$ bất kỳ trên mặt phẳng này đến hình chiếu $$Q$$ của nó lên mặt phẳng kia ($$PQ \perp \alpha, \beta$$).
 
-![Hình 24: Hai mặt phẳng song song alpha và beta lần lượt chứa hai đường thẳng chéo nhau b và a](public/kvant/1972-11/figures/scan-0055.jpg)
+![Hình 24: Hai mặt phẳng song song alpha và beta lần lượt chứa hai đường thẳng chéo nhau b và a](/public/kvant/1972-11/figures/scan-0055.jpg)
 
 **Ví dụ 3.** *Xác định khoảng cách giữa hai đường chéo chéo nhau của hai mặt kề nhau của hình lập phương cạnh $$a$$.*
 
 **Lời giải.** Trên Hình 6a, hai đường thẳng $$AB_1$$ và $$BC_1$$ chéo nhau (với $$BA_1$$ và $$CB_1$$ lập luận hoàn toàn tương tự). Hai mặt phẳng $$AD_1B_1$$ và $$BDC_1$$ song song với nhau (vì $$AB_1 \parallel DC_1$$, $$AD_1 \parallel BC_1$$) và lần lượt chứa các đường thẳng $$AB_1$$ và $$BC_1$$. Đường thẳng $$A_1C$$ là đường vuông góc chung của hai mặt phẳng này, vì nó vuông góc với các đường thẳng $$AE, D_1E$$ và $$C_1F, BF$$ — chỉ cần xét thiết diện $$ACC_1A_1$$ (Hình 6b) và tương tự $$A_1BCD_1$$. Từ Hình 6b dễ dàng tìm được: $$A_1E = EF = FC = \dfrac{a\sqrt{3}}{3}$$. Mà $$EF$$ chính là khoảng cách cần tìm.
 
-![Hình 25: Hình lập phương với hai mặt phẳng song song AD1B1 và BDC1 bị đường chéo A1C cắt tại E và F](public/kvant/1972-11/figures/scan-0055.jpg)
+![Hình 25: Hình lập phương với hai mặt phẳng song song AD1B1 và BDC1 bị đường chéo A1C cắt tại E và F](/public/kvant/1972-11/figures/scan-0055.jpg)
 
-![Hình 26: Thiết diện chéo ACC1A1 của hình lập phương với A1E = EF = FC](public/kvant/1972-11/figures/scan-0055.jpg)
+![Hình 26: Thiết diện chéo ACC1A1 của hình lập phương với A1E = EF = FC](/public/kvant/1972-11/figures/scan-0055.jpg)
 
 **Ví dụ 4.** *Xác định khoảng cách giữa hai đường cao chéo nhau của hai mặt bên của tứ diện đều cạnh $$a$$.*
 
@@ -1440,9 +1440,9 @@ Từ sự đồng dạng của $$\triangle SOK$$ và $$\triangle OPK$$ tìm đư
 
 Tương tự, ta tìm khoảng cách giữa $$BD$$ và $$CN$$ (Hình 8). Mặt phẳng $$NCH$$ song song với $$BD$$. Dựng mặt phẳng $$NO_1L$$ vuông góc với $$NCH$$. Khi đó khoảng cách cần tìm là độ dài đoạn vuông góc $$O_1F$$ hạ từ điểm $$O_1$$ xuống mặt phẳng $$NCH$$. Từ sự đồng dạng của $$\triangle NO_1L$$ và $$\triangle NO_1F$$ tìm được: $$O_1F = \dfrac{NO_1 \cdot O_1L}{NL}$$, và thay các đại lượng vào, ta được $$O_1F = \dfrac{a\sqrt{10}}{10}$$.
 
-![Hình 27: Tứ diện đều SABC, xác định khoảng cách OP giữa BD và SM](public/kvant/1972-11/figures/scan-0056.jpg)
+![Hình 27: Tứ diện đều SABC, xác định khoảng cách OP giữa BD và SM](/public/kvant/1972-11/figures/scan-0056.jpg)
 
-![Hình 28: Tứ diện đều SABC, xác định khoảng cách O1F giữa BD và CN](public/kvant/1972-11/figures/scan-0056.jpg)
+![Hình 28: Tứ diện đều SABC, xác định khoảng cách O1F giữa BD và CN](/public/kvant/1972-11/figures/scan-0056.jpg)
 
 Hãy xét các phương pháp khác để giải các bài toán xác định khoảng cách giữa hai đường thẳng chéo nhau. Một trong các phương pháp đó dựa trên định lý về thể tích hình chóp tam giác.
 
@@ -1450,7 +1450,7 @@ Hãy xét các phương pháp khác để giải các bài toán xác định kh
 
 **Chứng minh.** Từ một đỉnh tùy ý ($$B_1$$) của hình hộp $$AC_1$$, kẻ các đường chéo $$B_1A, B_1D_1, B_1C$$ của các mặt chung đỉnh này (Hình 9). Nối các đầu mút của chúng lại. Ta được hình chóp $$B_1AD_1C$$ gọi là nội tiếp trong hình hộp, còn hình hộp gọi là ngoại tiếp hình chóp này (dễ dàng dựng nó bằng cách kẻ các cặp mặt phẳng song song qua các cạnh đối của hình chóp).
 
-![Hình 29: Hình hộp AC1 và hình chóp tam giác nội tiếp B1AD1C](public/kvant/1972-11/figures/scan-0056.jpg)
+![Hình 29: Hình hộp AC1 và hình chóp tam giác nội tiếp B1AD1C](/public/kvant/1972-11/figures/scan-0056.jpg)
 
 Thể tích hình hộp bằng:
 
@@ -1478,7 +1478,7 @@ c) bằng nhau và vuông góc với nhau, thì các mặt tương ứng là cá
 
 **Lời giải.** Các mặt đối của hình hộp ngoại tiếp là các hình chữ nhật, nên bản thân hình hộp là hình hộp chữ nhật (Hình 10). Khoảng cách cần tìm giữa các cạnh chéo nhau bằng khoảng cách giữa các mặt đối diện, tức là các cạnh của hình hộp chữ nhật.
 
-![Hình 30: Hình hộp chữ nhật ngoại tiếp tứ diện có các cặp cạnh đối bằng nhau a, b, c](public/kvant/1972-11/figures/scan-0057.jpg)
+![Hình 30: Hình hộp chữ nhật ngoại tiếp tứ diện có các cặp cạnh đối bằng nhau a, b, c](/public/kvant/1972-11/figures/scan-0057.jpg)
 
 Ta lập hệ phương trình:
 
@@ -1504,7 +1504,7 @@ $$z = \frac{1}{2}\sqrt{2(b^2 + c^2 - a^2)}.$$
 
 **Lời giải.** Vì $$AB_1 = B_1C = AD_1 = D_1C$$ (Hình 11), nên tất cả các mặt bên của hình hộp $$AC_1$$ là các hình chữ nhật bằng nhau. Do đó, đáy là hình thoi $$ABCD$$, còn bản thân hình hộp là hình hộp đứng. Từ đó $$d(AC;\; B_1D_1) = BB_1$$, $$d(AD_1;\; B_1C) = d(AB_1;\; D_1C) = h$$, trong đó $$h$$ là đường cao hình thoi $$ABCD$$. Tiếp theo dễ dàng tìm được $$h = 4{,}8\text{ cm}$$, $$BB_1 = 12\text{ cm}$$ (bạn hãy tự làm).
 
-![Hình 31: Hình hộp đứng đáy thoi ngoại tiếp tứ diện có hai cạnh đối 6 cm, 8 cm và bốn cạnh còn lại 13 cm](public/kvant/1972-11/figures/scan-0057.jpg)
+![Hình 31: Hình hộp đứng đáy thoi ngoại tiếp tứ diện có hai cạnh đối 6 cm, 8 cm và bốn cạnh còn lại 13 cm](/public/kvant/1972-11/figures/scan-0057.jpg)
 
 Định lý sau đây là cơ sở của phương pháp đại số để giải các bài toán xác định khoảng cách giữa hai đường thẳng chéo nhau.
 
@@ -1522,7 +1522,7 @@ Từ (1) và (2) suy ra ngay:
 
 $$A_1A_2 : A_2A_3 = B_1B_2 : B_2B_3.$$
 
-![Hình 32: Hình chiếu vuông góc của đường thẳng a lên mặt phẳng alpha chứa đường thẳng b và các đường vuông góc A1B1, A2B2, A3B3](public/kvant/1972-11/figures/scan-0058.jpg)
+![Hình 32: Hình chiếu vuông góc của đường thẳng a lên mặt phẳng alpha chứa đường thẳng b và các đường vuông góc A1B1, A2B2, A3B3](/public/kvant/1972-11/figures/scan-0058.jpg)
 
 **Ví dụ 7.** *Đáy hình chóp $$SABC$$ là tam giác vuông $$ABC$$ với cạnh huyền $$AB = c$$ và góc nhọn $$BAC$$ bằng $$30^\circ$$. Mặt bên đi qua cạnh góc vuông $$AC$$ vuông góc với mặt phẳng đáy, còn hai mặt bên còn lại hợp với đáy cùng một góc $$30^\circ$$. Xác định khoảng cách giữa $$SB$$ và $$AC$$.*
 
@@ -1540,7 +1540,7 @@ Do đó
 
 $$\frac{OC}{SB} = \frac{c\sqrt{3}}{6} : \frac{c\sqrt{13}}{6} = \sqrt{\frac{3}{13}}.$$
 
-![Hình 33: Hình chóp SABC với khoảng cách PQ giữa SB và AC](public/kvant/1972-11/figures/scan-0058.jpg)
+![Hình 33: Hình chóp SABC với khoảng cách PQ giữa SB và AC](/public/kvant/1972-11/figures/scan-0058.jpg)
 
 Từ điểm $$P$$ tùy ý lấy trên $$SB$$, hạ đường vuông góc $$PQ$$ xuống $$AC$$; khi đó hình chiếu của $$PB$$ lên $$AC$$ là $$QC$$. Theo Định lý 3, $$OC : SB = QC : PB$$, từ đó $$\dfrac{QC}{PB} = \sqrt{\dfrac{3}{13}}$$; đặt $$QC = x\sqrt{3}$$, $$PB = x\sqrt{13}$$. Áp dụng định lý côsin cho tam giác $$CPB$$:
 
@@ -1713,7 +1713,7 @@ Chúng tôi hy vọng rằng những mối liên hệ toán học đã thiết l
 
 *S. Belkin, V. Shvarts*
 
-![Hình 34: Ảnh chụp đội tuyển Liên Xô tại Kỳ thi Olympic Toán học Quốc tế lần thứ XIV](public/kvant/1972-11/figures/scan-0061.jpg)
+![Hình 34: Ảnh chụp đội tuyển Liên Xô tại Kỳ thi Olympic Toán học Quốc tế lần thứ XIV](/public/kvant/1972-11/figures/scan-0061.jpg)
 
 *Đội tuyển Liên Xô tại Kỳ thi Olympic Toán học Quốc tế lần thứ XIV. Hàng ngồi từ trái sang phải: Sergey Belkin (bằng khen hạng nhì), Vladimir Burkov (bằng khen hạng nhất), Andrey Golberg (bằng khen hạng nhì), Yury Kolmakov (bằng khen hạng ba); hàng đứng: Sergey Konyagin (bằng khen hạng nhất), Aleksandr Merkuryev (bằng khen hạng nhì), phiên dịch của đội, Aleksandr Shapovalov (bằng khen hạng ba), Vladimir Shvarts (bằng khen hạng nhì).*
 
@@ -1728,7 +1728,7 @@ Câu trả lời cho câu hỏi này được cuốn sách «Vật lý trong b�
 
 *(\*) H. Rachlis, Vật lý trong bồn tắm (Физика в ванне), Moskva, «Mir», 1972, 96 tr., giá 23 kopeck.*
 
-![Hình 35: Bìa cuốn sách Vật lý trong bồn tắm của H. Rachlis](public/kvant/1972-11/figures/scan-0062.jpg)
+![Hình 35: Bìa cuốn sách Vật lý trong bồn tắm của H. Rachlis](/public/kvant/1972-11/figures/scan-0062.jpg)
 
 Trong số tạp chí này, ở mục «Phòng thí nghiệm của Kvant», chúng tôi đăng một chương trong cuốn sách của Rachlis. Đọc xong, bạn sẽ tin rằng các thí nghiệm được mô tả đều vừa tầm với mọi người.
 
@@ -1763,7 +1763,7 @@ Có thể với một số bạn đọc, các thí nghiệm trong sách Rachlis 
 ## Những con tem tưởng niệm Leonhard Euler {#bai-16}
 *A. V. Altykis · Góc người sưu tập (Уголок коллекционера) · Trang 62*
 
-![Hình 36: Bốn con tem kỷ niệm Leonhard Euler của CHDC Đức, Liên Xô và Thụy Sĩ](public/kvant/1972-11/figures/scan-0063.jpg)
+![Hình 36: Bốn con tem kỷ niệm Leonhard Euler của CHDC Đức, Liên Xô và Thụy Sĩ](/public/kvant/1972-11/figures/scan-0063.jpg)
 
 Leonhard Euler (1707–1783) là nhà toán học và cơ học vĩ đại nhất, sung sức nhất của thế kỷ XVIII. Các nghiên cứu của ông bao quát mọi lĩnh vực của toán học và ứng dụng. Song song với toán học, lĩnh vực sáng tạo chính của ông là cơ học. Vô số định lý, công thức và phương pháp đã làm bất tử tên tuổi Euler. Trong cuộc đời mình, ông đã viết khoảng 800 công trình nền tảng. Trong số các tác phẩm của ông có không ít công trình về thiên văn học, quang học, tính toán cấu tạo tối ưu cho kính thiên văn, kính hiển vi và thậm chí cả kính đeo mắt thông thường (xem bài viết ở tr. 31–33).
 
@@ -1796,7 +1796,7 @@ Nhờ Hình 2, dễ dàng chứng minh điều kiện này cũng là điều ki�
 
 b) Đáp số không đổi: $$n$$ là mọi số chia hết cho $$4$$.
 
-![Hình 37: Hình 1 và Hình 2 minh họa cách lát bảng hình chữ nhật trong mục Bàn cờ kẻ ô và polymino](public/kvant/1972-11/figures/scan-0064.jpg)
+![Hình 37: Hình 1 và Hình 2 minh họa cách lát bảng hình chữ nhật trong mục Bàn cờ kẻ ô và polymino](/public/kvant/1972-11/figures/scan-0064.jpg)
 
 **5.** a) **Đáp số:** ít nhất một trong hai số $$m, n$$ chia hết cho $$k$$. *(Hướng dẫn: để giải bài toán có thể dùng bất kỳ phương pháp nào được sử dụng trong bài viết khi giải bài 1.)*
 
@@ -1867,7 +1867,7 @@ Bài thứ sáu mang tính tính toán. Có thể giải bằng cách tính kho�
 
 ### Về «Các bài toán» đăng trên «Kvant» № 10 (tr. 30)
 
-![Hình 38: Hình 1, Hình 2, Hình 3 minh họa cách chia đoạn thẳng thành 2 phần, thành n phần và tìm điểm chia tỉ lệ bằng khối tâm](public/kvant/1972-11/figures/scan-0065.jpg)
+![Hình 38: Hình 1, Hình 2, Hình 3 minh họa cách chia đoạn thẳng thành 2 phần, thành n phần và tìm điểm chia tỉ lệ bằng khối tâm](/public/kvant/1972-11/figures/scan-0065.jpg)
 
 **1.** $$n = 36$$.
 
@@ -1890,7 +1890,7 @@ Dorofey Martyanych có thể mời năm vị khách: Nikodim Gavrilovich, Kleopa
 ## «Kvant» dành cho học sinh nhỏ tuổi {#bai-18}
 *Ban biên tập · «Квант» для младших школьников · Bìa 3*
 
-![Hình 39: Các hình minh họa cho mục Kvant dành cho học sinh nhỏ tuổi](public/kvant/1972-11/figures/scan-0066.jpg)
+![Hình 39: Các hình minh họa cho mục Kvant dành cho học sinh nhỏ tuổi](/public/kvant/1972-11/figures/scan-0066.jpg)
 
 **1.** 9 quyển sách giống nhau có giá 11 rúp và một số kopeck, còn 13 quyển sách như thế có giá 15 rúp và một số kopeck. Hỏi một quyển sách giá bao nhiêu?
 
@@ -1911,7 +1911,7 @@ Dorofey Martyanych có thể mời năm vị khách: Nikodim Gavrilovich, Kleopa
 
 **КВАНТ 11**
 
-![Hình 40: Ảnh chụp mô hình hai mặt của Huy chương mới của Viện Hàn lâm Khoa học Liên Xô trao cho sinh viên](public/kvant/1972-11/figures/scan-0067.jpg)
+![Hình 40: Ảnh chụp mô hình hai mặt của Huy chương mới của Viện Hàn lâm Khoa học Liên Xô trao cho sinh viên](/public/kvant/1972-11/figures/scan-0067.jpg)
 
 *(Chữ trên huy chương: «АКАДЕМИЯ НАУК СССР» — Viện Hàn lâm Khoa học Liên Xô; «ЗА ЛУЧШУЮ СТУДЕНЧЕСКУЮ НАУЧНУЮ РАБОТУ» — Vì công trình nghiên cứu khoa học xuất sắc của sinh viên.)*
 

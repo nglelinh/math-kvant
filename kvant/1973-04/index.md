@@ -118,7 +118,7 @@ Nhà xuất bản «Nauka» · Tổng ban biên tập văn học vật lý – t
 
 *A. G. Netuzhilin · Chuyên mục chung · Trang 2–7*
 
-![Hình 1: Chân dung Konstantin Eduardovich Tsiolkovsky (1857–1935)](public/kvant/1973-04/figures/scan-0003.jpg)
+![Hình 1: Chân dung Konstantin Eduardovich Tsiolkovsky (1857–1935)](/public/kvant/1973-04/figures/scan-0003.jpg)
 
 *Konstantin Eduardovich Tsiolkovsky (1857–1935).*
 
@@ -144,41 +144,41 @@ Về Kaluga, tới ngôi nhà gỗ khiêm tốn bên bờ sông Oka, người đ
 
 Vài ngày trước khi qua đời, K. E. Tsiolkovsky đã gửi một bức thư lên Ban Chấp hành Trung ương Đảng Cộng sản (Bolshevik) toàn Liên bang, trong đó ông viết: «Toàn bộ công trình của tôi về hàng không, du hành tên lửa và giao thông liên hành tinh, tôi xin trao lại cho Đảng Bolshevik và chính quyền Xô viết — những người lãnh đạo chân chính của sự tiến bộ văn hóa nhân loại. Tôi tin tưởng rằng họ sẽ hoàn thành thắng lợi những công trình này.» Khoa học và kỹ thuật Xô viết, các nhà bác học Xô viết đang thực hiện thắng lợi di chúc của Tsiolkovsky. Vào Ngày Du hành vũ trụ, nhân dân Xô viết với lòng biết ơn sâu sắc luôn tưởng nhớ nhà bác học Nga vĩ đại.
 
-![Hình 2: Ngôi nhà ở Kaluga nơi K. E. Tsiolkovsky sống gần 30 năm, chụp tháng 5 năm 1932](public/kvant/1973-04/figures/scan-0005.jpg)
+![Hình 2: Ngôi nhà ở Kaluga nơi K. E. Tsiolkovsky sống gần 30 năm, chụp tháng 5 năm 1932](/public/kvant/1973-04/figures/scan-0005.jpg)
 
 *Trong bức ảnh chụp tháng 5 năm 1932 là ngôi nhà nơi Konstantin Eduardovich đã sống gần 30 năm. Hiện nay nơi đây là nhà lưu niệm bảo tàng K. E. Tsiolkovsky.*
 
-![Hình 3: K. E. Tsiolkovsky bên gia đình trong vườn nhà ở Kaluga, tháng 5 năm 1932](public/kvant/1973-04/figures/scan-0005.jpg)
+![Hình 3: K. E. Tsiolkovsky bên gia đình trong vườn nhà ở Kaluga, tháng 5 năm 1932](/public/kvant/1973-04/figures/scan-0005.jpg)
 
 *Konstantin Eduardovich bên gia đình mình. Ảnh chụp tháng 5 năm 1932 trong khu vườn nhà K. E. Tsiolkovsky ở Kaluga.*
 
-![Hình 4: K. E. Tsiolkovsky lúc 5–6 tuổi](public/kvant/1973-04/figures/scan-0005.jpg)
+![Hình 4: K. E. Tsiolkovsky lúc 5–6 tuổi](/public/kvant/1973-04/figures/scan-0005.jpg)
 
 *K. E. Tsiolkovsky lúc 5–6 tuổi.*
 
-![Hình 5: K. E. Tsiolkovsky trong phòng làm việc, tháng 4 năm 1930](public/kvant/1973-04/figures/scan-0005.jpg)
+![Hình 5: K. E. Tsiolkovsky trong phòng làm việc, tháng 4 năm 1930](/public/kvant/1973-04/figures/scan-0005.jpg)
 
 *K. E. Tsiolkovsky trong phòng làm việc của mình. Tháng 4 năm 1930.*
 
-![Hình 6: K. E. Tsiolkovsky bên các mô hình khinh khí cầu kim loại, mùa hè năm 1914](public/kvant/1973-04/figures/scan-0006.jpg)
+![Hình 6: K. E. Tsiolkovsky bên các mô hình khinh khí cầu kim loại, mùa hè năm 1914](/public/kvant/1973-04/figures/scan-0006.jpg)
 
 *Năm 1887, K. E. Tsiolkovsky trình bày báo cáo về những nguyên lý cơ bản của việc chế tạo và bay của khí cầu hoàn toàn bằng kim loại tại Hội Những người yêu Khoa học Tự nhiên Moskva. Trong số những người lắng nghe báo cáo có các giáo sư N. E. Zhukovsky và A. G. Stoletov. Trong ảnh, K. E. Tsiolkovsky đứng bên các mô hình khinh khí cầu kim loại — một trong những phát minh lớn đầu tiên của ông. Bức ảnh này được chính Konstantin Eduardovich chụp vào mùa hè năm 1914 trong vườn nhà Tsiolkovsky.*
 
-![Hình 7: Cận cảnh lớp vỏ kim loại lượn sóng của mô hình khinh khí cầu Tsiolkovsky](public/kvant/1973-04/figures/scan-0006.jpg)
+![Hình 7: Cận cảnh lớp vỏ kim loại lượn sóng của mô hình khinh khí cầu Tsiolkovsky](/public/kvant/1973-04/figures/scan-0006.jpg)
 
-![Hình 8: K. E. Tsiolkovsky xem tạp chí Mũi tên đỏ do D. Burliuk gửi, tháng 5 năm 1932](public/kvant/1973-04/figures/scan-0006.jpg)
+![Hình 8: K. E. Tsiolkovsky xem tạp chí Mũi tên đỏ do D. Burliuk gửi, tháng 5 năm 1932](/public/kvant/1973-04/figures/scan-0006.jpg)
 
 *K. E. Tsiolkovsky duy trì một lượng thư từ trao đổi rất rộng lớn. Người trao đổi thư với ông có cả các học sinh nhỏ tuổi, các nhà bác học uyên bác lẫn các nhà văn nổi tiếng. Trong bức ảnh chụp tháng 5 năm 1932, K. E. Tsiolkovsky đang xem tạp chí «Mũi tên đỏ» («Krasnaya strela») do người bạn của Mayakovsky là nhà thơ, họa sĩ D. Burliuk gửi tặng. Tạp chí tiến bộ này do D. Burliuk xuất bản tại Mỹ vào thập niên 30, phản ánh chân thực đời sống của nước Nga Xô viết. Trong số tạp chí gửi tặng có đăng các tư liệu về Tsiolkovsky.*
 
-![Hình 9: K. E. Tsiolkovsky làm việc trên chiếc ghế bành cũ với tấm bảng nhỏ](public/kvant/1973-04/figures/scan-0007.jpg)
+![Hình 9: K. E. Tsiolkovsky làm việc trên chiếc ghế bành cũ với tấm bảng nhỏ](/public/kvant/1973-04/figures/scan-0007.jpg)
 
 *Konstantin Eduardovich thích làm việc khi ngồi trong chiếc ghế bành cũ êm ái, dùng một tấm bảng nhỏ thay cho bàn. Ông viết bằng bút chì đen thường, hay viết trên vở học sinh. Trên tường là chiếc đồng hồ bỏ túi yêu thích của K. E. Tsiolkovsky, dùng làm đồng hồ bấm giờ trong các thí nghiệm.*
 
-![Hình 10: K. E. Tsiolkovsky trong xưởng cùng K. N. Altaisky cạnh máy tiện đạp chân](public/kvant/1973-04/figures/scan-0007.jpg)
+![Hình 10: K. E. Tsiolkovsky trong xưởng cùng K. N. Altaisky cạnh máy tiện đạp chân](/public/kvant/1973-04/figures/scan-0007.jpg)
 
 *K. E. Tsiolkovsky trong xưởng làm việc của mình, bên cạnh là K. N. Altaisky, thư ký tòa soạn báo «Kommuna» tỉnh Kaluga. Xưởng của nhà bác học nằm ngay trong nhà ông, cạnh phòng làm việc. Bên cửa sổ là chiếc máy tiện đạp chân mà K. E. Tsiolkovsky thường làm việc.*
 
-![Hình 11: K. E. Tsiolkovsky tiếp khách với ống trợ thính tự chế và tấm bảng giấy trên đầu gối](public/kvant/1973-04/figures/scan-0008.jpg)
+![Hình 11: K. E. Tsiolkovsky tiếp khách với ống trợ thính tự chế và tấm bảng giấy trên đầu gối](/public/kvant/1973-04/figures/scan-0008.jpg)
 
 *Ngay từ năm chín tuổi, do biến chứng sau bệnh tinh hồng nhiệt, K. E. Tsiolkovsky bị mất thính lực. Qua năm tháng, bệnh tình tiến triển nặng dần, và Konstantin Eduardovich buộc phải dùng một chiếc ống trợ thính tự tay làm lấy. Khi tiếp khách, ông đề nghị nói chuyện không cần nâng giọng, vì chiếc loa này khuếch đại âm thanh rất tốt. Trong bức ảnh này — Konstantin Eduardovich Tsiolkovsky khi đang tiếp khách. Trên đầu gối ông là tấm bảng có đặt giấy. Tsiolkovsky thích minh họa lời nói của mình khi trò chuyện bằng hình vẽ, bản vẽ kỹ thuật, phép tính. Ở hậu cảnh trên sàn nhà có thể thấy các bó tập sách của Tsiolkovsky mới nhận về từ nhà in. Sau đây là tên một số công trình của ông:*
 - *«Cơ học của cơ thể động vật» (1885),*
@@ -188,7 +188,7 @@ Vài ngày trước khi qua đời, K. E. Tsiolkovsky đã gửi một bức th�
 - *«Áp suất lên mặt phẳng khi nó chuyển động thẳng góc trong không khí» (1929),*
 - *«Stratoplan bán phản lực» (1932).*
 
-![Hình 12: K. E. Tsiolkovsky trong phòng làm việc bên giá sách và bản thảo](public/kvant/1973-04/figures/scan-0008.jpg)
+![Hình 12: K. E. Tsiolkovsky trong phòng làm việc bên giá sách và bản thảo](/public/kvant/1973-04/figures/scan-0008.jpg)
 
 *K. E. Tsiolkovsky trong phòng làm việc của mình bên giá đựng bản thảo và sách.*
 
@@ -196,7 +196,7 @@ Vài ngày trước khi qua đời, K. E. Tsiolkovsky đã gửi một bức th�
 
 *M. L. Smolyansky · Chuyên mục chung · Trang 8–11*
 
-![Hình 13: Chân dung viện sĩ Andrei Nikolaevich Kolmogorov](public/kvant/1973-04/figures/scan-0009.jpg)
+![Hình 13: Chân dung viện sĩ Andrei Nikolaevich Kolmogorov](/public/kvant/1973-04/figures/scan-0009.jpg)
 
 Ngày 25 tháng 4 năm 1973 là dịp kỷ niệm bảy mươi năm ngày sinh của một trong những nhà toán học kiệt xuất nhất thời đại — Anh hùng Lao động Xã hội chủ nghĩa, viện sĩ Andrei Nikolaevich Kolmogorov.
 
@@ -224,13 +224,13 @@ Những độc giả cảm thấy đủ khả năng tìm hiểu phần nào nộ
 
 Song song với hoạt động khoa học đồ sộ và phong phú, Andrei Nikolaevich dành rất nhiều thời gian cho việc làm việc với các học trò của mình.
 
-![Hình 14: A. N. Kolmogorov bên bảng đen trong buổi giảng bài](public/kvant/1973-04/figures/scan-0010.jpg)
+![Hình 14: A. N. Kolmogorov bên bảng đen trong buổi giảng bài](/public/kvant/1973-04/figures/scan-0010.jpg)
 
 Khó có thể liệt kê hết mọi học trò của A. N. Kolmogorov trong một bài báo nhỏ. Trong số đó có A. I. Maltsev, người được A. N. Kolmogorov truyền cảm hứng đến với logic toán học, về sau trở thành một trong những nhà đại số lớn nhất; M. D. Millionshchikov, người dưới sự hướng dẫn của A. N. Kolmogorov nghiên cứu chuyển động rối, sau đó chuyển sang các vấn đề khác của cơ học và vật lý; A. M. Obukhov, nổi tiếng khi cùng Kolmogorov xây dựng quan niệm mới về cấu trúc «địa phương» của dòng chảy rối, và sau đó trở thành chuyên gia hàng đầu Liên Xô về cơ học chuyển động khí quyển; S. M. Nikolsky, khởi đầu với các công trình về lý thuyết xấp xỉ hàm một biến gắn liền với nghiên cứu của Kolmogorov, và về sau trở thành chuyên gia lớn về các vấn đề liên quan đến hàm nhiều biến; B. V. Gnedenko, Yu. V. Prokhorov, S. Kh. Sirazhdinov — những nhà nghiên cứu hàng đầu của Liên Xô về lý thuyết xác suất, chuyên ngành chính của A. N. Kolmogorov trong toán học.
 
 Các nhà toán học làm công tác nghiên cứu khoa học dành tương đối ít thời gian trong phòng làm việc của các viện nghiên cứu; sự trao đổi khoa học giữa họ diễn ra cả ở nhà, khi đi dạo, trong kỳ nghỉ và cả trong các chuyến du lịch dã ngoại. A. N. Kolmogorov đã đi hàng nghìn kilômét trên thuyền buồm, thuyền chèo và thuyền kayak cùng người bạn thân nhất của mình là viện sĩ P. S. Aleksandrov, và với các học trò thuộc nhiều thế hệ khác nhau.
 
-![Hình 15: A. N. Kolmogorov chèo thuyền kayak](public/kvant/1973-04/figures/scan-0011.jpg)
+![Hình 15: A. N. Kolmogorov chèo thuyền kayak](/public/kvant/1973-04/figures/scan-0011.jpg)
 
 Các vấn đề sư phạm chiếm một vị trí hết sức quan trọng trong cuộc đời A. N. Kolmogorov. Ông không thể hình dung sự sáng tạo của mình tách rời khỏi việc tuyển chọn và đào tạo học trò, truyền lại cho họ kiến thức và ý tưởng khoa học. Đối với ông, việc làm việc với tuổi trẻ, xây dựng các trường phái và hướng nghiên cứu khoa học là một phần tự nhiên và không thể tách rời của chính công trình nghiên cứu khoa học của ông. Những vấn đề về đào tạo thế hệ kế cận, lựa chọn những điều kiện trong đó năng lực toán học không bị kìm hãm mà được khích lệ phát triển, luôn làm Andrei Nikolaevich trăn trở, và ông đã dành nhiều bài nói và bài viết cho vấn đề quan trọng này. Gắn liền với điều đó là sự tham gia tích cực của ông trong việc tổ chức các kỳ thi olympic toán học phổ thông, nói chuyện với học sinh về các tư tưởng và thành tựu của khoa học toán học. Cuốn sách nhỏ nổi tiếng của A. N. Kolmogorov dành cho học sinh và giáo viên *«Về nghề toán học»*, đã qua nhiều lần tái bản với số lượng in lên tới nhiều vạn bản, cũng nói về điều này.
 
@@ -418,7 +418,7 @@ Urani tự nhiên gồm ba loại nguyên tử có khối lượng khác nhau �
 
 Ta hãy lần theo chuỗi biến đổi phóng xạ của đồng vị $${}^{238}\text{U}$$ (hình 1).
 
-![Hình 16: Chuỗi biến đổi phóng xạ chính của đồng vị urani-238 theo số nơtron và số proton](public/kvant/1973-04/figures/scan-0021.jpg)
+![Hình 16: Chuỗi biến đổi phóng xạ chính của đồng vị urani-238 theo số nơtron và số proton](/public/kvant/1973-04/figures/scan-0021.jpg)
 
 *Hình 1. Chuỗi biến đổi phóng xạ chính của urani. Trên trục hoành đặt số nơtron trong hạt nhân, còn trên trục tung — số proton (số hiệu nguyên tử của nguyên tố). Các mũi tên hướng xuống tương ứng với quá trình phân rã $$\alpha$$. Trong quá trình này, hạt nhân nguyên tử phóng ra một hạt nhân heli nhanh (hạt $$\alpha$$), mất đi hai proton và hai nơtron. Các mũi tên hướng lên biểu thị phân rã $$\beta$$. Trong quá trình này, một nơtron trong hạt nhân trở thành proton và số hiệu nguyên tử tăng thêm một đơn vị.*
 
@@ -457,7 +457,7 @@ Về sau, các giá trị tuổi chính xác hơn đã thu được không chỉ
 
 Trong kali tự nhiên có chứa một lượng nhỏ đồng vị phóng xạ $${}^{40}\text{K}$$ với chu kỳ bán rã 1,3 tỷ năm. Thông thường hạt nhân $${}^{40}\text{K}$$ phát ra một electron và biến thành canxi. Không thể phân biệt canxi phóng xạ sinh tích lũy trong đá với canxi nguyên thủy. Tuy nhiên chỉ có $$89\%$$ đồng vị $${}^{40}\text{K}$$ phân rã theo cách đó, còn $$11\%$$ phân rã theo con đường khác, trải qua cái mà các nhà vật lý gọi là bắt electron $$K$$. Quá trình bắt $$K$$ là việc hạt nhân nguyên tử bắt giữ một electron trên quỹ đạo và trở thành hạt nhân của nguyên tố có số hiệu nguyên tử nhỏ hơn một đơn vị. Như vậy, $${}_{19}^{40}\text{K}$$ biến thành đồng vị argon $${}_{18}^{40}\text{Ar}$$ (hình 2).
 
-![Hình 17: Sơ đồ phân rã phóng xạ của đồng vị kali-40 thành argon-40 và canxi-40](public/kvant/1973-04/figures/scan-0023.jpg)
+![Hình 17: Sơ đồ phân rã phóng xạ của đồng vị kali-40 thành argon-40 và canxi-40](/public/kvant/1973-04/figures/scan-0023.jpg)
 
 *Hình 2. Sự phân rã phóng xạ của đồng vị $${}^{40}\text{K}$$.*
 
@@ -501,29 +501,29 @@ Rõ ràng chỉ cần dựng một hình có diện tích nhỏ, bên trong đó
 
 Phép quay đoạn thẳng độ dài $$1$$ một góc $$60^\circ$$ có thể thực hiện bên trong một tam giác đều có chiều cao $$1$$ (hình 2). Bây giờ ta cắt tam giác này theo đường cao thành hai phần và đặt chồng hai phần đó lên nhau. Bên trong hình thu được (hình 3), ta có thể quay đoạn thẳng $$AB$$ về vị trí $$AC$$; ngoài ra, đoạn thẳng $$DE$$ song song với $$AC$$ có thể quay về vị trí $$DF$$.
 
-![Hình 18: Đoạn thẳng độ dài 1 quay trọn một vòng trong hình tròn đường kính 1](public/kvant/1973-04/figures/scan-0025.jpg)
+![Hình 18: Đoạn thẳng độ dài 1 quay trọn một vòng trong hình tròn đường kính 1](/public/kvant/1973-04/figures/scan-0025.jpg)
 
 *Hình 1.*
 
-![Hình 19: Đoạn thẳng độ dài 1 quay góc 60 độ trong tam giác đều có chiều cao 1](public/kvant/1973-04/figures/scan-0025.jpg)
+![Hình 19: Đoạn thẳng độ dài 1 quay góc 60 độ trong tam giác đều có chiều cao 1](/public/kvant/1973-04/figures/scan-0025.jpg)
 
 *Hình 2.*
 
-![Hình 20: Cắt tam giác đều theo đường cao thành hai phần và đặt chồng lên nhau](public/kvant/1973-04/figures/scan-0025.jpg)
+![Hình 20: Cắt tam giác đều theo đường cao thành hai phần và đặt chồng lên nhau](/public/kvant/1973-04/figures/scan-0025.jpg)
 
 *Hình 3.*
 
 Nhưng không thể chuyển đoạn thẳng $$AB$$ về vị trí $$DF$$ ngay trong hình này: có thể quay đoạn thẳng về vị trí $$AC$$, nhưng không thể «nhảy» sang vị trí $$DE$$! Tuy nhiên ta có thể làm như sau. Thêm vào hình vẽ ở hình 3 các đoạn thẳng $$AH$$, $$DH$$ và một hình quạt bán kính $$1$$ tâm $$H$$ như trên hình 4. Trong hình thu được, ta đã có thể quay đoạn thẳng từ vị trí $$AB$$ sang vị trí $$DF$$: cần tịnh tiến đoạn thẳng từ vị trí $$AC'$$ dọc theo $$AH$$ tới vị trí $$HK$$, rồi quay nó trong hình quạt tới vị trí $$HL$$, sau đó tịnh tiến dọc theo $$HD$$ tới vị trí $$DE$$.
 
-![Hình 21: Thêm các đoạn thẳng AH, DH và hình quạt tâm H bán kính 1 vào hình 3](public/kvant/1973-04/figures/scan-0026.jpg)
+![Hình 21: Thêm các đoạn thẳng AH, DH và hình quạt tâm H bán kính 1 vào hình 3](/public/kvant/1973-04/figures/scan-0026.jpg)
 
 *Hình 4.*
 
-![Hình 22: Chia tam giác đều thành 4 phần bằng các đoạn thẳng từ đỉnh](public/kvant/1973-04/figures/scan-0026.jpg)
+![Hình 22: Chia tam giác đều thành 4 phần bằng các đoạn thẳng từ đỉnh](/public/kvant/1973-04/figures/scan-0026.jpg)
 
 *Hình 5.*
 
-![Hình 23: Tịnh tiến song song 4 phần của tam giác đều để chúng chồng lên nhau](public/kvant/1973-04/figures/scan-0026.jpg)
+![Hình 23: Tịnh tiến song song 4 phần của tam giác đều để chúng chồng lên nhau](/public/kvant/1973-04/figures/scan-0026.jpg)
 
 *Hình 6.*
 
@@ -531,7 +531,7 @@ Kết quả ta nhận được gì? Diện tích hình ở hình 3 nhỏ hơn đ
 
 Còn nếu ta cắt tam giác đều không phải làm hai mà làm bốn phần (hình 5) thì sao? Khi đó, thực hiện các phép tịnh tiến song song các phần này (để chúng chồng lên nhau), ta thu được một hình (hình 6), trong đó có thể quay đoạn thẳng độ dài $$1$$ một góc $$15^\circ$$, sau đó «nhảy» sang vị trí song song rồi quay tiếp $$15^\circ$$ nữa, rồi lại tiếp và tiếp $$15^\circ$$ nữa. Và vì đoạn thẳng của chúng ta không được phép «nhảy», ta phải giống như trên hình 4, thêm các đoạn thẳng và các hình quạt (hình 7). Trong hình vẽ ở hình 7, đoạn thẳng độ dài $$1$$ khi chuyển động liên tục có thể quay được một góc $$60^\circ$$. Đồng thời tổng diện tích các hình quạt được thêm vào có thể làm nhỏ tùy ý (chỉ cần chọn các điểm $$H_1, H_2, H_3$$ đủ xa). Trong khi đó diện tích của hình trên hình 6 nhỏ hơn đáng kể so với diện tích tam giác đều ban đầu, vì bốn phần mà tam giác bị cắt ra chồng lên nhau nhiều lần.
 
-![Hình 24: Thêm các đoạn thẳng và hình quạt với tâm H1, H2, H3 để quay liên tục 60 độ](public/kvant/1973-04/figures/scan-0027.jpg)
+![Hình 24: Thêm các đoạn thẳng và hình quạt với tâm H1, H2, H3 để quay liên tục 60 độ](/public/kvant/1973-04/figures/scan-0027.jpg)
 
 *Hình 7.*
 
@@ -543,15 +543,15 @@ Lấy một số tự nhiên $$m$$ tùy ý và chia cạnh đáy của tam giác
 
 Xét hai nêm kề nhau. Đường thẳng $$l_1$$ cắt trên chúng hai đoạn thẳng bằng nhau. Ta dịch chuyển hai nêm này sao cho hai đoạn thẳng ấy «chồng khít» (nhảy qua) lên nhau (hình 9), và «dán» hai nêm này lại, tức là coi hình thu được từ hai nêm này như một khối thống nhất trong tất cả các phép tịnh tiến song song về sau. Ta thực hiện phép dán như vậy đối với mỗi cặp hai nêm kề nhau: dán nêm thứ 1 với thứ 2, thứ 3 với thứ 4, ..., thứ $$(2^m - 1)$$ với thứ $$2^m$$.
 
-![Hình 25: Chia đáy tam giác đều thành 2 mũ m phần tạo thành các nêm và các đường thẳng l1 đến l m trừ 1](public/kvant/1973-04/figures/scan-0027.jpg)
+![Hình 25: Chia đáy tam giác đều thành 2 mũ m phần tạo thành các nêm và các đường thẳng l1 đến l m trừ 1](/public/kvant/1973-04/figures/scan-0027.jpg)
 
 *Hình 8.*
 
-![Hình 26: Dịch chuyển hai nêm kề nhau dọc theo đường thẳng l1](public/kvant/1973-04/figures/scan-0027.jpg)
+![Hình 26: Dịch chuyển hai nêm kề nhau dọc theo đường thẳng l1](/public/kvant/1973-04/figures/scan-0027.jpg)
 
 *Hình 9.*
 
-![Hình 27: Tam giác đều nhỏ Delta 1 bị cắt bởi đường thẳng l1 có chiều cao 1 trên m và đáy a trên m](public/kvant/1973-04/figures/scan-0027.jpg)
+![Hình 27: Tam giác đều nhỏ Delta 1 bị cắt bởi đường thẳng l1 có chiều cao 1 trên m và đáy a trên m](/public/kvant/1973-04/figures/scan-0027.jpg)
 
 *Hình 10.*
 
@@ -567,11 +567,11 @@ $$m \cdot 2S_1 = 2m \cdot \frac{a}{2m^2} = \frac{a}{m} = \frac{2}{\sqrt{3}\,m} <
 
 Bây giờ rõ ràng bằng cách chọn $$m$$ đủ lớn, ta có thể làm cho diện tích này nhỏ tùy ý. Chứng minh đã kết thúc!
 
-![Hình 28: Dịch chuyển các nêm mới tạo thành tam giác đều có chiều cao 1 trừ 1 trên m](public/kvant/1973-04/figures/scan-0028.jpg)
+![Hình 28: Dịch chuyển các nêm mới tạo thành tam giác đều có chiều cao 1 trừ 1 trên m](/public/kvant/1973-04/figures/scan-0028.jpg)
 
 *Hình 11.*
 
-![Hình 29: Minh họa hình lồi chứa trọn đoạn thẳng AB](public/kvant/1973-04/figures/scan-0028.jpg)
+![Hình 29: Minh họa hình lồi chứa trọn đoạn thẳng AB](/public/kvant/1973-04/figures/scan-0028.jpg)
 
 *Hình 12.*
 
@@ -583,11 +583,11 @@ Có vẻ hoàn toàn tự nhiên khi giả định rằng ở hình có diện t
 
 Trước hết nảy sinh câu hỏi: một hình có chiều rộng bằng $$1$$ theo mọi phương là hình gì? Người ta thường trả lời rằng hình như vậy chỉ có thể là hình tròn đường kính $$1$$. Nhưng điều đó sai! Tồn tại vô số hình khác nhau có chiều rộng bằng $$1$$ theo mọi phương; chúng được gọi là *hình có chiều rộng không đổi $$1$$*. Trên hình 14 chỉ ra hai hình như vậy. Cả hai đều được giới hạn bởi các cung tròn bán kính $$1$$. Trong hai đường thẳng tựa song song, một đường đi qua điểm góc, còn đường kia tiếp xúc với cung tròn, và khoảng cách giữa hai đường thẳng này bằng $$1$$. Hình đầu tiên trên hình 14 có một tên gọi đặc biệt: *tam giác Reuleaux* (mang tên nhà cơ học đầu tiên quan tâm tới các tính chất của hình này và tìm cách dùng nó khi thiết kế cơ cấu máy).
 
-![Hình 30: Hai đường thẳng tựa song song l1 và l2 kẹp hình F](public/kvant/1973-04/figures/scan-0029.jpg)
+![Hình 30: Hai đường thẳng tựa song song l1 và l2 kẹp hình F](/public/kvant/1973-04/figures/scan-0029.jpg)
 
 *Hình 13.*
 
-![Hình 31: Tam giác Reuleaux và ngũ giác cong đều có chiều rộng không đổi bằng 1](public/kvant/1973-04/figures/scan-0029.jpg)
+![Hình 31: Tam giác Reuleaux và ngũ giác cong đều có chiều rộng không đổi bằng 1](/public/kvant/1973-04/figures/scan-0029.jpg)
 
 *Hình 14.*
 
@@ -629,29 +629,29 @@ Trong thực hành, để giải bài toán Pothenot người ta sử dụng cá
 
 [^4]: Lời giải giải tích đầu tiên được đưa ra năm 1616 bởi nhà thiên văn và toán học người Hà Lan W. Snellius (1580–1626), sau đó vào năm 1692 nhà toán học người Pháp L. Pothenot (1660–1732) đề xuất một lời giải hay hơn, chính điều đó là lý do người ta đặt tên bài toán theo tên ông.
 
-![Hình 32: Lời giải hình học bài toán Pothenot bằng hai đường tròn chứa góc alpha và beta](public/kvant/1973-04/figures/scan-0031.jpg)
+![Hình 32: Lời giải hình học bài toán Pothenot bằng hai đường tròn chứa góc alpha và beta](/public/kvant/1973-04/figures/scan-0031.jpg)
 
 *Hình 1.*
 
-![Hình 33: Trường hợp ngoại lệ khi bốn điểm A, B, C, M cùng nằm trên một đường tròn](public/kvant/1973-04/figures/scan-0031.jpg)
+![Hình 33: Trường hợp ngoại lệ khi bốn điểm A, B, C, M cùng nằm trên một đường tròn](/public/kvant/1973-04/figures/scan-0031.jpg)
 
 *Hình 2.*
 
 **Bàn đo đạc (menzula)** là một chiếc bàn nhỏ dùng để vẽ bản đồ. Nó gồm giá ba chân và bảng vẽ (planshet) — một tấm ván vẽ hình vuông được gắn trên đế. Đế có ba vít nâng cho phép điều chỉnh mặt trên của bảng vẽ về vị trí nằm ngang, khi đó người ta dùng ống thủy đặt rời hoặc ống thủy gắn trên thước ngắm (kipregel, xem dưới). Đế cùng bảng vẽ được gắn vào giá ba chân nhờ vít hãm trung tâm. Đế có thể làm bằng gỗ hoặc kim loại. *Cái chạc định tâm* (xem hình) dùng để định tâm một điểm trên bảng vẽ nằm thẳng đứng phía trên điểm tương ứng ngoài thực địa: vào đầu dưới của chạc người ta treo dây dọi, đầu trên của chạc nằm trên cùng một đường thẳng đứng với đầu dưới.
 
-![Hình 34: Bàn đo đạc menzula lắp trên giá ba chân kèm bảng vẽ](public/kvant/1973-04/figures/scan-0032.jpg)
+![Hình 34: Bàn đo đạc menzula lắp trên giá ba chân kèm bảng vẽ](/public/kvant/1973-04/figures/scan-0032.jpg)
 
 **Thước ngắm (alidade)** dùng để ngắm từ điểm đặt bàn đo đạc tới một điểm ngoài thực địa. Nó gồm một thước kẻ trên đó khắc thang chia tỷ lệ ngang, và hai khe ngắm (diopter) có khe hẹp và sợi tóc ngắm; trên thước kẻ của alidade thường đặt một ống thủy trụ để chỉnh bảng vẽ của bàn đo đạc về vị trí nằm ngang. Ngày nay thay cho alidade có khe ngắm người ta dùng kipregel.
 
-![Hình 35: Thước ngắm alidade có khe ngắm diopter](public/kvant/1973-04/figures/scan-0032.jpg)
+![Hình 35: Thước ngắm alidade có khe ngắm diopter](/public/kvant/1973-04/figures/scan-0032.jpg)
 
 **Thước đo vẽ (kipregel)** gồm một thước kẻ có thang chia tỷ lệ ngang và ống thủy, cùng một ống kính ngắm quay trên trục cột sao cho mặt phẳng quét bởi trục ngắm của ống kính (mặt phẳng chuẩn trực) đi qua mép vát của thước kipregel. Trên bàn đo đạc phải thu được hình chiếu bằng (nằm ngang) của địa hình, do đó để đo góc nghiêng người ta chế tạo kipregel có vòng chia độ thẳng đứng, nhờ đó có thể đo góc nghiêng với độ chính xác tới $$1'$$. Hai sợi chỉ phụ (chỉ đo xa), bố trí đối xứng qua trục giữa, nhìn thấy trong thị trường của ống kính kipregel. Chúng dùng để xác định khoảng cách ngoài thực địa.
 
-![Hình 36: Thước đo vẽ kipregel có ống kính ngắm và ống thủy](public/kvant/1973-04/figures/scan-0032.jpg)
+![Hình 36: Thước đo vẽ kipregel có ống kính ngắm và ống thủy](/public/kvant/1973-04/figures/scan-0032.jpg)
 
 **La bàn địa bàn (bussol)** (một loại la bàn cải tiến) được dùng để định hướng bàn đo đạc theo các phương hướng địa lý. Bussol có dạng một hộp tròn hoặc chữ nhật có vạch chia độ, ở giữa có kim nam châm quay được. Bussol luôn được chế tạo sao cho đường thẳng nối các vạch $$0^\circ\text{–}0^\circ$$ hoặc $$0^\circ\text{–}180^\circ$$ đi qua tâm la bàn song song với các cạnh ngoài của hộp.
 
-![Hình 37: La bàn địa bàn bussol dùng để định hướng bàn đo đạc](public/kvant/1973-04/figures/scan-0032.jpg)
+![Hình 37: La bàn địa bàn bussol dùng để định hướng bàn đo đạc](/public/kvant/1973-04/figures/scan-0032.jpg)
 
 ### Lời giải đồ họa bài toán Pothenot
 
@@ -663,11 +663,11 @@ Cho đến nay đã có hơn 100 cách khác nhau được đề xuất để gi
 
 Trong trường hợp này, các đường hướng kẻ qua $$a, b$$ và $$c$$ khi ngắm tới các điểm tương ứng ngoài thực địa sẽ cắt nhau tại một điểm. Để chứng minh, ta dựng điểm $$m$$ là giao điểm của hai đường thẳng $$Aa$$ và $$Bb$$. Thu nhỏ đồng dạng $$\triangle ABC$$ sao cho $$AB$$ trùng vào $$ab$$, ta thu được $$\triangle abc'$$; nhưng vì $$ac \parallel AC \parallel ac'$$ và $$bc \parallel BC \parallel bc'$$ nên hai điểm $$c'$$ và $$c$$ buộc phải trùng nhau, và các đường thẳng $$Aa, Bb$$ và $$Cc$$ đều cắt nhau tại điểm $$m$$, tương ứng trên bảng vẽ với điểm $$M$$ nơi ta ngắm tới $$A, B, C$$.
 
-![Hình 38: Định hướng chính xác bảng vẽ Q sao cho các cạnh tương ứng song song với thực địa](public/kvant/1973-04/figures/scan-0033.jpg)
+![Hình 38: Định hướng chính xác bảng vẽ Q sao cho các cạnh tương ứng song song với thực địa](/public/kvant/1973-04/figures/scan-0033.jpg)
 
 *Hình 3.*
 
-![Hình 39: Tam giác sai số tạo thành khi bảng vẽ định hướng chưa chính xác](public/kvant/1973-04/figures/scan-0033.jpg)
+![Hình 39: Tam giác sai số tạo thành khi bảng vẽ định hướng chưa chính xác](/public/kvant/1973-04/figures/scan-0033.jpg)
 
 *Hình 4.*
 
@@ -679,7 +679,7 @@ Còn nếu bảng vẽ đặt tại điểm $$M$$ chỉ được định hướn
 
 Còn nếu bảng vẽ $$Q$$ đặt tại điểm $$M$$ ngoài thực địa bị định hướng không chính xác, thì ba đường hướng $$aA, cC$$ và $$bB$$ kẻ trên bảng vẽ không cắt nhau tại một điểm mà tạo thành tam giác sai số.
 
-![Hình 40: Sáu vị trí tương đối có thể có của điểm M đối với tam giác ABC và đường tròn ngoại tiếp](public/kvant/1973-04/figures/scan-0034.jpg)
+![Hình 40: Sáu vị trí tương đối có thể có của điểm M đối với tam giác ABC và đường tròn ngoại tiếp](/public/kvant/1973-04/figures/scan-0034.jpg)
 
 *Hình 5.*
 
@@ -710,7 +710,7 @@ Sau khi sửa lại định hướng bảng vẽ bàn đo đạc, ta lại ngắ
 
 **Phương pháp của A. P. Bolotov.** Một lời giải độc đáo cho bài toán Pothenot, vẫn không hề mất giá trị thực tiễn cho đến ngày nay, đã được A. P. Bolotov (1803–1853) đề xuất (cách này đặc biệt gần với lời giải hình học trình bày ở trên).
 
-![Hình 41: Giải bài toán Pothenot bằng phương pháp giấy can của A. P. Bolotov](public/kvant/1973-04/figures/scan-0034.jpg)
+![Hình 41: Giải bài toán Pothenot bằng phương pháp giấy can của A. P. Bolotov](/public/kvant/1973-04/figures/scan-0034.jpg)
 
 *Hình 6.*
 
@@ -722,7 +722,7 @@ Trong phương pháp này, phía trên điểm $$M$$ ngoài thực địa ngư�
 
 *A. Toom · Chuyện hỗn hợp · Trang 34*
 
-![Hình 42: Minh họa vui tên cướp biển ngồi trong thùng rượu bên đống tiền vàng](public/kvant/1973-04/figures/scan-0035.jpg)
+![Hình 42: Minh họa vui tên cướp biển ngồi trong thùng rượu bên đống tiền vàng](/public/kvant/1973-04/figures/scan-0035.jpg)
 
 Ba tên cướp biển chia chiến lợi phẩm gồm 10 đồng piastre, 10 đồng đúp-lông vàng và một thùng rượu vang. Họ có sẵn bình chứa để rót chia rượu, nhưng than ôi, mỗi tên cướp biển lại có quan điểm riêng về giá trị tương đối giữa piastre, đúp-lông và rượu vang.
 
@@ -746,15 +746,15 @@ Chúng tôi sẽ trình bày hai lời giải của bài toán này dựa trên 
 
 Cách xếp rất đơn giản. Ta đặt hình vuông thứ nhất lớn nhất vào góc dưới bên trái (ta ký hiệu cạnh của hình vuông này là $$x$$), sát ngay bên phải nó ta đặt hình vuông lớn thứ hai, và cứ tiếp tục như vậy cho tới khi hình vuông tiếp theo không còn vừa trong phạm vi nửa dải nữa. Kết thúc «tầng thứ nhất», ta dựng «trần ngăn» — kéo dài cạnh trên của hình vuông bên trái suốt toàn bộ chiều rộng của dải, rồi trên đoạn thẳng vừa nhận được ta lại xếp «tầng thứ hai» y hệt như thế, tiếp đến tầng thứ ba và cứ tiếp tục cho tới khi hết tất cả các hình vuông (hình 2).
 
-![Hình 43: Nửa dải thẳng đứng có đáy bằng căn bậc hai của 2](public/kvant/1973-04/figures/scan-0036.jpg)
+![Hình 43: Nửa dải thẳng đứng có đáy bằng căn bậc hai của 2](/public/kvant/1973-04/figures/scan-0036.jpg)
 
 *Hình 1.*
 
-![Hình 44: Xếp các hình vuông giảm dần theo từng tầng trong nửa dải](public/kvant/1973-04/figures/scan-0036.jpg)
+![Hình 44: Xếp các hình vuông giảm dần theo từng tầng trong nửa dải](/public/kvant/1973-04/figures/scan-0036.jpg)
 
 *Hình 2.*
 
-![Hình 45: Dời các hình vuông sát vách trái sang cuối tầng trước để đánh giá diện tích](public/kvant/1973-04/figures/scan-0036.jpg)
+![Hình 45: Dời các hình vuông sát vách trái sang cuối tầng trước để đánh giá diện tích](/public/kvant/1973-04/figures/scan-0036.jpg)
 
 *Hình 3.*
 
@@ -782,15 +782,15 @@ Do đó, vì đại lượng $$y + 1/y$$ nằm trong ngoặc đơn với mọi $
 
 *(Trên hình 5 để làm ví dụ có vẽ một tình huống có thể xảy ra sau bước thứ 4. Với $$k = 5$$ thì số $$m$$ sẽ bằng $$2$$; các hình chữ nhật màu be là đã đóng.)*
 
-![Hình 46: Chia hình chữ nhật m sau khi đặt hình vuông thứ k thành hai hình chữ nhật mang số k và m](public/kvant/1973-04/figures/scan-0037.jpg)
+![Hình 46: Chia hình chữ nhật m sau khi đặt hình vuông thứ k thành hai hình chữ nhật mang số k và m](/public/kvant/1973-04/figures/scan-0037.jpg)
 
 *Hình 4.*
 
-![Hình 47: Ví dụ tình huống xếp các hình vuông sau bước thứ 4](public/kvant/1973-04/figures/scan-0038.jpg)
+![Hình 47: Ví dụ tình huống xếp các hình vuông sau bước thứ 4](/public/kvant/1973-04/figures/scan-0038.jpg)
 
 *Hình 5.*
 
-![Hình 48: Hình chữ nhật số 0 có kích thước c nhân d khi đặt hình vuông thứ n](public/kvant/1973-04/figures/scan-0038.jpg)
+![Hình 48: Hình chữ nhật số 0 có kích thước c nhân d khi đặt hình vuông thứ n](/public/kvant/1973-04/figures/scan-0038.jpg)
 
 *Hình 6.*
 
@@ -833,7 +833,7 @@ Hoặc có thể $$c$$ là 10 rúp 01 kopek mà ai đó đã chi cho $$x$$ chuy�
 
 Các nghiệm của phương trình này cũng nói về những điểm trên đường thẳng $$5x + 3y = 1001$$ (xem hình 1) mà cả hai tọa độ đều là số tự nhiên (hoặc số nguyên — trong một bài toán khác).
 
-![Hình 49: Đồ thị đường thẳng 5x + 3y = 1001 trên hệ trục tọa độ](public/kvant/1973-04/figures/scan-0039.jpg)
+![Hình 49: Đồ thị đường thẳng 5x + 3y = 1001 trên hệ trục tọa độ](/public/kvant/1973-04/figures/scan-0039.jpg)
 
 *Hình 1.*
 
@@ -990,7 +990,7 @@ Thí nghiệm sẽ thành công nếu qua thử nghiệm ta chọn đúng nồng
 
 Vận tốc dịch chuyển của dải ion màu thay đổi tùy theo điều kiện thí nghiệm. Nồng độ dung dịch, điện áp đặt vào các điện cực và nhiều nguyên nhân khác đều ảnh hưởng đến nó. Bạn hãy thử thay đổi đôi chút điều kiện thí nghiệm để xác định xem rốt cuộc các ion có thể chuyển động với vận tốc nào.
 
-![Hình 50: Thiết bị thí nghiệm quan sát chuyển động của ion với các chi tiết đánh số từ 1 đến 5](public/kvant/1973-04/figures/scan-0043.jpg)
+![Hình 50: Thiết bị thí nghiệm quan sát chuyển động của ion với các chi tiết đánh số từ 1 đến 5](/public/kvant/1973-04/figures/scan-0043.jpg)
 
 ## Mục bài tập «Kvant» — Các bài toán M196–M200; Ф208–Ф212 {#bai-14}
 
@@ -1018,13 +1018,13 @@ b) với $$m = 2$$ và $$n$$ tùy ý (bảng gồm hai hàng);
 
 c)* với mọi số tự nhiên $$m$$ và $$n$$.
 
-![Hình 1: Ví dụ minh họa bảng số 3x4 trước khi sắp xếp (S = 84) và sau khi sắp xếp tăng dần theo từng hàng (S = 132) cho bài M197](public/kvant/1973-04/figures/scan-0044.jpg)
+![Hình 1: Ví dụ minh họa bảng số 3x4 trước khi sắp xếp (S = 84) và sau khi sắp xếp tăng dần theo từng hàng (S = 132) cho bài M197](/public/kvant/1973-04/figures/scan-0044.jpg)
 
 **M198.** Cho hình bình hành $$ABCD$$. Trên các đường thẳng $$AB$$ và $$BC$$ lần lượt lấy các điểm $$H$$ và $$K$$ sao cho các tam giác $$KAB$$ và $$HCB$$ cân ($$KA = AB$$ và $$HC = CB$$; xem Hình 2). Chứng minh rằng tam giác $$KDH$$ cũng là tam giác cân.
 
 *V. L. Gutenmakher*
 
-![Hình 2: Hình bình hành ABCD với các tam giác cân KAB và HCB và tam giác KDH cho bài M198](public/kvant/1973-04/figures/scan-0044.jpg)
+![Hình 2: Hình bình hành ABCD với các tam giác cân KAB và HCB và tam giác KDH cho bài M198](/public/kvant/1973-04/figures/scan-0044.jpg)
 
 **M199.** a) Chứng minh rằng tổng
 
@@ -1048,11 +1048,11 @@ với $$n$$ tùy ý.
 
 **M200.** a) Hình 3 vẽ sáu điểm nằm từng bộ ba trên bốn đường thẳng. Chứng minh rằng có 24 cách khác nhau ánh xạ tập sáu điểm này vào chính nó sao cho cứ ba điểm thẳng hàng thì ảnh của chúng cũng là ba điểm thẳng hàng.
 
-![Hình 3: Sáu điểm nằm từng bộ ba trên bốn đường thẳng cho bài M200a](public/kvant/1973-04/figures/scan-0045.jpg)
+![Hình 3: Sáu điểm nằm từng bộ ba trên bốn đường thẳng cho bài M200a](/public/kvant/1973-04/figures/scan-0045.jpg)
 
-![Hình 4: Cấu hình Pascal gồm chín điểm và chín đường thẳng cho bài M200b](public/kvant/1973-04/figures/scan-0045.jpg)
+![Hình 4: Cấu hình Pascal gồm chín điểm và chín đường thẳng cho bài M200b](/public/kvant/1973-04/figures/scan-0045.jpg)
 
-![Hình 5: Cấu hình Desargues gồm mười điểm và mười đường thẳng cho bài M200c](public/kvant/1973-04/figures/scan-0045.jpg)
+![Hình 5: Cấu hình Desargues gồm mười điểm và mười đường thẳng cho bài M200c](/public/kvant/1973-04/figures/scan-0045.jpg)
 
 b) Trên Hình 4, chín điểm nằm từng bộ ba trên chín đường thẳng, hơn nữa qua mỗi điểm có ba đường thẳng như vậy đi qua. Chín điểm và chín đường thẳng này tạo thành «cấu hình Pascal» nổi tiếng. Có bao nhiêu cách ánh xạ tập chín điểm của chúng ta vào chính nó sao cho mỗi bộ ba điểm nằm trên một trong chín đường thẳng của chúng ta đều ánh xạ vào một bộ ba điểm cũng nằm trên một đường thẳng nào đó của cấu hình?
 
@@ -1068,13 +1068,13 @@ c) Câu hỏi tương tự cho cấu hình Desargues (gồm mười điểm và 
 
 **Ф210.** Hai bình hở giống hệt nhau được nối với nhau bằng hai ống giống nhau và đổ đầy nước đến miệng. Các ống được khóa bằng van $$K_1$$ và $$K_2$$ (Hình 6). Nhiệt độ nước trong hai bình được giữ không đổi, trong đó $$t_1^\circ > t_2^\circ > 4^\circ\text{C}$$. Điều gì sẽ xảy ra với nước trong hai bình nếu trước hết mở van $$K_2$$, sau đó (khi van $$K_2$$ vẫn mở) mở van $$K_1$$?
 
-![Hình 6: Hai bình hở nối với nhau bằng hai ống có van K1 và K2 ở nhiệt độ t1 và t2 cho bài Ф210](public/kvant/1973-04/figures/scan-0045.jpg)
+![Hình 6: Hai bình hở nối với nhau bằng hai ống có van K1 và K2 ở nhiệt độ t1 và t2 cho bài Ф210](/public/kvant/1973-04/figures/scan-0045.jpg)
 
 **Ф211.** Một khí lý tưởng đơn nguyên tử thực hiện chu trình kín biểu diễn trên Hình 7. Tại điểm $$C$$, khí có thể tích $$V_C$$ và áp suất $$P_C$$, còn tại điểm $$B$$ thì $$V_B = \frac{1}{2} V_C$$ và $$P_B = 2 P_C$$. Tìm hiệu suất của chu trình này và so sánh nó với hiệu suất lý thuyết cực đại của chu trình có nhiệt độ nguồn nóng và nguồn lạnh lần lượt bằng nhiệt độ cực đại và cực tiểu của chu trình đang xét.
 
 *M. E. Marinchuk*
 
-![Hình 7: Giản đồ P-V của chu trình kín A-B-C-A cho bài Ф211](public/kvant/1973-04/figures/scan-0046.jpg)
+![Hình 7: Giản đồ P-V của chu trình kín A-B-C-A cho bài Ф211](/public/kvant/1973-04/figures/scan-0046.jpg)
 
 **Ф212.** Từ một sông băng trượt xuống đại dương theo một sườn dốc đứng, ở độ sâu $$1\text{ km}$$, một tảng băng — tức một núi băng trôi — tách ra (chiều cao của nó nhỏ hơn $$1\text{ km}$$). Một phần bao nhiêu của núi băng trôi có thể tan chảy khi nổi lên mặt nước? Nhiệt độ của băng và nước bằng $$0^\circ\text{C}$$.
 
@@ -1103,9 +1103,9 @@ Bài toán có nhiều lời giải hình học đơn giản. Sau đây là mộ
 
 Gọi $$O$$ là tâm của hình chữ nhật (xem Hình 8; tức giao điểm của $$MN$$ và $$AC$$), $$K$$ là giao điểm của $$QN$$ với đường thẳng vuông góc với $$MN$$ dựng tại trung điểm $$O$$ của nó. Khi đó, dễ dàng thấy rằng $$QM/MP = QO/OC = QK/KN$$, và do đó $$MK \parallel PN$$. Nhưng tam giác $$MKN$$ cân: theo cách dựng, $$KO$$ vừa là đường cao vừa là đường trung tuyến của nó. Vì vậy $$\angle QNM = \angle KMN = \angle MNP$$.
 
-![Hình 8: Hình chữ nhật ABCD với các điểm M, N, O, P, Q, K minh họa lời giải hình học bài M156](public/kvant/1973-04/figures/scan-0047.jpg)
+![Hình 8: Hình chữ nhật ABCD với các điểm M, N, O, P, Q, K minh họa lời giải hình học bài M156](/public/kvant/1973-04/figures/scan-0047.jpg)
 
-![Hình 9: Hệ tọa độ gắn với hình chữ nhật ABCD minh họa lời giải tọa độ bài M156](public/kvant/1973-04/figures/scan-0047.jpg)
+![Hình 9: Hệ tọa độ gắn với hình chữ nhật ABCD minh họa lời giải tọa độ bài M156](/public/kvant/1973-04/figures/scan-0047.jpg)
 
 Cũng không khó giải bài toán bằng phương pháp tính toán. Chẳng hạn, có thể dùng phương pháp tọa độ. Nếu đặt hệ tọa độ như trên Hình 9, thì tọa độ $$(x_0, y_0)$$ của điểm $$Q$$ thỏa mãn hai phương trình:
 
@@ -1207,13 +1207,13 @@ tổng của các nghịch đảo của các số tự nhiên khác nhau có th�
 
 Giả sử ta điền được tờ giấy kẻ ô theo yêu cầu. Trước hết nhận xét rằng trong hai hình chữ nhật tô màu trên Hình 10 có số chữ số $$0$$ bằng nhau, số chữ số $$1$$ bằng nhau và số chữ số $$2$$ bằng nhau, vì chúng cùng được bổ sung bởi một hình giống nhau để tạo thành hình chữ nhật $$3 \times 4$$. Vì lý do tương tự, cũng có số lượng chữ số $$0, 1, 2$$ bằng nhau trong hai hình chữ nhật tô màu trên Hình 11. Bây giờ ta chứng minh một loạt khẳng định về sự phân bố các chữ số $$0, 1, 2$$.
 
-![Hình 10: Hai hình chữ nhật cùng bổ sung thành hình 3x4 để chứng minh số lượng chữ số bằng nhau (Рис. 3)](public/kvant/1973-04/figures/scan-0049.jpg)
+![Hình 10: Hai hình chữ nhật cùng bổ sung thành hình 3x4 để chứng minh số lượng chữ số bằng nhau (Рис. 3)](/public/kvant/1973-04/figures/scan-0049.jpg)
 
-![Hình 11: Hai hình chữ nhật 1x3 và 1x4 có số lượng chữ số bằng nhau (Рис. 4)](public/kvant/1973-04/figures/scan-0049.jpg)
+![Hình 11: Hai hình chữ nhật 1x3 và 1x4 có số lượng chữ số bằng nhau (Рис. 4)](/public/kvant/1973-04/figures/scan-0049.jpg)
 
-![Hình 12: Minh họa khẳng định 1 trong hình chữ nhật 1x3 không có quá một số 0 (Рис. 5)](public/kvant/1973-04/figures/scan-0049.jpg)
+![Hình 12: Minh họa khẳng định 1 trong hình chữ nhật 1x3 không có quá một số 0 (Рис. 5)](/public/kvant/1973-04/figures/scan-0049.jpg)
 
-![Hình 13: Minh họa khẳng định 2 trong hình chữ nhật 1x4 không có quá một số 0 (Рис. 6)](public/kvant/1973-04/figures/scan-0049.jpg)
+![Hình 13: Minh họa khẳng định 2 trong hình chữ nhật 1x4 không có quá một số 0 (Рис. 6)](/public/kvant/1973-04/figures/scan-0049.jpg)
 
 1. *Trong hình chữ nhật $$1 \times 3$$ có không quá một số $$0$$.*
 
@@ -1223,13 +1223,13 @@ Thật vậy, nếu trong hình chữ nhật đỏ $$1 \times 3$$ trên Hình 12
 
 Nếu trong hình chữ nhật đỏ $$1 \times 4$$ trên Hình 13 có hai số $$0$$, thì chúng phải được bố trí đúng như trên hình vẽ. Trong hình chữ nhật xanh lam cũng phải có hai số $$0$$, và do đó mỗi hình chữ nhật xanh lá có đúng một số $$0$$. Nhưng khi đó trong hai hình chữ nhật $$1 \times 4$$ nằm giữa hình đỏ và hình xanh lam sẽ không có số $$0$$ nào (nếu không sẽ có hình chữ nhật $$3 \times 4$$ chứa nhiều hơn ba số $$0$$). Suy ra trong hình chữ nhật $$3 \times 4$$ được khoanh đậm chỉ có hai số $$0$$.
 
-![Hình 14: Minh họa khẳng định 3 trong hình chữ nhật 1x4 có không ít hơn một số 0 (Рис. 7)](public/kvant/1973-04/figures/scan-0050.jpg)
+![Hình 14: Minh họa khẳng định 3 trong hình chữ nhật 1x4 có không ít hơn một số 0 (Рис. 7)](/public/kvant/1973-04/figures/scan-0050.jpg)
 
-![Hình 15: Minh họa khẳng định 4 trong hình chữ nhật 1x4 có không quá hai số 1 (Рис. 8)](public/kvant/1973-04/figures/scan-0050.jpg)
+![Hình 15: Minh họa khẳng định 4 trong hình chữ nhật 1x4 có không quá hai số 1 (Рис. 8)](/public/kvant/1973-04/figures/scan-0050.jpg)
 
-![Hình 16: Minh họa khẳng định 6 trong hình chữ nhật 1x3 có không quá một số 1 (Рис. 9)](public/kvant/1973-04/figures/scan-0050.jpg)
+![Hình 16: Minh họa khẳng định 6 trong hình chữ nhật 1x3 có không quá một số 1 (Рис. 9)](/public/kvant/1973-04/figures/scan-0050.jpg)
 
-![Hình 17: Minh họa khẳng định 7 trong hình chữ nhật 1x3 có không ít hơn một số 1 (Рис. 10)](public/kvant/1973-04/figures/scan-0050.jpg)
+![Hình 17: Minh họa khẳng định 7 trong hình chữ nhật 1x3 có không ít hơn một số 1 (Рис. 10)](/public/kvant/1973-04/figures/scan-0050.jpg)
 
 3. *Trong hình chữ nhật $$1 \times 4$$ có không ít hơn một số $$0$$.*
 
@@ -1279,13 +1279,13 @@ $$F_1 > \frac{r}{R} F_{\text{ms}}.$$
 
 Vì $$R \gg r$$ (giả sử gấp 10 lần), nên độ lớn của lực $$F_1$$ có thể nhỏ hơn lực $$F$$ rất nhiều lần.
 
-![Hình 18: Nhổ đinh trực tiếp bằng kìm chịu lực ma sát dọc trục (Рис. 11)](public/kvant/1973-04/figures/scan-0051.jpg)
+![Hình 18: Nhổ đinh trực tiếp bằng kìm chịu lực ma sát dọc trục (Рис. 11)](/public/kvant/1973-04/figures/scan-0051.jpg)
 
-![Hình 19: Xoay đinh bằng kìm với cánh tay đòn R và bán kính đinh r (Рис. 12)](public/kvant/1973-04/figures/scan-0051.jpg)
+![Hình 19: Xoay đinh bằng kìm với cánh tay đòn R và bán kính đinh r (Рис. 12)](/public/kvant/1973-04/figures/scan-0051.jpg)
 
-![Hình 20: Kết hợp xoay đinh và kéo dọc trục tạo vận tốc tổng hợp v và lực ma sát nghiêng (Рис. 13)](public/kvant/1973-04/figures/scan-0051.jpg)
+![Hình 20: Kết hợp xoay đinh và kéo dọc trục tạo vận tốc tổng hợp v và lực ma sát nghiêng (Рис. 13)](/public/kvant/1973-04/figures/scan-0051.jpg)
 
-![Hình 21: Tiết diện cắt vuông góc và tiết diện cắt nghiêng sắc hơn của lưỡi dao (Рис. 14)](public/kvant/1973-04/figures/scan-0051.jpg)
+![Hình 21: Tiết diện cắt vuông góc và tiết diện cắt nghiêng sắc hơn của lưỡi dao (Рис. 14)](/public/kvant/1973-04/figures/scan-0051.jpg)
 
 Không khó chứng minh rằng nếu chiếc đinh đang quay, thì có thể nhổ nó ra khỏi tường bằng một lực $$F_2$$ nhỏ tùy ý song song với trục đinh.
 
@@ -1822,9 +1822,9 @@ $$\log_3(3^{4x} - 3^{2x + 1} + 3) < 2\log_9 7.$$
 2. Các định luật khúc xạ và phản xạ ánh sáng. Chiết suất tương đối và tuyệt đối. Phản xạ toàn phần. Góc giới hạn.
 3. Trên mặt phẳng ngang có một bán cầu cố định hoàn toàn nhẵn bán kính $$R = 180\text{ cm}$$. Từ đỉnh cao nhất của nó, một vật nhỏ trượt xuống không vận tốc đầu (Hình 22). Tại một điểm nào đó nó rời khỏi bán cầu và bay tự do. Xác định thời gian $$t$$ rơi tự do của vật.
 
-![Hình 22: Vật nhỏ trượt không ma sát từ đỉnh bán cầu cố định bán kính R (Рис. 1)](public/kvant/1973-04/figures/scan-0063.jpg)
+![Hình 22: Vật nhỏ trượt không ma sát từ đỉnh bán cầu cố định bán kính R (Рис. 1)](/public/kvant/1973-04/figures/scan-0063.jpg)
 
-![Hình 23: Khung dây đồng uốn thành ba cạnh hình vuông quay quanh trục ngang OO trong từ trường thẳng đứng B (Рис. 2)](public/kvant/1973-04/figures/scan-0063.jpg)
+![Hình 23: Khung dây đồng uốn thành ba cạnh hình vuông quay quanh trục ngang OO trong từ trường thẳng đứng B (Рис. 2)](/public/kvant/1973-04/figures/scan-0063.jpg)
 
 **Phiếu số 3**
 
@@ -1942,7 +1942,7 @@ $$2\cos^2 x + \cos 5x - 1 = 0.$$
 
 *I. Zorich · Điểm sách, thư mục · Trang 65–66*
 
-![Hình 24: Ảnh bìa cuốn sách Từ bông cúc đến phản thế giới của V. Rydnik](public/kvant/1973-04/figures/scan-0066.jpg)
+![Hình 24: Ảnh bìa cuốn sách Từ bông cúc đến phản thế giới của V. Rydnik](/public/kvant/1973-04/figures/scan-0066.jpg)
 
 Bạn đã bao giờ tự hỏi vì sao ngựa, thỏ, thằn lằn, cá có bên phải và bên trái, còn sứa hay bông cúc thì không? Hay vì sao bán cầu não trái của chúng ta điều khiển nửa thân bên phải và ngược lại? Và để làm gì mà những viên gạch đá cẩm thạch lát tường và sàn các ga tàu điện ngầm được xếp thành hoa văn — một họa tiết đơn điệu lặp đi lặp lại nhiều lần? Liệu một công trình đối xứng có phải bao giờ cũng đẹp không? Nếu từ trước đến nay bạn chưa từng đặt ra những câu hỏi này hoặc những câu hỏi tương tự, thì chắc chắn chúng sẽ nảy sinh ngay khi bạn đọc những chương đầu của cuốn sách *Từ bông cúc đến phản thế giới* của V. Rydnik (V. Rydnik, *От ромашки до антимира*, M., «Detskaya literatura», 1971, 160 trang, giá 50 kopeck). Càng đọc tiếp, những câu hỏi càng trở nên sâu sắc hơn và động chạm tới những vấn đề phức tạp như khái niệm không gian và thời gian, cấu tạo phân tử và nguyên tử, hệ thống hóa các hạt cơ bản, tính chất của thế giới và phản thế giới, v.v.
 
@@ -2013,7 +2013,7 @@ Laser lỏng chắc chắn sẽ tìm được vô số ứng dụng hữu ích t
 
 Công trình vật lý thứ hai được trao Giải thưởng Nhà nước thuộc lĩnh vực vật lý hạt nhân và vật lý chất rắn. Giải thưởng được trao cho một tập thể lớn các nhà nghiên cứu do giáo sư Đại học Quốc gia Moskva **Anatoly Filippovich Tulinov** đứng đầu. Tập thể này gồm **Yury Vladimirovich Melikov**, **Vatslovas Stanislavovich Kulikauskas**, **Grigory Arkadyevich Iferov**, **Grigory Pavlovich Pokhil**, **Ariy Aleksandrovich Puzanov**, **Bela Gabdullayevna Akhmetova**, **Sarkis Arshavirovich Karamyan** — các cán bộ của Viện Nghiên cứu Khoa học Vật lý Hạt nhân thuộc Đại học Moskva, Học viện Bách khoa Ural, Đại học Quốc gia Kazan và Viện Liên hợp Nghiên cứu Hạt nhân. Giải thưởng được trao cho họ *vì đã khám phá và nghiên cứu một hiện tượng vật lý hoàn toàn mới và vô cùng thú vị — «hiệu ứng bóng» trong các phản ứng hạt nhân trên đơn tinh thể*.
 
-![Hình 25: Ảnh tán xạ proton trên đơn tinh thể minh họa hiệu ứng bóng do A. F. Tulinov và cộng sự thu được](public/kvant/1973-04/figures/scan-0069.jpg)
+![Hình 25: Ảnh tán xạ proton trên đơn tinh thể minh họa hiệu ứng bóng do A. F. Tulinov và cộng sự thu được](/public/kvant/1973-04/figures/scan-0069.jpg)
 
 Trong một thời gian dài, phương pháp chính để nghiên cứu cấu trúc bên trong của tinh thể là phương pháp phân tích cấu trúc bằng tia X. Bước sóng tia X rất ngắn và tương đương kích thước nguyên tử. Vì vậy đối với tia X, ngay cả từng nguyên tử riêng lẻ cũng là chướng ngại đáng kể. Trên tấm ảnh đặt trên đường đi của tia X truyền qua tinh thể hoặc phản xạ từ tinh thể, ta thu được một hệ thống các vết phức tạp. Từ vị trí các vết đó có thể xác định cách sắp xếp của các nguyên tử trong tinh thể.
 
@@ -2041,7 +2041,7 @@ Viện sĩ **Boris Nikolayevich Petrov**, các viện sĩ thông tấn Viện H�
 
 *Ban biên tập · «Kvant» dành cho học sinh nhỏ tuổi · Trang 70*
 
-![Hình 26: Minh họa vui cho các bài toán rót nước trái cây, tính tuổi, rút sách, phép nhân và dây tóc bóng đèn](public/kvant/1973-04/figures/scan-0071.jpg)
+![Hình 26: Minh họa vui cho các bài toán rót nước trái cây, tính tuổi, rút sách, phép nhân và dây tóc bóng đèn](/public/kvant/1973-04/figures/scan-0071.jpg)
 
 1. Tìm các số tự nhiên nhỏ nhất $$a$$ và $$d$$ thỏa mãn đẳng thức
 
@@ -2099,7 +2099,7 @@ $$1, 2, 3, 4, 5, \dots, n.$$
 
 Đứng đầu là số $$1$$. Như đã biết, nó không phải số nguyên tố. Vì thế ta gạch bỏ nó. Số tiếp theo là $$2$$. Đó là số nguyên tố. Ta giữ lại số này và gạch bỏ mọi bội số của $$2$$. Để làm việc đó chỉ cần gạch cách một số, bắt đầu từ $$3$$. Tiếp tục đi tới. Số chưa bị gạch đầu tiên là $$3$$. Nó là số nguyên tố. Ta giữ lại nó và gạch bỏ mọi bội số của nó, tức cứ cách hai số gạch một số, bắt đầu từ $$4$$. (Khi đếm phải tính cả các số đã bị gạch trước đó, vì thế một số số bị gạch lần thứ hai; đó là $$6, 12, 18, \dots$$) Sau thao tác này, số chưa bị gạch đầu tiên — và do đó là số nguyên tố — là $$5$$. Ta giữ lại nó và gạch bỏ mọi bội số của $$5$$, tức cứ cách bốn số gạch một số, bắt đầu từ $$6$$. Tiếp theo chuyển sang số chưa bị gạch kế tiếp (là số $$7$$), v.v. Cuối cùng ta sẽ gạch bỏ hết tất cả các hợp số, và chỉ còn lại đúng các số nguyên tố. Chẳng hạn, với $$n = 60$$ ta thu được bảng sau (Hình 27):
 
-![Hình 27: Bảng sàng Eratosthenes tìm các số nguyên tố từ 1 đến 60](public/kvant/1973-04/figures/scan-0073.jpg)
+![Hình 27: Bảng sàng Eratosthenes tìm các số nguyên tố từ 1 đến 60](/public/kvant/1973-04/figures/scan-0073.jpg)
 
 Từ bảng này ta tìm được tất cả các số nguyên tố từ $$1$$ đến $$60$$. Có tất cả $$17$$ số: $$2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59$$.
 
@@ -2153,11 +2153,11 @@ $$\frac{AB}{\sin \angle C} = \frac{AC}{\sin 2\angle C},$$
 
 từ đó $$\cos \angle C = \frac{3}{5}$$, và do đó $$\sin \angle C = \frac{4}{5}$$ (tại sao $$\sin \angle C > 0$$?). Còn lại chỉ cần dùng công thức $$R = \frac{AB}{2\sin \angle C}$$.
 
-![Hình 28: Tam giác ABC với đường phân giác AK, tâm nội tiếp O và đường tròn ngoại tiếp tam giác COK (Рис. 1)](public/kvant/1973-04/figures/scan-0074.jpg)
+![Hình 28: Tam giác ABC với đường phân giác AK, tâm nội tiếp O và đường tròn ngoại tiếp tam giác COK (Рис. 1)](/public/kvant/1973-04/figures/scan-0074.jpg)
 
-![Hình 29: Hình chóp tam giác SABC với đường cao SH và trung điểm các cạnh bên A1, B1, C1 (Рис. 2)](public/kvant/1973-04/figures/scan-0074.jpg)
+![Hình 29: Hình chóp tam giác SABC với đường cao SH và trung điểm các cạnh bên A1, B1, C1 (Рис. 2)](/public/kvant/1973-04/figures/scan-0074.jpg)
 
-![Hình 30: Hình chóp SABC khi mặt bên ASB vuông góc với đáy ABC (Рис. 3)](public/kvant/1973-04/figures/scan-0074.jpg)
+![Hình 30: Hình chóp SABC khi mặt bên ASB vuông góc với đáy ABC (Рис. 3)](/public/kvant/1973-04/figures/scan-0074.jpg)
 
 **4.** $$\sqrt{3}\text{ m}$$. *Lời giải.* Gọi $$SH$$ là đường cao của hình chóp $$SABC$$ (Hình 29), $$a$$ là độ dài cạnh $$SC$$. Từ tam giác $$SHC$$ ta có $$HC = a/2$$,
 
@@ -2227,7 +2227,7 @@ $$(R - r_1)^2 = O_1 D^2 + r_1^2.$$
 
 Trừ từng vế hai đẳng thức này, ta được $$r_1 = \frac{1}{6} R$$. Khi đó $$O_1 D = R\sqrt{\frac{2}{3}}$$.
 
-![Hình 31: Hình quạt vuông góc AOB với cung OC và hai đường tròn tiếp xúc S1, S2 (Рис. 4)](public/kvant/1973-04/figures/scan-0076.jpg)
+![Hình 31: Hình quạt vuông góc AOB với cung OC và hai đường tròn tiếp xúc S1, S2 (Рис. 4)](/public/kvant/1973-04/figures/scan-0076.jpg)
 
 Tiếp theo, từ tam giác vuông $$O_2 BE$$ ta tìm được $$(R + r_2)^2 = O_2 E^2 + (R - r_2)^2$$, hay $$O_2 E = 2\sqrt{R r_2}$$. Tương tự, từ tam giác $$O_1 O_2 F$$ ta có $$(r_1 + r_2)^2 = O_2 F^2 + (r_1 - r_2)^2$$, $$O_2 F = 2\sqrt{r_1 r_2} = \frac{2}{\sqrt{6}}\sqrt{R r_2}$$.
 
@@ -2285,9 +2285,9 @@ Phương trình/bất phương trình đầu tiên phải có nghiệm duy nhấ
 
 ##### Vật lý
 
-![Hình 32: Các lực tác dụng lên chiếc thang tựa vào tường thẳng đứng nhẵn và sàn ngang nhám (Рис. 5)](public/kvant/1973-04/figures/scan-0077.jpg)
+![Hình 32: Các lực tác dụng lên chiếc thang tựa vào tường thẳng đứng nhẵn và sàn ngang nhám (Рис. 5)](/public/kvant/1973-04/figures/scan-0077.jpg)
 
-![Hình 33: Vật nhỏ trượt khỏi bán cầu tại góc alpha0 và chuyển động ném xiên sau đó (Рис. 6)](public/kvant/1973-04/figures/scan-0077.jpg)
+![Hình 33: Vật nhỏ trượt khỏi bán cầu tại góc alpha0 và chuyển động ném xiên sau đó (Рис. 6)](/public/kvant/1973-04/figures/scan-0077.jpg)
 
 **Phiếu số 1.** Ta viết các điều kiện cân bằng của thang:
 
@@ -2351,9 +2351,9 @@ Tỉ số hai quang thông bằng:
 
 $$\frac{\Phi_2}{\Phi_1} = \frac{\Phi_1 + \Phi_3}{\Phi_1} = 1 + \frac{8hL^2}{Rd^2} \approx 1600.$$
 
-![Hình 34: Đường đi của chùm tia sáng từ nguồn S tại tiêu điểm gương cầu lõm phản xạ song song tới đĩa tròn đường kính d (Рис. 7)](public/kvant/1973-04/figures/scan-0078.jpg)
+![Hình 34: Đường đi của chùm tia sáng từ nguồn S tại tiêu điểm gương cầu lõm phản xạ song song tới đĩa tròn đường kính d (Рис. 7)](/public/kvant/1973-04/figures/scan-0078.jpg)
 
-![Hình 35: Các lực tác dụng lên khung dây đồng chữ U lệch góc alpha khỏi phương thẳng đứng (Рис. 8)](public/kvant/1973-04/figures/scan-0078.jpg)
+![Hình 35: Các lực tác dụng lên khung dây đồng chữ U lệch góc alpha khỏi phương thẳng đứng (Рис. 8)](/public/kvant/1973-04/figures/scan-0078.jpg)
 
 **Phiếu số 4.** Các lực tác dụng lên khung dây trong từ trường gồm: $$T$$ — lực căng, $$F_A$$ — lực Ampe, $$mg$$ — trọng lực (Hình 35).
 
@@ -2399,7 +2399,7 @@ $$I = \frac{E}{R} = \frac{\Delta B}{\Delta t} \cdot \frac{l^2}{12\pi R} = \frac{
 
 $$\frac{h_1}{h} = \frac{\tan\alpha}{\tan\beta} = \frac{\sin\alpha}{\sin\beta} = \frac{1}{n}, \quad h_1 = \frac{h}{n}.$$
 
-![Hình 36: Đường đi của hai tia sáng từ nguồn S dưới đáy bể qua mặt nước và thấu kính hội tụ (Рис. 9)](public/kvant/1973-04/figures/scan-0079.jpg)
+![Hình 36: Đường đi của hai tia sáng từ nguồn S dưới đáy bể qua mặt nước và thấu kính hội tụ (Рис. 9)](/public/kvant/1973-04/figures/scan-0079.jpg)
 
 Đối với thấu kính, điểm $$S'$$ là vật, còn $$S''$$ là ảnh của nó. Dùng công thức thấu kính:
 
@@ -2535,7 +2535,7 @@ $$\begin{cases} x^2 - 4x \geqslant 0, \\ x - 3 \geqslant 0, \\ x^2 - 4x > x^2 - 
 
 *V. A. Rudov · Góc người sưu tập · Trang 80 và bìa 3*
 
-![Hình 37: Bộ sưu tập tem bưu chính tưởng niệm Yu. A. Gagarin của Liên Xô, Cuba, Ba Lan, Bulgaria và Hungary](public/kvant/1973-04/figures/scan-0081.jpg)
+![Hình 37: Bộ sưu tập tem bưu chính tưởng niệm Yu. A. Gagarin của Liên Xô, Cuba, Ba Lan, Bulgaria và Hungary](/public/kvant/1973-04/figures/scan-0081.jpg)
 
 Cách đây 12 năm, vào ngày 12 tháng 4 năm 1961, đã xảy ra một sự kiện làm kinh ngạc toàn thế giới — lần đầu tiên con người bay vào vũ trụ. Nhà du hành vũ trụ đầu tiên là người công dân Xô viết, người cộng sản Yury Alekseyevich Gagarin.
 
@@ -2549,7 +2549,7 @@ Tiệp Khắc năm 1961 phát hành bộ ba tem, trên đó Gagarin được kh�
 
 Năm 1962, tại Hungary, trong bộ tem chào mừng Đại hội Du hành vũ trụ Quốc tế, người ta đã phát hành một con tem in chân dung Gagarin.
 
-![Hình 38: Bộ sưu tập tem tưởng niệm Yu. A. Gagarin của Tiệp Khắc, Liên Xô, Romania, Bulgaria, Việt Nam Dân chủ Cộng hòa và chân dung bán sắc Gagarin trên bìa 3](public/kvant/1973-04/figures/scan-0082.jpg)
+![Hình 38: Bộ sưu tập tem tưởng niệm Yu. A. Gagarin của Tiệp Khắc, Liên Xô, Romania, Bulgaria, Việt Nam Dân chủ Cộng hòa và chân dung bán sắc Gagarin trên bìa 3](/public/kvant/1973-04/figures/scan-0082.jpg)
 
 Năm 1963 tại Romania phát hành con tem hình thoi in chân dung nhà du hành vũ trụ đầu tiên. Hình ảnh ông cũng xuất hiện trên một con tem Romania khác phát hành năm 1967 nhân kỷ niệm 10 năm ngày phóng vệ tinh nhân tạo đầu tiên của Trái Đất.
 
@@ -2563,7 +2563,7 @@ Trên ảnh bìa 3 (Hình 38) còn giới thiệu con tem của nước Việt N
 
 *Ban biên tập · Bìa 4 · Trang bìa 4*
 
-![Hình 39: Ảnh tên lửa đẩy Liên Xô phóng vào vũ trụ trên bìa 4](public/kvant/1973-04/figures/scan-0083.jpg)
+![Hình 39: Ảnh tên lửa đẩy Liên Xô phóng vào vũ trụ trên bìa 4](/public/kvant/1973-04/figures/scan-0083.jpg)
 
 *Giá 30 kopeck. MÃ SỐ 70 465.*
 

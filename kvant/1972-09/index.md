@@ -145,7 +145,7 @@ Người ta tính giá trị của các hàm cộng tính của khoảng bằng 
 
 Hãy quay lại ví dụ về khối lượng thanh. Nếu thanh được ghép từ nhiều đoạn đồng chất, thì khối lượng của nó bằng $$\lambda_1 l_1 + \lambda_2 l_2 + \dots + \lambda_n l_n$$, trong đó $$l_1, l_2, \dots, l_n$$ là độ dài của các đoạn đó, còn $$\lambda_1, \lambda_2, \dots, \lambda_n$$ là khối lượng riêng của chúng (Hình 1). Trong trường hợp tổng quát, khi thanh không đồng chất, người ta chia nó thành những đoạn nhỏ đến mức trên mỗi đoạn khối lượng phân bố «gần như đều», nói cách khác, khối lượng riêng của thanh tại các điểm trên mỗi đoạn như thế chỉ khác ít so với khối lượng riêng trung bình của thanh trên đoạn đó.
 
-![Hình 1: Đồ thị khối lượng riêng của thanh ghép từ bốn đoạn đồng chất trên đoạn từ A đến B](public/kvant/1972-09/figures/scan-0004.jpg)
+![Hình 1: Đồ thị khối lượng riêng của thanh ghép từ bốn đoạn đồng chất trên đoạn từ A đến B](/public/kvant/1972-09/figures/scan-0004.jpg)
 
 Khối lượng riêng trung bình của thanh trên đoạn $$[a, b]$$ bằng $$\frac{m[a, b]}{b - a}$$. Khái niệm tương tự cũng dễ dàng đưa vào cho hàm khoảng tùy ý. Khối lượng riêng trung bình (hay mật độ trung bình) của hàm khoảng $$T$$ trên đoạn $$[a, b]$$ (với $$a \ne b$$) được định nghĩa là số $$\frac{T[a, b]}{b - a}$$.
 
@@ -157,7 +157,7 @@ có thể viết lại như sau:
 
 $$(b - a) \min_{[a, b]} f \le T[a, b] \le (b - a) \max_{[a, b]} f.$$
 
-![Hình 2: Đồ thị mật độ trên đoạn từ A đến B minh họa bất đẳng thức kẹp giữa giá trị nhỏ nhất và lớn nhất trên đoạn từ a đến b](public/kvant/1972-09/figures/scan-0005.jpg)
+![Hình 2: Đồ thị mật độ trên đoạn từ A đến B minh họa bất đẳng thức kẹp giữa giá trị nhỏ nhất và lớn nhất trên đoạn từ a đến b](/public/kvant/1972-09/figures/scan-0005.jpg)
 
 Giả sử ta đã chọn được cho hàm số $$f$$ cho trước một hàm khoảng cộng tính $$T$$ sao cho trên mỗi đoạn thuộc miền xác định của $$T$$ đều thỏa mãn bất đẳng thức (3). Liệu hàm khoảng $$T$$ có được xác định duy nhất bởi điều kiện đó không? Có thể nghĩ ra ví dụ về một hàm số «xấu» $$f$$ mà với nó hàm khoảng cộng tính $$T$$ không được xác định duy nhất bởi các bất đẳng thức (3). Một ví dụ như vậy được nêu trong bài tập 4. Nhưng với mọi hàm số $$f$$ đủ «tốt», chẳng hạn với mọi hàm đơn điệu, chỉ tồn tại duy nhất một hàm khoảng cộng tính $$T$$ mà giá trị trên mỗi đoạn $$[a, b]$$ thỏa mãn bất đẳng thức (3). Khẳng định tương tự cũng đúng cho các hàm số $$f$$ đơn điệu từng khúc, tức là các hàm có miền xác định chia được thành các đoạn đơn điệu. Các hàm lũy thừa, mũ, lôgarit, lượng giác và nhiều hàm khác đều là hàm đơn điệu từng khúc.
 
@@ -277,9 +277,9 @@ Như vậy, mật độ của hàm khoảng cộng tính $$S$$ tại điểm $$x
 
 $$\int_a^b \cos x\,dx = \sin b - \sin a. \qquad (7)$$
 
-![Hình 3: Điểm chuyển động đều trên đường tròn đơn vị với góc x và tọa độ (cos x, sin x)](public/kvant/1972-09/figures/scan-0008.jpg)
+![Hình 3: Điểm chuyển động đều trên đường tròn đơn vị với góc x và tọa độ (cos x, sin x)](/public/kvant/1972-09/figures/scan-0008.jpg)
 
-![Hình 4: Vectơ vận tốc tiếp tuyến tại điểm trên đường tròn đơn vị hợp góc x với trục tung](public/kvant/1972-09/figures/scan-0008.jpg)
+![Hình 4: Vectơ vận tốc tiếp tuyến tại điểm trên đường tròn đơn vị hợp góc x với trục tung](/public/kvant/1972-09/figures/scan-0008.jpg)
 
 Chúng ta đã tính được hai tích phân. Mỗi tích phân, hoàn toàn phù hợp với kết quả của bài tập 1, đều là số gia của một hàm số nào đó ($$F(x) = \frac{x^{n+1}}{n+1}$$ trong trường hợp thứ nhất và $$F(x) = \sin x$$ trong trường hợp thứ hai). Người ta thường hiểu việc tính tích phân chính là đi tìm một hàm số $$F$$ như thế.
 
@@ -383,7 +383,7 @@ Quả thật, chẳng phải rất hay sao nếu ta nhìn vào bức tranh này 
 
 Tại sao nó hình thành? Giả sử nước chảy đối xứng đập vào một cái nêm (mũi tàu) có các mặt thẳng đứng và góc ở đỉnh bằng $$2\alpha$$ (Hình 1) với vận tốc $$V$$ (rõ ràng đó chính là vận tốc của tàu so với nước). Ngay tại chóp nêm, ta có thể phân tích vectơ $$\vec{V}$$ thành hai thành phần: thành phần song song với một trong hai mặt (một bên mạn tàu) $$V_{\parallel}$$ và thành phần vuông góc với nó $$V_{\perp}$$. Như vậy, đối với mạn tàu đang xét, nước tham gia đồng thời hai chuyển động: trượt dọc theo mạn với vận tốc $$V_{\parallel} = V \cos \alpha$$ và «đập» vuông góc vào mạn với vận tốc $$V_{\perp} = V \sin \alpha$$.
 
-![Hình 5: Phân tích vectơ vận tốc V của dòng nước chảy vào mũi tàu góc 2 alpha thành hai thành phần song song và vuông góc với mạn tàu](public/kvant/1972-09/figures/scan-0011.jpg)
+![Hình 5: Phân tích vectơ vận tốc V của dòng nước chảy vào mũi tàu góc 2 alpha thành hai thành phần song song và vuông góc với mạn tàu](/public/kvant/1972-09/figures/scan-0011.jpg)
 
 Ở chuyển động thứ hai, nước tách thành nhiều lớp: các lớp phía dưới «lặn» xuống dưới đáy tàu (Hình 2), còn lớp trên cùng dâng lên thẳng đứng, và ta có thể dễ dàng ước tính nó dâng lên tới độ cao bao nhiêu. Thật vậy, mỗi phần tử nước thuộc lớp trên cùng này có động năng $$\frac{m V_{\perp}^2}{2}$$; sau khi đổi hướng chuyển động đột ngột, nó có thể leo lên độ cao $$h$$ sao cho thế năng $$mgh$$ của nó không vượt quá động năng ban đầu:
 
@@ -393,7 +393,7 @@ Từ đó suy ra
 
 $$h \le \frac{V_{\perp}^2}{2g}.$$
 
-![Hình 6: Các lớp nước va đập vuông góc vào mạn tàu, lớp trên cùng dâng lên độ cao h và các lớp dưới lặn xuống dưới đáy tàu](public/kvant/1972-09/figures/scan-0012.jpg)
+![Hình 6: Các lớp nước va đập vuông góc vào mạn tàu, lớp trên cùng dâng lên độ cao h và các lớp dưới lặn xuống dưới đáy tàu](/public/kvant/1972-09/figures/scan-0012.jpg)
 
 Như vậy, định luật bảo toàn năng lượng và nguyên lý chồng chất chuyển động cho phép ta đánh giá vận tốc của con tàu:
 
@@ -411,7 +411,7 @@ Sóng mặt là một đối tượng nghiên cứu khá phức tạp, nhưng ta
 
 Nếu trên mặt chất lỏng xuất hiện một «gò nước», lực kéo các phần tử chất lỏng quay lại vị trí cân bằng có thể là, chẳng hạn, trọng lực $$F_g$$ (xem Hình 3a), tỉ lệ với gia tốc trọng trường $$g$$. Khi rơi xuống dưới, do quán tính, «gò nước» tụt xuống thấp hơn vị trí cân bằng; bên cạnh nó một «gò nước» khác lại bị đẩy lên, v.v., kết quả là một con sóng chạy đi, đặc trưng bởi vận tốc $$u$$ và bước sóng $$\lambda$$ (khoảng cách giữa các «gò»). Trong trường hợp đang xét, đại lượng đo tính ì của nước đang dao động là khối lượng riêng $$\rho$$ của nó.
 
-![Hình 7: Minh họa sóng mặt trọng lực trên nước dưới tác dụng của trọng lực kéo về](public/kvant/1972-09/figures/scan-0012.jpg)
+![Hình 7: Minh họa sóng mặt trọng lực trên nước dưới tác dụng của trọng lực kéo về](/public/kvant/1972-09/figures/scan-0012.jpg)
 
 Như vậy, chuyển động của sóng trên mặt chất lỏng được mô tả bởi các đại lượng sau (ta ghi ngay thứ nguyên của chúng):
 
@@ -433,7 +433,7 @@ Thế còn $$\rho\,[\text{kg/m}^3]$$ ở đâu? Nó không có mặt, bởi ta c
 
 Nhưng nếu sóng trở nên rất nhỏ, thành «gợn lăn tăn» (bên dưới ta sẽ đánh giá thế nào là rất nhỏ), thì lực kéo «gò nước» quay lại vị trí cân bằng lại là một lực khác — lực căng mặt ngoài, gắn liền với hệ số căng mặt ngoài $$\sigma\,[\text{N/m}]$$. Điều đó giống như ta dùng ngón tay nhấc nhẹ một màng cao su căng ngang lên trên: do độ căng của màng, một lực $$F_{\sigma} \sim \sigma$$ sẽ kéo ngược ngón tay xuống (Hình 3b). Trong trường hợp này, sự lan truyền sóng sẽ phụ thuộc vào các đại lượng $$\sigma\,[\text{N/m}]$$, $$\lambda\,[\text{m}]$$, $$u_{\sigma}\,[\text{m/s}]$$, $$\rho\,[\text{kg/m}^3]$$. (Ta ký hiệu vận tốc sóng do lực căng mặt ngoài là $$u_{\sigma}$$ để phân biệt với $$u$$ trong công thức (2).)
 
-![Hình 8: Minh họa sóng mặt mao dẫn do lực căng mặt ngoài kéo về](public/kvant/1972-09/figures/scan-0013.jpg)
+![Hình 8: Minh họa sóng mặt mao dẫn do lực căng mặt ngoài kéo về](/public/kvant/1972-09/figures/scan-0013.jpg)
 
 Giờ ta đã có đủ kinh nghiệm để dùng thứ nguyên suy ra biểu thức cho vận tốc sóng (nhắc lại rằng $$1\text{ N} = 1\text{ kg}\cdot\text{m/s}^2$$):
 
@@ -451,7 +451,7 @@ $$\sigma \approx 80\text{ dyn/cm} = 8 \cdot 10^{-2}\text{ N/m}, \qquad \rho = 1\
 
 Với các giá trị đó, ta đã vẽ đồ thị sự phụ thuộc của vận tốc sóng mặt xác định bởi biểu thức (2) và (3) vào đại lượng $$\sqrt{\lambda}$$ (Hình 4).
 
-![Hình 9: Đồ thị vận tốc sóng mặt theo căn bậc hai bước sóng cho sóng trọng lực, sóng mao dẫn và sóng tổng hợp](public/kvant/1972-09/figures/scan-0014.jpg)
+![Hình 9: Đồ thị vận tốc sóng mặt theo căn bậc hai bước sóng cho sóng trọng lực, sóng mao dẫn và sóng tổng hợp](/public/kvant/1972-09/figures/scan-0014.jpg)
 
 Ta thấy hai đường cong cắt nhau tại $$\lambda = \lambda_* \approx 1{,}2\text{ cm}$$. Như vậy, với bước sóng rất nhỏ ($$\lambda \ll \lambda_*$$), vận tốc sóng được quyết định bởi lực căng mặt ngoài; còn với bước sóng lớn ($$\lambda \gg \lambda_*$$) — bởi gia tốc trọng trường. Ở vùng trung gian ($$\lambda \approx \lambda_*$$), vận tốc sóng mặt phụ thuộc vào cả hai yếu tố (trọng lực và lực căng mặt ngoài). Biểu thức cho vận tốc sóng trở nên phức tạp hơn ($$u_{\Sigma} = \sqrt{u^2 + u_{\sigma}^2}$$). Đồ thị của $$u_{\Sigma}$$ theo $$\sqrt{\lambda}$$ được vẽ bằng đường nét đứt trên Hình 4.
 
@@ -459,7 +459,7 @@ Trong vật lý thường xảy ra tình huống là khảo sát một vài trư
 
 Hãy nhớ rằng khi bọ gọng vó chạy nhanh trên mặt nước hoặc viên đạn bay trong không khí nhanh hơn âm thanh, luôn hình thành những «chữ V» (sóng mũi) đặc trưng, càng ép sát vào vật chuyển động khi vận tốc $$V$$ của nó càng lớn so với vận tốc lan truyền nhiễu động $$u$$ mà vật gây ra. Trên Hình 5 là ba trường hợp đặc trưng: nếu $$V < u$$, sóng vượt lên trước vật và chỉ bị nén chặt hơn theo hướng chuyển động; nếu $$V = u$$, các đỉnh sóng chồng lên nhau tại một điểm (theo hướng chuyển động); nếu $$V > u$$, vật vượt trước sóng và hình thành «đôi ria» sóng. (Bức ảnh in trên trang bìa trong thứ hai minh họa trường hợp cuối cùng.)
 
-![Hình 10: Ba trường hợp hình ảnh sóng tròn lan truyền từ nguồn chuyển động khi V nhỏ hơn u, V bằng u và V lớn hơn u](public/kvant/1972-09/figures/scan-0014.jpg)
+![Hình 10: Ba trường hợp hình ảnh sóng tròn lan truyền từ nguồn chuyển động khi V nhỏ hơn u, V bằng u và V lớn hơn u](/public/kvant/1972-09/figures/scan-0014.jpg)
 
 Nhìn vào bức tranh của Roerich, ta thấy nó vẽ trường hợp thứ nhất; hơn nữa, vì không hề thấy dấu hiệu sóng bị nén theo hướng chuyển động của con tàu, ta phải kết luận rằng vận tốc của tàu nhỏ hơn rất nhiều so với vận tốc lan truyền sóng:
 
@@ -475,9 +475,9 @@ Ta có thể cố đo các đại lượng cần thiết từ bức tranh một 
 
 Trước khi đọc tiếp, hãy thử tự mình, dùng «chuẩn» đó, ước tính $$h$$ và $$\lambda$$. Đó sẽ là «phép đo» cá nhân của bạn. Tuy nhiên, không thể quên rằng mỗi người xem cảm nhận bức tranh rất khác nhau. Hãy đưa bức tranh cho các bạn trong lớp xem và hỏi mỗi người nghĩ thế nào về giá trị của $$h, \lambda, \alpha$$ (tốt nhất là người được hỏi không nghe thấy câu trả lời của bạn khác; khi đó «số chỉ» của các học sinh sẽ giống như số chỉ độc lập của dụng cụ đo). Ghi lại các câu trả lời, rồi vẽ đồ thị với trục hoành là các giá trị $$h$$, còn trục tung là số người $$n$$ đã nêu giá trị $$h$$ đó.
 
-![Hình 11: Biểu đồ thống kê số người n trả lời tương ứng với từng giá trị ước lượng bước sóng lambda](public/kvant/1972-09/figures/scan-0015.jpg)
+![Hình 11: Biểu đồ thống kê số người n trả lời tương ứng với từng giá trị ước lượng bước sóng lambda](/public/kvant/1972-09/figures/scan-0015.jpg)
 
-![Hình 12: Biểu đồ thống kê số người n trả lời tương ứng với từng giá trị ước lượng chiều cao sóng mũi tàu h](public/kvant/1972-09/figures/scan-0015.jpg)
+![Hình 12: Biểu đồ thống kê số người n trả lời tương ứng với từng giá trị ước lượng chiều cao sóng mũi tàu h](/public/kvant/1972-09/figures/scan-0015.jpg)
 
 Tác giả đã làm việc này với các đồng nghiệp (tổng cộng khảo sát 30 người) và thu được các đồ thị trên Hình 6 và Hình 7. Thật thú vị là đa số người được hỏi đều nêu giá trị $$h$$ và $$\lambda$$ là bội số của $$5\text{ cm}$$, một số nêu bội số của $$2\text{–}2{,}5\text{ cm}$$, nhưng không ai nêu những số như $$h = 27{,}1357891439\text{ cm}$$. Điều này giống như việc đo khoảng cách bằng thước có độ chia nhỏ nhất là $$2\text{–}2{,}5\text{ cm}$$.
 
@@ -525,7 +525,7 @@ Ta ký hiệu số bị chia và số chia bằng các chữ $$a$$ và $$m$$ (ta
 
 Nếu $$r = 0$$ thì $$a = mq$$, và ta nói rằng «$$a$$ chia hết cho $$m$$» hoặc «$$a$$ là bội của $$m$$». Điều này được ký hiệu bằng dấu ba chấm dọc: $$a \vdots m$$; ký hiệu $$\vdots$$ có nghĩa là «chia hết cho...».
 
-![Hình 13: Minh họa phép chia có dư a bằng mq cộng r trên trục số với phần dư r nằm giữa 0 và m](public/kvant/1972-09/figures/scan-0017.jpg)
+![Hình 13: Minh họa phép chia có dư a bằng mq cộng r trên trục số với phần dư r nằm giữa 0 và m](/public/kvant/1972-09/figures/scan-0017.jpg)
 
 Trong nhiều trường hợp, các dấu hiệu chia hết giúp trả lời câu hỏi có chia hết hay không. Nhưng trong chương trình phổ thông chỉ xét những dấu hiệu đơn giản nhất: chia hết cho 2, 3, 5 và 9. Chẳng hạn, dấu hiệu chia hết cho 7 hay 11 nằm ngoài chương trình phổ thông. Kiến thức học ở giờ số học không đủ để tìm số dư của phép chia $$2^{2^5} + 1$$ cho $$641$$, $$1971^{1972}$$ cho $$7$$, hay $$22^{11} + 11^{22}$$ cho $$3$$. Lý thuyết đồng dư — mà các yếu tố cơ bản được trình bày trong bài viết này — sẽ giải đáp những câu hỏi ấy cùng nhiều vấn đề khác.
 
@@ -775,7 +775,7 @@ Giờ hãy xem ta có thể thu được những đặc trưng nào của sao ch
 
 Trước mắt ta là đường cong ánh sáng của một ngôi sao điển hình kiểu Algol (Hình 1, a). Vì cực tiểu nhọn, không có đoạn độ sáng không đổi, nên ở đây ta đang quan sát *che khuất một phần* (tức chỉ một phần bề mặt sao chính bị che khuất, Hình 1, b). Không khó để tính xem chính xác phần nào của sao bị che. Ta giả thiết đĩa sao chính sáng đều, còn quỹ đạo sao tối là đường tròn. Quy ước ký hiệu độ sáng ngôi sao ngoài lúc che khuất là $$L_0$$, còn tại lúc che khuất cực đại — là $$l$$.
 
-![Hình 14: Đường cong ánh sáng có cực tiểu nhọn của sao kiểu Algol và sơ đồ che khuất một phần](public/kvant/1972-09/figures/scan-0024.jpg)
+![Hình 14: Đường cong ánh sáng có cực tiểu nhọn của sao kiểu Algol và sơ đồ che khuất một phần](/public/kvant/1972-09/figures/scan-0024.jpg)
 
 Từ đường cong ánh sáng, ta xác định được biên độ biến quang $$\Delta m$$ (nếu ngoài lúc che khuất sao có cấp sáng $$m_1$$, còn khi che khuất có cấp sáng $$m_2$$ thì $$\Delta m = m_2 - m_1$$). Theo định nghĩa:
 
@@ -797,7 +797,7 @@ $$\begin{cases} \Delta m_1 = -2{,}5 \log l_1; & \Delta m_2 = -2{,}5 \log l_2; \\
 
 $$\frac{B_1}{B_2} = \frac{1 - l_1}{1 - l_2} = \frac{1 - 10^{-0{,}4 \Delta m_1}}{1 - 10^{-0{,}4 \Delta m_2}}. \qquad (4)$$
 
-![Hình 15: Đường cong ánh sáng có cả cực tiểu chính và cực tiểu thứ cấp cùng sơ đồ đối xứng của hai lần che khuất](public/kvant/1972-09/figures/scan-0025.jpg)
+![Hình 15: Đường cong ánh sáng có cả cực tiểu chính và cực tiểu thứ cấp cùng sơ đồ đối xứng của hai lần che khuất](/public/kvant/1972-09/figures/scan-0025.jpg)
 
 Thay $$\Delta m_1 = 1{,}27$$ và $$\Delta m_2 = 0{,}06$$, ta tìm được với Algol $$B_1 / B_2 = 12{,}7$$, tức là bề mặt sao chính sáng gấp gần $$13$$ lần bề mặt sao đồng hành.
 
@@ -853,7 +853,7 @@ Với hệ Algol, $$M_1 / M_2 = 8{,}54 : 1{,}86 = 4{,}6$$. Từ tổng và tỉ 
 
 Phân tích đường cong ánh sáng không chỉ cho phép tìm bán kính quỹ đạo sao, mà còn xác định các yếu tố quỹ đạo: độ nghiêng so với đường ngắm, độ lệch tâm, vị trí mặt phẳng quỹ đạo trong không gian. Phương pháp xác định yếu tố quỹ đạo sao biến quang che khuất từ đường cong ánh sáng được nhà thiên văn Mỹ H. Russell phát triển năm 1912 (chú thích gốc: *Lý thuyết tổng quát đầu tiên về sao che khuất và phương pháp tính quỹ đạo đã được S. N. Blazhko công bố năm 1911 tại Moskva trong luận án tiến sĩ của ông*). Dưới đây là cơ sở của phương pháp rất khéo léo này.
 
-![Hình 16: Đường cong ánh sáng có đáy phẳng của che khuất toàn phần và hình khuyên cùng sơ đồ quỹ đạo](public/kvant/1972-09/figures/scan-0027.jpg)
+![Hình 16: Đường cong ánh sáng có đáy phẳng của che khuất toàn phần và hình khuyên cùng sơ đồ quỹ đạo](/public/kvant/1972-09/figures/scan-0027.jpg)
 
 Giả sử ta quan sát một lần che khuất sao (Hình 3, b). Khi sao chính bị che kín hoàn toàn, độ sáng của hệ không thay đổi. Trong trường hợp này, cực tiểu chính trên đường cong ánh sáng (Hình 3, a) có đáy phẳng. Ở cực tiểu thứ cấp xảy ra che khuất hình khuyên (Hình 3, b; sao nhỏ ở phía trước) và đáy cũng phẳng. Ký hiệu độ sáng của sao tại thời điểm bất kỳ khi che khuất chưa toàn phần (hoặc chưa hình khuyên) là $$l$$, độ sáng ở cực tiểu chính là $$l'$$, độ sáng ở cực tiểu thứ cấp là $$l''$$. Lấy độ sáng ngoài lúc che khuất bằng đơn vị. Khi đó độ sụt sáng lần lượt bằng $$1 - l$$, $$1 - l'$$ và $$1 - l''$$.
 
@@ -863,7 +863,7 @@ $$\theta = \frac{360^\circ}{P}(t - t_0), \qquad (10)$$
 
 trong đó $$t_0$$ là thời điểm ứng với điểm giữa cực tiểu chính trên đường cong ánh sáng (Hình 3, a), $$P$$ là chu kỳ quay của sao đồng hành, bằng chu kỳ biến quang. Tại thời điểm $$t = t_0$$, góc pha $$\theta = 0$$. Để đơn giản hóa phép tính, đặt $$t_0 = 0$$, tức chọn gốc thời gian tại chính giữa cực tiểu chính. Lấy bán kính quỹ đạo tương đối làm đơn vị ($$R = 1$$) và ký hiệu tỉ số bán kính sao nhỏ chia cho sao lớn là $$k$$ ($$k = r_2 : r_1$$). Giả sử quỹ đạo sao đồng hành nghiêng với mặt phẳng ảnh (chú thích gốc: *Mặt phẳng ảnh là mặt phẳng vuông góc với đường ngắm*) một góc $$i$$ (rõ ràng $$i$$ gần $$90^\circ$$, nếu không ta chẳng thấy che khuất). Ta cần xác định ba ẩn số: $$r_1, r_2, i$$.
 
-![Hình 17: Định nghĩa góc pha theta trên quỹ đạo sao đồng hành so với hướng nhìn từ Trái Đất](public/kvant/1972-09/figures/scan-0027.jpg)
+![Hình 17: Định nghĩa góc pha theta trên quỹ đạo sao đồng hành so với hướng nhìn từ Trái Đất](/public/kvant/1972-09/figures/scan-0027.jpg)
 
 Từ đường cong ánh sáng, với mỗi thời điểm ta xác định được *pha quang trắc* của sự che khuất, bằng tỉ số giữa độ sụt sáng tại thời điểm đó và độ sụt sáng tại cực tiểu chính:
 
@@ -873,7 +873,7 @@ Từ định nghĩa của $$\alpha$$ ta thấy $$\alpha$$ là hàm của góc ph
 
 Dễ thấy pha quang trắc phụ thuộc duy nhất vào ba đại lượng: khoảng cách $$d$$ giữa tâm hai đĩa sao (đoạn $$AB$$ trên Hình 5) và bán kính $$r_1, r_2$$ của chúng (hoặc một trong hai bán kính $$r_1$$ và tỉ số $$k$$). Về mặt trị số, nó bằng tỉ số diện tích phần giao kép $$CDEF$$ chia cho diện tích đĩa sao nhỏ, tức diện tích hình tròn tâm $$A$$ (Hình 5). Vậy tìm khoảng cách giữa hai tâm $$d$$ thế nào?
 
-![Hình 18: Phần giao nhau dạng thấu kính CDEF của hai đĩa sao có bán kính r1 và r2 với khoảng cách tâm d](public/kvant/1972-09/figures/scan-0028.jpg)
+![Hình 18: Phần giao nhau dạng thấu kính CDEF của hai đĩa sao có bán kính r1 và r2 với khoảng cách tâm d](/public/kvant/1972-09/figures/scan-0028.jpg)
 
 Nếu mặt phẳng quỹ đạo chứa đường ngắm ($$i = 90^\circ$$) thì $$d = a \sin \theta$$. Nhưng vì quỹ đạo có độ nghiêng $$i \ne 90^\circ$$, đại lượng $$d$$ sẽ là hàm của hai góc $$i$$ và $$\theta$$, trong đó ta mới chỉ biết góc thứ hai ($$\theta$$). Tuy công thức biểu diễn mối liên hệ giữa $$d$$ với $$i$$ và $$\theta$$ không phức tạp, ở đây ta không suy ra để tránh tính toán rườm rà, mà viết dưới dạng ẩn:
 
@@ -899,19 +899,19 @@ Như vậy, từ phân tích đường cong ánh sáng của sao biến quang ch
 
 Nhưng chưa hết. Những quan sát nhiều năm đã phát hiện dao động tuần hoàn của chu kỳ biến quang của Algol. Điều này được giải thích là do nhiễu động từ thành phần thứ ba trong hệ — ngôi sao Algol C, có khối lượng $$M_3 = 1{,}3 M_\odot$$ ($$M_\odot$$ là khối lượng Mặt Trời) và chu kỳ quay quanh khối tâm hệ là $$1{,}873$$ năm. Dựa trên định luật III Kepler, ta tìm được bán kính quỹ đạo Algol C (đối với Algol A) lớn gấp $$38$$ lần bán kính quỹ đạo Algol B, tức bằng $$400\text{ triệu km}$$ (ở khoảng cách đó tính từ Mặt Trời có một số tiểu hành tinh đang chuyển động).
 
-![Hình 19: Đường cong ánh sáng có cực tiểu thứ cấp bị lệch khỏi chính giữa do quỹ đạo elip](public/kvant/1972-09/figures/scan-0029.jpg)
+![Hình 19: Đường cong ánh sáng có cực tiểu thứ cấp bị lệch khỏi chính giữa do quỹ đạo elip](/public/kvant/1972-09/figures/scan-0029.jpg)
 
 Ở một số sao, cực tiểu thứ cấp trên đường cong ánh sáng không nằm chính giữa hai cực tiểu chính mà lệch sang một bên (Hình 6, a). Điều đó có nghĩa quỹ đạo sao đồng hành không tròn mà là hình elip (Hình 6, b). Gần cận điểm — điểm quỹ đạo gần sao chính nhất — theo định luật II Kepler, sao đồng hành chuyển động nhanh hơn khi ở gần viễn điểm — điểm xa nhất trên quỹ đạo.
 
 Một hiện tượng thú vị đã được phát hiện khi quan sát sao RU chòm Kỳ Lân, do nhà nghiên cứu sao biến quang người Nga L. P. Tseraskaya phát hiện đầu thế kỷ XX. Cực tiểu thứ cấp trên đường cong ánh sáng của ngôi sao này dịch chuyển dần giữa hai cực tiểu chính. Các nhà khoa học Liên Xô A. D. Dubyago và D. Ya. Martynov nghiên cứu ngôi sao đó đã giải thích hiện tượng bằng sự quay của quỹ đạo elip trong chính mặt phẳng của nó. Về sau người ta còn tìm thấy những ngôi sao khác có quỹ đạo tự quay như vậy.
 
-![Hình 20: Hiệu ứng phản xạ ánh sáng và sự biến đổi pha của sao đồng hành trên đường cong ánh sáng](public/kvant/1972-09/figures/scan-0029.jpg)
+![Hình 20: Hiệu ứng phản xạ ánh sáng và sự biến đổi pha của sao đồng hành trên đường cong ánh sáng](/public/kvant/1972-09/figures/scan-0029.jpg)
 
 Ở một số sao khác, độ sáng giữa các cực tiểu chính không giữ nguyên — sau lần che khuất độ sáng vẫn tiếp tục tăng cho đến khi xảy ra che khuất thứ cấp (che khuất sao đồng hành); sau cực tiểu thứ cấp độ sáng giảm dần (Hình 7, a). Ở đây xuất hiện *hiệu ứng phản xạ*: sao yếu phản xạ ánh sáng của sao sáng và thay đổi các pha của nó (giống như Mặt Trăng) (chú thích gốc: *Ở đây không chỉ xảy ra sự phản xạ đơn thuần, mà còn có sự tăng cường phát sáng của sao yếu do hấp thụ bức xạ từ sao sáng*). Gần cực tiểu thứ cấp, sao yếu có pha gần tròn đầy (như Mặt Trăng vào lúc trăng rằm) và độ sáng tổng cộng của hệ tăng lên (Hình 7, b).
 
 Đôi khi sao che khuất có khí quyển rất dày và trải rộng, khi ấy sự suy giảm độ sáng bắt đầu từ rất lâu trước khi che khuất thực sự diễn ra (Hình 8).
 
-![Hình 21: Đường cong ánh sáng và sơ đồ che khuất của sao có khí quyển dày trải rộng](public/kvant/1972-09/figures/scan-0030.jpg)
+![Hình 21: Đường cong ánh sáng và sơ đồ che khuất của sao có khí quyển dày trải rộng](/public/kvant/1972-09/figures/scan-0030.jpg)
 
 Kết thúc cuộc làm quen với các sao biến quang che khuất, chúng ta chỉ muốn nói rằng bất kỳ ai có một chiếc ống nhòm lăng kính đều có thể tiến hành quan sát chúng. Cách làm được hướng dẫn trong các cuốn sách:
 
@@ -1044,7 +1044,7 @@ Vì vậy tổng ba góc của tam giác $$ABC$$ bằng $$5\alpha$$, suy ra $$\a
 
 **Đáp số:** $$36^\circ, 108^\circ, 36^\circ$$.
 
-![Hình 22: Tam giác ABC có tâm nội tiếp O và tâm ngoại tiếp D đối xứng nhau qua cạnh AC tại trung điểm M](public/kvant/1972-09/figures/scan-0033.jpg)
+![Hình 22: Tam giác ABC có tâm nội tiếp O và tâm ngoại tiếp D đối xứng nhau qua cạnh AC tại trung điểm M](/public/kvant/1972-09/figures/scan-0033.jpg)
 
 **2.** *Hai người chơi trò chơi sau. Trước mặt họ trên giấy viết thành hàng một số dấu trừ. Mỗi người lần lượt đổi một dấu trừ hoặc hai dấu trừ liền kề thành dấu cộng. Ai đổi dấu trừ cuối cùng sẽ thắng. Người đi trước hay người đi sau thắng nếu chơi đúng, và phải chơi thế nào nếu ban đầu có: a) 7 dấu trừ; b) 8 dấu trừ; c) $$k$$ dấu trừ?*
 
@@ -1052,13 +1052,13 @@ Với mọi $$n$$, người đi trước luôn thắng. Ta mô tả chiến thu�
 
 Ở mỗi lượt, người thứ hai đổi một hoặc hai dấu trừ mà các dấu đối xứng với chúng vẫn chưa bị đổi; do đó chúng không thể là những dấu trừ cuối cùng, và người thứ hai không bao giờ thắng được.
 
-![Hình 23: Thế cờ sau nước đi đầu tiên của người đi trước với n bằng 7 và n bằng 8 dấu trừ](public/kvant/1972-09/figures/scan-0034.jpg)
+![Hình 23: Thế cờ sau nước đi đầu tiên của người đi trước với n bằng 7 và n bằng 8 dấu trừ](/public/kvant/1972-09/figures/scan-0034.jpg)
 
 **3.** *Trong tam giác $$ABC$$ kẻ đường phân giác $$AK$$ và đường trung tuyến $$AM$$. Tỉ số hai cạnh $$AB$$ và $$AC$$ có thể bằng bao nhiêu nếu biết một trong ba đoạn $$BM, MK, KC$$ bằng nửa tổng hai đoạn còn lại?*
 
 *Hướng dẫn.* Ở đây cần xét sáu trường hợp tương ứng với sáu ô trong bảng (xem Hình 3). Trong các ô đã ghi sẵn đáp số.
 
-![Hình 24: Bảng sáu trường hợp xét tỷ số AB chia AC khi biết vị trí tương đối giữa K và M](public/kvant/1972-09/figures/scan-0034.jpg)
+![Hình 24: Bảng sáu trường hợp xét tỷ số AB chia AC khi biết vị trí tương đối giữa K và M](/public/kvant/1972-09/figures/scan-0034.jpg)
 
 **4.** *Có tồn tại ít nhất một số $$a$$ sao cho cả hai số $$\frac{1}{a} - \sqrt{15}$$ và $$a + \sqrt{15}$$ đều là số nguyên không?*
 
@@ -1086,7 +1086,7 @@ $$m_1 = n_1 = 4, \qquad m_2 = n_2 = -4.$$
 
 Ta biểu diễn lời khai của năm anh em bằng một bảng gồm 5 hàng và 5 cột (Hình 4). Các hàng và cột đặt tên theo chữ cái đầu tên của năm anh em (A, V, T, D, Yu). Lời khai của mỗi người ghi vào cột dưới chữ cái đầu tên người đó. Trong cột này ta điền dấu cộng và dấu trừ theo quy tắc sau: dấu cộng nếu lời khai cho phép khả năng người anh em mang tên hàng đó làm vỡ cửa sổ, và dấu trừ nếu lời khai không cho phép.
 
-![Hình 25: Bảng chân trị năm hàng năm cột phân tích lời khai của năm anh em](public/kvant/1972-09/figures/scan-0035.jpg)
+![Hình 25: Bảng chân trị năm hàng năm cột phân tích lời khai của năm anh em](/public/kvant/1972-09/figures/scan-0035.jpg)
 
 Chẳng hạn, trong cột dưới chữ *A*, dấu cộng chỉ đứng ở hai hàng *V* và *T*, vì Andrey nói: «Là Vitya hoặc Tolya». Trong cột dưới chữ *V*, dấu trừ chỉ đứng ở hàng *V* và *Yu*.
 
@@ -1154,11 +1154,11 @@ $$x = \frac{x_1 + x_2 + x_3}{3}, \qquad y = \frac{y_1 + y_2 + y_3}{3}.$$
 
 2. Điểm Torricelli là điểm trong tam giác mà tổng khoảng cách từ nó đến ba đỉnh tam giác nhỏ nhất. Chứng minh rằng từ điểm Torricelli ta nhìn ba cạnh tam giác dưới các góc $$120^\circ$$.
 
-![Hình 26: Điểm M(x, y) nối tới n điểm A1, A2, ..., An trên mặt phẳng tọa độ Oxy](public/kvant/1972-09/figures/scan-0036.jpg)
+![Hình 26: Điểm M(x, y) nối tới n điểm A1, A2, ..., An trên mặt phẳng tọa độ Oxy](/public/kvant/1972-09/figures/scan-0036.jpg)
 
-![Hình 27: Tam giác vuông xác định khoảng cách di giữa hai điểm M và Ai theo định lý Pythagoras](public/kvant/1972-09/figures/scan-0036.jpg)
+![Hình 27: Tam giác vuông xác định khoảng cách di giữa hai điểm M và Ai theo định lý Pythagoras](/public/kvant/1972-09/figures/scan-0036.jpg)
 
-![Hình 28: Đồ thị parabol u bằng P(x) có bề lõm quay lên trên và giá trị cực tiểu tại đỉnh](public/kvant/1972-09/figures/scan-0036.jpg)
+![Hình 28: Đồ thị parabol u bằng P(x) có bề lõm quay lên trên và giá trị cực tiểu tại đỉnh](/public/kvant/1972-09/figures/scan-0036.jpg)
 
 ## Giải thưởng «Kvant» {#bai-11}
 
@@ -1211,7 +1211,7 @@ Hãy chứng minh rằng $$a_n \leqslant n^2$$ với mọi $$n = 1, 2, \dots$$
 
 *М. Л. Гервер*
 
-![Hình 1: Bàn cờ vua vô hạn lấp đầy nửa mặt phẳng trên với dấu nhân xanh ở hàng n, dấu chấm hỏi đỏ ở hàng n+2 và các chấm xanh ở hai hàng dưới cùng](public/kvant/1972-09/figures/scan-0038.jpg)
+![Hình 1: Bàn cờ vua vô hạn lấp đầy nửa mặt phẳng trên với dấu nhân xanh ở hàng n, dấu chấm hỏi đỏ ở hàng n+2 và các chấm xanh ở hai hàng dưới cùng](/public/kvant/1972-09/figures/scan-0038.jpg)
 
 **M165.\*** Trên một đường tròn có một tập hợp $$F$$ gồm các điểm tạo bởi 100 cung. Biết rằng với **mọi** phép quay $$R$$ của đường tròn, tập hợp $$R(F)$$ đều có điểm chung với $$F$$. (Nói cách khác, với mọi góc $$\alpha$$ từ $$0^\circ$$ đến $$180^\circ$$, trong tập hợp $$F$$ đều có thể chỉ ra hai điểm cách nhau một cung $$\alpha$$.) Hỏi tổng độ dài nhỏ nhất có thể của 100 cung tạo nên tập hợp $$F$$ là bao nhiêu? Đáp số sẽ ra sao nếu không phải 100 cung mà là $$n$$ cung?
 
@@ -1221,7 +1221,7 @@ Hãy chứng minh rằng $$a_n \leqslant n^2$$ với mọi $$n = 1, 2, \dots$$
 
 *В. Д. Кривченков*
 
-![Hình 2: Hình cầu tích điện đều bán kính R có khoang cầu bán kính r cách tâm khoảng a](public/kvant/1972-09/figures/scan-0039.jpg)
+![Hình 2: Hình cầu tích điện đều bán kính R có khoang cầu bán kính r cách tâm khoảng a](/public/kvant/1972-09/figures/scan-0039.jpg)
 
 **Ф164.** Hãy tìm nhiệt dung của một khí lý tưởng trong quá trình mà nhiệt độ của khí: a) tỉ lệ thuận với bình phương thể tích của nó; b) tỉ lệ nghịch với thể tích của nó.
 
@@ -1256,7 +1256,7 @@ Lực tương tác trung bình giữa hai quả cầu là bao nhiêu?
 ## Lời giải các bài toán M123—M125 và Ф138—Ф141 {#bai-13}
 *Nhiều tác giả · Kho bài toán «Kvant» · Trang 39–44*
 
-![Hình 3: Tranh minh họa mở đầu phần Lời giải của Kho bài toán Kvant](public/kvant/1972-09/figures/scan-0040.jpg)
+![Hình 3: Tranh minh họa mở đầu phần Lời giải của Kho bài toán Kvant](/public/kvant/1972-09/figures/scan-0040.jpg)
 
 ### Trong số này chúng tôi đăng lời giải các bài toán M123—M125
 
@@ -1394,7 +1394,7 @@ Lên tàu vũ trụ có hai lực tác dụng: lực hút về phía Trái Đấ
 
 $$\gamma \frac{MM_3}{R_1^2} - T = M\omega^2 R_1. \qquad (1)$$
 
-![Hình 4: Sơ đồ các lực tác dụng lên tàu vũ trụ và nhà du hành vũ trụ trên đường nối với tâm Trái Đất](public/kvant/1972-09/figures/scan-0042.jpg)
+![Hình 4: Sơ đồ các lực tác dụng lên tàu vũ trụ và nhà du hành vũ trụ trên đường nối với tâm Trái Đất](/public/kvant/1972-09/figures/scan-0042.jpg)
 
 Xét các lực tác dụng lên nhà du hành vũ trụ. Đó là lực căng dây $$T$$ và lực hút của Trái Đất lên nhà du hành
 
@@ -1444,7 +1444,7 @@ Ta viết các phương trình động học chuyển động của quả bóng.
 
 $$x = vt \cos \alpha.$$
 
-![Hình 5: Phân tích vectơ vận tốc quả bóng thành thành phần ngang và thẳng đứng](public/kvant/1972-09/figures/scan-0043.jpg)
+![Hình 5: Phân tích vectơ vận tốc quả bóng thành thành phần ngang và thẳng đứng](/public/kvant/1972-09/figures/scan-0043.jpg)
 
 Dọc trục $$Y$$ (theo phương thẳng đứng), bóng chuyển động biến đổi đều với gia tốc $$g$$ hướng xuống dưới. Vì vậy
 
@@ -1494,7 +1494,7 @@ $$p_0 = \rho g H$$
 
 Thật thú vị khi tìm hiểu xem điều gì sẽ xảy ra với đoạn ống cao su, hình dạng của nó sẽ ra sao. Vì áp suất bên ngoài ống bằng áp suất khí quyển, còn áp suất bên trong ống bằng $$\rho g h$$, tức là nhỏ hơn áp suất khí quyển (áp suất khí quyển bằng $$\rho g H$$, mà $$H > h$$), nên đoạn ống sẽ bị bóp méo lại như vẽ trên hình 3.
 
-![Hình 6: Khí áp kế thủy ngân dạng chén có một đoạn ống bằng cao su mềm bị bóp méo dưới áp suất khí quyển](public/kvant/1972-09/figures/scan-0044.jpg)
+![Hình 6: Khí áp kế thủy ngân dạng chén có một đoạn ống bằng cao su mềm bị bóp méo dưới áp suất khí quyển](/public/kvant/1972-09/figures/scan-0044.jpg)
 
 **Ф141.** *Từ một «hộp đen» chứa một mạch điện không rõ cấu tạo, người ta đưa ra ba sợi dây. Người ta nối hai trong số chúng với đất rồi đo sự phụ thuộc của cường độ dòng điện chạy qua sợi dây thứ ba vào hiệu điện thế giữa đầu dây đó và đất. Lần lượt nối các cặp đầu dây khác nhau với đất, người ta vẽ được đồ thị cho cả ba cách đấu mạch có thể. Các đồ thị này được trình bày trên hình 4. Dòng điện được coi là dương nếu nó đi «vào hộp» và âm trong trường hợp ngược lại. Hãy nghĩ ra sơ đồ đơn giản nhất cho bên trong «hộp đen» và xác định các thông số của nó.*
 
@@ -1511,11 +1511,11 @@ Vậy ta có:
 
 Điều này chỉ có thể xảy ra đồng thời khi giữa hai điểm 1 và 3 có mắc một nguồn điện với điện trở trong, còn giữa các điểm 1 và 2 và giữa các điểm 2 và 3 có mắc các điện trở.
 
-![Hình 7: Ba cách nối hộp đen với đất và ba đồ thị U phụ thuộc I tương ứng](public/kvant/1972-09/figures/scan-0044.jpg)
+![Hình 7: Ba cách nối hộp đen với đất và ba đồ thị U phụ thuộc I tương ứng](/public/kvant/1972-09/figures/scan-0044.jpg)
 
 Sơ đồ bên trong «hộp đen» có thể như trên hình 5. Ta hãy xác định các thông số của sơ đồ này.
 
-![Hình 8: Sơ đồ mạch điện bên trong hộp đen gồm nguồn E = 4 V, R1 = 2 ohm, R2 = 6 ohm và R3 = vô cùng](public/kvant/1972-09/figures/scan-0045.jpg)
+![Hình 8: Sơ đồ mạch điện bên trong hộp đen gồm nguồn E = 4 V, R1 = 2 ohm, R2 = 6 ohm và R3 = vô cùng](/public/kvant/1972-09/figures/scan-0045.jpg)
 
 Từ định luật Ohm cho một đoạn mạch $$U = IR$$ suy ra rằng độ biến thiên hiệu điện thế giữa hai đầu đoạn mạch liên hệ với độ biến thiên cường độ dòng điện qua đoạn mạch bởi hệ thức
 
@@ -1616,7 +1616,7 @@ Bây giờ hãy làm quen kỹ hơn với khái niệm giá trị tuyệt đối
 
 Trước hết nhận xét rằng về mặt hình học, môđun của số $$x$$ đơn giản là khoảng cách từ điểm $$x$$ trên trục số đến gốc tọa độ (xem hình 1).
 
-![Hình 9: Biểu diễn hình học giá trị tuyệt đối của a và b là khoảng cách đến gốc 0 trên trục số](public/kvant/1972-09/figures/scan-0047.jpg)
+![Hình 9: Biểu diễn hình học giá trị tuyệt đối của a và b là khoảng cách đến gốc 0 trên trục số](/public/kvant/1972-09/figures/scan-0047.jpg)
 
 Nhận xét này làm đơn giản hóa việc giải một lớp lớn các bất phương trình.
 
@@ -1628,7 +1628,7 @@ $$\lvert x \rvert > a \quad (a > 0). \qquad (4)$$
 
 *Lời giải.* Bất phương trình (3) chỉ được thỏa mãn bởi những điểm trên trục số mà khoảng cách từ chúng đến gốc tọa độ nhỏ hơn $$a$$, tức là những điểm nằm giữa $$-a$$ và $$a$$ (hình 2).
 
-![Hình 10: Biểu diễn tập nghiệm của bất phương trình giá trị tuyệt đối của x nhỏ hơn a](public/kvant/1972-09/figures/scan-0047.jpg)
+![Hình 10: Biểu diễn tập nghiệm của bất phương trình giá trị tuyệt đối của x nhỏ hơn a](/public/kvant/1972-09/figures/scan-0047.jpg)
 
 Đáp số: $$-a < x < a$$. Điều này có nghĩa là $$x$$ thỏa mãn hệ bất phương trình
 
@@ -1636,7 +1636,7 @@ $$\begin{cases} x > -a, \\ x < a. \end{cases}$$
 
 Với lập luận tương tự, nghiệm của bất phương trình (4) là các giá trị $$x$$ thỏa mãn hội của hai bất phương trình: $$x < -a$$; $$x > a$$ (hình 3).
 
-![Hình 11: Biểu diễn tập nghiệm của bất phương trình giá trị tuyệt đối của x lớn hơn a](public/kvant/1972-09/figures/scan-0047.jpg)
+![Hình 11: Biểu diễn tập nghiệm của bất phương trình giá trị tuyệt đối của x lớn hơn a](/public/kvant/1972-09/figures/scan-0047.jpg)
 
 Cần lưu ý rằng khi $$a \leqslant 0$$ bất phương trình (3) vô nghiệm. Bất phương trình (4) khi $$a < 0$$ được thỏa mãn bởi mọi số thực, còn khi $$a = 0$$ — bởi mọi số thực trừ $$x = 0$$.
 
@@ -1648,7 +1648,7 @@ Một số bất phương trình không chứa dấu giá trị tuyệt đối c
 
 *Lời giải.* Lấy căn bậc hai (số học) của cả ba vế bất phương trình. Bất phương trình tương đương thu được $$2 < \lvert x \rvert < 3$$ được giải dễ dàng nhờ biểu diễn hình học (hình 4).
 
-![Hình 12: Biểu diễn tập nghiệm của bất phương trình kép giữa 2 và 3 trên trục số](public/kvant/1972-09/figures/scan-0047.jpg)
+![Hình 12: Biểu diễn tập nghiệm của bất phương trình kép giữa 2 và 3 trên trục số](/public/kvant/1972-09/figures/scan-0047.jpg)
 
 Đáp số: $$-3 < x < -2$$; $$2 < x < 3$$.
 
@@ -1690,7 +1690,7 @@ $$\begin{cases} 6x - \lvert x + 2 \rvert \lvert x - 3 \rvert \leqslant (3 + 5x) 
 
 Để giải hệ (5), ta đánh dấu trên trục số các điểm $$-2, 1$$ và $$3$$ (hình 5), chia trục số thành bốn miền. Với mỗi $$x$$ thuộc một miền như vậy, dấu của các số $$x + 2, x - 1, x - 3$$ đã hoàn toàn xác định.
 
-![Hình 13: Các điểm chia khoảng -2, 1, 3 trên trục số để xét dấu biểu thức trong Ví dụ 4](public/kvant/1972-09/figures/scan-0047.jpg)
+![Hình 13: Các điểm chia khoảng -2, 1, 3 trên trục số để xét dấu biểu thức trong Ví dụ 4](/public/kvant/1972-09/figures/scan-0047.jpg)
 
 Chẳng hạn, nếu điểm $$x$$ nằm ở miền ngoài cùng bên trái ($$x < -2$$), thì $$\lvert x + 2 \rvert = -(x + 2)$$, $$\lvert x - 1 \rvert = 1 - x$$, $$\lvert x - 3 \rvert = 3 - x$$. Như vậy, bất phương trình của chúng ta tương đương với hội của bốn hệ:
 
@@ -1936,7 +1936,7 @@ $$\frac{5}{4} < x < \frac{3}{2}; \qquad x > \frac{3}{2}.$$
 
 Vận tốc góc $$\omega$$ liên hệ với vận tốc dài $$v$$ bởi hệ thức $$v = \omega r$$, trong đó $$r$$ là bán kính đường tròn mà điểm chuyển động trên đó (hình 1). Khái niệm vận tốc góc đặc biệt thuận tiện để mô tả chuyển động quay của vật rắn quanh một trục. Tuy vận tốc dài của các điểm ở những khoảng cách khác nhau tới trục là không giống nhau, nhưng vận tốc góc của chúng bằng nhau, và ta có thể nói đến vận tốc góc quay của cả vật rắn.
 
-![Hình 14: Liên hệ giữa độ dài cung và góc quay trên đường tròn bán kính r](public/kvant/1972-09/figures/scan-0052.jpg)
+![Hình 14: Liên hệ giữa độ dài cung và góc quay trên đường tròn bán kính r](/public/kvant/1972-09/figures/scan-0052.jpg)
 
 **Bài toán.** *Một đĩa bán kính $$r$$ lăn không trượt trên mặt phẳng nằm ngang. Vận tốc tâm đĩa không đổi và bằng $$v_{\text{п}}$$. Đĩa quay với vận tốc góc bằng bao nhiêu?*
 
@@ -1944,13 +1944,13 @@ Mỗi điểm của đĩa tham gia hai chuyển động — chuyển động t�
 
 Để tìm $$\omega$$, ta sử dụng điều kiện không trượt, nghĩa là tại mỗi thời điểm, vận tốc của điểm tiếp xúc giữa đĩa và mặt phẳng bằng không. Điều này có nghĩa là đối với điểm $$A$$ (hình 2), vận tốc chuyển động tịnh tiến $$v_{\text{п}}$$ bằng về độ lớn và ngược chiều với vận tốc dài của chuyển động quay $$v_{\text{вр}} = \omega r$$. Từ đó ta thu được ngay $$\omega = \frac{v_{\text{п}}}{r}$$.
 
-![Hình 15: Đĩa lăn không trượt trên mặt phẳng ngang, phân tích vận tốc tại điểm tiếp xúc A](public/kvant/1972-09/figures/scan-0052.jpg)
+![Hình 15: Đĩa lăn không trượt trên mặt phẳng ngang, phân tích vận tốc tại điểm tiếp xúc A](/public/kvant/1972-09/figures/scan-0052.jpg)
 
 **Bài toán.** *Hãy tìm vận tốc các điểm $$B, C$$ và $$D$$ của chính chiếc đĩa đó (hình 3).*
 
 Trước hết xét điểm $$B$$. Vận tốc dài của chuyển động quay của nó hướng thẳng đứng lên trên và bằng $$v_{\text{вр}} = \omega r = \frac{v_{\text{п}}}{R} r = v_{\text{п}}$$, tức là bằng về độ lớn với vận tốc chuyển động tịnh tiến nhưng hướng nằm ngang. Cộng vectơ hai vận tốc này lại, ta tìm được vận tốc tổng hợp $$v_B$$ có độ lớn bằng $$v_{\text{п}}\sqrt{2}$$ và hợp với phương ngang một góc $$45^\circ$$. Tại điểm $$C$$, vận tốc quay và vận tốc tịnh tiến cùng hướng nhau. Vận tốc tổng hợp $$v_C$$ bằng $$2v_{\text{п}}$$ và hướng nằm ngang. Tương tự ta cũng tìm được vận tốc của điểm $$D$$ (xem hình 3).
 
-![Hình 16: Vectơ vận tốc tại các điểm B, C và D của đĩa lăn không trượt](public/kvant/1972-09/figures/scan-0053.jpg)
+![Hình 16: Vectơ vận tốc tại các điểm B, C và D của đĩa lăn không trượt](/public/kvant/1972-09/figures/scan-0053.jpg)
 
 Ngay cả trong trường hợp độ lớn vận tốc của điểm chuyển động tròn không đổi, điểm vẫn có một gia tốc nào đó vì hướng của vectơ vận tốc thay đổi. Gia tốc này gọi là **gia tốc hướng tâm**. Nó hướng về tâm đường tròn và bằng
 
@@ -1976,7 +1976,7 @@ Khi ô tô chuyển động tròn, phản lực $$N$$ của mặt đường khô
 
 **Bài toán.** *Với vận tốc nào thì ô tô chạy theo cung tròn bán kính $$R = 130\text{ m}$$ có thể bị lật? Trọng tâm của ô tô ở độ cao $$h = 1\text{ m}$$ so với mặt đường, chiều rộng vệt bánh xe là $$l = 1{,}5\text{ m}$$ (hình 4).*
 
-![Hình 17: Các lực tác dụng lên ô tô khi vào cua ở ngưỡng bị lật quanh bánh ngoài](public/kvant/1972-09/figures/scan-0054.jpg)
+![Hình 17: Các lực tác dụng lên ô tô khi vào cua ở ngưỡng bị lật quanh bánh ngoài](/public/kvant/1972-09/figures/scan-0054.jpg)
 
 Tại thời điểm ô tô bắt đầu lật, cả phản lực mặt đường $$N$$ lẫn lực ma sát $$F_{\text{тр}}$$ đều đặt tại bánh xe «ngoài». Khi ô tô chạy trên đường tròn với vận tốc $$v$$, nó chịu lực ma sát $$F_{\text{тр}} = \frac{mv^2}{R}$$. Lực này tạo ra mômen đối với trọng tâm ô tô là $$M_{\text{тр}} = \frac{mv^2}{R} h$$. Mômen cực đại của phản lực mặt đường $$N = mg$$ đối với trọng tâm bằng $$mg \frac{l}{2}$$ (tại thời điểm lật, phản lực đi qua bánh ngoài). Cho hai mômen này bằng nhau, ta tìm được phương trình cho vận tốc cực đại mà ô tô vẫn chưa bị lật:
 
@@ -1990,7 +1990,7 @@ $$v = \sqrt{\frac{glR}{2h}} \approx 30\text{ m/s} \approx 110\text{ km/h}.$$
 
 Tình huống tương tự xảy ra khi người đi xe máy hoặc xe đạp vào cua. Lực ma sát tạo ra gia tốc hướng tâm có mômen đối với trọng tâm làm xe có xu hướng bị lật. Vì vậy, để bù trừ mômen này bằng mômen của phản lực mặt đường, người đi xe máy phải nghiêng người vào phía trong khúc cua (hình 5).
 
-![Hình 18: Người đi xe máy nghiêng góc alpha so với phương ngang khi vào cua](public/kvant/1972-09/figures/scan-0055.jpg)
+![Hình 18: Người đi xe máy nghiêng góc alpha so với phương ngang khi vào cua](/public/kvant/1972-09/figures/scan-0055.jpg)
 
 **Bài toán.** *Một người đi xe máy chạy trên đường ngang với vận tốc $$v = 70\text{ km/h}$$, vào khúc cua bán kính $$R = 100\text{ m}$$. Người đó phải nghiêng một góc $$\alpha$$ so với phương ngang bằng bao nhiêu để không bị ngã?*
 
@@ -2008,7 +2008,7 @@ Tổng hình chiếu tất cả các lực lên phương thẳng đứng bằng 
 
 $$N \cos \alpha - mg - F_{\text{тр}} \sin \alpha = 0.$$
 
-![Hình 19: Các lực tác dụng lên ô tô chuyển động trên đường đua nghiêng góc alpha](public/kvant/1972-09/figures/scan-0055.jpg)
+![Hình 19: Các lực tác dụng lên ô tô chuyển động trên đường đua nghiêng góc alpha](/public/kvant/1972-09/figures/scan-0055.jpg)
 
 Thay giá trị cực đại có thể của lực ma sát $$F_{\text{тр}} = kN$$ vào các phương trình này và khử lực $$N$$, ta tìm được vận tốc cực đại
 
@@ -2020,7 +2020,7 @@ Sau khi đã hiểu rõ động lực học chuyển động quay trên mặt ng
 
 **Bài toán.** *Một ô tô khối lượng $$m = 1{,}5\text{ tấn}$$ chạy với vận tốc $$v = 70\text{ km/h}$$ trên đoạn đường vẽ ở hình 7. Các đoạn đường $$AB$$ và $$BC$$ có thể coi là các cung tròn bán kính $$R = 200\text{ m}$$ tiếp xúc nhau tại điểm $$B$$. Hãy xác định lực nén của ô tô lên mặt đường tại các điểm $$A$$ và $$C$$. Lực nén thay đổi như thế nào khi ô tô đi qua điểm $$B$$?*
 
-![Hình 20: Các lực tác dụng lên ô tô đi qua đoạn đường lồi AB và lõm BC](public/kvant/1972-09/figures/scan-0056.jpg)
+![Hình 20: Các lực tác dụng lên ô tô đi qua đoạn đường lồi AB và lõm BC](/public/kvant/1972-09/figures/scan-0056.jpg)
 
 Tại điểm $$A$$, tác dụng lên ô tô có trọng lực $$P = mg$$ và phản lực mặt đường $$N_A$$. Tổng vectơ của hai lực này phải hướng về tâm đường tròn, tức là thẳng đứng xuống dưới, và tạo gia tốc hướng tâm: $$\frac{mv^2}{R} = P - N_A$$, từ đó $$N_A = mg - \frac{mv^2}{R} \approx 12 \cdot 10^3\ (\text{N})$$. Lực nén của ô tô lên mặt đường bằng về độ lớn và ngược chiều với phản lực. Tại điểm $$C$$, tổng vectơ các lực hướng thẳng đứng lên trên: $$\frac{mv^2}{R} = N_C - P$$ và $$N_C = mg + \frac{mv^2}{R} = 18 \cdot 10^3\ (\text{N})$$.
 
@@ -2038,7 +2038,7 @@ Khi ô tô chuyển động tròn với vận tốc không đổi, tổng hình 
 
 **Bài toán.** *Một ô tô khối lượng $$m = 0{,}5\text{ tấn}$$ chạy với vận tốc $$v = 200\text{ km/h}$$ thực hiện một «vòng xiếc tử thần» bán kính $$R = 100\text{ m}$$ (hình 8). Hãy xác định lực nén của ô tô lên mặt đường tại điểm cao nhất $$A$$ của vòng; tại điểm $$B$$ có bán kính vectơ hợp với phương thẳng đứng góc $$\alpha = 30^\circ$$; tại điểm $$C$$ mà vận tốc ô tô hướng thẳng đứng. Liệu ô tô có thể chuyển động theo vòng với vận tốc không đổi như vậy nếu hệ số ma sát giữa lốp xe và mặt đường là $$k = 0{,}5$$?*
 
-![Hình 21: Các lực tác dụng lên ô tô thực hiện vòng xiếc tử thần bán kính R](public/kvant/1972-09/figures/scan-0056.jpg)
+![Hình 21: Các lực tác dụng lên ô tô thực hiện vòng xiếc tử thần bán kính R](/public/kvant/1972-09/figures/scan-0056.jpg)
 
 Tại điểm cao nhất của vòng, trọng lực và phản lực $$N_A$$ đều hướng thẳng đứng xuống dưới. Tổng hai lực này tạo ra gia tốc hướng tâm: $$\frac{mv^2}{R} = N_A + mg$$. Vì vậy $$N_A = \frac{mv^2}{R} - mg \approx 10^4\text{ N}$$. Lực nén của ô tô lên đường bằng về độ lớn và ngược chiều với lực $$N_A$$.
 
@@ -2246,12 +2246,12 @@ Trên phong bì ghi rõ chữ «Ф» hoặc «М» tùy theo bạn đăng ký v�
 
 1. Cuộn băng của máy ghi âm quay với một tốc độ nào đó ngược chiều kim đồng hồ. Nó được chiếu sáng bởi một bóng đèn và các tia sáng phản xạ tạo nên ảnh của cuộn băng đang quay. Ảnh đó quay theo chiều nào và với tốc độ bao nhiêu?
 
-![Hình 22: Minh họa cuộn băng máy ghi âm được chiếu sáng và ảnh phản xạ của nó](public/kvant/1972-09/figures/scan-0062.jpg)
+![Hình 22: Minh họa cuộn băng máy ghi âm được chiếu sáng và ảnh phản xạ của nó](/public/kvant/1972-09/figures/scan-0062.jpg)
 
 2. Một tia sáng chiếu vào gương và phản xạ từ đó. Chiếc gương quay với một tốc độ nào đó ngược chiều kim đồng hồ. Tia phản xạ quay theo chiều nào và với tốc độ bao nhiêu?
 3. Chiếc gương đứng yên, xung quanh nó có một nguồn sáng (chẳng hạn tia laser) quay với một tốc độ nào đó ngược chiều kim đồng hồ sao cho tia sáng luôn chiếu vào cùng một điểm trên gương. Tia phản xạ quay theo chiều nào và với tốc độ bao nhiêu?
 
-![Hình 23: Minh họa gương phẳng và nguồn sáng laser quay xung quanh](public/kvant/1972-09/figures/scan-0062.jpg)
+![Hình 23: Minh họa gương phẳng và nguồn sáng laser quay xung quanh](/public/kvant/1972-09/figures/scan-0062.jpg)
 
 4. Chiếc gương đứng yên, nguồn sáng tự quay quanh trục của chính nó ngược chiều kim đồng hồ. Tia phản xạ quay như thế nào?
 
@@ -2300,11 +2300,11 @@ Trên phong bì ghi rõ chữ «Ф» hoặc «М» tùy theo bạn đăng ký v�
    a) $$v = \frac{v_1 + v_2}{2}$$; $$\omega = \frac{v_1 - v_2}{2R}$$;
    б) $$v = \frac{v_1 - v_2}{2}$$; $$\omega = \frac{v_1 + v_2}{2R}$$.
 
-![Hình 24: Đĩa bán kính R đặt giữa hai thanh ray chuyển động cùng chiều và ngược chiều](public/kvant/1972-09/figures/scan-0063.jpg)
+![Hình 24: Đĩa bán kính R đặt giữa hai thanh ray chuyển động cùng chiều và ngược chiều](/public/kvant/1972-09/figures/scan-0063.jpg)
 
 3. Vận tốc của mọi điểm $$M$$ nằm trên đoạn $$OB$$ (xem hình 2) được tính theo công thức $$v_M = v + \omega r_M$$, trong đó $$r_M$$ là khoảng cách từ điểm $$M$$ đến tâm đĩa $$O$$. Với mọi điểm $$N$$ thuộc đoạn $$OA$$, ta có: $$v_N = v - \omega r_N$$, trong đó $$r_N$$ là khoảng cách từ điểm $$N$$ đến tâm. Ký hiệu $$\rho$$ là khoảng cách từ một điểm bất kỳ trên đường kính $$BA$$ đến điểm tiếp xúc $$A$$ của đĩa với mặt phẳng. Khi đó rõ ràng là $$r_M = \rho - R$$ và $$r_N = R - \rho = -(\rho - R)$$, trong đó $$R$$ là bán kính đĩa. Do đó vận tốc của mọi điểm trên đường kính $$BA$$ được tính theo công thức: $$v_\rho = v + \omega(\rho - R)$$. Vì đĩa lăn không trượt nên $$\omega = \frac{v}{R}$$ và đối với vận tốc $$v_\rho$$ ta thu được $$v_\rho = \omega \rho$$. Từ đó suy ra rằng ngọn của các vectơ vận tốc nằm trên một đường thẳng xuất phát từ điểm $$A$$ và nghiêng với đường kính $$BA$$ một góc tỉ lệ với vận tốc góc quay $$\omega$$ của đĩa.
 
-![Hình 25: Phân bố tuyến tính của các vectơ vận tốc dọc theo đường kính thẳng đứng BA](public/kvant/1972-09/figures/scan-0064.jpg)
+![Hình 25: Phân bố tuyến tính của các vectơ vận tốc dọc theo đường kính thẳng đứng BA](/public/kvant/1972-09/figures/scan-0064.jpg)
 
 Khẳng định đã chứng minh cho phép ta rút ra kết luận rằng chuyển động phức tạp của các điểm nằm trên đường kính $$BA$$ có thể coi tại mỗi thời điểm đã cho như chuyển động quay đơn thuần quanh điểm đứng yên $$A$$ với vận tốc góc $$\omega$$ bằng vận tốc góc quay quanh tâm đĩa. Thật vậy, tại mỗi thời điểm vận tốc của các điểm đó vuông góc với đường kính $$BA$$, còn độ lớn bằng tích của $$\omega$$ với khoảng cách tới điểm $$A$$.
 
@@ -2312,7 +2312,7 @@ Hóa ra khẳng định này đúng với mọi điểm của đĩa. Hơn nữa,
 
 4. Tác dụng lên máy bay (xem hình 3) gồm trọng lực $$P = mg$$ và lực nâng $$N$$ hướng vuông góc với mặt phẳng cánh (vì máy bay bay với vận tốc không đổi nên lực đẩy và lực cản không khí cân bằng nhau). Hợp lực của $$P$$ và $$N$$ phải hướng về tâm đường tròn mà máy bay chuyển động và tạo ra gia tốc hướng tâm $$a_{\text{ц}} = \frac{v^2}{R}$$. Từ hình vẽ ta tìm được: $$\frac{mv^2}{R} = mg \operatorname{tg} \alpha$$ hay $$R = \frac{v^2}{g \operatorname{tg} \alpha} \approx 43\text{ km}$$.
 
-![Hình 26: Các lực tác dụng lên máy bay khi lượn vòng ngang với góc nghiêng cánh alpha](public/kvant/1972-09/figures/scan-0064.jpg)
+![Hình 26: Các lực tác dụng lên máy bay khi lượn vòng ngang với góc nghiêng cánh alpha](/public/kvant/1972-09/figures/scan-0064.jpg)
 
 5. Hợp lực của trọng lực $$P = mg$$ và lực căng dây $$T$$ phải tạo ra gia tốc hướng tâm $$a_{\text{ц}} = \omega^2 R$$, trong đó $$R = l \sin \alpha$$ là bán kính đường tròn mà vật quay. Từ hình 4 ta thu được: $$m\omega^2 R = mg \operatorname{tg} \alpha$$, từ đó
    $$\omega = \sqrt{\frac{g \operatorname{tg} \alpha}{R}} = \sqrt{\frac{g}{l \cos \alpha}}.$$
@@ -2320,12 +2320,12 @@ Hóa ra khẳng định này đúng với mọi điểm của đĩa. Hơn nữa,
    $$T = \frac{2\pi}{\omega} = 2\pi \sqrt{\frac{l \cos \alpha}{g}} \approx 1{,}4\text{ s}.$$
    Lực căng của dây $$T = \frac{mg}{\cos \alpha} \approx 0{,}5\text{ N}$$.
 
-![Hình 27: Con lắc hình nón chịu tác dụng của trọng lực và lực căng dây](public/kvant/1972-09/figures/scan-0064.jpg)
+![Hình 27: Con lắc hình nón chịu tác dụng của trọng lực và lực căng dây](/public/kvant/1972-09/figures/scan-0064.jpg)
 
 6. Tác dụng lên ô tô (hình 5) gồm trọng lực $$P = mg$$, phản lực $$N$$ từ thành hình trụ và lực ma sát $$F_{\text{тр}}$$. Vì ô tô chuyển động theo đường tròn nằm ngang nên các lực $$P$$ và $$F_{\text{тр}}$$ cân bằng nhau, còn lực $$N$$ tạo ra gia tốc hướng tâm $$\frac{v^2}{R}$$. Giá trị cực đại của lực ma sát liên hệ với phản lực $$N$$ theo hệ thức: $$F_{\text{тр}} = kN$$. Kết quả ta nhận được hệ phương trình: $$mg = kN$$, $$N = \frac{mv^2}{R}$$, từ đó tìm được giá trị nhỏ nhất của hệ số ma sát
    $$k = \frac{gR}{v^2} \approx 0{,}2.$$
 
-![Hình 28: Các lực tác dụng lên ô tô chạy theo vòng tròn nằm ngang bên trong hình trụ thẳng đứng](public/kvant/1972-09/figures/scan-0064.jpg)
+![Hình 28: Các lực tác dụng lên ô tô chạy theo vòng tròn nằm ngang bên trong hình trụ thẳng đứng](/public/kvant/1972-09/figures/scan-0064.jpg)
 
 7. Vật nặng sẽ chuyển động theo đường tròn bán kính $$l$$ (hình 6). Gia tốc hướng tâm $$\frac{v^2}{l}$$ của vật ($$v$$ — vận tốc vật) do hiệu độ lớn của lực căng dây $$T$$ và hình chiếu trọng lực $$mg$$ lên phương sợi dây gây ra: $$\frac{mv^2}{l} = T - mg \cos \beta$$. Vì vậy $$T = \frac{mv^2}{l} + mg \cos \beta$$, trong đó $$\beta$$ là góc hợp bởi sợi dây và phương thẳng đứng. Khi vật hạ xuống, vận tốc của nó tăng dần còn góc $$\beta$$ giảm dần. Lực căng dây sẽ đạt cực đại khi góc $$\beta = 0$$ (tại thời điểm dây thẳng đứng):
    $$T_{\max} = mg\left(1 + \frac{v_0^2}{gl}\right).$$
@@ -2337,7 +2337,7 @@ Hóa ra khẳng định này đúng với mọi điểm của đĩa. Hơn nữa,
    Thay giá trị $$v_1$$ vào công thức lực căng dây, ta được:
    $$T = \frac{mv_1^2}{l} + mg \cos \frac{\alpha}{2} = mg\left(3\cos \frac{\alpha}{2} - 2\cos \alpha\right) \approx 1{,}6\ mg.$$
 
-![Hình 29: Chuyển động của vật nặng treo trên sợi dây không giãn chiều dài l](public/kvant/1972-09/figures/scan-0065.jpg)
+![Hình 29: Chuyển động của vật nặng treo trên sợi dây không giãn chiều dài l](/public/kvant/1972-09/figures/scan-0065.jpg)
 
 ### Cho mục «Những đẳng thức kỳ diệu» (xem trang 21)
 
@@ -2387,7 +2387,7 @@ Những người bổ sung vào đội bóng là: Капралов (trung phong)
 ## «Kvant» dành cho học sinh nhỏ tuổi {#bai-21}
 *Mục thiếu nhi · Bìa 3*
 
-![Hình 30: Tranh minh họa các bài toán đố vui trong mục Kvant dành cho học sinh nhỏ tuổi](public/kvant/1972-09/figures/scan-0066.jpg)
+![Hình 30: Tranh minh họa các bài toán đố vui trong mục Kvant dành cho học sinh nhỏ tuổi](/public/kvant/1972-09/figures/scan-0066.jpg)
 
 1. Nhà toán học Xô viết nổi tiếng А. Г. Постников, đang ở độ sung sức sáng tạo, năm nay tròn $$m^2 + n^2 + p^2$$ tuổi. Ông sinh năm $$p^4 + q^4$$, ngày $$mn$$ tháng $$q$$. Biết rằng các số $$m, n, p, q$$ lập thành một cấp số cộng, hãy xác định ngày sinh và số tuổi của nhà khoa học.
 2. Tìm số tự nhiên nhỏ nhất mà khi nhân với $$2$$ trở thành một số chính phương, còn khi nhân với $$3$$ trở thành lập phương của một số nguyên.
@@ -2406,7 +2406,7 @@ Những người bổ sung vào đội bóng là: Капралов (trung phong)
 
 Giá 30 kopek. Mã đặt báo (индекс): 70465.
 
-![Hình 31: Ảnh thu nhỏ bìa sáu số tạp chí Kvant từ số 1 đến số 6 năm 1972](public/kvant/1972-09/figures/scan-0067.jpg)
+![Hình 31: Ảnh thu nhỏ bìa sáu số tạp chí Kvant từ số 1 đến số 6 năm 1972](/public/kvant/1972-09/figures/scan-0067.jpg)
 
 Tạp chí khoa học phổ thông toán – lý «Kvant» chính thức mở đăng ký đặt báo dài hạn cho năm 1973.
 

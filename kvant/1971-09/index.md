@@ -58,7 +58,7 @@ Ví dụ sơ đẳng này giải thích rất rõ nhận định nghe có vẻ k
 
 Ở đây, các con số được biểu diễn bằng những đại lượng vật lý có thể thay đổi liên tục. Đó có thể là cường độ dòng điện hoặc điện áp trong mạch điện, nhiệt độ, áp suất, độ dài đoạn thẳng, góc quay của trục, v.v. Độ chính xác của một máy như vậy được quyết định bởi độ chính xác của các dụng cụ vật lý dùng để đo các đại lượng tương ứng.
 
-![Hình 1: Sơ đồ máy tính tương tự đơn giản gồm nguồn điện một chiều, vôn kế, miliampe kế và biến trở](public/kvant/1971-09/figures/scan-0002.jpg)
+![Hình 1: Sơ đồ máy tính tương tự đơn giản gồm nguồn điện một chiều, vôn kế, miliampe kế và biến trở](/public/kvant/1971-09/figures/scan-0002.jpg)
 
 Trong máy tính số, con số được biểu diễn hoàn toàn khác. Ở đây, nó được ghi lại dưới dạng số học thông thường và do đó đòi hỏi phải sử dụng một *hệ đếm* xác định nào đó.
 
@@ -98,9 +98,9 @@ Một bộ cộng nhị phân một bit như vậy phải có ba đầu vào: ha
 
 Mỗi chữ số đưa vào bất kỳ đầu vào nào của bộ cộng một bit đều chỉ có thể là không hoặc một. Vì có tất cả ba đầu vào, nên tổng cộng có tám ($$2^3$$) tổ hợp khác nhau. Với mỗi tổ hợp như vậy, bộ cộng phải cho ra các chữ số xác định ở đầu ra. Trong đó, mọi đầu vào đều bình đẳng và giá trị ở các đầu ra không phụ thuộc vào việc số nào đưa vào đầu vào nào, mà phụ thuộc vào tổng số chữ số $$1$$ được đưa vào các đầu vào.
 
-![Hình 2: Ký hiệu bộ cộng nhị phân một bit trên sơ đồ](public/kvant/1971-09/figures/scan-0003.jpg)
+![Hình 2: Ký hiệu bộ cộng nhị phân một bit trên sơ đồ](/public/kvant/1971-09/figures/scan-0003.jpg)
 
-![Hình 3: Sơ đồ bộ cộng nhị phân nhiều bit ghép từ các bộ cộng một bit](public/kvant/1971-09/figures/scan-0003.jpg)
+![Hình 3: Sơ đồ bộ cộng nhị phân nhiều bit ghép từ các bộ cộng một bit](/public/kvant/1971-09/figures/scan-0003.jpg)
 
 Chẳng hạn, nếu đầu vào có hai số $$1$$ và một số $$0$$, thì ở đầu ra bộ cộng phải cho ra số $$0$$ làm chữ số tổng của hàng đó và số $$1$$ làm số nhớ chuyển lên hàng cao hơn ($$1 + 1 + 0 = 10$$), bất kể số $$0$$ ở đầu vào là số nhớ từ hàng thấp hơn hay là chữ số của một trong hai số hạng. Vì thế, hoạt động của bộ cộng nhị phân một bit có thể được mô tả bằng bảng dưới đây. Trong đó $$A$$ và $$B$$ ký hiệu các đầu vào nhận chữ số hàng tương ứng của số hạng thứ nhất và thứ hai, $$C$$ là đầu ra chứa chữ số tổng ở hàng đó, còn $$Z_1$$ và $$Z_2$$ lần lượt là số nhớ từ hàng thấp hơn vào hàng này (đầu vào) và từ hàng này sang hàng cao hơn (đầu ra). Bạn hãy tự kiểm tra tính đúng đắn của các kết quả trong bảng.
 
@@ -133,7 +133,7 @@ $$\neg 0 = 1, \quad \neg 1 = 0.$$
 
 (\*) Xem, chẳng hạn, tạp chí *Kvant* № 4, 1971, tr. 14.
 
-![Hình 4: Các mạch tiếp điểm thực hiện phép toán VÀ và phép toán HOẶC](public/kvant/1971-09/figures/scan-0004.jpg)
+![Hình 4: Các mạch tiếp điểm thực hiện phép toán VÀ và phép toán HOẶC](/public/kvant/1971-09/figures/scan-0004.jpg)
 
 Để thực hiện các phép toán $$C = A \lor B$$ và $$C = A \land B$$, có thể dễ dàng xây dựng các *mạch tiếp điểm* đơn giản (hình 4). Ở đây, giá trị $$1$$ đối với $$A$$ và $$B$$ được biểu thị bằng tiếp điểm đóng, còn $$0$$ bằng tiếp điểm mở. Đối với $$C$$, giá trị $$1$$ tương ứng với sự có mặt của điện áp tại vị trí chỉ ra trên mạch, còn $$0$$ tương ứng với việc không có điện áp. Rõ ràng với phép toán "và", dòng điện đi qua điểm $$C$$ khi và chỉ khi *cả hai* tiếp điểm đều đóng, còn với phép toán "hoặc" — khi *ít nhất một* tiếp điểm đóng.
 
@@ -143,11 +143,11 @@ Trên hình 5 chỉ ra *mạch trùng hợp* diode thực hiện phép toán "v�
 
 Nếu đặt một điện thế dương cao vào các điểm $$A$$ và $$B$$ của mạch trùng hợp (hình 5), cả hai diode sẽ bị khóa và tại điểm $$C$$ ta thu được điện thế cao $$+E$$ so với đất. Điều này ứng với các đẳng thức $$A = B = 1$$ và $$C = 1$$. Nếu ở ít nhất một trong hai điểm $$A$$ hoặc $$B$$ không có điện thế cao, tức là $$A = 0$$ hoặc $$B = 0$$, thì diode tương ứng sẽ mở, dòng điện đi qua nó và tại điểm $$C$$ không có điện thế, tức là ta thu được $$C = 0$$.
 
-![Hình 5: Mạch trùng hợp diode thực hiện phép toán VÀ](public/kvant/1971-09/figures/scan-0005.jpg)
+![Hình 5: Mạch trùng hợp diode thực hiện phép toán VÀ](/public/kvant/1971-09/figures/scan-0005.jpg)
 
-![Hình 6: Mạch gộp diode thực hiện phép toán HOẶC](public/kvant/1971-09/figures/scan-0005.jpg)
+![Hình 6: Mạch gộp diode thực hiện phép toán HOẶC](/public/kvant/1971-09/figures/scan-0005.jpg)
 
-![Hình 7: Bộ đảo pha transistor thực hiện phép toán phủ định KHÔNG](public/kvant/1971-09/figures/scan-0005.jpg)
+![Hình 7: Bộ đảo pha transistor thực hiện phép toán phủ định KHÔNG](/public/kvant/1971-09/figures/scan-0005.jpg)
 
 Mạch gộp (hình 6) cũng hoạt động tương tự. Nếu đặt điện thế cao vào ít nhất một trong hai điểm $$A$$ hoặc $$B$$, thì tại điểm $$C$$ cũng sẽ có điện thế cao, tức là $$C = 1$$. Trạng thái không có điện thế ở $$C$$, tức $$C = 0$$, chỉ xảy ra khi $$A = B = 0$$.
 
@@ -157,9 +157,9 @@ Khi đã có trong tay các phần tử thực hiện ba phép toán mô tả �
 
 Lần lượt xét hoạt động của tất cả các phần tử này, dễ dàng kiểm tra rằng với mọi tổ hợp có thể của dữ liệu đầu vào, các đầu ra đều khớp với bảng đã nêu. Để việc kiểm tra dễ dàng hơn, trên hình 8 người ta xét trường hợp $$A = 1$$, $$B = 0$$, $$Z_1 = 1$$ và đã ghi các chữ số tương ứng ở mọi đầu vào, đầu ra của từng phần tử. Ở đầu ra thu được $$C = 0$$ và $$Z_2 = 1$$, đúng như yêu cầu.
 
-![Hình 8: Sơ đồ bộ cộng nhị phân một bit sử dụng các khối logic VÀ, HOẶC, KHÔNG](public/kvant/1971-09/figures/scan-0005.jpg)
+![Hình 8: Sơ đồ bộ cộng nhị phân một bit sử dụng các khối logic VÀ, HOẶC, KHÔNG](/public/kvant/1971-09/figures/scan-0005.jpg)
 
-![Hình 9: Chiếc xe tự hành đầu tiên có "chân" cơ khí](public/kvant/1971-09/figures/scan-0006.jpg)
+![Hình 9: Chiếc xe tự hành đầu tiên có "chân" cơ khí](/public/kvant/1971-09/figures/scan-0006.jpg)
 
 Có thể nói rằng các máy tính làm việc theo hệ đếm theo vị trí bắt chước hành vi của con người khi tính "đặt cột". Về bản chất, mọi máy móc đều bắt đầu từ việc bắt chước những gì nhìn thấy ở tự nhiên, ở sinh vật sống: những "cỗ xe tự hành" đầu tiên có "chân" (hình 9), còn những thiết bị bay đầu tiên thì cố làm cánh đập. Không loại trừ khả năng những máy tính hoàn thiện hơn trong tương lai sẽ hoạt động với những hệ đếm hoàn toàn khác. Hiện nay khó có thể nói những hệ như vậy sẽ ra sao, nhưng những nỗ lực tìm kiếm nguyên lý mới đã được tiến hành, và ngay sau đây chúng ta sẽ kể về một trong số đó.
 
@@ -339,7 +339,7 @@ Nhưng Mikhail Vasilyevich luôn khôn nguôi nhớ về tổ quốc, nơi ngư�
 
 Năm 1828, ông trở về Nga. Chuyến đi ấy vô cùng gian nan. Dọc đường ông bị cướp sạch, phải đi bộ từ Frankfurt-am-Main tới Petersburg. Một "khách bộ hành Nga" từ nước ngoài trở về trông thật đáng ngờ, và chính quyền đa nghi — vốn nhìn đâu cũng thấy âm mưu nổi dậy của những người Tháng Chạp — đã đặt ông dưới sự giám sát bí mật của cảnh sát. Có lẽ Ostrogradsky đã không hề biết điều này cho tới tận cuối đời.
 
-![Hình 10: Chân dung nhà toán học Nga Mikhail Vasilyevich Ostrogradsky](public/kvant/1971-09/figures/scan-0013.jpg)
+![Hình 10: Chân dung nhà toán học Nga Mikhail Vasilyevich Ostrogradsky](/public/kvant/1971-09/figures/scan-0013.jpg)
 
 Ngay sau khi Ostrogradsky tới Petersburg, công tác nghiên cứu đầy hiệu quả của ông tại Viện Hàn lâm Khoa học và hoạt động sư phạm sôi nổi đã bắt đầu. Viện Hàn lâm đánh giá rất cao hoạt động khoa học của Ostrogradsky: tháng 8 năm 1830, ông được bầu làm viện sĩ phi thường (extraordinary academician), và một năm sau — viện sĩ chính thức về toán học ứng dụng. Từ đó về sau, cuộc đời ông ngập tràn những thành công sáng tạo, và hoạt động của ông được ghi nhận bằng nhiều danh hiệu học thuật cao quý. Năm 1834 ông được bầu làm viện sĩ Viện Hàn lâm Khoa học Hoa Kỳ, năm 1841 — viện sĩ Viện Hàn lâm Torino, năm 1853 — viện sĩ Viện Hàn lâm Lincei ở Roma và năm 1856 — viện sĩ thông tấn của Viện Hàn lâm Paris.
 
@@ -415,7 +415,7 @@ $$x = R \cos \omega t, \quad u = -\omega R \sin \omega t, \quad a = -\omega^2 R 
 
 *(Ghi chú hình gốc trên trang 15 in thiếu dấu trừ ở biểu thức $$u = \omega R \sin \omega t$$.)*
 
-![Hình 11: Chuyển động tròn đều và hình chiếu của tọa độ, vận tốc, gia tốc lên đường kính](public/kvant/1971-09/figures/scan-0015.jpg)
+![Hình 11: Chuyển động tròn đều và hình chiếu của tọa độ, vận tốc, gia tốc lên đường kính](/public/kvant/1971-09/figures/scan-0015.jpg)
 
 Như vậy, chúng ta đã thu được tất cả các đặc trưng của chuyển động điều hòa. Từ đó có thể kết luận rằng ta có thể thay thế hình chiếu của điểm trên đường tròn bằng một hạt thực sự có chuyển động được mô tả bởi các công thức vừa tìm được.
 
@@ -443,9 +443,9 @@ Thực ra chúng ta đã giải xong bài toán này rồi. Chuyển động c�
 
 $$\omega = \sqrt{\frac{a}{R}} = \sqrt{\frac{F}{mR}} = \sqrt{\gamma \frac{4\pi\rho m R}{3mR}} = \sqrt{\gamma \frac{4\pi\rho}{3}}. \qquad (9)$$
 
-![Hình 12: Phân chia Trái Đất thành hình cầu bên trong và lớp vỏ cầu bên ngoài](public/kvant/1971-09/figures/scan-0016.jpg)
+![Hình 12: Phân chia Trái Đất thành hình cầu bên trong và lớp vỏ cầu bên ngoài](/public/kvant/1971-09/figures/scan-0016.jpg)
 
-![Hình 13: Đường hầm hẹp đi xuyên qua tâm Trái Đất](public/kvant/1971-09/figures/scan-0016.jpg)
+![Hình 13: Đường hầm hẹp đi xuyên qua tâm Trái Đất](/public/kvant/1971-09/figures/scan-0016.jpg)
 
 (\*) Hoặc khối lượng riêng chỉ phụ thuộc vào bán kính mà không phụ thuộc vào góc (xem *Kvant* № 5 (1971), lời giải bài № Ф43 mục "Bài tập của Kvant").
 
@@ -459,7 +459,7 @@ Chính chu kỳ đó cũng mô tả chuyển động của một điểm dọc t
 
 Giờ thì có lẽ các em đã tự chứng minh được rằng nếu đồng thời thả rơi nhiều vật vào các đường hầm khác nhau cùng xuất phát từ một điểm $$A$$ (hình 4), thì tại mọi thời điểm $$t_1, t_2, \dots$$ chúng sẽ cùng nằm trên một đường tròn đi qua điểm $$A$$.
 
-![Hình 14: Các vật thả đồng thời từ điểm A vào các đường hầm dây cung khác nhau cùng nằm trên một đường tròn](public/kvant/1971-09/figures/scan-0017.jpg)
+![Hình 14: Các vật thả đồng thời từ điểm A vào các đường hầm dây cung khác nhau cùng nằm trên một đường tròn](/public/kvant/1971-09/figures/scan-0017.jpg)
 
 ## Hai bài toán {#bai-5}
 
@@ -489,9 +489,9 @@ Gợn sóng nhỏ (lăn tăn) hình thành trên mặt nước khi gió có tố
 
 Giờ hãy thử tìm ranh giới của dải sáng bằng cách đơn giản hóa bài toán đôi chút. Cụ thể, ta coi rằng tại mọi vị trí trên mặt nước đều có rất nhiều sóng gương nhỏ có độ dốc sườn thay đổi từ $$0$$ đến $$\alpha$$ và hướng theo mọi phương khác nhau. Ngoài ra, để đơn giản, ta giả sử người quan sát và nguồn sáng nằm ở cùng một độ cao $$h$$ phía trên mặt nước (hình 1).
 
-![Hình 15: Sơ đồ phản xạ ánh sáng tạo nên dải sáng dọc theo đường nối nguồn sáng và người quan sát](public/kvant/1971-09/figures/scan-0018.jpg)
+![Hình 15: Sơ đồ phản xạ ánh sáng tạo nên dải sáng dọc theo đường nối nguồn sáng và người quan sát](/public/kvant/1971-09/figures/scan-0018.jpg)
 
-![Hình 16: Sơ đồ xác định bề rộng dải sáng theo độ nghiêng giới hạn của sóng](public/kvant/1971-09/figures/scan-0018.jpg)
+![Hình 16: Sơ đồ xác định bề rộng dải sáng theo độ nghiêng giới hạn của sóng](/public/kvant/1971-09/figures/scan-0018.jpg)
 
 Một chiếc gương nhỏ nằm ngang sẽ hắt ánh sáng vào mắt người quan sát $$O$$ chỉ khi khoảng cách từ nó đến người quan sát bằng khoảng cách từ nó đến nguồn sáng (tại điểm $$M$$). Nếu gương nghiêng một góc $$\alpha$$ về phía người quan sát thì để ánh sáng phản xạ vẫn lọt vào mắt, gương phải dịch ra xa người quan sát một chút (điểm $$N$$). Chiếc gương nghiêng một góc $$\alpha$$ theo chiều ngược lại phải nằm tại điểm $$N'$$.
 
@@ -509,7 +509,7 @@ Góc này càng nhỏ thì vệt sáng càng thuôn dài. Nếu ánh nhìn lư�
 
 Khi quan sát các vệt sáng trên mặt biển, góc $$\omega$$ thường nhỏ — các vệt sáng kéo dài tới tận đường chân trời (xem các bức ảnh trên hình 3), vì vậy ta chỉ có thể nói về bề rộng của vệt sáng. Và mặc dù các công thức thu được không áp dụng đúng nguyên xi cho trường hợp này, dùng chúng ta vẫn không chỉ giải thích được về mặt định tính nguồn gốc của các vệt sáng mà còn hiểu được sự phụ thuộc của bề rộng vệt sáng vào sức gió và độ cao Mặt Trời trên đường chân trời: khi $$\alpha$$ và $$h$$ tăng thì bề rộng vệt sáng tăng lên.
 
-![Hình 17: Bốn ảnh chụp vệt sáng trên mặt nước ở tốc độ gió 2, 5, 12, 12 m/s và độ cao Mặt Trời 7, 13, 20, 30 độ](public/kvant/1971-09/figures/scan-0019.jpg)
+![Hình 17: Bốn ảnh chụp vệt sáng trên mặt nước ở tốc độ gió 2, 5, 12, 12 m/s và độ cao Mặt Trời 7, 13, 20, 30 độ](/public/kvant/1971-09/figures/scan-0019.jpg)
 
 *(Chú thích hình gốc: Hình 3. Tốc độ gió (từ trái sang phải): $$2\text{ m/s}$$, $$5\text{ m/s}$$, $$12\text{ m/s}$$, $$12\text{ m/s}$$. Độ cao của Mặt Trời trên đường chân trời: $$7^{\circ}$$, $$13^{\circ}$$, $$20^{\circ}$$, $$30^{\circ}$$.)*
 
@@ -533,35 +533,35 @@ Khi ánh sáng chiếu vuông góc vào một tấm kính, phần năng lượng
 
 Thế nhưng một mảnh kính vỡ nằm trên tuyết lại rất dễ nhận ra, cũng giống như ánh lấp lánh của từng bông tuyết riêng lẻ. Điều này được giải thích không hẳn bởi khả năng phản xạ của tấm kính, mà bởi tính song song của các tia nắng Mặt Trời — độ phân kỳ của chúng chỉ vào khoảng $$31'$$ (xấp xỉ $$0{,}5^{\circ}$$, hay $$\frac{1}{100}\text{ rad}$$). Nếu mảnh kính phẳng, chùm tia phản xạ cũng phân kỳ rất yếu — ở khoảng cách $$100\text{ m}$$, kích thước của nó chỉ vào cỡ một mét (nếu mảnh kính nhỏ). Trong khi đó, mặt đất nơi mảnh kính nằm phản xạ ánh sáng đều ra mọi phía (trong góc $$180^{\circ}$$), nên mảnh kính rất dễ nổi bật trên nền xung quanh. Cũng chính vì lý do ấy mà đôi mắt mèo "phát sáng" trong bóng tối — ánh sáng chiếu vào chúng bị phản xạ lại thành một chùm gần như song song. Bạn thử lại gần mà xem — ánh sáng chói sẽ biến mất vì ưu thế của chùm tia định hướng không còn nữa. (Dĩ nhiên, việc ánh lấp lánh biến mất khi nhìn gần là chuyện rất thường thấy trong đời sống.) Nếu từng đi máy bay, có lẽ bạn đã nhận ra sông hồ lấp lánh dưới nắng hệt như một mảnh kính ở đằng xa. Trong trường hợp này, hệ số phản xạ của mặt nước là $$7\%$$ — gần bằng tấm kính, và tuy mặt hồ, mặt sông không phẳng được như tấm kính, kích thước của nó lại lớn hơn rất nhiều.
 
-![Hình 18: Đường đi và sự phản xạ nhiều lần của tia sáng trong tấm kính](public/kvant/1971-09/figures/scan-0021.jpg)
+![Hình 18: Đường đi và sự phản xạ nhiều lần của tia sáng trong tấm kính](/public/kvant/1971-09/figures/scan-0021.jpg)
 
 Thế tại sao những bông tuyết lấp lánh chỉ nhìn thấy ở khoảng cách ngắn, còn ra xa hơn thì tất cả hòa lẫn thành một màn trắng xóa? Ta đã xét lượng ánh sáng phản xạ từ mảnh kính. Tuy nhiên, bên cạnh các "tín hiệu có ích", còn có "nhiễu" — độ rọi trung bình của mặt đất hay mặt tuyết. Đặc điểm của mắt người là chúng ta chỉ phân biệt được hai vật thể nếu độ sáng của chúng chênh nhau không dưới $$5 - 10\%$$. (Tất nhiên điều này áp dụng khi độ sáng không quá nhỏ.) Vì vậy, chẳng hạn, khả năng nhìn thấy các ngôi sao phụ thuộc vào độ sáng chung của bầu trời. Bây giờ thì rõ chuyện gì xảy ra với bông tuyết rồi. Càng ra xa, độ sáng của nó càng giảm vì các tia phản xạ vẫn không hoàn toàn song song. Độ sáng của bông tuyết giảm tỷ lệ nghịch với bình phương khoảng cách. Trong khi đó, độ sáng của nền tuyết — có thể coi là bề mặt nhám — giảm tuyến tính theo khoảng cách. Cách dễ nhất để thấy điều này là nhận xét rằng ánh sáng phản xạ từ một bề mặt nhám lớn được chiếu sáng đều, ở gần nó, là sóng phẳng. Đối với người quan sát có đồng tử song song với bề mặt, độ sáng của nó không phụ thuộc vào khoảng cách. Còn nếu khoảng cách tới bề mặt bị cố định bởi chiều cao của người quan sát trong khi góc nhìn thay đổi, lượng ánh sáng lọt vào mắt giảm tỷ lệ với cosin góc nhìn. Khi độ sáng của nền và của bông tuyết bằng nhau, ta đơn giản không còn nhận ra bông tuyết nữa. Các em hãy thử ước lượng xem điều đó xảy ra ở khoảng cách nào và mùa đông này hãy kiểm chứng kết quả nhé.
 
-![Hình 19: Góc nhìn dưới nước của cá với vùng nhìn thấy bầu trời khoảng 45 độ và vùng phản xạ toàn phần](public/kvant/1971-09/figures/scan-0021.jpg)
+![Hình 19: Góc nhìn dưới nước của cá với vùng nhìn thấy bầu trời khoảng 45 độ và vùng phản xạ toàn phần](/public/kvant/1971-09/figures/scan-0021.jpg)
 
 Cho đến đây ta luôn giả sử tia sáng đi từ không khí tới bề mặt. Khi đó phần lớn ánh sáng đi vào bên trong vật hoặc bị vật hấp thụ. Vật chỉ lấp lánh khi ánh sáng phản xạ khác biệt về tính định hướng. Ngoại lệ là các tia "lướt sát" — lúc ấy vẻ lấp lánh là hệ quả của việc gần $$100\%$$ ánh sáng tới bị phản xạ. Tình huống tương tự cũng xảy ra khi tia sáng đi từ môi trường đặc hơn tới mặt phân cách hai môi trường. Nếu ánh sáng chiếu vuông góc, phần năng lượng phản xạ vẫn được xác định bởi công thức như trước. Với nước, điều đó có nghĩa là $$98\%$$ ánh sáng thoát ra ngoài không khí. Khi tăng góc tới $$\beta$$, cường độ tia khúc xạ giảm dần, và khi $$\sin\beta = \frac{1}{n}$$ thì tia khúc xạ biến mất. Lúc này toàn bộ ánh sáng tới bị phản xạ khỏi mặt phân cách — xảy ra hiện tượng gọi là *phản xạ toàn phần*. Đối với thủy tinh $$n = 1{,}52$$, nên các tia đi dưới góc $$\beta \ge 36^{\circ}$$ so với pháp tuyến sẽ không thoát được ra ngoài. Đối với nước $$n = 1{,}33$$, nên cá chỉ có thể nhìn thấy bầu trời qua một "ô cửa" có góc mở khoảng $$45^{\circ}$$ (hình 2). Phần còn lại của mặt nước (dưới góc nhìn của cá) sáng bóng như gương và chỉ phản chiếu đáy hồ. Mặt phân cách khi xảy ra phản xạ toàn phần là một chiếc gương lý tưởng.
 
 Một ứng dụng thú vị nữa của hiệu ứng này là *sợi quang* (dẫn sáng). Nếu chiếu một tia sáng vào bên trong sợi thủy tinh, sau đó có thể uốn cong mềm mại những sợi ấy, thậm chí thắt nút, và tia sáng vẫn ngoan ngoãn uốn lượn theo đúng định luật phản xạ toàn phần.
 
-![Hình 20: Phản xạ toàn phần của tia sáng từ bọt khí trong nước](public/kvant/1971-09/figures/scan-0022.jpg)
+![Hình 20: Phản xạ toàn phần của tia sáng từ bọt khí trong nước](/public/kvant/1971-09/figures/scan-0022.jpg)
 
 Hãy nhúng một chiếc lá liễu bạc xuống nước. Mặt dưới của chiếc lá, phủ đầy vô số bọt khí, sẽ bắt đầu óng ánh như bạc. Còn vẻ lấp lánh của giọt sương thì chắc hẳn các em đều từng thấy. Trong cả hai trường hợp, nguyên nhân đều là phản xạ toàn phần: ở trường hợp đầu — từ mặt ngoài của bọt khí, ở trường hợp sau — từ mặt trong của giọt sương (hình 3, 4). Góc giữa tia đi vào và tia ló ra khỏi giọt nước dễ dàng xác định nếu lưu ý rằng bán kính vuông góc với mặt cầu. Góc đó là $$\varphi = 4\gamma - 2\alpha$$. Descartes là người đầu tiên thực hiện phép tính này. Khó hơn là phân tích sự phụ thuộc của góc lệch $$\varphi$$ vào tham số ngắm $$d$$.
 
 Nếu các tia tới song song, sau khi đi qua giọt nước chúng bắt đầu phân kỳ. Tuy nhiên, tồn tại một góc lệch cực tiểu gần bằng $$42^{\circ}$$. Gần hướng này, các tia khúc xạ tụ lại dày đặc hơn, tức là phần lớn ánh sáng khúc xạ đi đúng theo hướng ấy. Giọt sương được quan sát dưới góc này sẽ lấp lánh đặc biệt rực rỡ. Cũng chính dưới góc này so với tia nắng Mặt Trời ta nhìn thấy cầu vồng.
 
-![Hình 21: Đường đi của tia sáng bên trong giọt nước](public/kvant/1971-09/figures/scan-0022.jpg)
+![Hình 21: Đường đi của tia sáng bên trong giọt nước](/public/kvant/1971-09/figures/scan-0022.jpg)
 
 Dù nguồn sáng rực rỡ (Mặt Trời, bầu trời sáng) nằm ở đâu, bạn vẫn luôn có thể thấy trong giọt sương một tia lấp lánh — ảnh của nó (hình 5). Các tia phản xạ từ bề mặt giọt nước có thể lọt vào mắt ngay cả khi góc $$\alpha$$ gần bằng $$180^{\circ}$$. Theo nghĩa đó, trong một giọt nước thực sự phản chiếu cả thế giới.
 
-![Hình 22: Sự phản xạ ánh sáng từ bề mặt ngoài của giọt nước](public/kvant/1971-09/figures/scan-0023.jpg)
+![Hình 22: Sự phản xạ ánh sáng từ bề mặt ngoài của giọt nước](/public/kvant/1971-09/figures/scan-0023.jpg)
 
 Nói tới ánh lấp lánh thì không thể không nhắc đến đá quý. Thông thường chiết suất của chất rắn vào khoảng $$1{,}5 - 1{,}6$$. Kim cương sở hữu những tính chất đặc biệt. Từ rất lâu trước khi nhân loại hiểu được giá trị to lớn của nó với tư cách vật liệu tự nhiên cứng nhất, người ta đã tìm kiếm, khai thác và ca tụng kim cương. Chiết suất của kim cương bằng $$2{,}42$$. Dễ dàng tính được hệ số phản xạ của nó khi ấy là $$17\%$$ — gần gấp bốn lần thủy tinh. Nhưng kim cương nổi tiếng không phải nhờ phản xạ từ mặt ngoài mà nhờ phản xạ từ "mặt trong" (cũng giống như trong giọt nước). Nếu nhớ rằng có những tinh thể không có khuyết tật bên trong — kim cương "nước tinh khiết" — thì sự so sánh với giọt sương càng dễ hiểu hơn. Nhưng chỉ có viên kim cương đã qua chế tác, cắt giác (brilliant) mới thực sự mê hoặc con người. Góc phản xạ toàn phần của kim cương ($$24^{\circ}24'$$) cho phép tạo nên kiểu cắt giác thay thế mặt cầu của giọt nước, tập trung các tia ló ra gần những hướng xác định (hình 6, 7). Hiệu ứng này càng mạnh hơn vì chiết suất phụ thuộc vào bước sóng ánh sáng. Do đó điều kiện phản xạ toàn phần đối với các tia màu khác nhau là khác nhau. Tùy vào góc nhìn, viên kim cương cắt giác thay đổi cả độ sáng lẫn sắc màu của tia sáng. Chẳng phải vô cớ mà một trong số chúng mang tên "Koh-i-Noor", nghĩa là "ngọn núi ánh sáng". Tìm cách cắt giác kim cương tốt nhất là một bài toán nghiêm túc. Kiểu cắt đầu tiên xuất hiện từ tận năm 1454, và những nỗ lực cải tiến vẫn tiếp diễn cho tới tận ngày nay. Nhưng người đeo và nhìn thấy kim cương trang sức không nhiều lắm. Phổ biến hơn nhiều là kim cương công nghiệp. Trong dụng cụ (chiếm tới $$80\%$$ lượng kim cương khai thác), nó được dùng dưới dạng bụi kim cương hoặc bột đánh bóng. Và khi nhắc tới vẻ lấp lánh trong lĩnh vực này, người ta nói tới độ bóng của các bề mặt gia công không cần mài và đánh bóng bổ sung.
 
-![Hình 23: Giác cắt kim cương nhìn ngang và giác cắt mặt đáy của viên kim cương](public/kvant/1971-09/figures/scan-0023.jpg)
+![Hình 23: Giác cắt kim cương nhìn ngang và giác cắt mặt đáy của viên kim cương](/public/kvant/1971-09/figures/scan-0023.jpg)
 
 Vẻ lấp lánh của vàng đã trở thành một khái niệm quen thuộc. Mọi kim loại đều lấp lánh; người ta còn gọi đó là "ánh kim". Tính chất này thể hiện đầy đủ khi bề mặt kim loại nhẵn. Khi ánh sáng chiếu vuông góc, lớp bạc phản xạ $$85 - 95\%$$ ánh sáng tới, lớp niken — $$55 - 65\%$$, thép — $$50 - 55\%$$. Đặc tính này của kim loại gắn chặt với một đặc điểm khác của chúng — độ dẫn điện cao. Để hiểu tường tận nguyên nhân, cần phải "chui vào" bên trong kim loại. Xét kỹ các hiện tượng xảy ra sẽ đòi hỏi một bài báo riêng. Ta chỉ lưu ý rằng đặc tính của kim loại bắt nguồn từ liên kết yếu giữa một phần electron với nguyên tử, tạo nên một "khí" electron tự do rất linh động. Vì thế chuyển động của electron trong trường sóng điện từ ở kim loại khác hẳn so với ở điện môi, nơi mỗi electron "biết rõ" nguyên tử của mình. Các electron tự do dễ dàng hấp thụ và bức xạ ngược lại phần lớn ánh sáng chiếu tới bề mặt kim loại. Chính vì vậy kim loại phản xạ tốt sóng vô tuyến và cả ánh sáng nhìn thấy. Thông thường, khi ấy sóng điện từ đi vào trong kim loại bị hấp thụ rất mạnh. Điều thú vị là đôi khi ta thấy bức tranh ngược lại: những chất hấp thụ mạnh ánh sáng ở một vùng phổ nhất định cũng mang ánh kim (chẳng hạn, mực tím khô).
 
-![Hình 24: Đường đi của một số tia sáng bên trong viên kim cương cắt giác](public/kvant/1971-09/figures/scan-0024.jpg)
+![Hình 24: Đường đi của một số tia sáng bên trong viên kim cương cắt giác](/public/kvant/1971-09/figures/scan-0024.jpg)
 
 Kim loại bị ôxi hóa kém lấp lánh hơn nhiều, vì vậy có thể dự đoán chúng dẫn điện kém hơn kim loại sạch.
 
@@ -569,7 +569,7 @@ Dĩ nhiên, những thứ lấp lánh thường rất đẹp, nhưng đôi khi n
 
 Chúng ta chưa xét tới một hiện tượng thú vị là *ánh lấp lánh hạnh phúc* trong đôi mắt — nhưng có lẽ điều đó không thể mô tả chỉ bằng các định luật vật lý, và chắc ta cũng chẳng cần cố làm như vậy.
 
-![Hình 25: Giao thoa trên màng mỏng khử phản xạ với hiệu quang lộ ABC bằng số lẻ lần nửa bước sóng](public/kvant/1971-09/figures/scan-0024.jpg)
+![Hình 25: Giao thoa trên màng mỏng khử phản xạ với hiệu quang lộ ABC bằng số lẻ lần nửa bước sóng](/public/kvant/1971-09/figures/scan-0024.jpg)
 
 **Bài tập**
 
@@ -757,7 +757,7 @@ có bao nhiêu nghiệm, trong đó $$a$$ và $$b$$ là các số thực nào đ
 
 *V. N. Berezin*
 
-![Hình 1: Tam giác ABC với hai điểm P và Q bên trong cùng các cặp đoạn thẳng đẳng giác đối với các phân giác góc A, B, C](public/kvant/1971-09/figures/scan-0031.jpg)
+![Hình 1: Tam giác ABC với hai điểm P và Q bên trong cùng các cặp đoạn thẳng đẳng giác đối với các phân giác góc A, B, C](/public/kvant/1971-09/figures/scan-0031.jpg)
 
 **М105.** Tổng các chữ số của một số sau khi nhân với 8 có thể giảm đi: $$75 \cdot 8 = 300$$ — tổng các chữ số trước đó là $$7 + 5 = 12$$, còn sau đó là 3. Tuy nhiên, nó không thể giảm quá 8 lần.
 
@@ -775,19 +775,19 @@ với mọi số tự nhiên $$N$$? Hãy tìm giá trị $$c_k$$ thích hợp l�
 
 *G. L. Kotkin*
 
-![Hình 2: Hai quả cầu khối lượng m1 và m2 gắn trên các lò xo dọc theo thanh ngang trên khối gỗ M](public/kvant/1971-09/figures/scan-0032.jpg)
+![Hình 2: Hai quả cầu khối lượng m1 và m2 gắn trên các lò xo dọc theo thanh ngang trên khối gỗ M](/public/kvant/1971-09/figures/scan-0032.jpg)
 
 **Ф115.** Một «hộp đen» — hộp chứa một mạch điện không rõ bên trong — có hai đầu ra. Người ta mắc nối tiếp với hộp một điện trở $$R = 4\ \text{ôm}$$ rồi nối mạch này vào một nguồn điện có suất điện động $$E_1 = 5\ \text{V}$$ (Hình 3). Khi đó cường độ dòng điện chạy trong mạch là $$I_1 = 1\ \text{A}$$. Nếu nối mạch này vào nguồn điện có suất điện động $$E_2 = 20\ \text{V}$$ thì dòng điện chạy qua nó là $$I_2 = 2\ \text{A}$$. Hỏi bên trong «hộp đen» có mạch điện gì? Điện trở trong của các nguồn điện không đáng kể.
 
 *Ya. A. Smorodinsky*
 
-![Hình 3: Sơ đồ mạch điện gồm hộp đen dấu hỏi mắc nối tiếp với ampe kế A, điện trở R và hiệu điện thế U](public/kvant/1971-09/figures/scan-0032.jpg)
+![Hình 3: Sơ đồ mạch điện gồm hộp đen dấu hỏi mắc nối tiếp với ampe kế A, điện trở R và hiệu điện thế U](/public/kvant/1971-09/figures/scan-0032.jpg)
 
 **Ф116.** Nếu nhiệt độ của không khí trong xi lanh vẽ ở Hình 4 bằng $$t_0$$ ($$t_0 > 0^\circ\text{C}$$), thì nó nguội xuống nhiệt độ $$\frac{t_0}{2}$$ trong khoảng $$30\ \text{giây}$$. Người ta bắt đầu đẩy vào và kéo ra pít-tông với một tần số nào đó. Trong trường hợp nào thì lượng nước đá bao quanh xi lanh tan nhiều hơn sau 50 hành trình của pít-tông, nếu chúng được thực hiện: a) trong 1 phút; b) trong 1 giờ; c) trong 30 ngày đêm?
 
 *G. L. Kotkin*
 
-![Hình 4: Xi lanh có pít-tông đặt trong lớp nước đá, nước và lớp cách nhiệt](public/kvant/1971-09/figures/scan-0032.jpg)
+![Hình 4: Xi lanh có pít-tông đặt trong lớp nước đá, nước và lớp cách nhiệt](/public/kvant/1971-09/figures/scan-0032.jpg)
 
 **Ф117.** Khi đi trên đường đóng băng, người ta thường bước những bước nhỏ. Hỏi một người phải bước những bước rộng bao nhiêu để không sợ bị trượt ngã, nếu chiều dài đôi chân người đó bằng 1 mét và hệ số ma sát giữa đế giày và mặt đường bằng 0,1?
 
@@ -819,7 +819,7 @@ Dưới đây là tên các bạn đạt giải trong cuộc thi của chúng t�
 
 *Nhiều tác giả · Решения задач · Trang 34–39*
 
-![Hình 5: Tranh minh họa hai nhà hiền triết ngồi trên trục số có các số 0, 1, 2, ..., 15, ...](public/kvant/1971-09/figures/scan-0034.jpg)
+![Hình 5: Tranh minh họa hai nhà hiền triết ngồi trên trục số có các số 0, 1, 2, ..., 15, ...](/public/kvant/1971-09/figures/scan-0034.jpg)
 
 Trong số này, chúng tôi công bố lời giải các bài toán М61–М63 và Ф72–Ф74.
 
@@ -831,7 +831,7 @@ Hai nhà hiền triết chơi một trò chơi mới như sau. Người ta viế
 
 Gợi ý dẫn đến đáp số này là những lập luận sau: người chơi thứ nhất muốn hiệu giữa các số còn lại càng lớn càng tốt, nên phải luôn cố gắng «làm thưa» tối đa tập số còn lại, còn người thứ hai có lợi khi gạch các số «ở hai rìa» để các số còn lại nằm ở gần giữa (Hình 1). Tất nhiên, những lập luận đó chưa phải là một chứng minh chặt chẽ. Nhiều bạn đọc, khi dựa trên những nhận định nghe cũng hợp lý chẳng kém — chẳng hạn người thứ nhất phải gạch các số sao cho còn lại những số có hiệu lớn — đã thu được những đáp số sai: 1, hoặc 5, hoặc 6, và nhiều giá trị khác.
 
-![Hình 6: Minh họa chiến lược của người chơi thứ nhất (trái) và người chơi thứ hai (phải) qua các nước đi 1, 2, 3, 4](public/kvant/1971-09/figures/scan-0034.jpg)
+![Hình 6: Minh họa chiến lược của người chơi thứ nhất (trái) và người chơi thứ hai (phải) qua các nước đi 1, 2, 3, 4](/public/kvant/1971-09/figures/scan-0034.jpg)
 
 Để chứng minh đầy đủ đáp số, trong bài toán này (cũng như khi khảo sát bất kỳ tình huống trò chơi nào) ta cần chứng minh hai khẳng định: 1) dù người thứ hai chơi thế nào, người thứ nhất vẫn có thể thu được không ít hơn 32; 2) dù người thứ nhất chơi thế nào, người thứ hai vẫn có thể thua không quá 32.
 
@@ -860,13 +860,13 @@ Những lời giải đúng do **A. Chernyak** (Minsk), **E. Turkevich**, **Sh. 
 
 Có thể dùng 18 viên gạch kích thước $$1 \times 2$$ để lát kín một hình vuông sao cho không có một «đường nối» thẳng nào nối hai cạnh đối diện của hình vuông và chạy dọc theo mép các viên gạch hay không? (Chẳng hạn, cách xếp gạch như trên Hình 2 là không đạt yêu cầu, vì ở đây có «đường nối» $$AB$$.)
 
-![Hình 7: Hình vuông 6×6 lát gạch 1×2 có đường nối thẳng AB](public/kvant/1971-09/figures/scan-0036.jpg)
+![Hình 7: Hình vuông 6×6 lát gạch 1×2 có đường nối thẳng AB](/public/kvant/1971-09/figures/scan-0036.jpg)
 
-![Hình 8: Đường thẳng cắt hình vuông 6×6 thành hình chữ nhật 6×k chứa một số chẵn viên gạch bị cắt](public/kvant/1971-09/figures/scan-0036.jpg)
+![Hình 8: Đường thẳng cắt hình vuông 6×6 thành hình chữ nhật 6×k chứa một số chẵn viên gạch bị cắt](/public/kvant/1971-09/figures/scan-0036.jpg)
 
-![Hình 9: Cách mở rộng cách lát từ hình chữ nhật nhỏ hơn bằng cách thêm hai hàng hoặc cột](public/kvant/1971-09/figures/scan-0036.jpg)
+![Hình 9: Cách mở rộng cách lát từ hình chữ nhật nhỏ hơn bằng cách thêm hai hàng hoặc cột](/public/kvant/1971-09/figures/scan-0036.jpg)
 
-![Hình 10: Cách mở rộng cách lát đối với hình chữ nhật 6×8](public/kvant/1971-09/figures/scan-0036.jpg)
+![Hình 10: Cách mở rộng cách lát đối với hình chữ nhật 6×8](/public/kvant/1971-09/figures/scan-0036.jpg)
 
 Giả sử ta có thể lát kín hình vuông $$6 \times 6$$ bằng các viên gạch $$1 \times 2$$ mà không có «đường nối». Khi đó mỗi đường thẳng trong số mười đường thẳng chia hình vuông này thành các ô $$1 \times 1$$ đều phải cắt qua ít nhất một viên gạch $$1 \times 2$$. Không khó chứng minh rằng mỗi đường thẳng như vậy nhất thiết phải cắt qua một số chẵn viên gạch. Thật vậy, nó cắt khỏi hình vuông $$6 \times 6$$ một hình chữ nhật $$6 \times k$$ gồm một số chẵn ô $$1 \times 1$$; hình chữ nhật này chứa một số viên gạch nguyên $$1 \times 2$$ và thêm một số chẵn ô $$1 \times 1$$ — đó là các nửa của những viên gạch bị đường thẳng cắt ngang (Hình 3).
 
@@ -886,11 +886,11 @@ Sự thay đổi độ dài ban ngày gắn liền với góc nghiêng của tr�
 
 Độ nghiêng của trục trong không gian không đổi, nhưng do Trái Đất quay quanh Mặt Trời nên khi nhìn từ Mặt Trời nó có vị trí khác nhau (Hình 6) — Mặt Trời chiếu sáng các vùng trên bề mặt Trái Đất với thời gian khác nhau, và độ dài ban ngày không cố định. Rõ ràng vào tháng Mười Hai và tháng Sáu, khi ở Bắc bán cầu độ dài ban ngày tương ứng là ngắn nhất hoặc dài nhất, còn cực Bắc nghiêng ra xa Mặt Trời hoặc hướng về phía Mặt Trời, vị trí của trục Trái Đất so với Mặt Trời thay đổi rất chậm. Độ dài ban ngày cũng thay đổi chậm theo. Trong khi đó, vào tháng Ba và tháng Chín, vị trí của trục thay đổi nhanh nhất — nên độ dài ban ngày cũng thay đổi nhanh nhất.
 
-![Hình 11: Quỹ đạo Trái Đất quanh Mặt Trời vào các tháng 3, 6, 9, 12 thể hiện hướng nghiêng của trục Bắc–Nam](public/kvant/1971-09/figures/scan-0036.jpg)
+![Hình 11: Quỹ đạo Trái Đất quanh Mặt Trời vào các tháng 3, 6, 9, 12 thể hiện hướng nghiêng của trục Bắc–Nam](/public/kvant/1971-09/figures/scan-0036.jpg)
 
 Thật thú vị khi vẽ đồ thị gần đúng biểu diễn sự phụ thuộc của độ dài ban ngày vào thời gian trong năm. Một cách gần đúng, đó là một đường hình sin (Hình 7). Tốc độ thay đổi độ dài ban ngày rõ ràng tỉ lệ với tang của góc nghiêng của tiếp tuyến với đồ thị. Vào tháng Mười Hai và tháng Sáu, tiếp tuyến gần như nằm ngang (nó nằm ngang vào ngày 22 tháng Sáu và ngày 22 tháng Mười Hai), còn vào tháng Ba và tháng Chín độ dốc của nó là lớn nhất.
 
-![Hình 12: Đồ thị gần đúng hình sin biểu diễn độ dài ban ngày theo thời gian trong năm](public/kvant/1971-09/figures/scan-0037.jpg)
+![Hình 12: Đồ thị gần đúng hình sin biểu diễn độ dài ban ngày theo thời gian trong năm](/public/kvant/1971-09/figures/scan-0037.jpg)
 
 Những lời giải đúng do **F. Takhvatulin** và **Z. Tarakulov** (Tashkent) gửi về.
 
@@ -902,9 +902,9 @@ Hiện tượng hút nước vào trong ống này được giải thích như t
 
 Nếu trong một bình được ngăn bởi một vách ngăn, ở hai bên vách ngăn là hai chất khí khác nhau (hoặc giống nhau), thì ngay khi ta rút vách ngăn, các chất khí sẽ trộn lẫn vào nhau sao cho nồng độ hỗn hợp khí và áp suất ở mọi điểm của bình đều như nhau. Hơn nữa, áp suất trong bình sẽ bằng tổng các áp suất riêng phần, tức là các áp suất mà mỗi khí sẽ gây ra nếu riêng nó chiếm toàn bộ thể tích của bình (định luật Dalton). Nhưng chỉ cần làm cho vách ngăn chỉ thấm được một trong các chất khí đó, bức tranh sẽ khác đi. Áp suất ở hai phía vách ngăn sẽ khác nhau, trong khi các áp suất riêng phần của chất khí đi qua được vách ngăn sẽ bằng nhau.
 
-![Hình 13: Ống thủy tinh chứa dung dịch đường được bịt màng bán thấm đặt trong bình nước tinh khiết](public/kvant/1971-09/figures/scan-0037.jpg)
+![Hình 13: Ống thủy tinh chứa dung dịch đường được bịt màng bán thấm đặt trong bình nước tinh khiết](/public/kvant/1971-09/figures/scan-0037.jpg)
 
-![Hình 14: Bình hai ngăn cách bởi màng bán thấm với mực chất lỏng bên dung dịch cao hơn](public/kvant/1971-09/figures/scan-0037.jpg)
+![Hình 14: Bình hai ngăn cách bởi màng bán thấm với mực chất lỏng bên dung dịch cao hơn](/public/kvant/1971-09/figures/scan-0037.jpg)
 
 Một hiện tượng tương tự cũng xảy ra trong chất lỏng. Nếu hai dung dịch có nồng độ chất tan khác nhau được ngăn cách bởi một ranh giới mà cả phân tử chất tan lẫn phân tử dung môi đều có thể đi qua (chẳng hạn, vách ngăn xốp), thì sau một thời gian — thường khá lâu — nhờ sự khuếch tán, nồng độ dung dịch sẽ trở nên như nhau. Bạn có thể quan sát điều này, chẳng hạn, khi pha trà trong cốc mà không khuấy bằng thìa.
 
@@ -1008,9 +1008,9 @@ Qua một vài ví dụ, chúng ta sẽ thấy việc suy nghĩ đồng thời b
 
 **1.** *Trên Hình 1 vẽ một số đồ thị của các tam thức bậc hai. Hình vẽ chỉ mang tính gần đúng, không chỉ rõ tỉ lệ xích. Với mỗi đồ thị, hãy xác định dấu của các hệ số tương ứng $$a$$, $$b$$ và $$c$$.*
 
-![Hình 15: Bốn đường parabol đánh số 1, 2, 3, 4 trên hệ trục tọa độ Oxy](public/kvant/1971-09/figures/scan-0042.jpg)
+![Hình 15: Bốn đường parabol đánh số 1, 2, 3, 4 trên hệ trục tọa độ Oxy](/public/kvant/1971-09/figures/scan-0042.jpg)
 
-![Hình 16: Bốn vị trí khả dĩ của đường parabol cắt khoảng (α, β) tại đúng một điểm](public/kvant/1971-09/figures/scan-0042.jpg)
+![Hình 16: Bốn vị trí khả dĩ của đường parabol cắt khoảng (α, β) tại đúng một điểm](/public/kvant/1971-09/figures/scan-0042.jpg)
 
 Chẳng hạn, xét parabol 4; nó là đồ thị của một hàm số bậc hai nào đó
 $$f(x) = ax^2 + bx + c.$$
@@ -1067,7 +1067,7 @@ $$f(x) = ax^2 + bx + c = a\left(x + \frac{b}{2a}\right)^2 + c - \frac{b^2}{4a}.$
 
 Dùng cách viết này, không khó để chứng tỏ rằng khi $$a > 0$$, hàm số $$f(x)$$ tại điểm $$x = -\frac{b}{2a}$$ đạt cực tiểu tuyệt đối bằng $$c - \frac{b^2}{4a}$$; trên khoảng $$\left(-\infty, -\frac{b}{2a}\right)$$ hàm đơn điệu giảm, còn trên khoảng $$\left(-\frac{b}{2a}, \infty\right)$$ hàm đơn điệu tăng.
 
-![Hình 17: Ba đồ thị parabol 1, 2, 3 minh họa vị trí đỉnh so với đoạn [α, β]](public/kvant/1971-09/figures/scan-0044.jpg)
+![Hình 17: Ba đồ thị parabol 1, 2, 3 minh họa vị trí đỉnh so với đoạn [α, β]](/public/kvant/1971-09/figures/scan-0044.jpg)
 
 Do đó, nếu
 $$\alpha \le -\frac{b}{2a} \le \beta,$$
@@ -1101,9 +1101,9 @@ tức là $$\alpha \le \frac{1}{2}$$ và $$\alpha \ge -\frac{1}{2}$$.
 
 **Đáp số:** bất đẳng thức đã cho nghiệm đúng với mọi $$x$$ khi $$-\frac{1}{2} \le \alpha \le \frac{1}{2}$$.
 
-![Hình 18: Parabol A(t) quay bề lõm xuống dưới với đỉnh bên trái gốc 0, giá trị nhỏ nhất trên [0, t0] tại t = t0](public/kvant/1971-09/figures/scan-0045.jpg)
+![Hình 18: Parabol A(t) quay bề lõm xuống dưới với đỉnh bên trái gốc 0, giá trị nhỏ nhất trên [0, t0] tại t = t0](/public/kvant/1971-09/figures/scan-0045.jpg)
 
-![Hình 19: Đồ thị đường thẳng A(t) đi xuống, giá trị nhỏ nhất trên [0, t0] tại t = t0](public/kvant/1971-09/figures/scan-0045.jpg)
+![Hình 19: Đồ thị đường thẳng A(t) đi xuống, giá trị nhỏ nhất trên [0, t0] tại t = t0](/public/kvant/1971-09/figures/scan-0045.jpg)
 
 **5.** *(LGU, khoa Toán–Cơ, 1966). Một tên lửa phải đi hết một đoạn đường bằng $$H$$. Nó bắt đầu chuyển động với vận tốc không đổi $$v$$ và tại bất kỳ thời điểm nào cũng có thể bật thêm động cơ phụ tạo ra gia tốc không đổi $$a$$ ($$a > 0$$) và hoạt động cho đến cuối quãng đường. Lượng nhiên liệu tiêu thụ trên đoạn đường chuyển động với vận tốc không đổi tỉ lệ với thời gian chuyển động, còn khi bật động cơ phụ — tỉ lệ với bình phương thời gian với các hệ số tỉ lệ lần lượt là $$k_1$$ và $$k_2$$ ($$k_1, k_2 > 0$$). Tên lửa phải chuyển động trong thời gian bao lâu với động cơ phụ đang bật để tổng lượng nhiên liệu tiêu thụ là nhỏ nhất?*
 
@@ -1127,9 +1127,9 @@ Parabol nằm như chỉ ra trên Hình 4. Giá trị nhỏ nhất đạt đư�
 3) $$k_2 - \frac{ak_1}{2v} > 0$$. Hoành độ đỉnh của parabol
 $$t^* = \frac{vk_1}{2vk_2 - ak_1} > 0.$$
 
-![Hình 20: Parabol A(t) quay bề lõm lên trên với đỉnh t* nằm trong [0, t0], giá trị nhỏ nhất tại t = t*](public/kvant/1971-09/figures/scan-0046.jpg)
+![Hình 20: Parabol A(t) quay bề lõm lên trên với đỉnh t* nằm trong [0, t0], giá trị nhỏ nhất tại t = t*](/public/kvant/1971-09/figures/scan-0046.jpg)
 
-![Hình 21: Parabol A(t) quay bề lõm lên trên với đỉnh t* > t0, giá trị nhỏ nhất tại t = t0](public/kvant/1971-09/figures/scan-0046.jpg)
+![Hình 21: Parabol A(t) quay bề lõm lên trên với đỉnh t* > t0, giá trị nhỏ nhất tại t = t0](/public/kvant/1971-09/figures/scan-0046.jpg)
 
 Nếu $$t^* \le t_0$$ thì giá trị nhỏ nhất đạt được tại $$t = t^*$$ (Hình 6).
 
@@ -1177,7 +1177,7 @@ Trước hết, ta nói về chuyển động thẳng của một vật. Nếu c
 $$x = x_0 + v_0 t + \frac{at^2}{2}, \qquad (*)$$
 trong đó $$x_0$$ là tọa độ ban đầu của vật (tại $$t = 0$$), $$v_0$$ là vận tốc ban đầu và $$a$$ là gia tốc. Phương trình $$(*)$$ chính là phương trình động học của chuyển động của vật. Dĩ nhiên, phương trình $$(*)$$ là hình chiếu lên trục $$x$$ của phương trình véc-tơ cho bán kính-véc-tơ $$\vec{r}$$ xác định vị trí khối tâm của vật (Hình 1). Do đó, hình chiếu lên trục $$OX$$ của những đại lượng véc-tơ nào cùng hướng với trục $$OX$$ thì dương, còn ngược hướng thì âm. Cần tính đến điều này khi thay các đại lượng đó vào phương trình $$(*)$$.
 
-![Hình 22: Trục tọa độ OX với gốc O, tọa độ x0, x và các véc-tơ r0, v0, a](public/kvant/1971-09/figures/scan-0047.jpg)
+![Hình 22: Trục tọa độ OX với gốc O, tọa độ x0, x và các véc-tơ r0, v0, a](/public/kvant/1971-09/figures/scan-0047.jpg)
 
 Nhấn mạnh thêm một lần nữa: phương trình $$(*)$$ là phương trình cho tọa độ của vật, chứ không phải cho quãng đường mà vật đi được. Quãng đường là một đại lượng vô hướng dương không thể giảm đi. Trong khi đó, tọa độ của vật có thể biến thiên tùy ý. Chẳng hạn, nếu $$v_0$$ dương và $$a = -a_0$$ âm (véc-tơ vận tốc $$\vec{v}_0$$ hướng cùng chiều trục $$OX$$, còn véc-tơ gia tốc $$\vec{a}$$ hướng ngược chiều), thì ban đầu tọa độ của vật tăng lên, rồi sau đó giảm xuống. Điều này thấy ngay trên đồ thị biểu diễn sự phụ thuộc của $$x$$ vào $$t$$ (Hình 2). Sau một khoảng thời gian kể từ lúc bắt đầu chuyển động, tọa độ sẽ trở nên âm. Chỉ trong trường hợp vật chuyển động theo một chiều duy nhất thì quãng đường vật đi được mới bằng giá trị tuyệt đối của độ biến thiên tọa độ. Do đó, nếu cần tìm quãng đường đi được trong một khoảng thời gian nào đó, ta phải chia chuyển động thành các đoạn mà vật chuyển động theo một chiều, tìm độ biến thiên tọa độ trên từng đoạn rồi cộng các giá trị tuyệt đối của chúng lại. Nhưng ta không cần làm vậy nếu chỉ quan tâm đến các đại lượng khác — tọa độ, thời gian, vận tốc và gia tốc. Chỉ cần sử dụng phương trình động học của chuyển động $$(*)$$.
 
@@ -1193,7 +1193,7 @@ $$gt^2 - 2v_0 t = 0,$$
 giải ra ta tìm được
 $$t_1 = 0, \qquad t_2 = \frac{2v_0}{g}.$$
 
-![Hình 23: Đồ thị tọa độ x theo thời gian t có dạng parabol x = x0 + v0 t - a0 t²/2](public/kvant/1971-09/figures/scan-0048.jpg)
+![Hình 23: Đồ thị tọa độ x theo thời gian t có dạng parabol x = x0 + v0 t - a0 t²/2](/public/kvant/1971-09/figures/scan-0048.jpg)
 
 Giá trị $$t_1 = 0$$ ứng với thời điểm ném hòn đá; $$t_2$$ là thời gian chuyển động của hòn đá.
 
@@ -1282,9 +1282,9 @@ Chọn hệ tọa độ cố định đối với Trái Đất có gốc tọa �
 $$x = v_0 t,$$
 $$y = \frac{gt^2}{2}.$$
 
-![Hình 24: Máy bay bay ngang ở độ cao h với vận tốc v0 thả bom trúng mục tiêu thấy dưới góc α](public/kvant/1971-09/figures/scan-0050.jpg)
+![Hình 24: Máy bay bay ngang ở độ cao h với vận tốc v0 thả bom trúng mục tiêu thấy dưới góc α](/public/kvant/1971-09/figures/scan-0050.jpg)
 
-![Hình 25: Hòn đá ném ngang từ sườn dốc nghiêng góc α trong hệ trục tọa độ gắn với mặt dốc](public/kvant/1971-09/figures/scan-0050.jpg)
+![Hình 25: Hòn đá ném ngang từ sườn dốc nghiêng góc α trong hệ trục tọa độ gắn với mặt dốc](/public/kvant/1971-09/figures/scan-0050.jpg)
 
 Vào thời điểm $$t_0$$ bom chạm đất, trong hệ tọa độ đã chọn $$x = S$$ và $$y = h$$ (xem Hình 3; bản in gốc ghi nhầm Hình 4), do đó
 $$S = v_0 t_0,$$
@@ -1297,9 +1297,9 @@ Ta giải thêm một bài toán nữa.
 
 **Bài toán 6.** Một hòn đá được ném ngang với vận tốc $$v_0$$ từ một ngọn núi có độ dốc bằng $$\alpha$$. Hòn đá sẽ rơi xuống mặt đất cách điểm ném một khoảng $$L$$ bằng bao nhiêu?
 
-![Hình 26: Hòn đá ném ngang từ sườn dốc nghiêng góc α trong hệ trục tọa độ ngang–dọc](public/kvant/1971-09/figures/scan-0051.jpg)
+![Hình 26: Hòn đá ném ngang từ sườn dốc nghiêng góc α trong hệ trục tọa độ ngang–dọc](/public/kvant/1971-09/figures/scan-0051.jpg)
 
-![Hình 27: Hai ô tô đi qua ngã tư tạo nhau góc α với vận tốc v1 và v2](public/kvant/1971-09/figures/scan-0051.jpg)
+![Hình 27: Hai ô tô đi qua ngã tư tạo nhau góc α với vận tốc v1 và v2](/public/kvant/1971-09/figures/scan-0051.jpg)
 
 Trong hệ tọa độ biểu diễn trên Hình 5 (bản in gốc ghi nhầm Hình 4), vị trí của hòn đá tại thời điểm $$t$$ được xác định bởi các tọa độ
 $$x = v_0 t, \qquad y = \frac{gt^2}{2}.$$
@@ -1339,7 +1339,7 @@ $$\vec{v}_{\text{tđ}} = \vec{v}_2 + (-\vec{v}_1).$$
 
 *E. Ya. Gik · Toán học và cờ vua · Trang 52–55*
 
-![Hình 28: Tranh minh họa quân mã cờ vua phi nước đại](public/kvant/1971-09/figures/scan-0052.jpg)
+![Hình 28: Tranh minh họa quân mã cờ vua phi nước đại](/public/kvant/1971-09/figures/scan-0052.jpg)
 
 ### Con ngựa của Attila
 
@@ -1355,17 +1355,17 @@ Tuy nhiên, cho đến nay người ta vẫn chưa tìm được phương pháp 
 
 Ngay từ thời Euler người ta đã biết cái gọi là «hành trình mã tách đôi». Phương pháp này nằm ở việc tìm một hành trình trên một nửa bàn cờ, nhân đôi nó một cách đối xứng rồi nối hai hành trình lại với nhau (Hình 1).
 
-![Hình 29: Hành trình mã tách đôi đối xứng trên bàn cờ 8×8 theo Euler](public/kvant/1971-09/figures/scan-0052.jpg)
+![Hình 29: Hành trình mã tách đôi đối xứng trên bàn cờ 8×8 theo Euler](/public/kvant/1971-09/figures/scan-0052.jpg)
 
 Hành trình nêu ra là khép kín — từ ô cuối e4, quân mã chỉ cần một nước đi là quay trở về ô xuất phát c5. Từ điều này suy ra sự tồn tại của lời giải đối với mọi ô xuất phát bất kỳ.
 
 Nhiều tác giả vẽ sơ đồ «hành trình của mã» đã cố gắng đưa yếu tố thẩm mỹ vào công việc của mình hết mức có thể và đã đạt được những kết quả khá thú vị. Dưới đây là bốn ví dụ tiêu biểu nhất thuộc loại này (Hình 2a, b, c). Hình thứ nhất vẽ một cây thánh giá, hình thứ hai — chữ *N* (Napoleon), đồ thị của tác giả thứ ba gợi nhớ một chiếc bình hoa, còn ví dụ cuối cùng mô tả mặt trong của một bông hoa có các phần sắp xếp hết sức đối xứng (hình vẽ trên trang bìa; nhân tiện, hành trình của mã ở đó không khép kín).
 
-![Hình 30: Sơ đồ hành trình mã tạo thành hình cây thánh giá (Hình 2a)](public/kvant/1971-09/figures/scan-0053.jpg)
+![Hình 30: Sơ đồ hành trình mã tạo thành hình cây thánh giá (Hình 2a)](/public/kvant/1971-09/figures/scan-0053.jpg)
 
-![Hình 31: Sơ đồ hành trình mã tạo thành hình chữ N — Napoleon (Hình 2b)](public/kvant/1971-09/figures/scan-0053.jpg)
+![Hình 31: Sơ đồ hành trình mã tạo thành hình chữ N — Napoleon (Hình 2b)](/public/kvant/1971-09/figures/scan-0053.jpg)
 
-![Hình 32: Sơ đồ hành trình mã tạo thành hình chiếc bình hoa (Hình 2c)](public/kvant/1971-09/figures/scan-0053.jpg)
+![Hình 32: Sơ đồ hành trình mã tạo thành hình chiếc bình hoa (Hình 2c)](/public/kvant/1971-09/figures/scan-0053.jpg)
 
 Như đã nói, hiện vẫn chưa tìm thấy thuật toán tổng quát cho «hành trình của mã». Tuy nhiên, trong thực hành quy tắc sau đây luôn phát huy tác dụng, dù chưa được chứng minh về mặt lý thuyết:
 
@@ -1373,11 +1373,11 @@ Như đã nói, hiện vẫn chưa tìm thấy thuật toán tổng quát cho «
 
 Việc áp dụng quy tắc này trong thực tế hiệu quả đến mức nhờ nó quân mã có thể đi khắp bàn cờ ngay cả khi vài nước đi đầu tiên được thực hiện tùy ý. Chẳng hạn, trên Hình 3 quân mã đã thực hiện 40 nước đi (các số trong ô tương ứng với thứ tự nước đi). Trong tình huống khá khó khăn này, nhờ sử dụng quy tắc đã nêu, quân mã vẫn có thể kết thúc hành trình một cách tốt đẹp. Từ ô 40, nó có thể đi (ngoài ô 41) đến các ô 43, 45, 49 và 59 (Hình 4). Trong đó ô 43 «nối» với ba ô tự do: 42, 44 và 60. Từ mỗi ô 45, 49 và 59 cũng có thể đi ba nước. Riêng ô 41 chỉ có hai lối thoát tự do là 42 và 48; chính điều đó giải thích việc chọn ô 41.
 
-![Hình 33: Bàn cờ ghi 40 nước đi đầu tiên của hành trình mã](public/kvant/1971-09/figures/scan-0053.jpg)
+![Hình 33: Bàn cờ ghi 40 nước đi đầu tiên của hành trình mã](/public/kvant/1971-09/figures/scan-0053.jpg)
 
-![Hình 34: Bàn cờ hoàn thiện toàn bộ 64 nước đi của hành trình mã](public/kvant/1971-09/figures/scan-0053.jpg)
+![Hình 34: Bàn cờ hoàn thiện toàn bộ 64 nước đi của hành trình mã](/public/kvant/1971-09/figures/scan-0053.jpg)
 
-![Hình 35: Hành trình mã tạo thành hình vuông ma thuật của K. Janisz với tổng mỗi hàng và cột bằng 260](public/kvant/1971-09/figures/scan-0053.jpg)
+![Hình 35: Hành trình mã tạo thành hình vuông ma thuật của K. Janisz với tổng mỗi hàng và cột bằng 260](/public/kvant/1971-09/figures/scan-0053.jpg)
 
 Ở nước đi tiếp theo nảy sinh câu hỏi giữa hai ô 42 và 48. Trong đó ô thứ hai nối với bốn ô tự do, còn ô thứ nhất chỉ nối với một ô — ô 43. Từ ô 43, quân mã chọn giữa hai ô 44 và 60, mà mỗi ô lại nối với ba ô tự do. Không vi phạm quy tắc, có thể chọn bất kỳ ô nào (chúng tôi đề nghị chọn ô 44). Tiếp tục tiến theo cách đó, cuối cùng quân mã đến được ô 64 (Hình 4).
 
@@ -1389,7 +1389,7 @@ Tuy những hình vuông như vậy không có ứng dụng thực tiễn trực
 
 Một mối quan tâm đặc biệt khác là «hành trình của mã» khép kín. Ta hãy chứng minh rằng trên bàn cờ kích thước $$4 \times n$$, với $$n$$ là số tự nhiên bất kỳ (Hình 6), không tồn tại hành trình khép kín (lời giải thông thường thì có, chẳng hạn khi $$n = 3$$).
 
-![Hình 36: Bàn cờ kích thước 4×n dùng để chứng minh không tồn tại hành trình mã khép kín](public/kvant/1971-09/figures/scan-0054.jpg)
+![Hình 36: Bàn cờ kích thước 4×n dùng để chứng minh không tồn tại hành trình mã khép kín](/public/kvant/1971-09/figures/scan-0054.jpg)
 
 Giả sử ngược lại, tức là tồn tại hành trình đi hết bàn cờ. Quân mã chỉ có thể đi vào các ô biên từ các ô giữa (ta gọi các ô biên là những ô nằm trên hàng ngang trên cùng và dưới cùng, còn các ô giữa là những ô còn lại). Nếu quân mã đã đi qua tất cả các ô thỏa mãn điều kiện bài toán thì có $$2n$$ nước đi được thực hiện từ các ô biên sang các ô giữa. Khi đó $$2n$$ nước đi còn lại nó phải thực hiện từ các ô giữa sang các ô biên. Sau mỗi nước đi, màu của ô mà quân mã đứng đều thay đổi, do đó tất cả các ô của các hàng biên phải có cùng một màu, còn các ô giữa — có màu khác. Mâu thuẫn.
 
@@ -1399,11 +1399,11 @@ Ta xét thêm một bài toán khác về quân mã.
 
 *Giả sử trên bàn cờ có một quân mã trắng và một quân vua đen, đồng thời quy định một số ô «bị cháy» (trên Hình 7 chúng được tô mực đen/xanh sẫm). Cần đưa quân mã tới ô có vua, rồi sau đó quay về ô ban đầu, sao cho dọc đường không được bước vào các ô «bị cháy» cũng như các ô đã đi qua.*
 
-![Hình 37: Bàn cờ bài toán con ngựa của Attila với các ô bị cháy được tô màu](public/kvant/1971-09/figures/scan-0055.jpg)
+![Hình 37: Bàn cờ bài toán con ngựa của Attila với các ô bị cháy được tô màu](/public/kvant/1971-09/figures/scan-0055.jpg)
 
-![Hình 38: Tàn cuộc vua và mã minh họa tính chẵn lẻ màu ô (Hình 8)](public/kvant/1971-09/figures/scan-0055.jpg)
+![Hình 38: Tàn cuộc vua và mã minh họa tính chẵn lẻ màu ô (Hình 8)](/public/kvant/1971-09/figures/scan-0055.jpg)
 
-![Hình 39: Thế cờ nghiên cứu của V. Chekhover năm 1937 — Trắng đi trước và thắng (Hình 9)](public/kvant/1971-09/figures/scan-0055.jpg)
+![Hình 39: Thế cờ nghiên cứu của V. Chekhover năm 1937 — Trắng đi trước và thắng (Hình 9)](/public/kvant/1971-09/figures/scan-0055.jpg)
 
 Bài toán này nổi tiếng với tên gọi «Bài toán về con ngựa của Attila». «Cỏ sẽ không mọc nơi ngựa ta đặt chân!» — thủ lĩnh người Hung khoe khoang, ám chỉ rằng đạo quân của hắn hủy diệt mọi sự sống trên đường đi. Những bài toán kiểu này xuất hiện khi tìm đường ra khỏi mê cung và được giải chi tiết trong nhiều cuốn sách về lý thuyết đồ thị. Trong ví dụ của chúng ta, con ngựa của Attila phải di chuyển như sau:
 
@@ -1425,7 +1425,7 @@ Lần sau chúng ta sẽ còn gặp lại các bài toán về quân mã, còn b
 
 1. Có một bàn cờ kích thước $$3 \times 3$$. Ở hai góc trên có hai quân mã đen, còn ở hai góc dưới có hai quân mã trắng (Hình 10). Chứng minh rằng cần thực hiện không ít hơn 16 nước đi để đổi chỗ hai quân mã trắng với hai quân mã đen.
 
-![Hình 40: Bàn cờ 3×3 với hai mã đen ở hàng trên và hai mã trắng ở hàng dưới (Hình 10)](public/kvant/1971-09/figures/scan-0055.jpg)
+![Hình 40: Bàn cờ 3×3 với hai mã đen ở hàng trên và hai mã trắng ở hàng dưới (Hình 10)](/public/kvant/1971-09/figures/scan-0055.jpg)
 
 2. Chứng minh rằng có thể đi quân mã qua mỗi ô đúng một lần trên bàn cờ kích thước $$(4k + 1) \times (4k + 1)$$.
 
@@ -1465,7 +1465,7 @@ Bạn còn nhớ người ta đã phát hiện ra người vô hình — nhân v
 
 Nhìn vào bức ảnh của một người xa lạ, ta hầu như chẳng biết gì nhiều về người đó. Có chăng ta đoán được giới tính và ước lượng sơ bộ tuổi tác. Bức ảnh không cho ta biết người ấy có trung thực không, có thích âm nhạc không, làm nghề gì, có con cái không và nếu có thì đối xử với chúng ra sao.
 
-![Hình 41: Bìa cuốn sách «Cái vô hình để lại dấu vết» của I. Bekkerman](public/kvant/1971-09/figures/scan-0057.jpg)
+![Hình 41: Bìa cuốn sách «Cái vô hình để lại dấu vết» của I. Bekkerman](/public/kvant/1971-09/figures/scan-0057.jpg)
 
 Khác hẳn như vậy là những bức ảnh về vết của các hạt cơ bản trong buồng Wilson. Nghiên cứu chúng, chúng ta có thể xác định chính xác bản chất của hạt, năng lượng, điện tích, đặc tính tương tác giữa chúng và các quá trình chuyển hóa lẫn nhau. Những bức ảnh đó là những tài liệu khoa học khách quan. Không phải vô cớ mà Ernest Rutherford đã đánh giá buồng Wilson như sau: «Đó là một thành tựu tuyệt vời, cho phép nhìn thấy tận từng chi tiết những gì xảy ra với các hạt khi chúng bay qua chất khí. Bất kỳ ai có chút ít trí tưởng tượng nào, khi xem các ảnh lập thể chụp vết của các hạt $$\alpha$$ nhanh, proton hay electron, đều không thể không thán phục sự hoàn hảo mà nhờ đó mọi chi tiết về cuộc đời ngắn ngủi nhưng đầy kịch tính của chúng đã được ghi lại. Buồng Wilson đã trở thành người trợ thủ vô giá trong vô số nghiên cứu đa dạng. Thiết bị này ở một mức độ nào đó giống như tòa án tối cao mà người làm thực nghiệm có thể hoàn toàn tin cậy. Không một ai, dù có tài tiên tri khoa học sáng suốt đến đâu, có thể dự đoán hết mọi khả năng của thiết bị mang sức mạnh phi thường và tiềm năng vô tận này».
 
@@ -1497,7 +1497,7 @@ Bề mặt chất lỏng trong các điều kiện đang xét cũng có những 
 
 *N. N. Kolesnikov · Góc người sưu tầm · Trang 59*
 
-![Hình 42: Nhãn hộp diêm năm 1967 và tem bưu chính Liên Xô mệnh giá 40 kô-pếch năm 1951 in chân dung nhà toán học M. V. Ostrogradsky](public/kvant/1971-09/figures/scan-0059.jpg)
+![Hình 42: Nhãn hộp diêm năm 1967 và tem bưu chính Liên Xô mệnh giá 40 kô-pếch năm 1951 in chân dung nhà toán học M. V. Ostrogradsky](/public/kvant/1971-09/figures/scan-0059.jpg)
 
 Nhân dịp kỷ niệm 150 năm ngày sinh nhà toán học Nga lỗi lạc M. V. Ostrogradsky, vào tháng 12 năm 1951 người ta đã phát hành một con tem bưu chính in chân dung nhà bác học. Tác phẩm thu nhỏ này được thực hiện theo nét vẽ của họa sĩ nổi tiếng V. Zavyalov bằng màu nâu đen trên giấy hồng.
 
@@ -1507,7 +1507,7 @@ Năm 1967, trong bộ nhãn hộp diêm in chân dung các nhà toán học và 
 
 *G. I. Kopylov · Trò chơi logic · Trang 60–61*
 
-![Hình 43: Tranh minh họa các miếng hình học đầy màu sắc — tròn, vuông, chữ nhật, tam giác — cho trò chơi «Khối lập phương logic»](public/kvant/1971-09/figures/scan-0060.jpg)
+![Hình 43: Tranh minh họa các miếng hình học đầy màu sắc — tròn, vuông, chữ nhật, tam giác — cho trò chơi «Khối lập phương logic»](/public/kvant/1971-09/figures/scan-0060.jpg)
 
 Ở Pháp, người ta đã phát hành trò chơi «những khối lập phương logic». Bộ trò chơi gồm 48 miếng phẳng («khối»). Khi chế tạo chúng, người ta dùng ba màu (đỏ, xanh lam và xanh lục), hai kích thước (lớn và nhỏ cùng hình dáng và màu sắc), hai độ dày (dày và mỏng) và bốn hình dạng (hình tròn, hình vuông, hình chữ nhật và hình tam giác). Bằng cách kết hợp bốn dấu hiệu này, có thể chế tạo đúng $$3 \times 2 \times 2 \times 4 = 48$$ miếng.
 
@@ -1533,17 +1533,17 @@ Qua các trò chơi này, khái niệm về dấu hiệu (thuộc tính) của s
 
 **Đô-mi-nô «hai điểm khác biệt».** Tương tự, nhưng hai khối kề nhau trên chuỗi phải khác nhau ở hai dấu hiệu (Hình 1). Tiếp theo có thể thử chơi «ba điểm khác biệt».
 
-![Hình 44: Chuỗi đô-mi-nô «hai điểm khác biệt» xếp từ các khối logic (Hình 1)](public/kvant/1971-09/figures/scan-0061.jpg)
+![Hình 44: Chuỗi đô-mi-nô «hai điểm khác biệt» xếp từ các khối logic (Hình 1)](/public/kvant/1971-09/figures/scan-0061.jpg)
 
 **Những người đi tìm kho báu.** Hai người chơi tự chọn thầm một khối («kho báu») và cố gắng tìm ra kho báu mà đối thủ đã giấu bằng cách lần lượt chỉ vào các khối khác nhau. Đối thủ chỉ cho biết khối đó khác khối đã chọn ở bao nhiêu dấu hiệu. Ai đoán ra nhanh hơn sẽ thắng.
 
 **Ba làng, hai thôn.** Những trò chơi giúp hình thành khái niệm giao của các tập hợp. «Hai thôn»: vẽ trên sàn hai vòng tròn — hai «thôn» — và viết tên lên đó, chẳng hạn «các hình vuông đỏ» trên vòng thứ nhất và «các hình nhỏ và dày» trên vòng thứ hai. Vào vòng thứ nhất phải đặt tất cả các hình vuông đỏ, vào vòng thứ hai — tất cả các khối nhỏ và dày (Hình 2). Cần nghĩ xem phải làm thế nào. Trò chơi tương tự «ba làng» còn thú vị hơn.
 
-![Hình 45: Hai vòng tròn giao nhau biểu diễn trò chơi «Hai thôn» (Hình 2)](public/kvant/1971-09/figures/scan-0061.jpg)
+![Hình 45: Hai vòng tròn giao nhau biểu diễn trò chơi «Hai thôn» (Hình 2)](/public/kvant/1971-09/figures/scan-0061.jpg)
 
 **Tên gọi của các làng.** Một người chơi xếp các khối vào «ba làng», nhưng không ghi tên lên các vòng tròn, còn người kia phải đoán ra tên của chúng (Hình 3).
 
-![Hình 46: Ba vòng tròn giao nhau biểu diễn trò chơi «Ba làng» (Hình 3)](public/kvant/1971-09/figures/scan-0061.jpg)
+![Hình 46: Ba vòng tròn giao nhau biểu diễn trò chơi «Ba làng» (Hình 3)](/public/kvant/1971-09/figures/scan-0061.jpg)
 
 ### Trò chơi cho lứa tuổi lớn hơn
 
@@ -1635,7 +1635,7 @@ $$\frac{-7 - 3\sqrt{5}}{2} < m < -4 + 2\sqrt{3}.$$
 
 2. Dễ thấy rằng trong mọi cách phủ, mỗi mảnh trimino chứa đúng một ô có đường kẻ đỏ đi qua và đúng một ô có đường kẻ đen đi qua. Vì có 22 ô «đỏ» và 22 ô «đen», trong khi chỉ có 21 mảnh trimino, nên còn lại một ô «đỏ–đen» chưa được phủ trong số bốn ô được đánh dấu trên hình vẽ. Hãy kiểm chứng rằng các cách phủ tương ứng đều tồn tại.
 
-![Hình 47: Bàn cờ 8×8 có các đường kẻ chéo màu đỏ và đen giao nhau tại bốn ô được đánh dấu](public/kvant/1971-09/figures/scan-0063.jpg)
+![Hình 47: Bàn cờ 8×8 có các đường kẻ chéo màu đỏ và đen giao nhau tại bốn ô được đánh dấu](/public/kvant/1971-09/figures/scan-0063.jpg)
 
 3. Viết lên mỗi ô của bàn cờ số thứ tự của hàng ngang chứa ô đó. Hãy kiểm chứng rằng mỗi mảnh trimino phủ các ô có tổng các số chia hết cho 3, trong khi ta cần phủ các ô có tổng bằng 296, chia cho 3 dư 2.
 
@@ -1647,7 +1647,7 @@ b) Không. Chứng minh rằng các con tốt đứng trên cột ngoài cùng b
 
 1. Lập bảng hiệu các số của dãy đã cho (giữa hai số kề nhau ghi hiệu của chúng). Ở dòng thứ ba thu được dãy các lũy thừa của 2. Sau đó dễ thấy cách kéo dài bảng.
 
-![Hình 48: Bảng hiệu ba dòng của dãy số 4, 7, 12, 21, 38, 71, 126, 245, ... cho thấy dòng thứ ba là lũy thừa của 2](public/kvant/1971-09/figures/scan-0063.jpg)
+![Hình 48: Bảng hiệu ba dòng của dãy số 4, 7, 12, 21, 38, 71, 126, 245, ... cho thấy dòng thứ ba là lũy thừa của 2](/public/kvant/1971-09/figures/scan-0063.jpg)
 
 2. $$312 - 184 = 128$$.
 
@@ -1699,7 +1699,7 @@ Ngoài ra, công thức tính $$OE$$ cần được dẫn ra trước công th�
 
 5. Tại sao các tinh thể muối ăn đều không màu, còn khi để thành khối lớn thì muối lại có màu xám hoặc trắng?
 
-![Hình 49: Các tranh minh họa cho 5 bài toán trong mục Kvant dành cho học sinh nhỏ tuổi](public/kvant/1971-09/figures/scan-0064_a.jpg)
+![Hình 49: Các tranh minh họa cho 5 bài toán trong mục Kvant dành cho học sinh nhỏ tuổi](/public/kvant/1971-09/figures/scan-0064_a.jpg)
 
 *Thông tin xuất bản:*
 - Trưởng ban biên tập: L. V. Chernova
@@ -1714,7 +1714,7 @@ Ngoài ra, công thức tính $$OE$$ cần được dẫn ra trước công th�
 
 *Ban biên tập · Bìa 4 · Trang 64b*
 
-![Hình 50: Hình minh họa nhân vật biểu tượng của tạp chí Kvant cầm số tạp chí mới](public/kvant/1971-09/figures/scan-0064_b.jpg)
+![Hình 50: Hình minh họa nhân vật biểu tượng của tạp chí Kvant cầm số tạp chí mới](/public/kvant/1971-09/figures/scan-0064_b.jpg)
 
 Thông báo đặt mua dài hạn năm 1972 cho tạp chí vật lý – toán học phổ biến khoa học «Kvant».
 

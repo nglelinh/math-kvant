@@ -90,7 +90,7 @@ Nhà xuất bản «Nauka». Tổng biên tập văn học Vật lý – Toán h
 - **Trang 76** — Mục lục các bài đã đăng năm 1972
 - **Trang 79** — Phiếu khảo sát độc giả
 
-![Hình 1: Quốc huy Liên bang Cộng hòa Xã hội chủ nghĩa Xô viết](public/kvant/1972-12/figures/scan-0003.jpg)
+![Hình 1: Quốc huy Liên bang Cộng hòa Xã hội chủ nghĩa Xô viết](/public/kvant/1972-12/figures/scan-0003.jpg)
 
 ## Về việc phê chuẩn Tuyên ngôn và Hiệp ước thành lập Liên Xô (Nghị quyết) {#bai-2}
 
@@ -161,7 +161,7 @@ Giờ đây, kinh nghiệm của Liên Xô trong việc xây dựng một nhà n
 
 Chính vì vậy, lễ kỷ niệm 50 năm thành lập Liên Xô không chỉ được các dân tộc đất nước chúng ta mà còn được toàn thể nhân loại tiến bộ trên thế giới hân hoan chào mừng.
 
-![Hình 2: Chân dung Nikolai Ivanovich Lobachevsky (1792–1856) cùng chữ ký của ông](public/kvant/1972-12/figures/scan-0007.jpg)
+![Hình 2: Chân dung Nikolai Ivanovich Lobachevsky (1792–1856) cùng chữ ký của ông](/public/kvant/1972-12/figures/scan-0007.jpg)
 
 ## Người sáng tạo nên hình học mới {#bai-4}
 
@@ -242,9 +242,9 @@ Ngay từ thời trẻ, Lobachevsky đã quan tâm đến nền tảng hình h�
 
 — Hai đường thẳng bất kỳ khi cắt đường thẳng thứ ba mà tạo thành hai góc trong cùng phía có tổng nhỏ hơn hai góc vuông, thì khi kéo dài nhất định sẽ cắt nhau.
 
-![Hình 3: Minh họa tiên đề thứ V của Euclid với tổng hai góc trong cùng phía nhỏ hơn 180 độ](public/kvant/1972-12/figures/scan-0011.jpg)
+![Hình 3: Minh họa tiên đề thứ V của Euclid với tổng hai góc trong cùng phía nhỏ hơn 180 độ](/public/kvant/1972-12/figures/scan-0011.jpg)
 
-![Hình 4: Minh họa hai đường thẳng song song với tổng hai góc trong cùng phía bằng 180 độ](public/kvant/1972-12/figures/scan-0011.jpg)
+![Hình 4: Minh họa hai đường thẳng song song với tổng hai góc trong cùng phía bằng 180 độ](/public/kvant/1972-12/figures/scan-0011.jpg)
 
 Trong suốt nhiều thế kỷ, các nhà hình học đã cố gắng chứng minh tiên đề thứ năm như một định lý. Nhưng mỗi người trong số họ đều ngầm đưa vào một tính chất «hiển nhiên» nào đó:
 
@@ -270,7 +270,7 @@ Nhưng bản nhận xét vùi dập của Nikolai Ivanovich Fuss không làm Nik
 
 Lobachevsky giả thiết rằng qua một điểm cho trước nằm ngoài một đường thẳng, trong mặt phẳng chứa chúng có thể kẻ **ít nhất hai đường thẳng** không cắt đường thẳng $$AB$$ đã cho.
 
-![Hình 5: Qua điểm C ngoài đường thẳng AB có ít nhất hai đường thẳng a và b không cắt AB, cùng các đường m, n, p](public/kvant/1972-12/figures/scan-0012.jpg)
+![Hình 5: Qua điểm C ngoài đường thẳng AB có ít nhất hai đường thẳng a và b không cắt AB, cùng các đường m, n, p](/public/kvant/1972-12/figures/scan-0012.jpg)
 
 Từ giả thiết có vẻ hoàn toàn phi lý lúc ban đầu ấy, Lobachevsky bắt đầu rút ra những hệ quả tiếp theo. Và ông không hề đi đến mâu thuẫn nào! Hơn thế nữa, ông thu được một hệ thống hình học chặt chẽ, logic, hoàn chỉnh mà ông gọi là «hình học tưởng tượng» — tương tự như số ảo, mà ông cũng gọi là số tưởng tượng; nếu số ảo là loại số tổng quát nhất tuân theo các quy luật số học thông thường, thì «hình học tưởng tượng» là hệ thống hình học tổng quát nhất thỏa mãn mọi tiên đề của Euclid trừ tiên đề đường song song. Và giống như số thực là trường hợp riêng của tập hợp số phức, hình học Euclid quen thuộc cũng là trường hợp riêng của hệ thống hình học tổng quát.
 
@@ -278,15 +278,15 @@ Từ giả thiết có vẻ hoàn toàn phi lý lúc ban đầu ấy, Lobachevsk
 
 Trước hết, tổng các góc của tam giác trong đó luôn nhỏ hơn $$180^\circ$$; tập hợp tất cả các điểm trong mặt phẳng nằm về một nửa mặt phẳng và cách đều một đường thẳng cho trước — «đường đáy» — hoàn toàn không phải đường thẳng, mà là một đường cong đặc biệt gọi là **đường cách đều** (equidistant); qua ba điểm không thẳng hàng có thể kẻ hoặc đường tròn, hoặc đường cách đều, hoặc đường trung gian giữa chúng — «đường giới hạn» (**oricycle**).
 
-![Hình 6: Tổng các góc của một tam giác trong hình học Lobachevsky nhỏ hơn hai góc vuông](public/kvant/1972-12/figures/scan-0012.jpg)
+![Hình 6: Tổng các góc của một tam giác trong hình học Lobachevsky nhỏ hơn hai góc vuông](/public/kvant/1972-12/figures/scan-0012.jpg)
 
-![Hình 7: Đường cách đều trực giao với mọi đường thẳng vuông góc với đường đáy của nó](public/kvant/1972-12/figures/scan-0012.jpg)
+![Hình 7: Đường cách đều trực giao với mọi đường thẳng vuông góc với đường đáy của nó](/public/kvant/1972-12/figures/scan-0012.jpg)
 
 Qua một điểm nằm bên trong một góc, không phải lúc nào cũng kẻ được đường thẳng cắt cả hai cạnh của góc đó. Cuối cùng, trong nền hình học này không tồn tại các đa giác đồng dạng.
 
-![Hình 8: Đường giới hạn oricycle trực giao với một chùm các đường thẳng song song](public/kvant/1972-12/figures/scan-0013.jpg)
+![Hình 8: Đường giới hạn oricycle trực giao với một chùm các đường thẳng song song](/public/kvant/1972-12/figures/scan-0013.jpg)
 
-![Hình 9: Nếu điểm A nằm ở phía bên kia đường thẳng song song với cả hai cạnh của góc thì qua A không thể kẻ đường thẳng cắt cả hai cạnh góc](public/kvant/1972-12/figures/scan-0013.jpg)
+![Hình 9: Nếu điểm A nằm ở phía bên kia đường thẳng song song với cả hai cạnh của góc thì qua A không thể kẻ đường thẳng cắt cả hai cạnh góc](/public/kvant/1972-12/figures/scan-0013.jpg)
 
 Lobachevsky cũng khảo sát hình học trong không gian. Quay đường tròn, đường giới hạn và đường cách đều quanh một trong các đường thẳng trực giao với chúng, ta lần lượt thu được mặt cầu, mặt giới hạn (**orisphere**), và mặt cách đều — tức quỹ tích các điểm trong không gian cách đều một mặt phẳng. Hóa ra hình học trên mặt cầu trùng với hình học mặt cầu Euclid, hình học trên mặt giới hạn trùng với hình học mặt phẳng Euclid, còn hình học trên mỗi trong hai nhánh của mặt cách đều có cùng bản chất với hình học mặt phẳng Lobachevsky.
 
@@ -308,7 +308,7 @@ Lobachevsky đã cố gắng xác định bằng thực nghiệm xem trong thế
 
 Ngày 23 tháng 2 năm 1826, tại phiên họp phân ban khoa học vật lý – toán học Đại học Kazan, Lobachevsky khi ấy ba mươi ba tuổi đã trình bày báo cáo về khám phá của mình và đề nghị giới thiệu công trình viết bằng tiếng Pháp để xuất bản.
 
-![Hình 10: Trên mỗi mặt của hypeboloid này thực hiện hình học Lobachevsky khi khoảng cách d được xác định theo không gian giả Euclid](public/kvant/1972-12/figures/scan-0014.jpg)
+![Hình 10: Trên mỗi mặt của hypeboloid này thực hiện hình học Lobachevsky khi khoảng cách d được xác định theo không gian giả Euclid](/public/kvant/1972-12/figures/scan-0014.jpg)
 
 Chú thích hình 10: Trên mỗi mặt của hypeboloid loại này thực hiện hình học Lobachevsky, nếu khoảng cách $$d$$ giữa hai điểm $$A(x_1; y_1; z_1)$$ và $$B(x_2; y_2; z_2)$$ được xác định bằng công thức $$d^2 = (x_2 - x_1)^2 + (y_2 - y_1)^2 - (z_2 - z_1)^2$$. Không gian với khoảng cách giữa hai điểm được xác định như thế gọi là không gian giả Euclid.
 
@@ -322,9 +322,9 @@ Mãi đến năm 1829, trên tạp chí của trường đại học «Kazan Ves
 
 «Tôi bắt đầu đọc tiếng Nga khá trôi chảy và thấy điều đó vô cùng thú vị», — Gauss viết sau đó.
 
-![Hình 11: Cách thu được mô hình Beltrami–Klein bằng phép chiếu mặt cầu bán kính ảo trong không gian giả Euclid từ tâm lên mặt phẳng tiếp xúc](public/kvant/1972-12/figures/scan-0015.jpg)
+![Hình 11: Cách thu được mô hình Beltrami–Klein bằng phép chiếu mặt cầu bán kính ảo trong không gian giả Euclid từ tâm lên mặt phẳng tiếp xúc](/public/kvant/1972-12/figures/scan-0015.jpg)
 
-![Hình 12: Trong mô hình Beltrami–Klein toàn bộ mặt phẳng Lobachevsky là phần trong hình tròn và các đường thẳng là các dây cung](public/kvant/1972-12/figures/scan-0015.jpg)
+![Hình 12: Trong mô hình Beltrami–Klein toàn bộ mặt phẳng Lobachevsky là phần trong hình tròn và các đường thẳng là các dây cung](/public/kvant/1972-12/figures/scan-0015.jpg)
 
 Theo sáng kiến của Gauss, Lobachevsky được bầu làm viện sĩ thông tấn của Hội Hoàng gia Göttingen. Trong bằng cấp gửi về Kazan, ông được gọi là «một trong những nhà toán học xuất sắc nhất của đế quốc Nga». Tuy nhiên, ngay cả «vua của các nhà toán học» cũng không công bố công khai sự thừa nhận công lao của Lobachevsky, vì sợ bị người đương thời hiểu lầm. Khi Lobachevsky còn sống, chỉ có một đồng nghiệp của ông — giáo sư Đại học Kazan P. I. Kotelnikov — công khai tuyên bố về ý nghĩa khoa học và nhận thức to lớn của khám phá đó.
 
@@ -332,11 +332,11 @@ Sự thừa nhận chỉ đến vài năm sau khi Nikolai Ivanovich qua đời, 
 
 Trong không gian Euclid «quen thuộc» của chúng ta, Beltrami đã tìm thấy các mặt gọi là mặt giả cầu (pseudospherical surfaces). Trên bìa tạp chí của chúng ta có vẽ một phần của mặt như vậy. Trên đó thực hiện hình học Lobachevsky và các hệ thức do ông thiết lập giữa các cạnh và các góc của tam giác trắc địa (chú thích: đường nối hai điểm trên một mặt gọi là đường trắc địa trên mặt đó nếu nó biểu diễn khoảng cách ngắn nhất theo mặt giữa bất kỳ hai điểm nào đủ gần nhau của nó), giữa bán kính hình tròn và diện tích của nó, v.v. đều đúng.
 
-![Hình 13: Cách thu được mô hình Poincaré bằng phép chiếu mặt cầu bán kính ảo từ một cực của nó lên mặt phẳng xích đạo](public/kvant/1972-12/figures/scan-0015.jpg)
+![Hình 13: Cách thu được mô hình Poincaré bằng phép chiếu mặt cầu bán kính ảo từ một cực của nó lên mặt phẳng xích đạo](/public/kvant/1972-12/figures/scan-0015.jpg)
 
-![Hình 14: Trong mô hình Poincaré toàn bộ mặt phẳng Lobachevsky là phần trong hình tròn và các đường thẳng là các cung tròn trực giao với đường tròn biên](public/kvant/1972-12/figures/scan-0016.jpg)
+![Hình 14: Trong mô hình Poincaré toàn bộ mặt phẳng Lobachevsky là phần trong hình tròn và các đường thẳng là các cung tròn trực giao với đường tròn biên](/public/kvant/1972-12/figures/scan-0016.jpg)
 
-![Hình 15: Tam giác ABC trong mô hình Poincaré cho thấy rõ tổng ba góc nhỏ hơn 180 độ](public/kvant/1972-12/figures/scan-0016.jpg)
+![Hình 15: Tam giác ABC trong mô hình Poincaré cho thấy rõ tổng ba góc nhỏ hơn 180 độ](/public/kvant/1972-12/figures/scan-0016.jpg)
 
 Lobachevsky còn là tác giả của hàng loạt công trình trong các lĩnh vực toán học khác. Một số công trình gắn liền với hình học của ông — ví dụ công trình tính tích phân xác định, công trình về sai số có thể xảy ra khi quan sát tổng các góc của một tam giác có cạnh rất lớn. Các công trình khác thuộc về đại số và giải tích: «Đại số hay phép tính các đại lượng hữu hạn» (1834), «Về sự biến mất của các dòng lượng giác» (1834), «Về sự hội tụ của các chuỗi vô hạn» (1841), v.v. Lobachevsky là một trong những người đầu tiên đưa ra định nghĩa tổng quát về hàm số, phát biểu khái niệm tính liên tục và tính khả vi của hàm số và thiết lập sự phân biệt giữa các khái niệm ấy vốn trước ông thường bị nhầm lẫn.
 
@@ -378,7 +378,7 @@ Tiết diện ngang của sợi dây càng lớn thì lực cần tác dụng đ
 
 $$\varepsilon = \frac{1}{E}\sigma. \qquad (2)$$
 
-![Hình 16: Đồ thị phụ thuộc giữa ứng suất và độ biến dạng tương đối của thanh thép](public/kvant/1972-12/figures/scan-0017.jpg)
+![Hình 16: Đồ thị phụ thuộc giữa ứng suất và độ biến dạng tương đối của thanh thép](/public/kvant/1972-12/figures/scan-0017.jpg)
 
 Hệ thức này là một cách phát biểu khác của định luật Hooke. Hệ số $$E$$ gọi là **suất Young**. Sử dụng hệ thức (2) và chú ý $$\varepsilon = \frac{x}{l}$$, có thể viết biểu thức lực theo cách khác:
 
@@ -398,7 +398,7 @@ $$\Delta A = F \cdot \Delta x.$$
 
 Lực $$F$$ biến thiên tỉ lệ thuận với $$x$$ (Hình 2 / Hình 17). Công thực hiện trên đoạn $$\Delta x$$ có giá trị số bằng diện tích hình thang $$ABCD$$.
 
-![Hình 17: Đồ thị lực đàn hồi F theo độ giãn x và công nguyên tố là diện tích hình thang ABCD](public/kvant/1972-12/figures/scan-0018.jpg)
+![Hình 17: Đồ thị lực đàn hồi F theo độ giãn x và công nguyên tố là diện tích hình thang ABCD](/public/kvant/1972-12/figures/scan-0018.jpg)
 
 Nếu sợi dây được kéo giãn từ chiều dài $$l$$ đến $$l + x$$, thì công thực hiện, và do đó thế năng của sợi dây, thu được bằng cách lấy tổng mọi công nguyên tố, tức thế năng $$W$$ của sợi dây được xác định bởi diện tích tam giác $$OCD$$:
 
@@ -464,7 +464,7 @@ Bây giờ ta đặt câu hỏi: có thể mô tả một quá trình mang tính
 
 Trong số các hàm sơ cấp học ở trường, ta tìm thấy một hàm có tính chất mong muốn — đó là hàm mũ $$y = a^t$$. Thật vậy, độ biến thiên (hay số gia) của hàm này $$\Delta y = a^{t+\Delta t} - a^t$$ nhờ tính chất cơ bản của hàm mũ $$a^{t+\Delta t} = a^t \cdot a^{\Delta t}$$ có thể viết thành tích hai thừa số $$\Delta y = a^t (a^{\Delta t} - 1)$$. Thừa số đầu trùng với giá trị hàm $$y = a^t$$, còn thừa số thứ hai $$a^{\Delta t} - 1$$ chỉ phụ thuộc vào số gia đối số $$\Delta t$$. Có thể chứng minh rằng với các giá trị $$\Delta t$$ nhỏ, hiệu $$a^{\Delta t} - 1$$ xấp xỉ tỉ lệ thuận với $$\Delta t$$. Thực tế này tương đương với việc đồ thị hàm mũ $$y = a^t$$ có tiếp tuyến tại giao điểm của nó với trục tung (Hình 1 / Hình 18).
 
-![Hình 18: Đồ thị hàm mũ y bằng a mũ t với a lớn hơn 1 và tiếp tuyến tại giao điểm với trục tung](public/kvant/1972-12/figures/scan-0021.jpg)
+![Hình 18: Đồ thị hàm mũ y bằng a mũ t với a lớn hơn 1 và tiếp tuyến tại giao điểm với trục tung](/public/kvant/1972-12/figures/scan-0021.jpg)
 
 Đoạn $$a^{\Delta t} - 1$$ xấp xỉ bằng đoạn $$\Delta t \cdot \operatorname{tg} \varphi$$, trong đó $$\varphi$$ là góc nghiêng của tiếp tuyến với trục hoành:
 
@@ -482,7 +482,7 @@ Tuy nhiên, khi mô tả các quá trình, sẽ thuận tiện hơn nhiều nế
 
 Hàm số mũ với cơ số $$e$$ được gọi là **hàm số mũ cơ số $$e$$** (exponenta). Nó có ký hiệu riêng: $$\operatorname{Exp} t$$. Đồ thị của hàm $$y = e^t$$ được vẽ trên Hình 2 (Hình 19). Tiếp tuyến với nó tại điểm $$t = 0$$ nghiêng với trục $$Ot$$ góc $$45^\circ$$, do đó tiếp tuyến có phương trình $$y = 1 + t$$.
 
-![Hình 19: Đồ thị hàm số mũ cơ số e và tiếp tuyến y bằng 1 cộng t tại giao điểm với trục tung](public/kvant/1972-12/figures/scan-0021.jpg)
+![Hình 19: Đồ thị hàm số mũ cơ số e và tiếp tuyến y bằng 1 cộng t tại giao điểm với trục tung](/public/kvant/1972-12/figures/scan-0021.jpg)
 
 Có thể chứng minh rằng mọi điểm của đồ thị hàm $$e^t$$ đều nằm phía trên tiếp tuyến, nên với mọi giá trị $$t$$ ta có bất đẳng thức $$e^t > 1 + t$$. Từ bất đẳng thức này có thể thu được các ước lượng của số $$e$$. Để làm vậy, ta nhận xét rằng tại $$t = \frac{1}{n}$$: $$e^{\frac{1}{n}} > 1 + \frac{1}{n}$$; từ đó nâng lên lũy thừa $$n$$, ta nhận được
 
@@ -570,7 +570,7 @@ từ đó
 
 $$P = P_0 e^{-\frac{kgh}{T}}.$$
 
-![Hình 20: Gồm Hình 3 mạch phóng điện tụ điện qua điện trở R, Hình 4 cột không khí tiết diện đơn vị cao h và Hình 5 mạch tự cảm](public/kvant/1972-12/figures/scan-0023.jpg)
+![Hình 20: Gồm Hình 3 mạch phóng điện tụ điện qua điện trở R, Hình 4 cột không khí tiết diện đơn vị cao h và Hình 5 mạch tự cảm](/public/kvant/1972-12/figures/scan-0023.jpg)
 
 **4. Hiện tượng tự cảm**
 
@@ -588,9 +588,9 @@ $$I = \frac{E}{R}\left(1 - e^{-\frac{R}{L} t}\right).$$
 
 Đồ thị của nó được vẽ trên Hình 7 (Hình 21).
 
-![Hình 21: Đồ thị cường độ dòng điện tăng dần theo thời gian khi đóng mạch R–L](public/kvant/1972-12/figures/scan-0024.jpg)
+![Hình 21: Đồ thị cường độ dòng điện tăng dần theo thời gian khi đóng mạch R–L](/public/kvant/1972-12/figures/scan-0024.jpg)
 
-![Hình 22: Sơ đồ mạch điện gồm nguồn E, khóa K, điện trở R và cuộn cảm L](public/kvant/1972-12/figures/scan-0024.jpg)
+![Hình 22: Sơ đồ mạch điện gồm nguồn E, khóa K, điện trở R và cuộn cảm L](/public/kvant/1972-12/figures/scan-0024.jpg)
 
 **5. Sự nguội đi của các vật**
 
@@ -636,7 +636,7 @@ $$I = I_0 e^{-kl}$$
 
 (định luật *Lambert – Bouguer – Beer*).
 
-![Hình 23: Chùm tia song song cường độ I đi qua lớp vật chất hấp thụ độ dày delta l](public/kvant/1972-12/figures/scan-0025.jpg)
+![Hình 23: Chùm tia song song cường độ I đi qua lớp vật chất hấp thụ độ dày delta l](/public/kvant/1972-12/figures/scan-0025.jpg)
 
 **8. Công của khí lý tưởng trong quá trình đẳng nhiệt**
 
@@ -688,7 +688,7 @@ Từ đó suy ra vận tốc của con tàu hoàn toàn được xác định b�
 
 Marvin tan làm vào một thời điểm ngẫu nhiên giữa 15 và 17 giờ. Mẹ và vị hôn thê của anh sống ở hai phía đối diện nhau của thành phố. Chàng trai trẻ bước lên chuyến tàu đầu tiên cập bến đi theo bất kỳ hướng nào, và dùng bữa tối với người phụ nữ nào mà chuyến tàu đưa anh tới. Mẹ Marvin phàn nàn rằng anh ít khi ghé thăm bà, nhưng anh chàng khẳng định cơ hội dùng bữa với bà và với vị hôn thê là ngang nhau. Trong 20 ngày làm việc, Marvin đã ăn tối với mẹ hai lần. Hãy giải thích hiện tượng này.
 
-![Hình 24: Minh họa bài toán Chuyến tàu điện ngầm kỳ lạ](public/kvant/1972-12/figures/scan-0026.jpg)
+![Hình 24: Minh họa bài toán Chuyến tàu điện ngầm kỳ lạ](/public/kvant/1972-12/figures/scan-0026.jpg)
 
 *Những người đấu súng thiếu kiên nhẫn*
 
@@ -700,7 +700,7 @@ Các cuộc đấu súng ở thị trấn Cẩn Trọng hiếm khi kết thúc b
 
 *A. B. Shvartsburg · Toán học · Trang 26–33*
 
-![Hình 25: Minh họa con tàu buồm trên biển và quả địa cầu](public/kvant/1972-12/figures/scan-0027.jpg)
+![Hình 25: Minh họa con tàu buồm trên biển và quả địa cầu](/public/kvant/1972-12/figures/scan-0027.jpg)
 
 Hãy thử vẽ trên bề mặt quả địa cầu hành trình của một con tàu rời cảng $$A$$ và cần đến cảng $$B$$. Có thể thực hiện hành trình này theo nhiều cách khác nhau, mỗi cách đều có ưu điểm và nhược điểm riêng. Nếu con tàu đang vội, điều quan trọng là biết con đường ngắn nhất giữa hai cảng. Như đã biết, trên mặt phẳng đường ngắn nhất giữa hai điểm là đoạn thẳng. Tuy nhiên trên mặt cầu bức tranh phức tạp hơn. Khi căng một sợi dây mềm không giãn trên quả địa cầu giữa hai điểm $$A$$ và $$B$$ (điểm đầu và điểm cuối hành trình), ta có thể tìm được vị trí sợi dây sao cho chiều dài $$AB$$ là nhỏ nhất. Tuy nhiên, hướng của sợi dây so với mạng lưới kinh tuyến và vĩ tuyến trên quả địa cầu sẽ khác nhau tại mỗi điểm dọc theo toàn bộ chiều dài $$AB$$. Điều đó có nghĩa là vạch một hành trình như vậy ngoài biển khơi không hề dễ dàng.
 
@@ -712,7 +712,7 @@ Trên bản đồ học đường, kinh tuyến và vĩ tuyến thường đư�
 
 Ta coi tọa độ của điểm $$A$$ và $$B$$ là đã biết (tức biết khoảng cách từ chúng đến cực $$\rho_A$$ và $$\rho_B$$ cùng hiệu kinh độ của chúng). Dễ chỉ ra trường hợp riêng tương ứng $$\rho_A = \rho_B$$. Đường vuông góc với mọi tia xuất phát từ một điểm chính là đường tròn. Để tìm quỹ đạo với góc $$\alpha$$ tùy ý, xét hai tia tạo với nhau góc nhỏ $$\theta$$. Giả sử một trong hai tia là $$OA = \rho_0$$ tương ứng giá trị $$\theta = 0$$. Lấy trên tia thứ hai đoạn $$ON = \rho_0 = OA$$ (Hình 1, b / Hình 26), ta nhận thấy $$\angle ANO \approx \frac{\pi}{2}$$ (vì góc $$\theta$$ nhỏ).
 
-![Hình 26: Hình 1 gồm (a) đường xoắn ốc logarit cắt các tia từ cực O dưới góc không đổi alpha và (b) tam giác ANK dùng để suy ra công thức](public/kvant/1972-12/figures/scan-0028.jpg)
+![Hình 26: Hình 1 gồm (a) đường xoắn ốc logarit cắt các tia từ cực O dưới góc không đổi alpha và (b) tam giác ANK dùng để suy ra công thức](/public/kvant/1972-12/figures/scan-0028.jpg)
 
 Giả sử quỹ đạo cắt tia $$ON$$ tại điểm $$K$$. Khi đó từ tam giác $$ANK$$, trong đó $$AN = \rho_0 \theta$$ (chú thích: phép thay thế này tương đương với đẳng thức gần đúng khi góc $$x$$ nhỏ, $$x \ll \frac{\pi}{2}$$: $$\sin x \approx x$$; đẳng thức này và đẳng thức $$\operatorname{tg} x \approx x$$ suy ra từ nó được dùng nhiều lần trong bài báo), ta tìm được $$NK = AN \cdot \operatorname{ctg} \alpha = \rho_0 \theta \operatorname{ctg} \alpha$$. Từ đó thấy độ dài bán kính vectơ của quỹ đạo $$OK$$ bằng
 
@@ -756,9 +756,9 @@ Ta coi ít nhất một trong hai điểm $$A$$ và $$B$$ không trùng với c�
 
 Xét hai điểm gần nhau trên mặt cầu ($$A$$ và $$N$$) (Hình 3 / Hình 28), hiệu vĩ độ của chúng (cung $$AO$$) bằng $$\Delta \varphi$$, và hiệu kinh độ (cung $$ON$$) bằng $$\theta$$, với $$\theta$$ là góc nhỏ ($$\theta \ll \lambda$$). Nếu cả hai điểm này đều nằm trên đường cong ta đang quan tâm thì đường cong tạo thành các góc $$\alpha$$ bằng nhau với các kinh tuyến đi qua hai điểm ấy. Xét tam giác cong $$AON$$, trong đó cung $$AO$$ trùng với một phần kinh tuyến, cung $$ON$$ trùng với một phần vòng vĩ tuyến $$\varphi_1$$, và $$\angle OAN = \alpha$$. Ký hiệu giá trị tọa độ $$\varphi$$ tại điểm $$A$$ là $$\varphi_A = \varphi_0$$. Như vậy $$\varphi_1 = \varphi_0 + \Delta \varphi$$.
 
-![Hình 27: Đường cong loxodrome trên quả địa cầu nối điểm A và điểm B](public/kvant/1972-12/figures/scan-0029.jpg)
+![Hình 27: Đường cong loxodrome trên quả địa cầu nối điểm A và điểm B](/public/kvant/1972-12/figures/scan-0029.jpg)
 
-![Hình 28: Tam giác cong AON trên mặt cầu với hiệu vĩ độ delta phi và hiệu kinh độ theta](public/kvant/1972-12/figures/scan-0029.jpg)
+![Hình 28: Tam giác cong AON trên mặt cầu với hiệu vĩ độ delta phi và hiệu kinh độ theta](/public/kvant/1972-12/figures/scan-0029.jpg)
 
 Có thể chứng minh chặt chẽ rằng các giá trị tọa độ $$\varphi_0$$ và $$\varphi_1$$ liên hệ với nhau như sau:
 
@@ -816,7 +816,7 @@ $$C = \arccos[\cos^2 \varphi' + \sin^2 \varphi' \cos \lambda],$$
 
 trong đó $$\varphi' = \frac{\pi}{2} - \varphi$$. (Điều này được chứng minh ở Phụ lục II.)
 
-![Hình 29: So sánh độ dài cung vĩ tuyến S1 và cung vòng tròn lớn S2 giữa hai điểm A và B cùng vĩ độ](public/kvant/1972-12/figures/scan-0031.jpg)
+![Hình 29: So sánh độ dài cung vĩ tuyến S1 và cung vòng tròn lớn S2 giữa hai điểm A và B cùng vĩ độ](/public/kvant/1972-12/figures/scan-0031.jpg)
 
 Ta chứng minh độ dài cung vòng tròn lớn $$S_2$$ không lớn hơn độ dài cung vĩ tuyến $$S_1$$ ($$S_2 \le S_1$$), tức chứng minh bất đẳng thức:
 
@@ -980,7 +980,7 @@ Chẳng hạn, giả sử chiến lược $$T$$ gồm việc trước tiên đ�
 
 *V. G. Svetozarov*
 
-![Hình 1: Vật nặng buộc bằng dây chiều dài l vào thanh lăng trụ tiết diện vuông cạnh a, chuyển động với vận tốc v vuông góc với sợi dây](public/kvant/1972-12/figures/scan-0036.jpg)
+![Hình 1: Vật nặng buộc bằng dây chiều dài l vào thanh lăng trụ tiết diện vuông cạnh a, chuyển động với vận tốc v vuông góc với sợi dây](/public/kvant/1972-12/figures/scan-0036.jpg)
 
 **F190.** Một vật nặng được buộc bằng sợi dây vào một thanh lăng trụ tiết diện vuông cạnh $$a$$ (Hình 1). Chiều dài sợi dây là $$l = na$$ ($$n$$ là số nguyên). Người ta truyền cho vật vận tốc $$V$$ theo phương vuông góc với sợi dây. Hỏi sau bao lâu thì toàn bộ sợi dây quấn hết lên thanh?
 
@@ -998,7 +998,7 @@ Trong số 10 tạp chí «Kvant», ở phần thông tin về Kỳ thi Olympic 
 
 *Nhiều tác giả · Mục bài toán «Kvant» · Trang 36–48*
 
-![Hình 2: Minh họa bài toán vận chuyển đá từ mỏ đá bằng xe tải ba tấn](public/kvant/1972-12/figures/scan-0037.jpg)
+![Hình 2: Minh họa bài toán vận chuyển đá từ mỏ đá bằng xe tải ba tấn](/public/kvant/1972-12/figures/scan-0037.jpg)
 
 ### Lời giải
 
@@ -1078,7 +1078,7 @@ $$370 + 372 + 374 + 376 + 384 + 382 + 380 + 378 = 4 \cdot 754 = 3016\text{ kilô
 
 — lớn hơn ba tấn.
 
-![Hình 3: Tứ giác không lồi ABCD và tứ giác lồi A'B'C'D' có cùng độ dài bốn cạnh nhưng diện tích lớn hơn](public/kvant/1972-12/figures/scan-0038.jpg)
+![Hình 3: Tứ giác không lồi ABCD và tứ giác lồi A'B'C'D' có cùng độ dài bốn cạnh nhưng diện tích lớn hơn](/public/kvant/1972-12/figures/scan-0038.jpg)
 
 Nhiều độc giả đã gửi lời giải đúng. Nhưng một số bạn chỉ kiểm tra tổng khối lượng của cả 50 tảng đá nhỏ hơn 21 tấn rồi kết luận rằng có thể chở đi được. Tất nhiên phép kiểm tra như vậy là chưa đủ: từ đó chỉ suy ra rằng, như bạn Lena Ovchinnikova ở Sverdlovsk viết, «nếu đập nhỏ những tảng đá này ra thành đá nhỏ hơn thì mới có thể chở đi được (trong một chuyến)».
 
@@ -1092,9 +1092,9 @@ Nhiều độc giả đã gửi lời giải đúng. Nhưng một số bạn ch�
 
 *в) Chứng minh rằng nếu trong ít nhất một trong hai bất đẳng thức này xảy ra dấu đẳng thức, thì tứ giác đó nội tiếp được trong một đường tròn.*
 
-![Hình 4: Tứ giác lồi ABCD với độ dài các cạnh a, b, c, d](public/kvant/1972-12/figures/scan-0039.jpg)
+![Hình 4: Tứ giác lồi ABCD với độ dài các cạnh a, b, c, d](/public/kvant/1972-12/figures/scan-0039.jpg)
 
-![Hình 5: Tam giác ABC có đường cao h và cạnh đáy b, minh họa diện tích không vượt quá ab/2](public/kvant/1972-12/figures/scan-0039.jpg)
+![Hình 5: Tam giác ABC có đường cao h và cạnh đáy b, minh họa diện tích không vượt quá ab/2](/public/kvant/1972-12/figures/scan-0039.jpg)
 
 Vì với mọi tứ giác không lồi ta đều dễ dàng dựng được một tứ giác lồi có các cạnh cùng độ dài và có diện tích lớn hơn (Hình 3), nên rõ ràng chỉ cần chứng minh các bất đẳng thức а), б) cho tứ giác lồi. Vì vậy chúng ta sẽ chỉ xét các tứ giác lồi.
 
@@ -1136,9 +1136,9 @@ $$a^2 + c^2 = b^2 + d^2; \qquad (7)$$
 
 Thêm một nhận xét nữa. Bạn có thấy lạ không khi điều kiện cần và đủ để có đẳng thức (6), tức là điều kiện (5), lại «không đối xứng»? Vì trong (6) cả hai cặp đỉnh đối diện đều có vai trò bình đẳng — tại sao đường chéo $$BD$$ lại tốt hơn $$AC$$? Tất nhiên nó chẳng tốt hơn chút nào. Chúng ta sẽ thấy ngay rằng điều kiện (5) có thể được thay thế bằng một điều kiện đối xứng và do đó, như thường thấy, đơn giản hơn.
 
-![Hình 6: a) Tứ giác ABCD và b) tứ giác dựng lại ABC'D khi lật tam giác BCD](public/kvant/1972-12/figures/scan-0040.jpg)
+![Hình 6: a) Tứ giác ABCD và b) tứ giác dựng lại ABC'D khi lật tam giác BCD](/public/kvant/1972-12/figures/scan-0040.jpg)
 
-![Hình 7: Tứ giác nội tiếp ABCD với hai đường chéo AC và BD tạo góc phi](public/kvant/1972-12/figures/scan-0040.jpg)
+![Hình 7: Tứ giác nội tiếp ABCD với hai đường chéo AC và BD tạo góc phi](/public/kvant/1972-12/figures/scan-0040.jpg)
 
 Dễ dàng kiểm tra (Hình 7) rằng điều kiện (5) tương đương đơn giản với điều kiện sau: *tứ giác $$ABCD$$ nội tiếp và $$AC \perp BD$$.*
 
@@ -1200,7 +1200,7 @@ Bảy độc giả trong thư của mình đã chỉ ra một chứng minh tổ 
 
 *Từ đỉnh $$B$$ của hình bình hành $$ABCD$$, kẻ các đường cao $$BK$$ và $$BH$$ của nó. Biết độ dài các đoạn thẳng $$KH = a$$ và $$BD = b$$. Tìm khoảng cách từ điểm $$B$$ đến giao điểm các đường cao của tam giác $$BKH$$.*
 
-![Hình 8: Hình bình hành ABCD với các đường cao BK, BH, DP và trực tâm E của tam giác BKH](public/kvant/1972-12/figures/scan-0041.jpg)
+![Hình 8: Hình bình hành ABCD với các đường cao BK, BH, DP và trực tâm E của tam giác BKH](/public/kvant/1972-12/figures/scan-0041.jpg)
 
 Nhiều độc giả đã giải bài này bằng tính toán, nhưng nó có một lời giải hình học rất ngắn gọn.
 
@@ -1333,11 +1333,11 @@ Sau khi rút thìa khỏi cốc, vận tốc của các phần tử chất lỏn
 
 Một dòng chảy ngang tuần hoàn tương tự cũng xuất hiện trong sông ở những nơi sông uốn khúc (Hình 10). Dòng chảy này cuốn các hạt cát từ đáy và bờ ngoài của sông đưa về phía bờ trong. Như vậy, dòng chảy tuần hoàn làm tăng độ uốn của sông do xói lở bờ ngoài. Hơn nữa, sự xói mòn — phá hủy bờ và đáy — xảy ra mạnh hơn ở gần bờ ngoài của con sông. Vì vậy đáy sông có dạng mặt cắt như chỉ ra trên Hình 11.
 
-![Hình 9: Dòng chảy tuần hoàn phụ trong cốc trà đang quay](public/kvant/1972-12/figures/scan-0045.jpg)
+![Hình 9: Dòng chảy tuần hoàn phụ trong cốc trà đang quay](/public/kvant/1972-12/figures/scan-0045.jpg)
 
-![Hình 10: Dòng chảy ngang tại khúc quanh của dòng sông](public/kvant/1972-12/figures/scan-0045.jpg)
+![Hình 10: Dòng chảy ngang tại khúc quanh của dòng sông](/public/kvant/1972-12/figures/scan-0045.jpg)
 
-![Hình 11: Mặt cắt đáy sông bị xói lở mạnh hơn ở bờ ngoài tại khúc quanh](public/kvant/1972-12/figures/scan-0045.jpg)
+![Hình 11: Mặt cắt đáy sông bị xói lở mạnh hơn ở bờ ngoài tại khúc quanh](/public/kvant/1972-12/figures/scan-0045.jpg)
 
 ### F154
 
@@ -1386,7 +1386,7 @@ $$n = \frac{1}{10 \cdot 3{,}14 \cdot (1{,}7)^2 \cdot 10^{-6}} \approx 1{,}1 \cdo
 
 *Một mol khí bị nén sao cho thể tích của nó trong quá trình nén tỉ lệ thuận với áp suất $$V = \alpha P$$. Áp suất khí tăng từ $$P_1$$ lên $$P_2$$. Tìm hệ số $$\alpha$$ nếu nhiệt dung đẳng tích của khí này là $$c_V$$ và trong quá trình khí nhận được nhiệt lượng $$Q$$.*
 
-![Hình 12: Đồ thị P-V của quá trình nén khí với thể tích tỉ lệ thuận áp suất](public/kvant/1972-12/figures/scan-0046.jpg)
+![Hình 12: Đồ thị P-V của quá trình nén khí với thể tích tỉ lệ thuận áp suất](/public/kvant/1972-12/figures/scan-0046.jpg)
 
 Từ định luật bảo toàn năng lượng suy ra rằng nhiệt lượng truyền cho khí trong quá trình bằng tổng độ biến thiên nội năng $$\Delta W_{\text{вн}}$$ và công $$A$$ mà khí thực hiện trong quá trình:
 
@@ -1432,7 +1432,7 @@ $$\alpha = \frac{2QR}{(2c_V + R)(P_2^2 - P_1^2)}.$$
 
 *Có một mạng lưới dây dẫn vô hạn với các ô vuông (hình chữ nhật). Điện trở mỗi đoạn dây tạo nên ô lưới bằng $$r$$. Tìm điện trở của mạng lưới giữa hai điểm $$A$$ và $$B$$ (Hình 13).*
 
-![Hình 13: Mạng lưới dây dẫn vô hạn gồm các ô hình chữ nhật và hai nút kề nhau A, B](public/kvant/1972-12/figures/scan-0047.jpg)
+![Hình 13: Mạng lưới dây dẫn vô hạn gồm các ô hình chữ nhật và hai nút kề nhau A, B](/public/kvant/1972-12/figures/scan-0047.jpg)
 
 Giả sử nối vào hai điểm $$A$$ và $$B$$ một nguồn điện có hiệu điện thế ở hai cực là $$U$$ (điện trở trong của nguồn không đáng kể và có thể coi bằng không). Giả sử cường độ dòng điện chạy qua dây dẫn nối nguồn là $$I$$. Khi đó $$U = IR$$, trong đó $$R$$ là điện trở của mạch giữa $$A$$ và $$B$$. Mặt khác, nếu qua đoạn dây $$AB$$ có dòng điện $$I_1$$ chạy qua, thì theo định luật Ôm $$U = I_1 r$$. Điều đó có nghĩa là
 
@@ -1448,7 +1448,7 @@ $$R = \frac{I/2}{I} r = \frac{1}{2} r.$$
 
 *Một chiếc vòng lăn trên mặt phẳng. Gia tốc tâm của vòng bằng $$a$$. Tìm gia tốc các điểm $$A, B, C$$ và $$D$$ của vòng (Hình 14) sau thời gian $$t$$ kể từ lúc bắt đầu chuyển động, nếu vận tốc ban đầu của tâm vòng là $$v_0$$ và vòng không trượt.*
 
-![Hình 14: a) Gia tốc hướng tâm và tiếp tuyến của các điểm A, B, C, D trong hệ gắn với tâm vòng; b) Gia tốc toàn phần của các điểm này trong hệ gắn với Trái Đất](public/kvant/1972-12/figures/scan-0048.jpg)
+![Hình 14: a) Gia tốc hướng tâm và tiếp tuyến của các điểm A, B, C, D trong hệ gắn với tâm vòng; b) Gia tốc toàn phần của các điểm này trong hệ gắn với Trái Đất](/public/kvant/1972-12/figures/scan-0048.jpg)
 
 Trong hệ quy chiếu gắn với tâm vòng, gia tốc của mỗi điểm trên vòng bằng tổng gia tốc hướng tâm $$a_{\text{ц}} = \dfrac{v^2}{R}$$ ($$v$$ là vận tốc dài của các điểm trên vòng) và gia tốc tiếp tuyến (Hình 14, a). Vì vòng không trượt, nên vận tốc dài của các điểm trên vòng tại mọi thời điểm bằng vận tốc tâm của nó trong hệ quy chiếu gắn với Trái Đất. Điều đó có nghĩa là độ biến thiên vận tốc dài của vòng trong một đơn vị thời gian, tức là gia tốc tiếp tuyến của các điểm trên vòng, bằng gia tốc tâm vòng, tức là bằng $$a$$.
 
@@ -1474,7 +1474,7 @@ $$a_D = a_{\text{ц}} = \frac{(v_0 + at)^2}{R}.$$
 
 *Quả tạ gồm hai quả cầu nặng giống hệt nhau gắn trên một thanh nhẹ không trọng lượng dài $$l$$. Va chạm giữa quả tạ và bàn là hoàn toàn đàn hồi. Sau va chạm chiếc bàn lập tức được rút đi.*
 
-![Hình 15: Quả tạ nằm ngang dài l rơi từ độ cao h xuống cạnh bàn](public/kvant/1972-12/figures/scan-0048.jpg)
+![Hình 15: Quả tạ nằm ngang dài l rơi từ độ cao h xuống cạnh bàn](/public/kvant/1972-12/figures/scan-0048.jpg)
 
 Rơi từ độ cao $$h$$, ở thời điểm va chạm vào bàn quả tạ có vận tốc
 
@@ -1498,13 +1498,13 @@ Ban biên tập đã nhận được khoảng 400 lá thư gửi lời giải c�
 
 **Những ngày sinh trùng nhau**
 
-![Hình 16: Minh họa bài toán những ngày sinh trùng nhau](public/kvant/1972-12/figures/scan-0049.jpg)
+![Hình 16: Minh họa bài toán những ngày sinh trùng nhau](/public/kvant/1972-12/figures/scan-0049.jpg)
 
 Trong một nhóm người phải có tối thiểu bao nhiêu người để xác suất có ít nhất hai người trong số họ sinh cùng một ngày trong năm không nhỏ hơn $$\dfrac{1}{2}$$? (Năm sinh có thể khác nhau.)
 
 **Bên mép vực**
 
-![Hình 17: Minh họa người say rượu đứng cách mép vực một bước chân](public/kvant/1972-12/figures/scan-0049.jpg)
+![Hình 17: Minh họa người say rượu đứng cách mép vực một bước chân](/public/kvant/1972-12/figures/scan-0049.jpg)
 
 Một người say rượu đứng cách mép vực một bước chân. Anh ta bước một cách ngẫu nhiên về phía mép vực hoặc lùi ra xa nó. Ở mỗi bước, xác suất bước ra xa mép vực là $$2/3$$, còn xác suất bước về phía mép vực là $$1/3$$. Hỏi cơ hội để người say rượu thoát khỏi bị rơi xuống vực là bao nhiêu?
 
@@ -1765,9 +1765,9 @@ Theo định luật Pascal, áp suất chất lỏng không phụ thuộc vào p
 
 Lực áp suất luôn vuông góc với bề mặt. Trong điều kiện bình thường nó hướng sao cho như thể chất lỏng muốn nở ra.
 
-![Hình 18: Lực áp suất F vuông góc với phần tử diện tích S của bề mặt tiếp xúc với chất lỏng](public/kvant/1972-12/figures/scan-0054.jpg)
+![Hình 18: Lực áp suất F vuông góc với phần tử diện tích S của bề mặt tiếp xúc với chất lỏng](/public/kvant/1972-12/figures/scan-0054.jpg)
 
-![Hình 19: Bình hình lập phương chứa đầy chất lỏng, các lực áp suất lên đáy và thành bên, đồ thị áp suất p theo độ sâu h](public/kvant/1972-12/figures/scan-0054.jpg)
+![Hình 19: Bình hình lập phương chứa đầy chất lỏng, các lực áp suất lên đáy và thành bên, đồ thị áp suất p theo độ sâu h](/public/kvant/1972-12/figures/scan-0054.jpg)
 
 **Bài toán 1.** *Một bình hình lập phương cạnh $$a$$ được đổ đầy chất lỏng có khối lượng riêng $$\rho$$. Xác định các lực áp suất của chất lỏng lên đáy và lên các thành bên của bình.*
 
@@ -1785,7 +1785,7 @@ $$F_2 = \frac{\rho g a^3}{2}.$$
 
 **Bài toán 2.** *Trong một bình trụ đường kính $$D = 0{,}2\text{ m}$$ có lắp một pít-tông gắn một ống thẳng đứng dài đường kính $$d = 0{,}05\text{ m}$$ (Hình 20). Lực ma sát cực đại giữa pít-tông và thành bình là $$F_{\text{тр}} = 100\text{ N}$$. Người ta đổ nước vào bình qua ống. Xác định mực nước $$H$$ trong ống khi pít-tông bắt đầu chuyển động. Khi đó lực áp suất của nước lên đáy bình bằng bao nhiêu? Pít-tông đặt ở độ cao $$h = 0{,}2\text{ m}$$ so với đáy bình. Khối lượng riêng của nước $$\rho = 10^3\text{ kg/m}^3$$. Bỏ qua khối lượng pít-tông và ống.*
 
-![Hình 20: Bình trụ gắn pít-tông có ống thẳng đứng dài đổ nước](public/kvant/1972-12/figures/scan-0055.jpg)
+![Hình 20: Bình trụ gắn pít-tông có ống thẳng đứng dài đổ nước](/public/kvant/1972-12/figures/scan-0055.jpg)
 
 Áp suất trong chất lỏng ở mức mặt dưới của pít-tông được xác định bởi khoảng cách từ mức đó tới mặt thoáng của chất lỏng: $$p_1 = \rho g(H - h)$$. Pít-tông bắt đầu chuyển động khi lực áp suất chất lỏng tác dụng lên nó bằng lực ma sát cực đại: $$p_1(S - s) = F_{\text{тр}}$$, trong đó $$S = \pi D^2/4$$ và $$s = \pi d^2/4$$ lần lượt là diện tích tiết diện ngang của bình và của ống. Thay biểu thức của $$p_1$$ vào đây, ta tìm được:
 
@@ -1797,19 +1797,19 @@ $$F = p_2 S = \rho g H \frac{\pi D^2}{4} = \frac{\pi}{4}\rho g h D^2 + \frac{F_{
 
 **Bài toán 3.** *Một ống thẳng đứng dài có pít-tông được nhúng một đầu vào bình nước (Hình 21). Ban đầu pít-tông ở sát mặt nước, sau đó người ta kéo nó lên từ từ. Lực tác dụng lên pít-tông phụ thuộc vào độ cao $$h$$ nâng pít-tông như thế nào? Diện tích tiết diện ngang của ống là $$S$$, áp suất khí quyển là $$p_0$$. Bỏ qua sự thay đổi mực nước trong bình, khối lượng pít-tông và ma sát giữa pít-tông với thành ống.*
 
-![Hình 21: Ống thẳng đứng có pít-tông kéo lên khỏi mặt nước (a và b) cùng đồ thị áp suất theo độ cao](public/kvant/1972-12/figures/scan-0055.jpg)
+![Hình 21: Ống thẳng đứng có pít-tông kéo lên khỏi mặt nước (a và b) cùng đồ thị áp suất theo độ cao](/public/kvant/1972-12/figures/scan-0055.jpg)
 
 Khi nâng pít-tông lên, nước dưới tác dụng của áp suất khí quyển ban đầu sẽ tràn vào ống (Hình 21, a). Áp suất trong ống ở ngang mức mặt thoáng trong bình bằng áp suất khí quyển $$p_0$$. Áp suất của nước lên pít-tông nhỏ hơn áp suất khí quyển một lượng bằng trọng lượng cột chất lỏng cao $$h$$ có diện tích đáy bằng đơn vị: $$p = p_0 - \rho g h$$. Phía trên pít-tông vẫn chịu tác dụng của áp suất khí quyển. Vì vậy để giữ pít-tông ở độ cao $$h$$, cần tác dụng lên nó một lực $$F = (p_0 - p)S = \rho g h S$$ hướng lên trên.
 
 Khi tăng $$h$$, áp suất của nước lên pít-tông $$p$$ giảm dần. Tại độ cao $$h_0 = p_0 / \rho g \approx 10\text{ m}$$ ($$p_0 = 1\text{ kG/cm}^2 = 9{,}8 \cdot 10^4\text{ N/m}^2$$) áp suất giảm về không. Khi tiếp tục nâng pít-tông lên nữa (Hình 21, b), mực nước trong ống sẽ không thay đổi nữa, vì áp suất khí quyển tác dụng lên cột chất lỏng trong ống từ phía dưới đã cân bằng với trọng lực. Để giữ pít-tông ở độ cao $$h > h_0$$, cần tác dụng lên nó lực $$F = p_0 S$$. Sự phụ thuộc của lực $$F$$ tác dụng lên pít-tông theo độ cao $$h$$ được biểu diễn trên đồ thị Hình 22.
 
-![Hình 22: Đồ thị lực F tác dụng lên pít-tông phụ thuộc độ cao h](public/kvant/1972-12/figures/scan-0056.jpg)
+![Hình 22: Đồ thị lực F tác dụng lên pít-tông phụ thuộc độ cao h](/public/kvant/1972-12/figures/scan-0056.jpg)
 
 Chiều cao cột nước trong ống $$h_0 = p_0 / \rho g$$ rõ ràng có thể dùng để đo áp suất khí quyển $$p_0$$. Tuy nhiên trong khí áp kế người ta dùng thủy ngân, khi đó ứng với áp suất khí quyển chuẩn $$p_0 = 1\text{ kG/cm}^2$$ là chiều cao cột thủy ngân nhỏ hơn nhiều: $$h_{\text{рт}} = p_0 / \rho_{\text{рт}} g = 0{,}76\text{ m}$$ (khối lượng riêng của thủy ngân $$\rho_{\text{рт}} = 1{,}36 \cdot 10^4\text{ kg/m}^3$$).
 
 Một ví dụ khác về thiết bị thủy tĩnh được sử dụng rộng rãi trong thực tế là bình thông nhau. Ta đã biết định luật bình thông nhau: nếu áp suất phía trên mặt thoáng chất lỏng trong các bình bằng nhau thì mực chất lỏng trong chúng bằng nhau. Không khó để chứng minh định luật này đối với trường hợp các bình hình trụ (Hình 23). Vì chất lỏng trong ống nối ở trạng thái cân bằng, nên áp suất tác dụng lên nó từ hai phía phải bằng nhau. Do đó mực chất lỏng trong hai bình bằng nhau.
 
-![Hình 23: Bình thông nhau minh họa nguyên lý hóa rắn](public/kvant/1972-12/figures/scan-0056.jpg)
+![Hình 23: Bình thông nhau minh họa nguyên lý hóa rắn](/public/kvant/1972-12/figures/scan-0056.jpg)
 
 Trong trường hợp tổng quát, để chứng minh định luật bình thông nhau ta có thể sử dụng *nguyên lý hóa rắn*, thường được dùng trong thủy tĩnh học. Thực chất nguyên lý này như sau: ta luôn có thể tưởng tượng rằng một phần chất lỏng bị đông đặc lại — sự cân bằng của phần chất lỏng còn lại sẽ không bị phá vỡ. Như vậy, trong các bình thông nhau hình trụ, ta có thể tưởng tượng tách riêng phần chất lỏng lấp đầy các bình thông nhau có hình dạng uốn lượn bất kỳ (Hình 23), và tưởng tượng phần chất lỏng còn lại hóa rắn. Khi đó trạng thái cân bằng của phần chất lỏng ta tách riêng sẽ không bị phá vỡ, do đó mực chất lỏng trong các bình thông nhau uốn lượn sẽ giống hệt như trong các bình trụ, tức là bằng nhau.
 
@@ -1817,7 +1817,7 @@ Trong trường hợp tổng quát, để chứng minh định luật bình thô
 
 **Bài toán 4.** *Người ta đổ thủy ngân vào một ống hình chữ U. Đổ nước lên trên mặt thủy ngân ở một nhánh ống (Hình 24). Chiều cao cột nước là $$l = 0{,}1\text{ m}$$. Xác định độ chênh lệch mực chất lỏng giữa hai nhánh ống. Vẽ đồ thị sự phụ thuộc của áp suất trong cả hai nhánh ống theo độ cao. Khối lượng riêng của thủy ngân $$\rho_{\text{рт}} = 1{,}36 \cdot 10^4\text{ kg/m}^3$$, khối lượng riêng của nước $$\rho_{\text{в}} = 10^3\text{ kg/m}^3$$. Không tính áp suất khí quyển.*
 
-![Hình 24: Ống chữ U chứa thủy ngân và nước cùng đồ thị áp suất trong hai nhánh theo độ cao](public/kvant/1972-12/figures/scan-0056.jpg)
+![Hình 24: Ống chữ U chứa thủy ngân và nước cùng đồ thị áp suất trong hai nhánh theo độ cao](/public/kvant/1972-12/figures/scan-0056.jpg)
 
 Áp suất lên thủy ngân ở mức $$h_0$$ nơi nước tiếp xúc với thủy ngân (Hình 24) trong cả hai nhánh phải bằng nhau (định luật bình thông nhau cho chất lỏng đồng nhất). Do đó: $$\rho_{\text{в}} g l = \rho_{\text{рт}} g (l - \Delta h)$$, trong đó độ chênh lệch mực chất lỏng $$h_2 - h_1$$ được ký hiệu là $$\Delta h$$. Từ đó $$\Delta h = (\rho_{\text{рт}} - \rho_{\text{в}}) l / \rho_{\text{рт}} \approx 0{,}09\text{ m}$$.
 
@@ -1827,7 +1827,7 @@ Trong nhánh kia, ở vùng $$h_0 < h < h_2$$ nơi chỉ có nước, áp suất
 
 Sự phụ thuộc của áp suất trong hai nhánh ống theo độ cao được biểu diễn trên đồ thị Hình 24. Như thấy trên hình, phía trên mức $$h_0$$, áp suất tại cùng một độ cao là khác nhau.
 
-![Hình 25: Vật nhúng trong chất lỏng được thay thế bằng khối chất lỏng hóa rắn để chứng minh định luật Ácsimét](public/kvant/1972-12/figures/scan-0057.jpg)
+![Hình 25: Vật nhúng trong chất lỏng được thay thế bằng khối chất lỏng hóa rắn để chứng minh định luật Ácsimét](/public/kvant/1972-12/figures/scan-0057.jpg)
 
 Như đã biết, lên một vật nhúng trong chất lỏng có lực đẩy nổi tác dụng. Lực này là hợp lực của các lực áp suất do chất lỏng tác dụng lên vật. Chẳng hạn, hãy tìm lực đẩy nổi tác dụng lên một hình lập phương cạnh $$a$$ nhúng hoàn toàn trong chất lỏng có khối lượng riêng $$\rho$$. Lực áp suất của chất lỏng lên mặt trên hình lập phương bằng $$F_1 = \rho g h a^2$$, trong đó $$h$$ là khoảng cách từ mặt trên tới mặt thoáng chất lỏng (để đơn giản ta coi mặt trên hình lập phương song song với mặt thoáng). Lên mặt dưới hình lập phương có lực $$F_2 = \rho g (h + a) a^2$$ tác dụng. Các lực áp suất lên các mặt bên cân bằng nhau. Hợp lực của các lực áp suất, tức lực đẩy nổi, bằng $$F = F_2 - F_1 = \rho g a^3$$ và hướng thẳng đứng lên trên. Chúng ta đã thu được định luật Ácsimét: lực đẩy nổi bằng trọng lượng của phần chất lỏng bị vật chiếm chỗ.
 
@@ -1837,7 +1837,7 @@ Trong chứng minh trên ta coi vật nhúng hoàn toàn trong chất lỏng. Tu
 
 **Bài toán 5.** *Dưới đáy hồ chứa người ta đặt một kết cấu hình chữ $$\Pi$$ gồm ba dầm giống hệt nhau nối với nhau (Hình 26). Lực nén của kết cấu này lên đáy phụ thuộc vào mực nước trong hồ như thế nào? Xét hai trường hợp: 1) nước luồn được xuống dưới các trụ đỡ; 2) các trụ đỡ tiếp xúc kín khít với đáy. Các dầm có tiết diện vuông cạnh $$a$$; chiều dài dầm $$l = 2a$$. Khối lượng riêng của vật liệu làm dầm là $$\rho_0$$, khối lượng riêng của nước là $$\rho$$.*
 
-![Hình 26: Kết cấu hình chữ Pi gồm ba dầm đặt dưới đáy hồ (a: nước luồn xuống đáy; b: đáy kín khít) và đồ thị lực nén N theo độ sâu h (c)](public/kvant/1972-12/figures/scan-0058.jpg)
+![Hình 26: Kết cấu hình chữ Pi gồm ba dầm đặt dưới đáy hồ (a: nước luồn xuống đáy; b: đáy kín khít) và đồ thị lực nén N theo độ sâu h (c)](/public/kvant/1972-12/figures/scan-0058.jpg)
 
 Lực nén lên đáy $$N$$ được xác định bởi hiệu giữa trọng lực của kết cấu $$P = 6\rho_0 g a^3$$ và lực đẩy nổi $$F$$. Trong trường hợp thứ nhất, khi nước luồn được xuống dưới các trụ đỡ (ví dụ, nếu đáy hồ phủ sỏi — Hình 26, a), định luật Ácsimét có hiệu lực. Sự phụ thuộc của lực đẩy nổi vào mực nước $$h$$ được cho bởi các công thức: $$F = 2\rho g h a^2$$ khi $$h \leqslant a$$, $$F = 2\rho g a^3 + 4\rho g a^2 (h - a)$$ khi $$a \leqslant h \leqslant 2a$$, $$F = 6\rho g a^3$$ khi $$h \geqslant 2a$$. Đồ thị tương ứng của lực $$N$$ được vẽ trên Hình 26, c (được đánh dấu bằng số 1).
 
@@ -1845,7 +1845,7 @@ Trong trường hợp thứ hai, không có áp suất nước tác dụng lên 
 
 **Bài toán 6.** *Một khối lập phương bằng nút chai cạnh $$a = 0{,}1\text{ m}$$ được nhấn chìm xuống nước tới độ sâu $$h = 0{,}2\text{ m}$$ nhờ một ống thành mỏng đường kính $$d = 0{,}05\text{ m}$$ (Hình 27). Xác định phải đặt vào trong ống một quả cân có khối lượng bao nhiêu để khối lập phương tách rời khỏi ống. Khối lượng riêng của nút chai $$\rho_0 = 200\text{ kg/m}^3$$, khối lượng riêng của nước $$\rho = 10^3\text{ kg/m}^3$$.*
 
-![Hình 27: Khối lập phương bằng nút chai bị nhấn chìm dưới nước bằng ống thành mỏng có đặt quả cân](public/kvant/1972-12/figures/scan-0058.jpg)
+![Hình 27: Khối lập phương bằng nút chai bị nhấn chìm dưới nước bằng ống thành mỏng có đặt quả cân](/public/kvant/1972-12/figures/scan-0058.jpg)
 
 Trọng lượng quả cân bằng hiệu giữa lực đẩy nổi $$F$$ tác dụng lên khối lập phương và trọng lực của khối lập phương $$P_0 = \rho_0 g a^3$$. Nếu khối lập phương được bao quanh bởi nước từ mọi phía thì theo định luật Ácsimét nó chịu tác dụng lực đẩy nổi $$F_0 = \rho g a^3$$. Trong trường hợp của chúng ta, lực đẩy nổi lớn hơn vì phần diện tích mặt trên của khối lập phương «nằm gọn» trong ống không chịu áp suất nước: $$F = \rho g a^3 + \rho g h S$$, trong đó $$S = \pi d^2 / 4$$ là diện tích tiết diện ngang của ống. Như vậy, trọng lượng của quả cân $$P = F - P_0 = (\rho - \rho_0) g a^3 + \pi \rho g h d^2 / 4 \approx 12\text{ N}$$. Khối lượng quả cân $$m = P/g \approx 1{,}2\text{ kg}$$.
 
@@ -1853,7 +1853,7 @@ Lực đẩy nổi tác dụng lên khối lập phương cũng có thể tìm b
 
 **Bài toán 7.** *Một khối lập phương bằng thép khối lượng riêng $$\rho_0 = 7{,}8 \cdot 10^3\text{ kg/m}^3$$ nổi ở ranh giới giữa thủy ngân và nước (Hình 28). Xác định phần thể tích của nó nằm trong thủy ngân. Khối lượng riêng của thủy ngân $$\rho_1 = 1{,}36 \cdot 10^4\text{ kg/m}^3$$, khối lượng riêng của nước $$\rho_2 = 10^3\text{ kg/m}^3$$.*
 
-![Hình 28: Khối lập phương bằng thép nổi ở ranh giới giữa thủy ngân và nước](public/kvant/1972-12/figures/scan-0059.jpg)
+![Hình 28: Khối lập phương bằng thép nổi ở ranh giới giữa thủy ngân và nước](/public/kvant/1972-12/figures/scan-0059.jpg)
 
 Áp suất lên mặt dưới của khối lập phương $$p_2$$ lớn hơn áp suất lên mặt trên $$p_1$$ một lượng bằng trọng lượng cột thủy ngân cao $$x$$ và cột nước cao $$a - x$$ có tiết diện bằng đơn vị: $$p_2 = p_1 + \rho_1 g x + \rho_2 g (a - x)$$, trong đó $$x$$ là độ chìm của khối lập phương trong thủy ngân. Do đó lực đẩy nổi $$F = (p_2 - p_1)S = [\rho_1 g x + \rho_2 g (a - x)] a^2$$. Từ công thức này thấy rằng lực đẩy nổi, như dự đoán, bằng tổng trọng lượng của các chất lỏng bị chiếm chỗ. Đối với vật có hình dạng bất kỳ, khẳng định này có thể chứng minh bằng nguyên lý hóa rắn.
 
@@ -1869,11 +1869,11 @@ Bây giờ ta nghiên cứu sự cân bằng của chất lỏng trong một bì
 
 Ta tách riêng một cột chất lỏng cao $$h$$ có diện tích đáy $$s$$ (Hình 29). Lên nó có trọng lực $$P = \rho g h s$$ và lực áp suất $$ps$$ hướng lên trên tác dụng. Hợp lực của các lực này tạo ra gia tốc của cột chất lỏng. Theo định luật II Newton: $$ma = \rho g h s - ps$$, trong đó $$m = \rho h s$$ là khối lượng cột chất lỏng. Từ đó ta tìm được áp suất $$p$$ ở độ sâu $$h$$: $$p = \rho(g - a)h$$. Lực áp suất lên đáy bình $$F = \rho(g - a)HS$$ càng nhỏ khi gia tốc $$a$$ của bình càng lớn. Khi $$a = g$$ (rơi tự do), lực áp suất của chất lỏng bằng không — xảy ra trạng thái không trọng lượng. Khi $$a > g$$, chất lỏng sẽ rơi tự do với gia tốc $$g$$, còn bình rơi với gia tốc lớn hơn, và nước sẽ tràn ra khỏi bình.
 
-![Hình 29: Bình chất lỏng rơi xuống với gia tốc a và cột chất lỏng tách riêng](public/kvant/1972-12/figures/scan-0060.jpg)
+![Hình 29: Bình chất lỏng rơi xuống với gia tốc a và cột chất lỏng tách riêng](/public/kvant/1972-12/figures/scan-0060.jpg)
 
-![Hình 30: Vật nằm ở đáy bình tăng tốc lên trên chịu các lực F, N, P](public/kvant/1972-12/figures/scan-0060.jpg)
+![Hình 30: Vật nằm ở đáy bình tăng tốc lên trên chịu các lực F, N, P](/public/kvant/1972-12/figures/scan-0060.jpg)
 
-![Hình 31: Bình chất lỏng chuyển động ngang với gia tốc a, mặt thoáng nghiêng góc alpha](public/kvant/1972-12/figures/scan-0060.jpg)
+![Hình 31: Bình chất lỏng chuyển động ngang với gia tốc a, mặt thoáng nghiêng góc alpha](/public/kvant/1972-12/figures/scan-0060.jpg)
 
 **Bài toán 9.** *Trên đáy một bình chất lỏng có một vật nằm yên. Vật có thể nổi lên không nếu bình bắt đầu chuyển động lên trên có gia tốc? Xác định lực nén của vật lên đáy bình nếu gia tốc của bình bằng $$a$$, khối lượng riêng chất lỏng $$\rho_0$$, khối lượng riêng vật $$\rho$$, thể tích vật $$V$$.*
 
@@ -1965,7 +1965,7 @@ Tuy nhiên đa số bài toán thuộc về lý thuyết xác suất. Sau đây 
 
 **Thành viên ban giám khảo thiếu nghiêm túc**
 
-![Hình 32: Ba thành viên ban giám khảo trong đó một người tung đồng xu để quyết định](public/kvant/1972-12/figures/scan-0062.jpg)
+![Hình 32: Ba thành viên ban giám khảo trong đó một người tung đồng xu để quyết định](/public/kvant/1972-12/figures/scan-0062.jpg)
 
 Trong một ban giám khảo gồm ba người, hai thành viên độc lập với nhau đưa ra quyết định đúng với xác suất $$p$$, còn người thứ ba tung đồng xu để quyết định (phán quyết cuối cùng theo đa số phiếu). Một ban giám khảo chỉ gồm một người đưa ra quyết định công bằng với xác suất $$p$$. Ban giám khảo nào đưa ra quyết định đúng với xác suất lớn hơn?
 
@@ -2136,13 +2136,13 @@ $$(x_1 - x_2)^2 + (x_1 - x_3)^2 + \cdots + (x_1 - x_n)^2 + (x_2 - x_3)^2 + \cdot
 
 ### Đề bài môn vật lý
 
-![Hình 33: Hệ ròng rọc với các vật nặng khối lượng M, m và m_x treo tại điểm A](public/kvant/1972-12/figures/scan-0068.jpg)
+![Hình 33: Hệ ròng rọc với các vật nặng khối lượng M, m và m_x treo tại điểm A](/public/kvant/1972-12/figures/scan-0068.jpg)
 
-![Hình 34: Khối lập phương nhỏ m trượt với vận tốc v lên vật M có thành hình bán nguyệt bán kính R](public/kvant/1972-12/figures/scan-0068.jpg)
+![Hình 34: Khối lập phương nhỏ m trượt với vận tốc v lên vật M có thành hình bán nguyệt bán kính R](/public/kvant/1972-12/figures/scan-0068.jpg)
 
-![Hình 35: Mạch điện gồm các tụ điện C_1, C_2 và các điốt D_1, D_2](public/kvant/1972-12/figures/scan-0068.jpg)
+![Hình 35: Mạch điện gồm các tụ điện C_1, C_2 và các điốt D_1, D_2](/public/kvant/1972-12/figures/scan-0068.jpg)
 
-![Hình 36: Ống dây solenoid AE với sợi dây ND và hạt mang điện C](public/kvant/1972-12/figures/scan-0068.jpg)
+![Hình 36: Ống dây solenoid AE với sợi dây ND và hạt mang điện C](/public/kvant/1972-12/figures/scan-0068.jpg)
 
 1 (lớp 8). Trong hệ cơ được vẽ trên Hình 33, biết khối lượng $$M$$ và $$m$$. Khối lượng $$m_x$$ phải bằng bao nhiêu để vật có khối lượng $$m$$ đứng yên đối với điểm treo $$A$$ của toàn hệ? Bỏ qua ma sát, ròng rọc và dây không khối lượng.
 
@@ -2219,7 +2219,7 @@ Tòa soạn cảm ơn tất cả những bạn đọc đã gửi ý kiến phê 
 
 *A. V. Altykis · Góc nhà sưu tầm · Trang 70*
 
-![Hình 37: Sáu con tem bưu chính Liên Xô in hình tòa nhà Đoàn Chủ tịch Viện Hàn lâm Khoa học các nước cộng hòa liên bang và Viện Hàn lâm Khoa học Liên Xô](public/kvant/1972-12/figures/scan-0071.jpg)
+![Hình 37: Sáu con tem bưu chính Liên Xô in hình tòa nhà Đoàn Chủ tịch Viện Hàn lâm Khoa học các nước cộng hòa liên bang và Viện Hàn lâm Khoa học Liên Xô](/public/kvant/1972-12/figures/scan-0071.jpg)
 
 Ngày 30 tháng 12 năm 1922 đã diễn ra Đại hội Xô viết Toàn Liên bang lần thứ I. Chủ tịch danh dự của Đại hội là V. I. Lenin, người vì lý do sức khỏe đã không thể tham dự phiên họp.
 
@@ -2243,7 +2243,7 @@ Trên ảnh chụp là các con tem in hình tòa nhà Đoàn Chủ tịch Việ
 
 *A. V. Altykis · Góc nhà sưu tầm · Trang 71*
 
-![Hình 38: Bốn con tem in chân dung các nhà toán học K. F. Gauss, N. I. Lobachevsky (hai tem) và J. Bolyai](public/kvant/1972-12/figures/scan-0072.jpg)
+![Hình 38: Bốn con tem in chân dung các nhà toán học K. F. Gauss, N. I. Lobachevsky (hai tem) và J. Bolyai](/public/kvant/1972-12/figures/scan-0072.jpg)
 
 Trên ảnh bạn thấy 4 con tem in chân dung các nhà toán học xuất sắc. Đó là Carl Friedrich Gauss (1777–1855), Nikolai Ivanovich Lobachevsky (1792–1856) và János Bolyai (1802–1860). Điểm chung gắn kết họ là cả ba người, hoàn toàn độc lập với nhau, đều nghiên cứu việc xây dựng hình học phi Euclid (xem bài «Người sáng tạo nền hình học mới» ở tr. 7).
 
@@ -2290,9 +2290,9 @@ Con tem in chân dung Bolyai nằm trong bộ «Các danh nhân văn hóa thế 
 
 1. Áp suất lên đáy các bình sẽ khác nhau vì mực nước trong các bình không bằng nhau (Hình 39). Lực áp suất lên đáy lớn nhất là ở bình hình nón cụt, nhỏ nhất ở bình hình nón cụt lộn ngược. Tuy nhiên lực nén của các bình lên đĩa cân tất nhiên sẽ bằng nhau và bằng trọng lượng chất lỏng trong các bình (theo đề bài bỏ qua khối lượng các bình).
 
-![Hình 39: Ba bình chứa cùng thể tích nước (hình trụ, nón cụt, nón cụt lộn ngược) có diện tích đáy bằng nhau và các lực áp suất lên đáy](public/kvant/1972-12/figures/scan-0073.jpg)
+![Hình 39: Ba bình chứa cùng thể tích nước (hình trụ, nón cụt, nón cụt lộn ngược) có diện tích đáy bằng nhau và các lực áp suất lên đáy](/public/kvant/1972-12/figures/scan-0073.jpg)
 
-![Hình 40: Ống khí áp kế thủy ngân treo bằng dây và nhúng đầu dưới vào thủy ngân](public/kvant/1972-12/figures/scan-0073.jpg)
+![Hình 40: Ống khí áp kế thủy ngân treo bằng dây và nhúng đầu dưới vào thủy ngân](/public/kvant/1972-12/figures/scan-0073.jpg)
 
 3. $$T = mg + \dfrac{\pi \rho g}{4}\bigl[Hd^2 - h(D^2 - d^2)\bigr] \approx 50\text{ N}$$ (xem Hình 40).
 
@@ -2361,11 +2361,11 @@ Vận tốc toàn phần của khối lập phương:
 
 $$u = \sqrt{u_1^2 + u_2^2} = v\sqrt{\frac{M}{M + m} + \frac{m^2}{(M + m)^2}}.$$
 
-![Hình 41: Các thành phần vận tốc u_1, u_2 và vận tốc toàn phần u của khối lập phương tại điểm A](public/kvant/1972-12/figures/scan-0075.jpg)
+![Hình 41: Các thành phần vận tốc u_1, u_2 và vận tốc toàn phần u của khối lập phương tại điểm A](/public/kvant/1972-12/figures/scan-0075.jpg)
 
-![Hình 42: Một sơ đồ hộp đen có thể có gồm ba điện trở R, 2R, 3R nối thành tam giác](public/kvant/1972-12/figures/scan-0075.jpg)
+![Hình 42: Một sơ đồ hộp đen có thể có gồm ba điện trở R, 2R, 3R nối thành tam giác](/public/kvant/1972-12/figures/scan-0075.jpg)
 
-![Hình 43: Quỹ đạo của quả cầu sau va chạm không đàn hồi (a) và đàn hồi (b, c) với mặt phẳng nghiêng nhỏ](public/kvant/1972-12/figures/scan-0075.jpg)
+![Hình 43: Quỹ đạo của quả cầu sau va chạm không đàn hồi (a) và đàn hồi (b, c) với mặt phẳng nghiêng nhỏ](/public/kvant/1972-12/figures/scan-0075.jpg)
 
 3. Một trong các sơ đồ khả dĩ được vẽ trên Hình 42.
 4. $$v^2 \geqslant 5gl$$. *Hướng dẫn.* Sử dụng hệ quy chiếu chuyển động với vận tốc bằng vận tốc điểm treo.
@@ -2684,7 +2684,7 @@ Tòa soạn tạp chí «Kvant» sẽ rất biết ơn nếu bạn gửi câu tr
 
 *Ban biên tập · Bìa 3 · Bìa 3*
 
-![Hình 44: Minh họa vui cho các bài toán trong mục Kvant dành cho học sinh nhỏ tuổi gồm xe buýt, các đống hạt dẻ, sáu que diêm và compa](public/kvant/1972-12/figures/scan-0082.jpg)
+![Hình 44: Minh họa vui cho các bài toán trong mục Kvant dành cho học sinh nhỏ tuổi gồm xe buýt, các đống hạt dẻ, sáu que diêm và compa](/public/kvant/1972-12/figures/scan-0082.jpg)
 
 1. Sau khi kết thúc buổi chiếu phim, một số khán giả ra về trên sáu chiếc xe buýt, số khán giả trên mỗi xe đều bằng nhau. Những khán giả còn lại (tỏ ra nhiều hơn 15 phần trăm) đi bộ. Hỏi trong rạp chiếu phim có bao nhiêu khán giả, nếu biết sức chứa của phòng chiếu không quá 400 người, còn số khán giả đi xe buýt nhiều hơn 150 người?
 
@@ -2710,7 +2710,7 @@ $$a \cdot c \cdot \overline{ac} = \overline{ccc}.$$
 
 Giá 30 kôpếch. Mã số 70465. «Kvant» № 12.
 
-![Hình 45: Lưới ô chữ vật lý – toán học trên bìa 4 tạp chí Kvant 1972 số 12](public/kvant/1972-12/figures/scan-0083.jpg)
+![Hình 45: Lưới ô chữ vật lý – toán học trên bìa 4 tạp chí Kvant 1972 số 12](/public/kvant/1972-12/figures/scan-0083.jpg)
 
 **Hàng ngang:** 8. Đơn vị điện dung. 9. Điểm xa Trái Đất nhất trên quỹ đạo Mặt Trăng. 10. Một dạng biến dạng. 11. Đặc trưng của quá trình dao động. 12. Một trong những người sáng lập hình học phi Euclid. 15. Tính chất của các vật thể vật lý. 16. Dây cung. 18. Chất điện môi. 19. Nhà vật lý nổi tiếng người Đan Mạch. 20. Nhà vật lý Xô viết, viện sĩ, người nhận giải thưởng Lenin. 23. Một phần của đường thẳng. 25. Nhà vật lý nổi tiếng người Anh thế kỷ XIX. 28. Tạp chí khoa học phổ thông. 29. Đơn vị đo vật lý. 30. Lượng tử ánh sáng. 33. Một trong các đại lượng vật lý. 34. Hạt nằm trong thành phần hạt nhân nguyên tử.
 

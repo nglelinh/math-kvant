@@ -40,9 +40,9 @@ Nguồn lưu trữ bản gốc tiếng Nga: [Архив журнала «Ква�
 
 *M. A. Golosova · Кварц волосатый · Trang bìa & tr. 9 · Tạp chí Kvant, 1971, № 3*
 
-![Trang bìa Kvant 1971 № 3: Tinh thể thạch anh tóc](public/kvant/1971-03/figures/scan-0000.jpg)
+![Trang bìa Kvant 1971 № 3: Tinh thể thạch anh tóc](/public/kvant/1971-03/figures/scan-0000.jpg)
 
-![Ảnh chụp qua kính hiển vi điện tử các tinh thể hình sợi oxit titan TiO₂](public/kvant/1971-03/figures/scan-0009.jpg)
+![Ảnh chụp qua kính hiển vi điện tử các tinh thể hình sợi oxit titan TiO₂](/public/kvant/1971-03/figures/scan-0009.jpg)
 
 Trong tự nhiên từ lâu người ta đã biết đến một loại đá mà ở Nga gọi là «thạch anh tóc». Đó là tinh thể thạch anh trong suốt, bị xuyên qua bởi những sợi chỉ vàng óng ánh (xem hình vẽ trên trang bìa).
 
@@ -96,9 +96,9 @@ $$\begin{cases} x \ge 0, \quad y \ge 0, \\ a_1 x + b_1 y \ge c_1, \end{cases} \q
 
 tức là các điểm nằm trong phần giao của nửa mặt phẳng bên phải, nửa mặt phẳng bên trên và nửa mặt phẳng $$L_1$$. Trên hình 2 đánh dấu tập hợp các điểm tương ứng với các nghiệm của hệ bất đẳng thức (1).
 
-![Hình 1: Nửa mặt phẳng L₁ giới hạn bởi đường thẳng a₁x + b₁y = c₁](public/kvant/1971-03/figures/scan-0003.jpg)
+![Hình 1: Nửa mặt phẳng L₁ giới hạn bởi đường thẳng a₁x + b₁y = c₁](/public/kvant/1971-03/figures/scan-0003.jpg)
 
-![Hình 2: Tập hợp điểm A tương ứng với các nghiệm của hệ bất đẳng thức (1)](public/kvant/1971-03/figures/scan-0003.jpg)
+![Hình 2: Tập hợp điểm A tương ứng với các nghiệm của hệ bất đẳng thức (1)](/public/kvant/1971-03/figures/scan-0003.jpg)
 
 Hãy chuyển sang các ràng buộc khác. Nếu một gam lúa mì chứa $$a_2$$ gam protein, một gam đậu Hà Lan chứa $$b_2$$ gam protein, và khẩu phần ăn hằng ngày của gà con phải chứa không ít hơn $$c_2$$ gam protein, thì rõ ràng lượng protein đầy đủ sẽ có trong những khẩu phần gồm $$x$$ gam lúa mì và $$y$$ gam đậu Hà Lan thỏa mãn
 
@@ -114,9 +114,9 @@ $$\begin{cases} x \ge 0, \quad y \ge 0, \\ a_1 x + b_1 y \ge c_1, \\ a_2 x + b_2
 
 Các điểm trên mặt phẳng tương ứng với các khẩu phần chấp nhận được nằm trong phần giao của nửa mặt phẳng bên phải, nửa mặt phẳng bên trên và các nửa mặt phẳng $$L_1, L_2, L_3, L_4$$, tức là nằm bên trong hoặc trên biên của hình (đa giác vô hạn) $$A$$ được đánh dấu trên hình 3.
 
-![Hình 3: Đa giác vô hạn A khi mọi bất đẳng thức trong hệ (2) đều thiết yếu](public/kvant/1971-03/figures/scan-0004.jpg)
+![Hình 3: Đa giác vô hạn A khi mọi bất đẳng thức trong hệ (2) đều thiết yếu](/public/kvant/1971-03/figures/scan-0004.jpg)
 
-![Hình 4: Trường hợp đường thẳng l₄ nằm ngoài tập hợp A](public/kvant/1971-03/figures/scan-0004.jpg)
+![Hình 4: Trường hợp đường thẳng l₄ nằm ngoài tập hợp A](/public/kvant/1971-03/figures/scan-0004.jpg)
 
 Trên hình vẽ này biểu diễn trường hợp mà mỗi bất đẳng thức trong hệ (2) đều *thiết yếu*, tức là với mỗi bất đẳng thức trong sáu bất đẳng thức, đều tồn tại nghiệm của hệ năm bất đẳng thức còn lại không thỏa mãn bất đẳng thức đó. Một trường hợp khác có thể xảy ra được vẽ trên hình 4.
 
@@ -126,9 +126,9 @@ Một tập hợp điểm trên mặt phẳng được gọi là *lồi*, nếu 
 
 Nửa mặt phẳng là một tập hợp lồi, và vì giao của một số bất kỳ các tập hợp lồi cũng là một tập hợp lồi, nên tập hợp $$A$$ cũng là tập hợp lồi.
 
-![Hình 5a: Các tập hợp lồi](public/kvant/1971-03/figures/scan-0004.jpg)
+![Hình 5a: Các tập hợp lồi](/public/kvant/1971-03/figures/scan-0004.jpg)
 
-![Hình 5b: Các tập hợp không lồi](public/kvant/1971-03/figures/scan-0004.jpg)
+![Hình 5b: Các tập hợp không lồi](/public/kvant/1971-03/figures/scan-0004.jpg)
 
 Bây giờ hãy cố gắng chọn trong tất cả các khẩu phần chấp nhận được khẩu phần rẻ nhất. Giả sử $$1$$ gam lúa mì có giá $$p$$ kopeck, và $$1$$ gam đậu Hà Lan có giá $$q$$ kopeck. Khi đó một khẩu phần gồm $$x$$ gam lúa mì và $$y$$ gam đậu Hà Lan có giá $$px + qy$$ kopeck. Như vậy, giá thành là một *hàm tuyến tính* của $$x$$ và $$y$$, và bài toán tìm khẩu phần rẻ nhất quy về việc tìm trong số tất cả các cặp số $$(x, y)$$ thỏa mãn hệ bất đẳng thức (2) những cặp làm cho giá trị của hàm tuyến tính này đạt giá trị nhỏ nhất. Nói cách khác, cần tìm những điểm của tập hợp $$A$$ tại đó hàm $$px + qy$$ đạt giá trị bé nhất trong tất cả các giá trị mà hàm này nhận trên các điểm của tập hợp $$A$$.
 
@@ -144,7 +144,7 @@ xem tiếp hình 8).
 
 Một đường thẳng được gọi là *đường thẳng tựa* đối với một tập hợp lồi trên mặt phẳng nếu tập hợp này nằm hoàn toàn trong một trong hai nửa mặt phẳng mà đường thẳng đó chia mặt phẳng thành, đồng thời có ít nhất một điểm của tập hợp nằm trên đường thẳng. Như vậy, phương trình $$px + qy = k_0$$ xác định một đường thẳng tựa của tập hợp $$A$$.
 
-![Hình 6: Đường thẳng tựa px + qy = k₀ chạm vào đỉnh M của tập hợp A](public/kvant/1971-03/figures/scan-0005.jpg)
+![Hình 6: Đường thẳng tựa px + qy = k₀ chạm vào đỉnh M của tập hợp A](/public/kvant/1971-03/figures/scan-0005.jpg)
 
 Bây giờ hãy xét riêng hai trường hợp đã nêu ở trên. Giả sử trước hết rằng tỉ số $$\frac{p}{q}$$ không bằng bất kỳ tỉ số nào trong bốn tỉ số
 
@@ -162,9 +162,9 @@ Ngược lại, bốn bất đẳng thức còn lại tại điểm này đều 
 
 Nếu các chuyên gia chăn nuôi gia cầm quyết định rằng gà con cần nhiều hơn một chút so với $$c_2$$ gam protein hoặc nhiều hơn một chút so với $$c_4$$ gam carbohydrate mỗi ngày, thì khẩu phần rẻ nhất mà chúng ta vừa tìm được vẫn đáp ứng các yêu cầu mới đó (thật vậy, điều này có nghĩa là các đường thẳng $$l_2$$ hoặc $$l_4$$ dịch chuyển sang phải một chút, nhưng nếu độ dịch chuyển đủ nhỏ thì điểm $$M$$ vẫn là đỉnh của đa giác $$A$$ đã thu nhỏ lại). Tuy nhiên, nếu cần cho gà con thức ăn giàu calo hơn một chút hoặc nhiều hơn một chút so với $$c_3$$ gam chất béo mỗi ngày, thì bài toán tìm khẩu phần rẻ nhất sẽ phải giải lại, vì khẩu phần ứng với điểm $$M$$ không còn chấp nhận được nữa, và khẩu phần rẻ nhất sẽ ứng với điểm $$M'$$ nằm bên trong nửa mặt phẳng $$K$$ (xem hình 7, nơi khi tăng cường yêu cầu thành $$a_3 x + b_3 y \ge c_3 + \delta$$, khẩu phần rẻ nhất ứng với điểm $$M'$$).
 
-![Hình 7: Dịch chuyển đường thẳng l₃ thành l₃′ dẫn đến nghiệm tối ưu mới M′](public/kvant/1971-03/figures/scan-0006.jpg)
+![Hình 7: Dịch chuyển đường thẳng l₃ thành l₃′ dẫn đến nghiệm tối ưu mới M′](/public/kvant/1971-03/figures/scan-0006.jpg)
 
-![Hình 8: Đường thẳng tựa px + qy = k₀ trùng với đường thẳng l₁](public/kvant/1971-03/figures/scan-0006.jpg)
+![Hình 8: Đường thẳng tựa px + qy = k₀ trùng với đường thẳng l₁](/public/kvant/1971-03/figures/scan-0006.jpg)
 
 Bây giờ hãy xét trường hợp khi tỉ số $$\frac{p}{q}$$ bằng một trong bốn tỉ số, chẳng hạn $$\frac{a_1}{b_1}$$ (xem hình 8). Trong trường hợp này, đường thẳng $$px + qy = k_0$$ trùng với đường thẳng $$l_1$$. Tất cả các điểm của tập hợp $$A$$, ngoại trừ các điểm của đoạn thẳng $$M_1 M_2$$, đều nằm bên trong nửa mặt phẳng $$K$$, và do đó khẩu phần tương ứng với bất kỳ điểm nào của đoạn thẳng $$M_1 M_2$$ đều là khẩu phần chấp nhận được rẻ nhất. Như vậy, trong số các điểm tương ứng với nghiệm của bài toán tìm khẩu phần rẻ nhất, luôn có các đỉnh của đa giác $$A$$.
 
@@ -176,7 +176,7 @@ Bây giờ hãy xét trường hợp khi tỉ số $$\frac{p}{q}$$ bằng một 
 
 Giả sử đường thẳng tựa đi qua đỉnh $$M$$ của tập hợp các điểm chấp nhận được và góc nghiêng của đường thẳng tựa này bằng $$\beta$$, còn góc nghiêng của các đường thẳng chứa hai cạnh kề với đỉnh $$M$$ bằng $$\alpha_1$$ và $$\alpha_2$$. Khi đó góc $$\beta$$ lớn hơn một trong hai góc này và nhỏ hơn góc kia (xem hình 9).
 
-![Hình 9: Góc nghiêng β của đường thẳng tựa nằm giữa α₁ và α₂](public/kvant/1971-03/figures/scan-0006.jpg)
+![Hình 9: Góc nghiêng β của đường thẳng tựa nằm giữa α₁ và α₂](/public/kvant/1971-03/figures/scan-0006.jpg)
 
 Như vậy, để tìm đỉnh mà đường thẳng tựa có phương cho trước đi qua, cần so sánh góc nghiêng của các đường thẳng có phương đã cho với góc nghiêng của các đường thẳng chứa các cạnh của tập hợp các điểm chấp nhận được, và chọn hai cạnh kề nhau sao cho góc $$\beta$$ nằm giữa hai góc nghiêng của chúng. Giao điểm của hai cạnh đó sẽ là đỉnh cần tìm. Nếu góc $$\beta$$ trùng với góc nghiêng của một trong các cạnh, thì đường thẳng tựa cần tìm trùng với đường thẳng chứa cạnh đó. Thay vì so sánh góc nghiêng, có thể so sánh tang của chúng — điều này thuận tiện hơn nhiều, vì tang của góc nghiêng được biểu thị rất đơn giản qua các hệ số trong phương trình đường thẳng.
 
@@ -200,7 +200,7 @@ Như vậy, để tìm đỉnh mà đường thẳng tựa có phương cho trư
 
 Tập hợp các điểm chấp nhận được được vẽ trên hình 10, từ đó thấy rằng các cạnh của tập hợp này là các tia của trục tọa độ và các đoạn của cả bốn đường thẳng: $$x + 5y = 20$$, $$3x + 7y = 42$$, $$x + y = 8$$, $$2x + y = 10$$.
 
-![Hình 10: Tập hợp điểm chấp nhận được của ví dụ số 1](public/kvant/1971-03/figures/scan-0007.jpg)
+![Hình 10: Tập hợp điểm chấp nhận được của ví dụ số 1](/public/kvant/1971-03/figures/scan-0007.jpg)
 
 Đường thẳng tựa có tang góc nghiêng $$\frac{4}{3}$$ phải đi qua đỉnh nằm ở giao điểm của cặp cạnh kề nhau, trong đó một cạnh có tang góc nghiêng nhỏ hơn $$\frac{4}{3}$$, còn cạnh kia lớn hơn $$\frac{4}{3}$$. Cặp như vậy do hai cạnh nằm trên các đường thẳng
 
@@ -242,7 +242,7 @@ từ đó $$x = 2$$, $$y = 6$$. Giá trị của hàm $$4x + 3y$$ tại điểm 
 
 Tập hợp các điểm chấp nhận được được vẽ trên hình 11, từ đó thấy rằng đường thẳng $$x + 2y = 12$$ nằm hoàn toàn ngoài tập hợp này. Do đó, các cạnh của tập hợp này là các tia của trục tọa độ và các đoạn của ba đường thẳng còn lại. Vì tang góc nghiêng của các đường thẳng $$3x + 12y = c$$ trùng với tang góc nghiêng của một trong các đường thẳng chứa cạnh của tập hợp các điểm chấp nhận được (đường thẳng $$2x + 8y = 32$$), nên đường thẳng tựa trùng với đường thẳng này. Các nghiệm của bài toán là mọi điểm của cạnh nằm trên đường thẳng đó. Hai đầu mút của cạnh này là các đỉnh nằm tại giao điểm của đường thẳng $$2x + 8y = 32$$ với hai đường thẳng kề nó — $$y = 0$$ và $$3x + 4y = 36$$ (nhớ rằng ta đã loại đường thẳng $$x + 2y = 12$$ khỏi việc xét).
 
-![Hình 11: Tập hợp điểm chấp nhận được của ví dụ số 2](public/kvant/1971-03/figures/scan-0008.jpg)
+![Hình 11: Tập hợp điểm chấp nhận được của ví dụ số 2](/public/kvant/1971-03/figures/scan-0008.jpg)
 
 Như vậy, tọa độ $$(x_1, y_1)$$ của đỉnh thứ nhất $$M_1$$ được xác định từ hệ phương trình
 
@@ -256,7 +256,7 @@ từ đó $$x_2 = 10$$, $$y_2 = 1{,}5$$.
 
 Các nghiệm của bài toán là mọi điểm của đoạn thẳng $$M_1 M_2$$, nói cách khác, các điểm có dạng $$(16\lambda + 10(1 - \lambda),\ 1{,}5 \cdot (1 - \lambda)) = (10 + 6\lambda,\ 1{,}5 - 1{,}5\lambda)$$, trong đó $$\lambda$$ là một số bất kỳ giữa $$0$$ và $$1$$. Giá trị của hàm $$3x + 12y$$ tại mọi điểm của đoạn thẳng $$M_1 M_2$$ đều bằng $$48$$.
 
-![Hình 12: Sơ đồ bài toán về các mỏ cát](public/kvant/1971-03/figures/scan-0009.jpg)
+![Hình 12: Sơ đồ bài toán về các mỏ cát](/public/kvant/1971-03/figures/scan-0009.jpg)
 
 ### Bài tập\*
 
@@ -292,7 +292,7 @@ $$R = \frac{r_1 r_2}{r_1 + r_2}.$$
 
 Hãy xem hai mạch có ba đầu ra là «mạch sao» (hình 1, *a*) và «mạch tam giác» (hình 1, *b*) được biến đổi qua lại như thế nào.
 
-![Hình 1: Mạch sao (a) và mạch tam giác (b)](public/kvant/1971-03/figures/scan-0010.jpg)
+![Hình 1: Mạch sao (a) và mạch tam giác (b)](/public/kvant/1971-03/figures/scan-0010.jpg)
 
 Các ký hiệu hơi khác thường trên hình 1, *b* lại rất tiện lợi: các chỉ số cho biết điện trở được mắc giữa hai điểm nào. Ví dụ, điện trở $$R_{13}$$ được mắc giữa các điểm $$1$$ và $$3$$, v.v.
 
@@ -338,9 +338,9 @@ $$R_{23} = \frac{r_1 r_2 + r_1 r_3 + r_2 r_3}{r_1},$$
 
 nhưng chúng cũng rất dễ nhớ — tử số ở mọi nơi đều giống nhau, còn ở mẫu số chính là chỉ số còn thiếu ở vế trái.
 
-![Hình 2: Biến đổi mạch sao có điện trở 1 ôm thành mạch tam giác 3 ôm](public/kvant/1971-03/figures/scan-0011.jpg)
+![Hình 2: Biến đổi mạch sao có điện trở 1 ôm thành mạch tam giác 3 ôm](/public/kvant/1971-03/figures/scan-0011.jpg)
 
-![Hình 3: Sơ đồ mạch cầu không cân bằng](public/kvant/1971-03/figures/scan-0011.jpg)
+![Hình 3: Sơ đồ mạch cầu không cân bằng](/public/kvant/1971-03/figures/scan-0011.jpg)
 
 Sử dụng các công thức vừa thu được, ta có thể thay thế mạch này bằng mạch kia. Chẳng hạn, mạch sao gồm các điện trở $$1\ \text{ôm}$$ (hình 2) có thể được thay bằng mạch tam giác gồm các điện trở $$3\ \text{ôm}$$.
 
@@ -348,7 +348,7 @@ Bây giờ hãy giải một bài toán. *Tìm điện trở giữa hai điểm 
 
 Đây là sơ đồ «mạch cầu» thông thường, nhưng trong bài toán của chúng ta «mạch cầu» không cân bằng. Những bài toán như vậy thường phải giải bằng các phương trình Kirchhoff. Trong chương trình phổ thông không có phương pháp này, hơn nữa việc tính toán bằng các phương trình đó rất cồng kềnh — trong trường hợp của chúng ta sẽ thu được hệ năm phương trình với năm ẩn. Ta sẽ làm đơn giản hơn: thay «mạch tam giác» $$ACD$$ bằng «mạch sao», như chỉ ra trên hình 4.
 
-![Hình 4: Biến đổi tam giác ACD thành mạch sao tương đương](public/kvant/1971-03/figures/scan-0012.jpg)
+![Hình 4: Biến đổi tam giác ACD thành mạch sao tương đương](/public/kvant/1971-03/figures/scan-0012.jpg)
 
 Bây giờ rõ ràng điện trở giữa hai điểm $$A$$ và $$B$$ bằng
 
@@ -376,13 +376,13 @@ Hãy xét một bài toán thú vị hơn: *với tỉ lệ nào giữa các đi
 
 Trước hết, ta biến đổi mạch bằng cách thay «mạch tam giác» $$ACD$$ bằng «mạch sao» (hình 6).
 
-![Hình 5: Mạch cầu kết hợp với biến trở R](public/kvant/1971-03/figures/scan-0012.jpg)
+![Hình 5: Mạch cầu kết hợp với biến trở R](/public/kvant/1971-03/figures/scan-0012.jpg)
 
-![Hình 6: Mạch tương đương sau khi biến đổi tam giác ACD](public/kvant/1971-03/figures/scan-0013.jpg)
+![Hình 6: Mạch tương đương sau khi biến đổi tam giác ACD](/public/kvant/1971-03/figures/scan-0013.jpg)
 
 Rõ ràng điện trở $$r$$ không ảnh hưởng đến tỉ lệ các điện trở trong phần mạch còn lại. Vì vậy ta xét phần còn lại của mạch. Ở đây có hai điện trở mắc song song là $$5r + R_1$$ và $$7r + R_2$$, trong đó $$R_1$$ và $$R_2$$ lần lượt là điện trở phần trên và phần dưới của biến trở. Hơn nữa, tổng các điện trở $$5r + R_1$$ và $$7r + R_2$$ luôn không đổi. Hãy xem chúng phải bằng bao nhiêu để điện trở toàn phần đạt cực đại. Ký hiệu $$5r + R_1$$ là $$r_1$$ và $$7r + R_2$$ là $$r_2$$. Khi đó điện trở tương đương của hai phần mắc song song là $$r_0 = \frac{r_1 r_2}{r_1 + r_2}$$. Nếu lưu ý rằng $$r_1 + r_2 = \mathrm{const} = c$$, thì điện trở $$r_0$$ được biểu diễn như sau: $$\frac{r_1 (c - r_1)}{c}$$. Biểu thức này đạt cực đại khi tử số lớn nhất. Nhưng $$y = (c r_1 - r_1^2)$$ là phương trình của một parabol (hình 7), có các nhánh cắt trục hoành tại các điểm $$O$$ và $$c$$. Vì vậy tử số của phân số đạt giá trị lớn nhất tại $$r_1 = \frac{c}{2}$$. Do $$r_1 + r_2 = c$$, điều đó có nghĩa là điện trở giữa hai điểm $$A$$ và $$B$$ đạt cực đại nếu $$r_1 = r_2$$, tức là $$5r + R_1 = 7r + R_2$$, hay $$R_1 - R_2 = 2r$$.
 
-![Hình 7: Đồ thị parabol biểu diễn sự phụ thuộc của r₀ vào r₁](public/kvant/1971-03/figures/scan-0013.jpg)
+![Hình 7: Đồ thị parabol biểu diễn sự phụ thuộc của r₀ vào r₁](/public/kvant/1971-03/figures/scan-0013.jpg)
 
 Rõ ràng điều này chỉ có thể xảy ra nếu điện trở toàn phần của biến trở $$R = R_1 + R_2$$ không nhỏ hơn $$2r$$. Trong trường hợp ngược lại, cực đại của điện trở giữa hai điểm $$A$$ và $$B$$ đạt được khi con chạy của biến trở nằm ở vị trí tận cùng.
 
@@ -394,11 +394,11 @@ Phương pháp này còn có thể áp dụng cho các mạch không chỉ chứ
 
 Hãy lưu ý rằng chúng ta hoàn toàn không hề đề cập đến các quá trình vật lý trong mạch, mà chỉ sử dụng biểu thức hình thức của định luật Ohm: $$U = r \cdot I$$. Từ đó suy ra rằng khi mắc nối tiếp các điện trở thì giá trị của chúng được cộng lại, còn khi mắc song song thì các nghịch đảo của điện trở được cộng lại $$\left(\frac{1}{r_{\text{общ}}} = \frac{1}{r_1} + \frac{1}{r_2}\right)$$. Rõ ràng là nếu có những đại lượng vật lý nào đó liên hệ với nhau bằng một định luật tương tự định luật Ohm, thì mọi kết luận của chúng ta cũng đúng đối với chúng.
 
-![Hình 8: Mạch điện đơn giản chứa tụ điện](public/kvant/1971-03/figures/scan-0013.jpg)
+![Hình 8: Mạch điện đơn giản chứa tụ điện](/public/kvant/1971-03/figures/scan-0013.jpg)
 
 Làm ví dụ, hãy xét một mạch chứa tụ điện (hình 8). Ta biết rằng $$Q = C \cdot U$$, hay $$U = \frac{1}{C} Q$$. Hãy so sánh biểu thức này với định luật Ohm $$U = r \cdot I$$.
 
-![Hình 9: Biến đổi mạch tụ điện thành mạch điện trở tương đương](public/kvant/1971-03/figures/scan-0014.jpg)
+![Hình 9: Biến đổi mạch tụ điện thành mạch điện trở tương đương](/public/kvant/1971-03/figures/scan-0014.jpg)
 
 Có thể thấy hai định luật hoàn toàn giống nhau, chỉ khác là thay cho dòng điện là điện tích, còn thay cho điện trở là đại lượng nghịch đảo của điện dung. Điều đó có nghĩa là, chẳng hạn để tìm điện tích trên các tụ điện, ta có thể làm như sau: thay cho mạch chứa các tụ điện, hãy vẽ một mạch chứa các điện trở, trong đó mỗi tụ điện có điện dung $$x$$ fara được thay bằng một điện trở $$r = \frac{1}{x}\ \text{ôm}$$. Sau khi tính được các dòng điện trong mạch điện trở, ta có thể viết ngay điện tích trên các tụ điện: nếu có dòng điện $$I = y\ \text{ampe}$$ chạy qua điện trở, thì trên tụ điện tương ứng sẽ có điện tích $$Q = y\ \text{culông}$$.
 
@@ -410,12 +410,12 @@ Như vậy, như chúng ta thấy, phương pháp biến đổi mạch cũng ho�
 
 ### Bài tập
 
-![Hình 10: Mạch điện cho bài tập 1](public/kvant/1971-03/figures/scan-0014.jpg)
+![Hình 10: Mạch điện cho bài tập 1](/public/kvant/1971-03/figures/scan-0014.jpg)
 
 1. Tìm dòng điện chạy qua điện trở $$r_3$$ trong sơ đồ trên hình 10. (Hãy thử tìm trước các dòng điện chạy qua các nguồn điện.)
 2. Có bao nhiêu điện tích chạy qua nguồn điện khi đóng khóa trên sơ đồ ở hình 11?
 
-![Hình 11: Mạch tụ điện có khóa cho bài tập 2](public/kvant/1971-03/figures/scan-0014.jpg)
+![Hình 11: Mạch tụ điện có khóa cho bài tập 2](/public/kvant/1971-03/figures/scan-0014.jpg)
 
 ## Bạn có thích loay hoay với các số nguyên không? {#bai-4}
 
@@ -610,7 +610,7 @@ Không khó để hiểu rằng bất kỳ hình bị chặn nào cũng có th�
 
 Hãy cố định một điểm $$A$$ trên mặt phẳng và xét tất cả các hình mà khi quay luôn tiếp xúc với hai đường thẳng đã cho, đồng thời biên của chúng đi qua điểm $$A$$ (xem hình vẽ). Cho đến nay vẫn chưa ai biết liệu có tồn tại hình nào khác hình tròn sở hữu tính chất đó hay không.
 
-![Hình phẳng quay giữa hai đường thẳng cắt nhau mà biên luôn đi qua điểm A](public/kvant/1971-03/figures/scan-0020.jpg)
+![Hình phẳng quay giữa hai đường thẳng cắt nhau mà biên luôn đi qua điểm A](/public/kvant/1971-03/figures/scan-0020.jpg)
 
 Bài toán này được viện sĩ A. N. Kolmogorov đặt ra cách đây khoảng 15 năm trong một bài giảng dành cho học sinh Moskva. Lời giải của nó còn có ý nghĩa thực tiễn. Tại một số nhà máy, người ta kiểm tra các chi tiết hình trụ như sau: đặt chi tiết vào một rãnh và quay sao cho nó tiếp xúc với cả hai thành rãnh, sau đó từ phía trên đưa xuống một «đầu dò» (một thanh có thể dịch chuyển dọc trục) cho đến khi chạm vào chi tiết. Nếu trong khi quay mà đầu dò bị dịch chuyển, thì chi tiết đó bị loại bỏ.
 
@@ -624,23 +624,23 @@ Một tấm ván chuyển động trên các con lăn tròn. Khi đó nó giữ 
 
 Liệu tấm ván có chuyển động như vậy không nếu ta sử dụng các con lăn *không tròn*? Mới thoạt nghe, dường như điều đó là không thể. Tuy nhiên, đừng vội vàng kết luận. Hóa ra có những đường cong mà cũng giống như đường tròn, có cùng bề rộng theo mọi phương. Chúng được gọi là *các đường cong có bề rộng không đổi*.
 
-![Hình 1: Đường cong có bề rộng không đổi R + r](public/kvant/1971-03/figures/scan-0021.jpg)
+![Hình 1: Đường cong có bề rộng không đổi R + r](/public/kvant/1971-03/figures/scan-0021.jpg)
 
-![Hình 2: Tấm ván lăn trên các con lăn không tròn có bề rộng không đổi](public/kvant/1971-03/figures/scan-0021.jpg)
+![Hình 2: Tấm ván lăn trên các con lăn không tròn có bề rộng không đổi](/public/kvant/1971-03/figures/scan-0021.jpg)
 
 Một trong những đường cong đơn giản nhất thuộc loại này được vẽ trên hình 1. Nó gồm các cung $$A_1 B_1$$, $$A_2 B_2$$, $$A_3 B_3$$ bán kính $$r$$ và các cung $$B_1 A_3$$, $$B_3 A_2$$, $$B_2 A_1$$ bán kính $$R$$, có tâm đặt tại các đỉnh của tam giác đều $$O_1 O_2 O_3$$. Dễ dàng thấy rằng bề rộng của đường cong này là như nhau theo mọi phương và bằng $$R + r$$. Do đó, các con lăn có mặt cắt được vẽ theo đường cong như vậy sẽ hoạt động không hề thua kém các con lăn tròn (hình 2).
 
 Đường cong vẽ trên hình 1 có thể được tạo ra như sau. Lấy đoạn thẳng $$A_1 B_3$$ và quay nó một góc $$60^\circ$$ quanh điểm $$O_1$$ để đưa về vị trí $$B_1 A_2$$. Tiếp theo, quay đoạn thẳng $$B_1 A_2$$ một góc $$60^\circ$$ quanh điểm $$O_2$$ để được đoạn thẳng $$A_3 B_2$$, và cuối cùng, quay đoạn thẳng $$A_3 B_2$$ một góc $$60^\circ$$ quanh điểm $$O_3$$ để quay trở lại đoạn thẳng $$A_1 B_3$$. Trong quá trình các phép quay đó, một đầu của đoạn thẳng vạch nên đường cong $$A_1 B_1 A_3 B_3$$, còn đầu kia vạch nên đường cong $$B_3 A_2 B_2 A_1$$. Do đó, đường cong trên hình 1 có thể được xem như quỹ đạo do hai đầu mút của một đoạn thẳng vạch ra khi thực hiện ba phép quay quanh các điểm nằm trên đoạn thẳng đó. Dùng phương pháp này, có thể thu được nhiều đường cong tương tự. Chẳng hạn, đường cong vẽ trên hình 3 được tạo thành nhờ các phép quay đoạn thẳng $$AB$$ quanh các tâm $$O_1, O_2, O_3$$. Độ lớn và chiều của mỗi phép quay được chỉ ra bằng mũi tên. Các con số trên hình chỉ độ dài của các đoạn thẳng tương ứng.
 
-![Hình 3: Đường cong tạo bởi phép quay đoạn thẳng AB quanh O₁, O₂, O₃](public/kvant/1971-03/figures/scan-0022.jpg)
+![Hình 3: Đường cong tạo bởi phép quay đoạn thẳng AB quanh O₁, O₂, O₃](/public/kvant/1971-03/figures/scan-0022.jpg)
 
-![Hình 4: Đường cong có bề rộng không đổi đơn giản nhất khác đường tròn (tam giác Reuleaux)](public/kvant/1971-03/figures/scan-0022.jpg)
+![Hình 4: Đường cong có bề rộng không đổi đơn giản nhất khác đường tròn (tam giác Reuleaux)](/public/kvant/1971-03/figures/scan-0022.jpg)
 
 Bề rộng của tất cả các đường cong này là không đổi và bằng độ dài đoạn thẳng quay. Có thể quay đoạn thẳng quanh một trong hai đầu mút của nó. Như vậy ta sẽ thu được đường cong có bề rộng không đổi đơn giản nhất khác đường tròn (hình 4). Khi đó đoạn thẳng $$AB$$ trước hết quay quanh điểm $$A$$ sang vị trí $$AB'$$, sau đó quay quanh điểm $$B'$$ sang đoạn $$B'B$$, và cuối cùng quay quanh điểm $$B$$, khép kín đường cong.
 
 Bây giờ hãy xét một đoạn thẳng $$AB$$ nào đó. Giả sử nó lăn không trượt trên đường cong $$SS$$. Khi đó ở mỗi thời điểm riêng lẻ, chuyển động đó có thể được xem như phép quay của đoạn thẳng quanh tiếp điểm. Tiếp điểm mà quanh đó đoạn thẳng thực hiện phép quay tại thời điểm đã cho được gọi là *tâm quay tức thời* (ví dụ, điểm $$C$$ trên hình 5).
 
-![Hình 5: Tâm quay tức thời C khi đoạn thẳng AB lăn không trượt trên đường cong SS](public/kvant/1971-03/figures/scan-0022.jpg)
+![Hình 5: Tâm quay tức thời C khi đoạn thẳng AB lăn không trượt trên đường cong SS](/public/kvant/1971-03/figures/scan-0022.jpg)
 
 Khái niệm tâm quay tức thời cho phép tính dễ dàng vận tốc của các điểm khác nhau trên đoạn thẳng $$AB$$. Chẳng hạn, đối với vận tốc của hai điểm $$A$$ và $$B$$ ta có:
 
@@ -652,9 +652,9 @@ trong đó $$\omega$$ là vận tốc góc của đoạn thẳng $$AB$$ trong ph
 
 Bây giờ hãy quay lại với các đường cong có bề rộng không đổi. Giả sử đoạn thẳng $$AB$$ lăn trên đường cong $$SS$$. Vì các vận tốc $$v_A$$ và $$v_B$$ vuông góc với các bán kính $$CA$$ và $$CB$$, nên chúng song song với nhau. Nhưng vận tốc $$v_A$$ hướng theo tiếp tuyến với quỹ đạo của điểm $$A$$, còn vận tốc $$v_B$$ hướng theo tiếp tuyến với quỹ đạo của điểm $$B$$. Do đó, các tiếp tuyến này *song song* với nhau, và khoảng cách giữa chúng luôn giữ bằng $$AB$$. Nhưng điều đó có nghĩa là các quỹ đạo $$A_1 A_2$$ và $$B_1 B_2$$ có thể được xem như *các phần của một đường cong có bề rộng không đổi nào đó*.
 
-![Hình 6: Đoạn thẳng AB lăn quanh đường cong ba cung PQRP](public/kvant/1971-03/figures/scan-0023.jpg)
+![Hình 6: Đoạn thẳng AB lăn quanh đường cong ba cung PQRP](/public/kvant/1971-03/figures/scan-0023.jpg)
 
-![Hình 7: Đường cong có bề rộng không đổi thu được khi lăn quanh năm cung PQRSTP](public/kvant/1971-03/figures/scan-0023.jpg)
+![Hình 7: Đường cong có bề rộng không đổi thu được khi lăn quanh năm cung PQRSTP](/public/kvant/1971-03/figures/scan-0023.jpg)
 
 Tuy nhiên, chúng ta không chỉ muốn dựng hai phần, mà muốn dựng toàn bộ đường cong như vậy. Nếu muốn làm điều này bằng thao tác vừa mô tả, ta phải chọn đường cong $$SS$$ sao cho khi lăn quanh nó, đoạn thẳng $$AB$$ quay được một góc $$180^\circ$$, tức là điểm $$A$$ đi tới vị trí điểm $$B$$, còn điểm $$B$$ đi tới vị trí điểm $$A$$. Một trong những đường cong như vậy — $$PQRP$$ — được vẽ trên hình 6. Hãy theo dõi kỹ hơn cách đoạn thẳng $$AB$$ lăn quanh nó.
 
@@ -668,7 +668,7 @@ Các đường cong có bề rộng không đổi còn sở hữu một tính ch
 
 Hãy chứng minh định lý này.
 
-![Hình 8: Sơ đồ chứng minh định lý về chu vi l = πD](public/kvant/1971-03/figures/scan-0024.jpg)
+![Hình 8: Sơ đồ chứng minh định lý về chu vi l = πD](/public/kvant/1971-03/figures/scan-0024.jpg)
 
 Giả sử đường thẳng nằm ngang $$PQ$$ dịch chuyển nhờ các con lăn có bề rộng không đổi (hình 8). Xét một trong hai con lăn đó, chẳng hạn con lăn bên trái. Giả sử bề rộng của nó là $$D$$, còn chu vi là $$l$$. Khi đường thẳng $$PQ$$ tiến lên đủ để con lăn này quay đúng một vòng, con lăn sẽ dịch chuyển sang phải một đoạn $$l$$ so với đường thẳng $$MN$$. Nhưng vì nó lăn không chỉ trên đường thẳng $$MN$$ mà còn trên đường thẳng $$PQ$$, nên sau một vòng quay nó sẽ *bị dịch chuyển* sang trái một đoạn $$l$$ so với *đường thẳng $$PQ$$*. Do đó, quãng đường dịch chuyển của đường thẳng $$PQ$$ so với đường thẳng $$MN$$ sẽ bằng $$2l$$.
 
@@ -706,7 +706,7 @@ trong đó $$D_1$$ là bề rộng của đường cong bên trong, còn $$D_2$$
 
 Các bạn hãy tự thử chứng minh công thức này.
 
-![Hình 9: Vành khăn có bề rộng không đổi](public/kvant/1971-03/figures/scan-0024.jpg)
+![Hình 9: Vành khăn có bề rộng không đổi](/public/kvant/1971-03/figures/scan-0024.jpg)
 
 ## Đa giác nửa đều {#bai-7}
 
@@ -721,7 +721,7 @@ b) đa giác đẳng biên có các góc xen kẽ bằng nhau (bằng nhau cách
 
 Ví dụ về đa giác nửa đều loại thứ nhất là hình chữ nhật, còn loại thứ hai là hình thoi. Từ mô tả về đa giác nửa đều, ta thấy mỗi đa giác đều có số đỉnh chẵn; ta ký hiệu số đỉnh là $$2n$$.
 
-![Hình 1: Đa giác nửa đều đẳng giác 2n cạnh](public/kvant/1971-03/figures/scan-0025.jpg)
+![Hình 1: Đa giác nửa đều đẳng giác 2n cạnh](/public/kvant/1971-03/figures/scan-0025.jpg)
 
 ### Các tính chất của đa giác nửa đều đẳng giác
 
@@ -737,9 +737,9 @@ $$\alpha_{2n} - (\beta + \gamma) = \alpha_{2n} - (180^\circ - \alpha_{2n}) = 2\a
 
 đúng như góc trong của một đa giác đều $$n$$ cạnh.
 
-![Hình 2: Đường tròn ngoại tiếp đa giác nửa đều đẳng giác](public/kvant/1971-03/figures/scan-0026.jpg)
+![Hình 2: Đường tròn ngoại tiếp đa giác nửa đều đẳng giác](/public/kvant/1971-03/figures/scan-0026.jpg)
 
-![Hình 3: Ví dụ khi số đỉnh không chia hết cho 4, các đường chéo lớn cắt nhau tại nhiều điểm](public/kvant/1971-03/figures/scan-0026.jpg)
+![Hình 3: Ví dụ khi số đỉnh không chia hết cho 4, các đường chéo lớn cắt nhau tại nhiều điểm](/public/kvant/1971-03/figures/scan-0026.jpg)
 
 **3.** *Có thể ngoại tiếp một đường tròn quanh đa giác nửa đều đẳng giác.*
 
@@ -763,9 +763,9 @@ Từ tính chất 4 suy ra rằng qua phép đối xứng tâm đối với tâm
 
 Theo tính chất của các dây cung song song trong đường tròn, đường thẳng này đi qua tâm đường tròn ngoại tiếp. Từ sự bằng nhau của các dây cung tương ứng ở hai phía đường thẳng suy ra sự đối xứng của các đỉnh tương ứng của đa giác qua đường thẳng đã vẽ (xem tiếp hình 6).
 
-![Hình 4: Tổng khoảng cách từ điểm trong M đến các cạnh](public/kvant/1971-03/figures/scan-0027.jpg)
+![Hình 4: Tổng khoảng cách từ điểm trong M đến các cạnh](/public/kvant/1971-03/figures/scan-0027.jpg)
 
-![Hình 5: Nối trung điểm các cạnh của đa giác nửa đều đẳng giác](public/kvant/1971-03/figures/scan-0027.jpg)
+![Hình 5: Nối trung điểm các cạnh của đa giác nửa đều đẳng giác](/public/kvant/1971-03/figures/scan-0027.jpg)
 
 **7.** *Giả sử đa giác nửa đều đẳng giác có $$2n$$ đỉnh, khi đó tâm đường tròn ngoại tiếp của nó là tâm đối xứng quay bậc $$n$$.*
 
@@ -791,7 +791,7 @@ $$y_0 + y_1 + y_2 + y_3 + y_4 + \ldots = (x_0 + x_1 + x_2 + x_3 + x_4 + \ldots) 
 
 Thật vậy, theo tính chất 2, tất cả các đường chéo nhỏ của đa giác nửa đều đẳng giác đều bằng nhau. Các cạnh của đa giác thu được (hình 5) bằng một nửa các đường chéo đó, vì chúng là các đường trung bình của các tam giác $$A_1 A_2 A_3$$, $$A_2 A_3 A_4$$, $$A_3 A_4 A_5, \ldots$$ Sử dụng tính chất 7, dễ dàng khẳng định rằng các góc của đa giác này xen kẽ bằng nhau.
 
-![Hình 6: Giao điểm của các đường chéo nhỏ tạo thành đa giác nửa đều đẳng biên](public/kvant/1971-03/figures/scan-0028.jpg)
+![Hình 6: Giao điểm của các đường chéo nhỏ tạo thành đa giác nửa đều đẳng biên](/public/kvant/1971-03/figures/scan-0028.jpg)
 
 **10.** *Các giao điểm của các đường chéo nhỏ của đa giác nửa đều đẳng giác tạo thành một đa giác nửa đều đẳng biên.*
 
@@ -842,9 +842,9 @@ $$S = \frac{n}{2} a^2 \left[\sin\beta + (1 - \cos\beta)\operatorname{ctg}\frac{1
 
 ### Hình chóp nửa đều
 
-![Hình 7: Hình chóp nửa đều có các cạnh bên bằng nhau](public/kvant/1971-03/figures/scan-0029.jpg)
+![Hình 7: Hình chóp nửa đều có các cạnh bên bằng nhau](/public/kvant/1971-03/figures/scan-0029.jpg)
 
-![Hình 8: Các thiết diện chéo nhỏ tạo thành hình chóp nửa đều đẳng giác](public/kvant/1971-03/figures/scan-0029.jpg)
+![Hình 8: Các thiết diện chéo nhỏ tạo thành hình chóp nửa đều đẳng giác](/public/kvant/1971-03/figures/scan-0029.jpg)
 
 Một hình chóp có tất cả các cạnh bên bằng nhau và các góc ở đỉnh của các mặt bên xen kẽ bằng nhau được gọi là *hình chóp nửa đều cạnh bên bằng nhau*.
 
@@ -910,7 +910,7 @@ d) Chứng minh rằng trong bài toán b) có thể chọn ba đường gấp k
 
 Nhiệt độ $$T_1$$ và $$T_2$$ tương ứng với hai đường đẳng nhiệt vẽ trên hình, cùng thể tích $$V_1$$ (hoặc $$V_3$$), đã cho trước.
 
-![Hình 1. Giản đồ P-V cho bài toán Ф85 với hai đường đẳng nhiệt và chu trình qua hai điểm A và B.](public/kvant/1971-03/figures/p2-fig1.png)
+![Hình 1. Giản đồ P-V cho bài toán Ф85 với hai đường đẳng nhiệt và chu trình qua hai điểm A và B.](/public/kvant/1971-03/figures/p2-fig1.png)
 
 *B. B. Bukhovtsev*
 
@@ -925,7 +925,7 @@ Nhiệt độ $$T_1$$ và $$T_2$$ tương ứng với hai đường đẳng nhi�
 
 Những nam châm điện đầu tiên xuất hiện không lâu sau khi Hans Christian Ørsted phát hiện ra tác dụng từ của dòng điện vào năm 1820. Ngay mùa thu cùng năm 1820 đó, Ampère đã phát minh ra nam châm điện không lõi sắt — ống dây solenoid (tên gọi này cũng do Ampère đặt ra). Ba năm sau, một giảng viên vật lý người Anh khi ấy còn ít tên tuổi là Sturgeon đã phát minh, chế tạo và trình diễn trong các bài giảng chiếc nam châm điện thực thụ đầu tiên dưới dạng một thanh sắt phủ sơn mài có quấn dây dẫn (xem hình). Lớp sơn mài đóng vai trò cách điện. Người ta từng ghi nhận như một thành tựu lớn rằng chiếc nam châm điện này có thể giữ được vài chục gam sắt. Cũng chính Sturgeon đã chế tạo chiếc nam châm điện hình móng ngựa đầu tiên, có thể giữ được vật nặng hơn $$4\text{ kg}$$.
 
-![Hình minh họa nam châm điện đầu tiên của Sturgeon với thanh sắt phủ sơn mài quấn dây dẫn.](public/kvant/1971-03/figures/p2-fig2.png)
+![Hình minh họa nam châm điện đầu tiên của Sturgeon với thanh sắt phủ sơn mài quấn dây dẫn.](/public/kvant/1971-03/figures/p2-fig2.png)
 
 *(Phần tiếp theo, tr. 44)*
 
@@ -1016,7 +1016,7 @@ Bây giờ ta chuyển sang giải trực tiếp bài toán của chúng ta. Ở
 
 Với $$n = 3$$, chỉ cần hai lần kiểm tra; sau khi kiểm tra lần lượt hai quả, ta đã biết rõ quả thứ ba còn lại có phóng xạ hay không. Tất nhiên có thể xảy ra trường hợp ngay quả đầu tiên không phóng xạ và khi đó không cần kiểm tra thêm nữa; nhưng điều chúng ta quan tâm là cần bao nhiêu lần kiểm tra để tìm ra các quả phóng xạ một cách *chắc chắn*, với mọi cách bố trí dù bất lợi nhất đối với ta. Cũng bằng cách kiểm tra lần lượt từng quả như thế, ta có thể tìm hai quả trong $$4$$ quả sau $$3$$ lần kiểm tra, trong $$5$$ quả sau $$4$$ lần, trong $$6$$ quả sau $$5$$ lần, trong $$7$$ quả sau $$6$$ lần, v.v. Tuy nhiên, với $$n = 7$$ có thể chỉ cần *năm* lần kiểm tra. Trước khi đọc tiếp lời giải, hãy thử tự chứng minh điều đó, tức là tìm ra cách tìm hai quả phóng xạ tương ứng. Một cách như vậy (tồn tại nhiều cách khác nhau) được chỉ ra trên hình 1.
 
-![Hình 1. Sơ đồ cây nhị phân biểu diễn cách tìm 2 quả cầu phóng xạ trong 7 quả chỉ với 5 lần kiểm tra.](public/kvant/1971-03/figures/p2-fig3.png)
+![Hình 1. Sơ đồ cây nhị phân biểu diễn cách tìm 2 quả cầu phóng xạ trong 7 quả chỉ với 5 lần kiểm tra.](/public/kvant/1971-03/figures/p2-fig3.png)
 
 *Hình 1. Trên hình này trình bày một cách cho phép sau 5 lần kiểm tra tìm ra 2 quả cầu phóng xạ trong 7 quả. Ta coi các quả cầu được đánh số $$1, 2, \dots, 7$$, và trong mỗi ô ghi nhóm quả cầu được đem đi kiểm tra (đôi khi nhóm chỉ gồm một quả). Chẳng hạn, đầu tiên kiểm tra nhóm gồm ba quả $$\{1, 2, 3\}$$. Mỗi lần kiểm tra có thể có hai kết quả: «có phóng xạ» — khi đó đi theo mũi tên đỏ, và «không có phóng xạ» — đi theo mũi tên đen. Nếu ô bị gạch chéo nghĩa là không cần kiểm tra thêm nữa. Với mỗi đường đi xuống theo các mũi tên từ trên xuống dưới, dựa vào kết quả các lần kiểm tra trên đường đi đó ta có thể xác định chính xác cặp quả cầu nào phóng xạ (cặp đó được ghi dưới mũi tên cuối cùng). Hãy tự kiểm chứng điều này!*
 
@@ -1084,7 +1084,7 @@ Giả sử vệ tinh đang ở ngay trên điểm $$A$$ của bề mặt Trái �
 
 $$l = \frac{2\pi R}{2\pi}\alpha = R \cdot \left(2\pi \frac{\tau}{T}\right) = 2\pi R \frac{\tau}{T} \approx 1{,}6 \cdot 10^3\text{ m}.$$
 
-![Hình 2. Minh họa vệ tinh chuyển động trên quỹ đạo tròn quanh Trái Đất từ phía trên điểm A đến điểm B.](public/kvant/1971-03/figures/p2-fig4.png)
+![Hình 2. Minh họa vệ tinh chuyển động trên quỹ đạo tròn quanh Trái Đất từ phía trên điểm A đến điểm B.](/public/kvant/1971-03/figures/p2-fig4.png)
 
 Như vậy, trên ảnh có thể nhận ra được các vật thể có kích thước lớn hơn $$1{,}6\text{ km}$$.
 
@@ -1100,7 +1100,7 @@ $$\frac{\sin\beta}{\sin\alpha} = n_{\text{lc}},$$
 
 trong đó $$n_{\text{lc}}$$ là chiết suất của ánh sáng khi truyền từ chất lỏng vào thủy tinh.
 
-![Hình 3. Tia sáng đi qua tấm thủy tinh bán cầu và bị phản xạ toàn phần tại ranh giới thủy tinh — chất lỏng.](public/kvant/1971-03/figures/p2-fig5.png)
+![Hình 3. Tia sáng đi qua tấm thủy tinh bán cầu và bị phản xạ toàn phần tại ranh giới thủy tinh — chất lỏng.](/public/kvant/1971-03/figures/p2-fig5.png)
 
 Khi xảy ra phản xạ toàn phần của ánh sáng tại mặt phân cách thủy tinh — chất lỏng, $$\alpha = 90^\circ$$, do đó $$\sin\beta_0 = n_{\text{lc}}$$, trong đó $$\beta_0$$ là góc tới mà tại đó bắt đầu quan sát thấy phản xạ toàn phần. Tương tự, đối với hiện tượng phản xạ toàn phần tại mặt phân cách thủy tinh — không khí, ta có thể viết $$\sin\delta_0 = \frac{1}{n_{\text{c}}}$$, trong đó $$n_{\text{c}}$$ là chiết suất của thủy tinh. Từ hai công thức này, lưu ý rằng $$n_{\text{lc}} = \frac{n_{\text{l}}}{n_{\text{c}}}$$, ta tìm được
 
@@ -1112,7 +1112,7 @@ Giờ không khó để xác định chiết suất chất lỏng: hướng tia 
 
 Trong hai xi-lanh đặt thẳng đứng có diện tích tiết diện $$S_1$$ và $$S_2$$ có hai pít-tông không khối lượng, nối với nhau bằng một sợi dây mảnh không khối lượng chiều dài $$l$$ (hình 4). Khoảng không giữa hai pít-tông chứa đầy nước. Hãy tìm lực căng dây nếu hai đầu bình mở thông ra khí quyển. Khối lượng riêng của nước là $$\rho$$.
 
-![Hình 4. Hai xi-lanh thẳng đứng chứa nước với hai pít-tông tiết diện S1 và S2 nối bằng dây dài l.](public/kvant/1971-03/figures/p2-fig6.png)
+![Hình 4. Hai xi-lanh thẳng đứng chứa nước với hai pít-tông tiết diện S1 và S2 nối bằng dây dài l.](/public/kvant/1971-03/figures/p2-fig6.png)
 
 Nếu áp suất chất lỏng tác dụng lên pít-tông lớn (có diện tích $$S_1$$) là $$p$$, còn áp suất khí quyển là $$p_0$$, thì pít-tông chịu lực đẩy lên $$F_1 = S_1 p$$, và chịu hai lực kéo xuống là lực căng dây $$T$$ cùng lực do áp suất khí quyển $$F_1' = p_0 S_1$$. Vì pít-tông ở trạng thái cân bằng, nên
 
@@ -1166,7 +1166,7 @@ $$p + \Delta p = p + \rho gh,$$
 
 trong đó $$h$$ là độ chênh lệch mực chất lỏng giữa hai nhánh (hình 5). Từ phương trình này ta tìm được $$h = \frac{\Delta p}{\rho g}$$. Ta thấy rằng $$h$$ không phụ thuộc vào diện tích tiết diện các nhánh của áp kế. Điều này có nghĩa là độ chính xác đo lường khi nối bình vào nhánh rộng hay nhánh hẹp đều hoàn toàn như nhau.
 
-![Hình 5. Áp kế thủy ngân hình chữ U với độ chênh lệch mực chất lỏng h.](public/kvant/1971-03/figures/p2-fig7.png)
+![Hình 5. Áp kế thủy ngân hình chữ U với độ chênh lệch mực chất lỏng h.](/public/kvant/1971-03/figures/p2-fig7.png)
 
 *Lời giải đúng đã được gửi về bởi A. Zhukov và nữ sinh lớp tám S. Pastukhova (Sverdlovsk).*
 
@@ -1546,7 +1546,7 @@ Các giá trị của ẩn số thỏa mãn hệ cuối cùng trên đường tr
 
 $$\arccos\frac{1}{4} + 2\pi k < x < 2\pi - \arccos\frac{1}{4} + 2\pi k, \quad x \neq \pi(2k + 1).$$
 
-![Hình 1. Miền xác định trên đường tròn lượng giác cho bài toán 1 mã đề 1 (tô màu đỏ).](public/kvant/1971-03/figures/p2-fig8.png)
+![Hình 1. Miền xác định trên đường tròn lượng giác cho bài toán 1 mã đề 1 (tô màu đỏ).](/public/kvant/1971-03/figures/p2-fig8.png)
 
 Chuyển các lôgarit về cùng một cơ số, chẳng hạn cơ số $$2$$. Khi đó bất phương trình nhận dạng
 
@@ -1634,7 +1634,7 @@ Loại nghiệm âm của phương trình bậc hai (4) vì không phù hợp ý
 
 **4.** Giả sử $$ABCD$$ (hình 2) là tứ giác đã cho, $$O_1$$ và $$O_2$$ là tâm hai đường tròn nói trên nằm trên các đường chéo $$AC$$ và $$DB$$. Các điểm $$K_1, L_1, M_1$$ là tiếp điểm của đường tròn tâm $$O_1$$ với các cạnh $$AD, AB, BC$$ tương ứng, còn $$K_2, L_2, M_2$$ là tiếp điểm của đường tròn tâm $$O_2$$ với các cạnh $$AD, CD, BC$$. Gọi $$B'$$ là chân đường cao hạ từ $$B$$ xuống $$AD$$.
 
-![Hình 2 và Hình 3. Tứ giác ABCD và hình thang cân ABCD chứa hai đường tròn bán kính r tiếp xúc ngoài với nhau.](public/kvant/1971-03/figures/p2-fig9.png)
+![Hình 2 và Hình 3. Tứ giác ABCD và hình thang cân ABCD chứa hai đường tròn bán kính r tiếp xúc ngoài với nhau.](/public/kvant/1971-03/figures/p2-fig9.png)
 
 Theo giả thiết, hai đường tròn bằng nhau và tiếp xúc nhau, từ đó suy ra tính song song của hai tiếp tuyến chung của chúng: $$BC$$ và $$AD$$. Tiếp theo ta nhận xét $$\angle BCA = \angle CAD$$ vì là hai góc so le trong, và $$\angle CAD = \angle BAC$$ vì $$AC$$ là tia phân giác ($$AB$$ và $$AD$$ là hai tiếp tuyến, còn $$AC$$ đi qua tâm đường tròn). Do đó $$\angle BAC = \angle BCA$$, tam giác $$ABC$$ cân và $$AB = BC$$.
 
@@ -1666,7 +1666,7 @@ Sai sót tiêu biểu của thí sinh khi giải bài toán này là quá lạm 
 
 $$\angle BCB' = \varphi, \quad OB = OA = r, \quad CA = 2r, \quad \angle CBO = \frac{\pi}{2}.$$
 
-![Hình 4. Quả cầu bán kính r tiếp xúc mặt phẳng P tại A và tiếp xúc đường thẳng l tại B.](public/kvant/1971-03/figures/p2-fig10.png)
+![Hình 4. Quả cầu bán kính r tiếp xúc mặt phẳng P tại A và tiếp xúc đường thẳng l tại B.](/public/kvant/1971-03/figures/p2-fig10.png)
 
 Độ dài đoạn thẳng $$AB$$ cần tìm có thể xác định chẳng hạn từ tam giác vuông $$AB'B$$ mà các cạnh dễ tính được. Ta nhận xét rằng $$CB = CA = 2r$$ vì là hai đoạn tiếp tuyến kẻ từ một điểm tới mặt cầu. Từ đó suy ra
 
@@ -1723,7 +1723,7 @@ Hình 3 có tính đối xứng, do đó $$BM_1 = M_2C$$, điều đã được 
 
 **3.** Một thanh hình nón được treo bằng hai sợi dây nhẹ (xem hình 1). Trọng tâm của nó nằm ở đâu?
 
-![Hình 1. Thanh hình nón được treo bằng hai sợi dây nhẹ.](public/kvant/1971-03/figures/p2-fig11.png)
+![Hình 1. Thanh hình nón được treo bằng hai sợi dây nhẹ.](/public/kvant/1971-03/figures/p2-fig11.png)
 
 **4.** Hai con trăn giống hệt nhau cùng bắt đầu nuốt nhau từ đuôi và làm việc đó với vận tốc không đổi cho đến khi mỗi con nuốt trọn toàn bộ thân của con kia (trừ phần đầu). Hãy vẽ sơ đồ mô tả sự việc cuối cùng sẽ kết thúc ra sao.
 
@@ -1746,7 +1746,7 @@ Trong các bài toán *cơ học*, sai sót chủ yếu xuất phát từ việc
 
 **Bài toán 1** *(mã đề số 26)*. Hai vật khối lượng $$m_1 = 50\text{ g}$$ và $$m_2 = 100\text{ g}$$, nối với nhau bằng sợi dây không khối lượng, nằm trên mặt phẳng ngang nhẵn. Đặt vào vật thứ nhất một lực $$F = 300\text{ G}$$ hướng dọc theo mặt phẳng. Tìm lực căng dây khi hai vật chuyển động. Lực căng có thay đổi không nếu đặt chính lực đó vào vật thứ hai? Bỏ qua ma sát với mặt phẳng (hình 1).
 
-![Hình 1. Hai vật m1 và m2 nối với nhau bằng dây, kéo bởi lực F trong hai trường hợp a và b.](public/kvant/1971-03/figures/p2-fig12.png)
+![Hình 1. Hai vật m1 và m2 nối với nhau bằng dây, kéo bởi lực F trong hai trường hợp a và b.](/public/kvant/1971-03/figures/p2-fig12.png)
 
 Gia tốc của hệ trong trường hợp thứ nhất và thứ hai là như nhau. Thật vậy, áp dụng định luật II Newton cho cả hệ, ta thu được:
 
@@ -1779,7 +1779,7 @@ $$a = g\frac{N - P}{P} = 0{,}05g.$$
 
 Như vậy, gia tốc hướng lên trên và bằng $$0{,}05g$$.
 
-![Hình 2 và Hình 3. Các lực tác dụng lên vật trên sàn thang máy và đồ thị phụ thuộc của lực ma sát F vào lực kéo.](public/kvant/1971-03/figures/p2-fig13.png)
+![Hình 2 và Hình 3. Các lực tác dụng lên vật trên sàn thang máy và đồ thị phụ thuộc của lực ma sát F vào lực kéo.](/public/kvant/1971-03/figures/p2-fig13.png)
 
 Một số khá đông thí sinh nhầm lẫn giữa ma sát nghỉ và ma sát trượt. Ma sát nghỉ luôn bằng lực kéo, còn ma sát trượt bằng $$kN$$, trong đó $$N$$ là áp lực pháp tuyến. Nếu gắn một lực kế vào thanh gỗ nằm trên mặt phẳng ngang và tăng chậm lực kéo cho đến khi thanh gỗ bắt đầu trượt trên bề mặt, thì đồ thị biểu diễn sự phụ thuộc của lực ma sát vào lực kéo sẽ có dạng như trên hình 3. Điểm $$A$$ tương ứng với lúc bắt đầu chuyển động.
 
@@ -1789,7 +1789,7 @@ Trong những trường hợp mà việc áp dụng định luật bảo toàn n
 
 **Bài toán 3.** Một đĩa trượt khối lượng $$m$$ chuyển động theo phương ngang với vận tốc $$v_0$$, trượt lên một xe goòng (tấm sàn) khối lượng $$M$$ và tiếp tục chuyển động trên bề mặt xe có ma sát. Xác định vận tốc của xe vào thời điểm đĩa dừng lại trên nó. Hệ số ma sát giữa đĩa và xe là $$k$$. Xe có thể lăn trên đường ray không ma sát (hình 4).
 
-![Hình 4. Đĩa trượt khối lượng m chuyển động với vận tốc v0 trên xe goòng khối lượng M.](public/kvant/1971-03/figures/p2-fig14.png)
+![Hình 4. Đĩa trượt khối lượng m chuyển động với vận tốc v0 trên xe goòng khối lượng M.](/public/kvant/1971-03/figures/p2-fig14.png)
 
 Trước hết ta giải bài toán này bằng các định luật chuyển động.
 
@@ -1835,17 +1835,17 @@ Kỳ thi cho thấy thí sinh nắm yếu cách biểu diễn các quá trình k
 
 **Bài toán 5** *(mã đề số 38)*. Trên giản đồ $$PV$$ (hình 5) biểu diễn một quá trình đưa chất khí từ trạng thái $$1$$ sang trạng thái $$2$$. Nhiệt độ của khí đã thay đổi như thế nào trong quá trình đó?
 
-![Hình 5. Quá trình chuyển từ trạng thái 1 sang trạng thái 2 trên giản đồ PV.](public/kvant/1971-03/figures/p2-fig15.png)
+![Hình 5. Quá trình chuyển từ trạng thái 1 sang trạng thái 2 trên giản đồ PV.](/public/kvant/1971-03/figures/p2-fig15.png)
 
 Hai đường đẳng nhiệt ứng với các nhiệt độ khác nhau $$T_1$$ và $$T_2$$ ($$T_1 > T_2$$) trên giản đồ $$PV$$ có dạng như trên hình 6, còn trên giản đồ $$PT$$ — như trên hình 7.
 
-![Hình 6. Hai đường đẳng nhiệt T1 > T2 trên giản đồ PV.](public/kvant/1971-03/figures/p2-fig16.png)
+![Hình 6. Hai đường đẳng nhiệt T1 > T2 trên giản đồ PV.](/public/kvant/1971-03/figures/p2-fig16.png)
 
-![Hình 7. Hai đường đẳng nhiệt T1 > T2 trên giản đồ PT.](public/kvant/1971-03/figures/p2-fig17.png)
+![Hình 7. Hai đường đẳng nhiệt T1 > T2 trên giản đồ PT.](/public/kvant/1971-03/figures/p2-fig17.png)
 
 Vì vậy để giải bài toán chỉ cần vẽ lên giản đồ một họ các đường đẳng nhiệt (hình 8). Khi đó rõ ràng nhiệt độ của khí đã giảm xuống ($$T_1 > T_2$$).
 
-![Hình 8. Lưới các đường đẳng nhiệt cho thấy quá trình 1 -> 2 có nhiệt độ giảm.](public/kvant/1971-03/figures/p2-fig18.png)
+![Hình 8. Lưới các đường đẳng nhiệt cho thấy quá trình 1 -> 2 có nhiệt độ giảm.](/public/kvant/1971-03/figures/p2-fig18.png)
 
 Các bài toán lập phương trình cân bằng nhiệt trong những trường hợp trạng thái cuối không rõ ngay từ đầu cũng gây nhiều khó khăn. Chẳng hạn bài toán sau.
 
@@ -1869,7 +1869,7 @@ Sai sót trong các bài toán tính công dịch chuyển điện tích chủ y
 
 **Bài toán 7** *(mã đề 24)*. Cần thực hiện một công bằng bao nhiêu để đưa một điện tích điểm $$q = 20$$ đơn vị CGSE từ vô cực về điểm $$A$$ nằm cách bề mặt một quả cầu kim loại một khoảng $$L = 10\text{ cm}$$ (hình 9)? Điện thế của quả cầu là $$\varphi_0 = 200\text{ V}$$, bán kính quả cầu $$R = 2\text{ cm}$$. Quả cầu đặt trong không khí.
 
-![Hình 9. Quả cầu kim loại bán kính R và điểm A cách bề mặt một khoảng L = 10 cm.](public/kvant/1971-03/figures/p2-fig19.png)
+![Hình 9. Quả cầu kim loại bán kính R và điểm A cách bề mặt một khoảng L = 10 cm.](/public/kvant/1971-03/figures/p2-fig19.png)
 
 Theo định nghĩa, điện thế tại điểm $$A$$ có giá trị bằng công để dịch chuyển một đơn vị điện tích dương từ vô cực về điểm đó. Vì vậy công cần tìm là $$W = q \cdot \varphi_A$$. Vì điện trường của quả cầu tích điện trùng với điện trường của một điện tích điểm bằng điện tích của quả cầu đặt tại tâm quả cầu, nên điện thế tại điểm $$A$$ bằng $$\varphi_A = \frac{Q}{R + L}$$. Tiếp theo, vì
 
@@ -1883,7 +1883,7 @@ Trong phần «*Dòng điện không đổi*», khó khăn lớn nhất là các
 
 **Bài toán 8** *(mã đề 52)*. Một ắc-quy đã phóng điện xuống còn $$12\text{ V}$$ được mắc để nạp vào mạng điện có điện áp $$15\text{ V}$$ (hình 10). Cần mắc thêm điện trở phụ $$R$$ bằng bao nhiêu vào mạch để cường độ dòng điện nạp không vượt quá $$1\text{ A}$$? Điện trở trong của ắc-quy là $$r = 2\ \Omega$$.
 
-![Hình 10. Sơ đồ mạch điện nạp ắc-quy với điện trở phụ R.](public/kvant/1971-03/figures/p2-fig20.png)
+![Hình 10. Sơ đồ mạch điện nạp ắc-quy với điện trở phụ R.](/public/kvant/1971-03/figures/p2-fig20.png)
 
 Trong trường hợp ắc-quy hoạt động như một nguồn điện mắc vào tải $$R$$, dòng điện xác định theo định luật Ohm cho toàn mạch: $$I_0 = \frac{E}{R + r}$$. Bên trong nguồn, dòng điện này đi từ cực âm sang cực dương (hình 10). Khi nạp ắc-quy, dòng điện bên trong nó có chiều ngược lại, tức đi từ cực dương sang cực âm. Nếu ắc-quy đã phóng hết điện hoàn toàn, dòng điện nạp xác định theo công thức $$I_{\text{n}} = \frac{U_{\text{m}}}{R + r}$$, trong đó $$U_{\text{m}}$$ là điện áp mạng điện.
 
@@ -1899,15 +1899,15 @@ $$R = \frac{U_{\text{m}} - E - Ir}{I} = 1\ \Omega.$$
 
 **Bài toán 9** *(mã đề 78)*. Dựng đường đi của tia sáng $$AB$$ sau khi qua thấu kính hội tụ (hình 11).
 
-![Hình 11. Tia sáng AB chiếu tới thấu kính hội tụ.](public/kvant/1971-03/figures/p2-fig21.png)
+![Hình 11. Tia sáng AB chiếu tới thấu kính hội tụ.](/public/kvant/1971-03/figures/p2-fig21.png)
 
 Kẻ trục quang học phụ song song với $$AB$$ và cắt tiêu diện. Giao điểm của trục phụ với tiêu diện ($$F'$$) là tiêu điểm phụ, nơi hội tụ tất cả các tia sáng song song với trục phụ đó. Do đó tia $$AB$$ sau khi khúc xạ qua thấu kính phải đi qua điểm $$F'$$ (hình 12).
 
-![Hình 12. Dựng tia ló sau thấu kính hội tụ nhờ trục quang phụ và tiêu điểm phụ F'.](public/kvant/1971-03/figures/p2-fig22.png)
+![Hình 12. Dựng tia ló sau thấu kính hội tụ nhờ trục quang phụ và tiêu điểm phụ F'.](/public/kvant/1971-03/figures/p2-fig22.png)
 
 Bài toán tương tự đối với thấu kính phân kỳ cũng được giải theo cách hoàn toàn giống vậy. Chỉ cần nhớ rằng trong trường hợp này các tiêu điểm đều là tiêu điểm ảo (hình 13).
 
-![Hình 13. Dựng tia ló qua thấu kính phân kỳ nhờ tiêu điểm phụ ảo F'.](public/kvant/1971-03/figures/p2-fig23.png)
+![Hình 13. Dựng tia ló qua thấu kính phân kỳ nhờ tiêu điểm phụ ảo F'.](/public/kvant/1971-03/figures/p2-fig23.png)
 
 Cuối cùng, ta dẫn ra một trong các mã đề đã được dùng trong kỳ thi tuyển sinh.
 
@@ -1923,7 +1923,7 @@ Cuối cùng, ta dẫn ra một trong các mã đề đã được dùng trong k
 
 **5.** Dựng ảnh của đoạn thẳng $$AB$$ qua thấu kính hội tụ (hình 14).
 
-![Hình 14. Đoạn thẳng AB đặt trước thấu kính hội tụ (bài toán 5 mã đề 47).](public/kvant/1971-03/figures/p2-fig24.png)
+![Hình 14. Đoạn thẳng AB đặt trước thấu kính hội tụ (bài toán 5 mã đề 47).](/public/kvant/1971-03/figures/p2-fig24.png)
 
 *(Đáp số mã đề 47 xem ở tr. 63.)*
 
@@ -1966,7 +1966,7 @@ Năng lượng của các proton bay ra là $$1{,}6\text{ MeV}$$.
 ## Nhà phù thủy ở phố Plutalova {#bai-17}
 *G. I. Mishkevich · Kvant · 1971 · Số 3 · Tr. 58—61 · Nhân vật: Ya. I. Perelman*
 
-![Chân dung Yakov Isidorovich Perelman.](public/kvant/1971-03/figures/p2-fig25.png)
+![Chân dung Yakov Isidorovich Perelman.](/public/kvant/1971-03/figures/p2-fig25.png)
 
 *Nhà thơ của toán học, thi sĩ của vật lý, sứ giả của thiên văn học — đó là những danh hiệu hoàn toàn xứng đáng dành cho Yakov Isidorovich Perelman. Những cuốn sách giải trí khoa học về toán học (số học, đại số, hình học), vật lý (cơ học, âm học, quang học), thiên văn học và du hành liên hành tinh của ông đã lan truyền khắp thế giới với hàng triệu bản in. Tên tuổi Ya. I. Perelman gắn liền với cả một thời kỳ của văn học khoa học phổ thông Nga và đặc biệt là Xô viết, cũng như nhánh đặc thù của nó mang tên khoa học giải trí.*
 
@@ -2061,7 +2061,7 @@ Chúng tôi đã cố gắng phác họa chân dung một con người mà tên 
 
 ### Cho bài báo «Biến đổi các mạch điện»
 
-![Mạch điện tam giác tương đương với ba điện trở R12 = R13 = R23 = 3 Ohm và hai nguồn 1 V, 2 V.](public/kvant/1971-03/figures/p2-fig26.png)
+![Mạch điện tam giác tương đương với ba điện trở R12 = R13 = R23 = 3 Ohm và hai nguồn 1 V, 2 V.](/public/kvant/1971-03/figures/p2-fig26.png)
 
 **1.** Biến đổi «sao» $$r_1 = r_2 = r_3$$ thành «tam giác» (xem hình). Không khó tìm được các dòng điện chạy qua các điện trở $$R_{12}, R_{13}$$ và $$R_{23}$$:
 
@@ -2176,7 +2176,7 @@ $$v = \omega r\left(\operatorname{tg}\alpha \sqrt{1 - \left(\frac{l}{r}\sin\alph
 ## Những con tem tưởng nhớ N. E. Zhukovsky {#bai-19}
 *A. V. Altykis · Kvant · 1971 · Số 3 · Tr. 64 · Chuyên mục: Góc nhà sưu tập*
 
-![Bộ tem Xô viết phát hành vào các năm 1941, 1947, 1963 và 1969 tưởng nhớ N. E. Zhukovsky.](public/kvant/1971-03/figures/p2-fig27.png)
+![Bộ tem Xô viết phát hành vào các năm 1941, 1947, 1963 và 1969 tưởng nhớ N. E. Zhukovsky.](/public/kvant/1971-03/figures/p2-fig27.png)
 
 *Cha đẻ của ngành hàng không Nga* — Vladimir Ilyich Lenin đã gọi nhà bác học vĩ đại người Nga, người đặt nền móng cho cơ học chất lỏng và khí động học hiện đại Nikolai Egorovich Zhukovsky như vậy.
 
@@ -2197,7 +2197,7 @@ Trong bài diễn văn «Về sự bay lượn» năm 1898 — tức là rất l
 ## Đề bài («Kvant» cho học sinh tiểu học và trung học cơ sở) {#bai-20}
 *Kvant · 1971 · Số 3 · Bìa 3 · Chuyên mục: «Kvant» dành cho học sinh nhỏ tuổi*
 
-![Hình 1. Sáu que diêm đặt trên bàn theo yêu cầu bài toán 4.](public/kvant/1971-03/figures/p2-fig28.png)
+![Hình 1. Sáu que diêm đặt trên bàn theo yêu cầu bài toán 4.](/public/kvant/1971-03/figures/p2-fig28.png)
 
 **1.** Một con sâu đang bò lên cây. Ban ngày nó bò lên được $$6$$ mét, ban đêm lại tụt xuống $$4$$ mét. Hỏi sau bao nhiêu ngày nó bò lên tới ngọn, nếu cây cao $$14$$ mét?
 
@@ -2209,14 +2209,14 @@ Trong bài diễn văn «Về sự bay lượn» năm 1898 — tức là rất l
 
 **5.** Cho một tờ giấy hình vuông. Hãy cắt nó bằng các đường thẳng thành bốn phần (hình 2) sao cho từ chúng có thể ghép lại thành một hình chóp tam giác mà không có hai cạnh nào bằng nhau (hình 3)?
 
-![Hình 2 và Hình 3. Cách cắt tờ giấy hình vuông thành bốn mảnh và ghép thành hình chóp tam giác có mọi cạnh đôi một khác nhau.](public/kvant/1971-03/figures/p2-fig29.png)
+![Hình 2 và Hình 3. Cách cắt tờ giấy hình vuông thành bốn mảnh và ghép thành hình chóp tam giác có mọi cạnh đôi một khác nhau.](/public/kvant/1971-03/figures/p2-fig29.png)
 
 *Tổng biên tập — Viện sĩ I. K. Kikoin. Phó tổng biên tập thứ nhất — Viện sĩ A. N. Kolmogorov.*
 
 ## Trò chơi ô chữ {#bai-21}
 *Kvant · 1971 · Số 3 · Bìa 4 · Chuyên mục: Tổng hợp*
 
-![Lưới ô chữ trên bìa 4 của Kvant số 3 năm 1971.](public/kvant/1971-03/figures/p2-fig30.png)
+![Lưới ô chữ trên bìa 4 của Kvant số 3 năm 1971.](/public/kvant/1971-03/figures/p2-fig30.png)
 
 ### Hàng ngang
 

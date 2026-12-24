@@ -95,7 +95,7 @@ Những lời này được trích từ sách giáo khoa toán lớp IV. Chắc 
 
 Xin nhắc lại rằng hợp $$A \cup B$$ của hai tập hợp $$A, B$$ gồm những phần tử thuộc ít nhất một trong hai tập hợp $$A, B$$, còn giao $$A \cap B$$ gồm những phần tử thuộc cả hai tập hợp đó. Việc tạo ra hợp và giao được minh họa trên hình 1, trong đó các «hình tròn» tượng trưng cho các tập hợp tham gia phép toán, còn phần được tô màu ứng với tập hợp thu được sau phép toán. Điều đáng chú ý là các tập hợp có thể có bản chất vô cùng đa dạng, vậy mà các biểu đồ này vẫn rất tiện lợi khi nghiên cứu các phép toán trên chúng.
 
-![Hình 1: Biểu đồ Venn minh họa phép hợp và phép giao của hai tập hợp A và B](public/kvant/1973-07/figures/scan-0004.jpg)
+![Hình 1: Biểu đồ Venn minh họa phép hợp và phép giao của hai tập hợp A và B](/public/kvant/1973-07/figures/scan-0004.jpg)
 
 Cả hai phép toán đang xét đều có hai tính chất sau đây:
 
@@ -109,7 +109,7 @@ $$A \cup (B \cup C) = (A \cup B) \cup C; \quad A \cap (B \cap C) = (A \cap B) \c
 
 Tính giao hoán hiển nhiên suy ra từ định nghĩa (xem hình 1). Hình 2 sẽ giúp các bạn chứng minh tính kết hợp. Cách đặt dấu ngoặc quy định thứ tự thực hiện các phép toán. Hình vẽ gợi ý rằng dù thực hiện phép hợp theo thứ tự nào trong hai cách trên thì kết quả vẫn là tập hợp gồm các phần tử thuộc ít nhất một trong các tập hợp đã cho. Tương tự, đối với phép giao ta thu được tập hợp gồm các phần tử thuộc mọi tập hợp đã cho. Chúng tôi khuyên bạn đọc nên thực hiện các lập luận chặt chẽ; rất có thể sẽ không dễ dàng lắm khi diễn đạt bằng lời điều hiển nhiên qua hình vẽ.
 
-![Hình 2: Biểu đồ Venn minh họa tính kết hợp của phép hợp và phép giao đối với ba tập hợp A, B, C](public/kvant/1973-07/figures/scan-0004.jpg)
+![Hình 2: Biểu đồ Venn minh họa tính kết hợp của phép hợp và phép giao đối với ba tập hợp A, B, C](/public/kvant/1973-07/figures/scan-0004.jpg)
 
 Tính kết hợp cho phép, chẳng hạn khi thực hiện liên tiếp phép hợp trên các tập hợp $$A_1, \dots, A_n$$, không cần dùng dấu ngoặc để cố định thứ tự thực hiện phép toán, mà nói đơn giản là hợp của $$n$$ tập hợp $$A_1 \cup A_2 \cup \dots \cup A_n$$; tập hợp này gồm các phần tử có mặt trong ít nhất một trong các tập hợp $$A_1, \dots, A_n$$. Còn tính giao hoán cho thấy ta có thể đổi thứ tự $$A_1, A_2, \dots, A_n$$ tùy ý.
 
@@ -121,7 +121,7 @@ $$A \cup (B \cap C) = (A \cup B) \cap (A \cup C). \qquad (2)$$
 
 Trên hình 3 là các biểu đồ minh họa những hệ thức này. Để chứng minh chẳng hạn hệ thức thứ nhất, chỉ cần nhận xét rằng tập hợp ở cả vế phải lẫn vế trái đều gồm những phần tử thuộc tập hợp $$A$$ và thuộc ít nhất một trong hai tập hợp $$B$$ hoặc $$C$$. Xin lưu ý rằng trong trường hợp số, hệ thức thứ hai sẽ có dạng $$a + bc = (a + b)(a + c)$$, điều này tất nhiên là sai.
 
-![Hình 3: Biểu đồ Venn minh họa hai tính chất phân phối giữa phép giao và phép hợp](public/kvant/1973-07/figures/scan-0004.jpg)
+![Hình 3: Biểu đồ Venn minh họa hai tính chất phân phối giữa phép giao và phép hợp](/public/kvant/1973-07/figures/scan-0004.jpg)
 
 Hệ thức thứ nhất của (2) cho thấy mọi dãy các phép hợp và phép giao đều có thể biến đổi thành một dãy các phép toán này sao cho trước hết thực hiện toàn bộ các phép giao, sau đó mới thực hiện các phép hợp. Chẳng hạn, hãy kiểm tra rằng $$(A \cup B) \cap ((C \cap D) \cup E)$$ có thể biến đổi thành $$(A \cap C \cap D) \cup (A \cap E) \cup (B \cap C \cap D) \cup (B \cap E)$$. Cũng có thể làm sao cho trước hết thực hiện toàn bộ các phép hợp (nhờ sử dụng hệ thức thứ hai). Hãy thử nghĩ đến những tương tự của các phép biến đổi này trong trường hợp số.
 
@@ -133,19 +133,19 @@ $$(A \setminus B) \cup B = A \cup B;$$
 
 $$(A \setminus B) \cup (A \cap B) = A.$$
 
-![Hình 4: Biểu đồ Venn minh họa hiệu của hai tập hợp A trừ B](public/kvant/1973-07/figures/scan-0005.jpg)
+![Hình 4: Biểu đồ Venn minh họa hiệu của hai tập hợp A trừ B](/public/kvant/1973-07/figures/scan-0005.jpg)
 
-![Hình 5: Biểu đồ Venn minh họa tính không giao hoán và không kết hợp của phép hiệu tập hợp](public/kvant/1973-07/figures/scan-0005.jpg)
+![Hình 5: Biểu đồ Venn minh họa tính không giao hoán và không kết hợp của phép hiệu tập hợp](/public/kvant/1973-07/figures/scan-0005.jpg)
 
 Hiệu đối xứng $$A \triangle B$$ của hai tập hợp $$A$$ và $$B$$ gồm các phần tử thuộc đúng một trong hai tập hợp $$A$$ và $$B$$ (hình 6): $$A \triangle B = (A \setminus B) \cup (B \setminus A)$$. Hiệu đối xứng là phép toán giao hoán và kết hợp. Hãy chứng minh điều này nhờ hình 7. Đối với hiệu đối xứng và phép giao có tính chất phân phối: $$A \cap (B \triangle C) = (A \cap B) \triangle (A \cap C)$$ (xem hình 8). Tuy nhiên, $$A \triangle (B \cap C)$$ có thể không trùng với $$(A \triangle B) \cap (A \triangle C)$$ (xem hình 9). Tình huống tương tự như trong trường hợp số. Như chúng ta sẽ thấy, điều này có những nguyên nhân sâu xa.
 
-![Hình 6: Biểu đồ Venn minh họa hiệu đối xứng của hai tập hợp A và B](public/kvant/1973-07/figures/scan-0005.jpg)
+![Hình 6: Biểu đồ Venn minh họa hiệu đối xứng của hai tập hợp A và B](/public/kvant/1973-07/figures/scan-0005.jpg)
 
-![Hình 7: Biểu đồ Venn minh họa tính kết hợp của phép hiệu đối xứng](public/kvant/1973-07/figures/scan-0005.jpg)
+![Hình 7: Biểu đồ Venn minh họa tính kết hợp của phép hiệu đối xứng](/public/kvant/1973-07/figures/scan-0005.jpg)
 
-![Hình 8: Biểu đồ Venn minh họa tính phân phối của phép giao đối với hiệu đối xứng](public/kvant/1973-07/figures/scan-0005.jpg)
+![Hình 8: Biểu đồ Venn minh họa tính phân phối của phép giao đối với hiệu đối xứng](/public/kvant/1973-07/figures/scan-0005.jpg)
 
-![Hình 9: Biểu đồ Venn cho thấy phép hiệu đối xứng không phân phối đối với phép giao](public/kvant/1973-07/figures/scan-0006.jpg)
+![Hình 9: Biểu đồ Venn cho thấy phép hiệu đối xứng không phân phối đối với phép giao](/public/kvant/1973-07/figures/scan-0006.jpg)
 
 ### 3. Tập hợp phổ quát và phần bù của tập hợp
 
@@ -153,7 +153,7 @@ Về sau, chúng ta sẽ giả thiết rằng mọi tập hợp đang xét đề
 
 Khi đã cố định tập hợp phổ quát $$I$$, ta có thể nói đến *phần bù* $$\overline{A}$$ của tập hợp $$A$$ (trong $$I$$): $$\overline{A} = I \setminus A$$, tức là $$\overline{A}$$ gồm các phần tử của $$I$$ không thuộc $$A$$ (xem hình 10). Phần bù của tập hợp phổ quát là tập rỗng: $$\overline{I} = 0$$ (tập hợp rỗng).
 
-![Hình 10: Biểu đồ Venn minh họa phần bù của tập hợp A trong tập hợp phổ quát I](public/kvant/1973-07/figures/scan-0006.jpg)
+![Hình 10: Biểu đồ Venn minh họa phần bù của tập hợp A trong tập hợp phổ quát I](/public/kvant/1973-07/figures/scan-0006.jpg)
 
 Phép lấy phần bù cho phép liên hệ phép hợp và phép giao theo cách sau: $$\overline{A \cup B} = \overline{A} \cap \overline{B}$$. Thật vậy, $$\overline{A} \cap \overline{B}$$ gồm các phần tử thuộc cả $$\overline{A}$$ và $$\overline{B}$$, tức là không thuộc $$A$$ lẫn không thuộc $$B$$, hay nói cách khác là không thuộc hợp $$A \cup B$$, đúng như điều cần chứng minh. Từ hệ thức vừa nhận được suy ra:
 
@@ -195,7 +195,7 @@ Cho một phép toán trên các tập hợp trước hết có nghĩa là chỉ
 
 Khi cho hai tập hợp $$A$$ và $$B$$, ta có một sự phân hoạch tập hợp phổ quát $$I$$ thành bốn tập con đôi một rời nhau: tập hợp $$A \cap B$$ gồm các phần tử thuộc cả $$A$$ lẫn $$B$$; tập hợp $$\overline{A} \cap \overline{B}$$ gồm các phần tử không thuộc tập hợp nào trong hai tập hợp đó; tập hợp $$\overline{A} \cap B$$ gồm các phần tử thuộc $$B$$ nhưng không thuộc $$A$$, và tập hợp $$A \cap \overline{B}$$ gồm các phần tử thuộc $$A$$ nhưng không thuộc $$B$$. Ta gọi những tập hợp này là các *mảnh*. Yêu cầu bổ sung của chúng ta đối với một phép toán là: *nếu hai phần tử nằm trong cùng một mảnh thì hoặc cả hai cùng thuộc $$A \odot B$$, hoặc cả hai cùng không thuộc $$A \odot B$$*. Nói cách khác, $$A \odot B$$ là *hợp của một số mảnh nào đó*. Sự phân hoạch thành các mảnh được minh họa rõ nét trên các biểu đồ ta đã vẽ (trên hình 11, các miền tương ứng được tô bằng các màu khác nhau); chính vì vậy mà các biểu đồ rất tiện lợi khi nghiên cứu các phép toán.
 
-![Hình 11: Phân hoạch tập hợp phổ quát I thành bốn mảnh ứng với hai tập hợp A và B](public/kvant/1973-07/figures/scan-0007.jpg)
+![Hình 11: Phân hoạch tập hợp phổ quát I thành bốn mảnh ứng với hai tập hợp A và B](/public/kvant/1973-07/figures/scan-0007.jpg)
 
 ### 6. Có bao nhiêu phép toán trên một cặp tập hợp?
 
@@ -217,7 +217,7 @@ Ta nêu thêm một cách biểu diễn nữa của các phép toán qua ba phé
 
 Ta đặt tương ứng với mỗi mảnh một bộ nhị phân gồm hai phần tử: $$A \cap B \Rightarrow (1, 1)$$, $$\overline{A} \cap \overline{B} \Rightarrow (0, 0)$$, $$\overline{A} \cap B \Rightarrow (0, 1)$$, $$A \cap \overline{B} \Rightarrow (1, 0)$$. Ở đây $$1$$ chỉ ra rằng mảnh nằm trong tập hợp tương ứng ($$A$$ hoặc $$B$$), còn $$0$$ chỉ ra rằng không nằm trong đó, tức là nằm trong phần bù (xem hình 12). Khi cho một phép toán $$A \odot B$$, ta đặt tương ứng với mỗi mảnh được mã hóa bởi bộ đó số $$1$$ nếu mảnh nằm trong $$A \odot B$$, và số $$0$$ nếu không nằm trong đó. Tất cả những điều này có thể ghi dưới dạng bảng, trong đó các dòng ứng với các mảnh, và chẳng hạn một dòng ghi $$1, 0 \mid 0$$ cần được hiểu là ký hiệu mã hóa của câu: nếu một phần tử nào đó thuộc tập hợp thứ nhất ($$A$$) và không thuộc tập hợp thứ hai ($$B$$) thì nó không thuộc $$A \odot B$$. Bảng như vậy gọi là *bảng nhị phân* hay *bảng Boole* của phép toán, và nó xác định hoàn toàn phép toán. Dưới đây là bảng nhị phân tổng hợp của tất cả các phép toán trên một cặp tập hợp.
 
-![Hình 12: Mã hóa nhị phân bốn mảnh ứng với hai tập hợp A và B](public/kvant/1973-07/figures/scan-0008.jpg)
+![Hình 12: Mã hóa nhị phân bốn mảnh ứng với hai tập hợp A và B](/public/kvant/1973-07/figures/scan-0008.jpg)
 
 | Mảnh (A, B) | A∪B | A∩B | A | B | Ā | B̄ | 0 | I | A\B | B\A | A△B | Ā∪B̄ | Ā∩B̄ | Ā∪B | A∪B̄ | Ā△B |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -234,7 +234,7 @@ Hãy chú ý đến các cột của bảng ứng với $$A \cap B$$, $$A \trian
 
 Thực chất chúng ta đã từng làm việc với các phép toán như vậy, nhưng chúng luôn được biểu diễn thông qua các phép toán trên các cặp tập hợp. Bây giờ ta đưa ra định nghĩa tổng quát. Cho một phép toán trên $$n$$ tập hợp có nghĩa là cho một quy tắc xây dựng từ bộ $$n$$ tập hợp bất kỳ $$A_1, \dots, A_n$$ một tập hợp xác định duy nhất $$f(A_1, \dots, A_n)$$, trong đó câu hỏi về việc một phần tử nào đó có thuộc $$f(A_1, \dots, A_n)$$ hay không hoàn toàn được quyết định bởi việc phần tử đó thuộc những tập hợp nào trong $$A_1, \dots, A_n$$ và không thuộc những tập hợp nào. Đặt $$A^\sigma = A$$ khi $$\sigma = 1$$ và $$A^\sigma = \overline{A}$$ khi $$\sigma = 0$$. Lưu ý rằng tập hợp $$A_1^{\sigma_1} \cap A_2^{\sigma_2} \cap \dots \cap A_n^{\sigma_n}$$ gồm tất cả các phần tử thuộc $$A_j$$ nếu $$\sigma_j = 1$$ và không thuộc $$A_j$$ nếu $$\sigma_j = 0$$. Ta gọi phép toán $$A_1^{\sigma_1} \cap A_2^{\sigma_2} \cap \dots \cap A_n^{\sigma_n}$$, giống như khi $$n = 2$$, là *mảnh* ứng với bộ $$(\sigma_1, \sigma_2, \dots, \sigma_n)$$. Số lượng các mảnh bằng số các bộ nhị phân độ dài $$n$$, tức là (theo bổ đề) bằng $$2^n$$. Trên hình 13, các bạn thấy sự phân hoạch thành các mảnh khi $$n = 3$$.
 
-![Hình 13: Phân hoạch và mã hóa nhị phân tám mảnh ứng với ba tập hợp A1, A2, A3](public/kvant/1973-07/figures/scan-0010.jpg)
+![Hình 13: Phân hoạch và mã hóa nhị phân tám mảnh ứng với ba tập hợp A1, A2, A3](/public/kvant/1973-07/figures/scan-0010.jpg)
 
 Từ định nghĩa phép toán suy ra rằng *mỗi phép toán $$f(A_1, \dots, A_n)$$ là hợp của một số mảnh nào đó*. Để cho một phép toán, với mỗi mảnh được mã hóa bởi bộ nhị phân $$\sigma$$, ta đặt tương ứng $$1$$ hoặc $$0$$ tùy thuộc việc mảnh đó có thuộc $$f(A_1, \dots, A_n)$$ hay không. Kết quả là phép toán ứng với một bộ nhị phân độ dài $$2^n$$ (bằng số mảnh), và do đó tồn tại đúng $$2^{(2^n)}$$ phép toán khác nhau trên $$n$$ tập hợp. Bởi vì trong mọi trường hợp $$f(A_1, \dots, A_n)$$ là hợp của các mảnh, ta đồng thời thu được rằng *mọi phép toán đều biểu diễn được qua phép hợp, phép giao và phép lấy phần bù*. Ta thu được một cách biểu diễn khác nếu xét các bản bù mảnh — phần bù của các mảnh, chúng có dạng $$A_1^{\sigma_1} \cup \dots \cup A_n^{\sigma_n}$$. Mọi phép toán đều có thể biểu diễn dưới dạng giao của các bản bù mảnh.
 
@@ -283,7 +283,7 @@ Những biểu hiện của sức căng bề mặt chất lỏng trong tự nhi�
 
 Các phân tử nằm trong lớp mỏng chất lỏng gần bề mặt ở trong những điều kiện đặc biệt. Chúng chỉ có các phân tử lân cận giống mình ở một phía của bề mặt, khác với các phân tử bên trong chất lỏng vốn bị bao quanh bởi các phân tử giống hệt từ mọi phía. Vì vậy, hợp lực tác dụng lên một phân tử trong lớp bề mặt khác không. Chẳng hạn, trên bề mặt thoáng của chất lỏng (hình 1), lực này hướng vào bên trong chất lỏng, bởi vì một phân tử trên bề mặt chịu lực hút từ các phân tử chất lỏng lớn hơn nhiều so với từ các phân tử không khí.
 
-![Hình 14: Lực tương tác lên phân tử bên trong chất lỏng và phân tử trên bề mặt thoáng](public/kvant/1973-07/figures/scan-0012.jpg)
+![Hình 14: Lực tương tác lên phân tử bên trong chất lỏng và phân tử trên bề mặt thoáng](/public/kvant/1973-07/figures/scan-0012.jpg)
 
 Khi dịch chuyển một phân tử từ bề mặt vào trong lòng chất lỏng, có một công dương được thực hiện. Điều đó có nghĩa là các phân tử trong lớp bề mặt có thế năng dư so với các phân tử bên trong chất lỏng. Tất nhiên, các phân tử chất lỏng luôn chuyển động nhiệt không ngừng — một số phân tử rời khỏi bề mặt, những phân tử khác ngược lại đi lên bề mặt. Tuy nhiên, có thể nói đến năng lượng dư trung bình của lớp bề mặt chất lỏng — tức là *năng lượng bề mặt*, tỷ lệ với diện tích bề mặt chất lỏng.
 
@@ -299,7 +299,7 @@ Thông thường, dù ta làm giọt lớn lên chậm đến đâu, nó vẫn t
 
 Trên hình 2 là những bức ảnh cho thấy các giai đoạn khác nhau của quá trình hình thành và tách rời giọt đẹp mắt (ảnh chụp bằng phương pháp hiện đại — quay phim tốc độ cao). Hãy thử giải thích hiện tượng này. Khi giọt lớn lên chậm, có thể coi ở mỗi thời điểm nó đang ở trạng thái cân bằng. Khi đó, với một thể tích giọt đã cho, hình dạng của nó được xác định từ điều kiện tổng năng lượng bề mặt và thế năng trọng trường của giọt đạt giá trị nhỏ nhất. Sức căng bề mặt gây ra sự co bề mặt giọt, nó cố làm giọt có dạng cầu. Ngược lại, trọng lực cố hạ trọng tâm của giọt xuống thấp nhất có thể. Kết quả là giọt bị kéo dài ra.
 
-![Hình 15: Các giai đoạn hình thành và tách rời giọt chất lỏng ở đầu ống chụp bằng quay phim tốc độ cao](public/kvant/1973-07/figures/scan-0013.jpg)
+![Hình 15: Các giai đoạn hình thành và tách rời giọt chất lỏng ở đầu ống chụp bằng quay phim tốc độ cao](/public/kvant/1973-07/figures/scan-0013.jpg)
 
 Giọt càng lớn thì thế năng trọng trường càng đóng vai trò quan trọng. Khối lượng chính khi giọt lớn dần dồn xuống phía dưới, và ở phần trên của giọt hình thành một *cổ thắt* (bức ảnh thứ hai trên hình 2). Lực căng bề mặt hướng thẳng đứng theo tiếp tuyến với cổ thắt. Nó cân bằng với trọng lực tác dụng lên giọt. Lúc này chỉ cần giọt lớn thêm một chút nữa là các lực căng bề mặt không thể cân bằng được trọng lực nữa. Cổ giọt nhanh chóng thắt hẹp lại (bức ảnh thứ ba trên hình 2), và kết quả là giọt đứt rời (bức ảnh thứ tư). Khi đó, từ cổ giọt tách ra một giọt nhỏ rơi theo sau giọt lớn. Giọt thứ cấp luôn được tạo thành (người ta gọi nó là *hạt Plateau*), nhưng vì quá trình tách giọt diễn ra rất nhanh nên thường ta không nhận thấy giọt thứ cấp này.
 
@@ -331,7 +331,7 @@ Công thức viết ở trên có nghĩa là áp suất dư tỷ lệ với đ�
 
 Hình cầu không phải là hình dạng duy nhất ta có thể tạo cho bong bóng xà phòng. Nếu đặt bong bóng giữa hai vòng dây thì có thể kéo giãn nó cho đến khi nó nhận hình dạng một hình trụ có hai «chỏm» cầu (hình 3).
 
-![Hình 16: Bong bóng xà phòng hình trụ giữa hai vòng dây với hai chỏm cầu ở hai đầu](public/kvant/1973-07/figures/scan-0015.jpg)
+![Hình 16: Bong bóng xà phòng hình trụ giữa hai vòng dây với hai chỏm cầu ở hai đầu](/public/kvant/1973-07/figures/scan-0015.jpg)
 
 Áp suất dư bên trong bong bóng như vậy bằng bao nhiêu? Trên mặt trụ, độ cong theo các hướng khác nhau là khác nhau. Dọc theo đường sinh của hình trụ, độ cong bằng không (đường sinh là đường thẳng) (*Chú thích:* Thế nào là độ cong của một đường cong phẳng? Độ cong của đường tròn được định nghĩa giống như độ cong của mặt cầu: $$\rho_{\text{tròn}} = 1/R$$, với $$R$$ là bán kính đường tròn. Nếu đường cong không phải là đường tròn thì dù sao từng đoạn nhỏ của nó vẫn có thể coi gần đúng là các cung tròn có những bán kính xác định. Nghịch đảo của các bán kính đó gọi là độ cong của đường cong phẳng tại các điểm khác nhau của nó.), còn trong tiết diện vuông góc với trục hình trụ, độ cong bằng $$1/R$$, trong đó $$R$$ là bán kính hình trụ. Vậy ta phải thay giá trị $$\rho$$ nào vào công thức trước? Hóa ra hiệu áp suất giữa hai phía của bất kỳ mặt nào cũng được xác định bởi *độ cong trung bình* của nó. Đại lượng đó là gì?
 
@@ -339,7 +339,7 @@ Ta kẻ các mặt phẳng đi qua pháp tuyến của bề mặt tại điểm 
 
 $$\rho_{\text{tb}} = \frac{\rho_{\max} + \rho_{\min}}{2}.$$
 
-![Hình 17: Các tiết diện pháp tuyến của mặt trụ đi qua pháp tuyến tại điểm A](public/kvant/1973-07/figures/scan-0015.jpg)
+![Hình 17: Các tiết diện pháp tuyến của mặt trụ đi qua pháp tuyến tại điểm A](/public/kvant/1973-07/figures/scan-0015.jpg)
 
 Định nghĩa này không chỉ dùng cho mặt trụ, mà có thể xác định độ cong trung bình tại một điểm bất kỳ của bất kỳ bề mặt nào.
 
@@ -353,7 +353,7 @@ Thế nếu ta triệt tiêu hoàn toàn áp suất dư trong bong bóng đó, c
 
 Hãy quan sát kỹ bề mặt này (hình 5). Chú ý chỗ hẹp nhất của nó — phần eo thắt. Dễ thấy rằng phần eo này vừa lồi lại vừa lõm cùng một lúc. Tiết diện ngang của nó là đường tròn, còn tiết diện dọc là đường xích. Độ cong theo hướng vào trong làm tăng áp suất bên trong bong bóng, còn độ cong theo hướng ra ngoài lại làm giảm áp suất đó (áp suất dưới mặt lõm lớn hơn trên mặt lõm). Trong trường hợp mặt catenoid, hai độ cong này bằng nhau về độ lớn, và vì chúng hướng về hai phía ngược nhau nên độ cong trung bình bằng không. Do đó bên trong bong bóng như vậy không có áp suất dư.
 
-![Hình 18: Màng xà phòng hình mặt catenoid căng giữa hai vòng dây](public/kvant/1973-07/figures/scan-0016.jpg)
+![Hình 18: Màng xà phòng hình mặt catenoid căng giữa hai vòng dây](/public/kvant/1973-07/figures/scan-0016.jpg)
 
 Tồn tại rất nhiều bề mặt khác thoạt nhìn có vẻ cong theo mọi hướng, nhưng độ cong trung bình của chúng vẫn bằng không, và những bề mặt này không gây ra bất kỳ áp suất nào. Để tạo ra chúng, chỉ cần lấy một khung dây thép uốn cong bất kỳ và nhúng vào nước xà phòng. Khi nhấc khung ra, ta có thể thấy đủ loại bề mặt có độ cong trung bình bằng không, hình dạng của chúng phụ thuộc vào hình dạng khung. Tuy nhiên, mặt catenoid là mặt tròn xoay duy nhất — ngoài mặt phẳng — có độ cong trung bình bằng không.
 
@@ -375,7 +375,7 @@ $$R_3 = \frac{R_1 R_2}{R_2 - R_1}.$$
 
 Trên hình 6 là mặt cắt của hai bong bóng trong mặt phẳng đi qua tâm của chúng. Các điểm $$A$$ và $$B$$ là giao điểm của mặt phẳng hình vẽ với đường tròn nơi hai bong bóng tiếp xúc. Tại mỗi điểm của đường tròn này có ba màng gặp nhau. Vì sức căng bề mặt của chúng như nhau nên chúng chỉ có thể «cân bằng» lẫn nhau khi các góc hợp bởi chúng bằng nhau, và do đó mỗi góc đều bằng $$120^\circ$$.
 
-![Hình 19: Mặt cắt hai bong bóng xà phòng tiếp xúc nhau có vách ngăn chung và ba màng gặp nhau dưới các góc 120 độ](public/kvant/1973-07/figures/scan-0016.jpg)
+![Hình 19: Mặt cắt hai bong bóng xà phòng tiếp xúc nhau có vách ngăn chung và ba màng gặp nhau dưới các góc 120 độ](/public/kvant/1973-07/figures/scan-0016.jpg)
 
 ### Hiện tượng mao dẫn
 
@@ -387,7 +387,7 @@ Xét một chất lỏng chứa trong bình. Ở mép bề mặt chất lỏng, 
 
 Tuy nhiên, việc chất lỏng dâng lên đi kèm với sự tăng thế năng trọng trường của nó. Nếu bình rộng thì hình dạng bề mặt chất lỏng chủ yếu do trọng lực quyết định. Chất lỏng chỉ hơi dâng lên ở mép, còn phần lớn bề mặt vẫn phẳng và nằm ngang. Nếu bình hẹp (ống nhỏ), toàn bộ bề mặt chất lỏng bị uốn cong — hình thành *mặt khum* (*menisk*), và chất lỏng có thể dâng lên một độ cao nào đó (hình 7a). Mặt khum có dạng cầu, vì khi đó năng lượng bề mặt trên ranh giới chất lỏng – khí là nhỏ nhất (tên gọi *menisk* bắt nguồn từ tiếng Latinh nghĩa là «vầng trăng nhỏ»).
 
-![Hình 20: Hiện tượng mao dẫn với nước dâng lên và thủy ngân hạ xuống trong các ống thủy tinh](public/kvant/1973-07/figures/scan-0017.jpg)
+![Hình 20: Hiện tượng mao dẫn với nước dâng lên và thủy ngân hạ xuống trong các ống thủy tinh](/public/kvant/1973-07/figures/scan-0017.jpg)
 
 Trên ranh giới giữa thủy tinh và thủy ngân, năng lượng bề mặt lớn hơn trên bề mặt tự do của thủy tinh. Vì thế thủy ngân trong bình thủy tinh có xu hướng thu nhỏ diện tích tiếp xúc với thủy tinh và hạ xuống ở mép (hình 7b). Người ta nói thủy ngân *không thấm ướt* thủy tinh, còn nước ngược lại *thấm ướt* thủy tinh.
 
@@ -401,7 +401,7 @@ Các hiện tượng mao dẫn biểu hiện đặc biệt rõ rệt trong trạ
 
 Những kiến thức chúng ta có là đủ để giải thích hiện tượng này. Nếu chất lỏng thấm ướt bề mặt bình, thì trong điều kiện Trái Đất, như ta đã phân tích, nó hơi dâng lên ở mép, tạo thành một *góc thấm ướt* $$\theta$$ nào đó giữa bề mặt chất lỏng và thành bình (hình 8a).
 
-![Hình 21: Chất lỏng trong bình cầu ở điều kiện Trái Đất và trong trạng thái không trọng lượng](public/kvant/1973-07/figures/scan-0018.jpg)
+![Hình 21: Chất lỏng trong bình cầu ở điều kiện Trái Đất và trong trạng thái không trọng lượng](/public/kvant/1973-07/figures/scan-0018.jpg)
 
 Trong trạng thái không trọng lượng, bề mặt chất lỏng không nhất thiết phải phẳng nữa. Vì vậy nước, do thấm ướt thành bình, sẽ dâng lên làm tăng diện tích tiếp xúc với thủy tinh. Tuy nhiên, điều đáng chú ý là khi cân bằng, góc thấm ướt $$\theta$$ giữa bề mặt chất lỏng và thành bình phải giữ nguyên như khi ở trên Trái Đất.
 
@@ -415,7 +415,7 @@ Trong trạng thái không trọng lượng, bề mặt chất lỏng tiếp gi�
 
 Vậy tại sao nước trong bình cầu thủy tinh lại bao quanh bọt khí từ mọi phía, tách hẳn nó khỏi thành bình? Điều đó rất dễ hiểu — vì nước sạch thấm ướt hoàn toàn thủy tinh sạch (hình 9a). Góc thấm ướt bằng không, và chất lỏng bao kín không khí thành một bọt cầu vốn phải tiếp xúc bề mặt với thành bình. Nhưng khi đó bọt khí có thể tách khỏi thành bình và nằm hẳn bên trong chất lỏng (hình 9b).
 
-![Hình 22: Nước sạch thấm ướt hoàn toàn thủy tinh trong bình cầu ở trạng thái không trọng lượng](public/kvant/1973-07/figures/scan-0019.jpg)
+![Hình 22: Nước sạch thấm ướt hoàn toàn thủy tinh trong bình cầu ở trạng thái không trọng lượng](/public/kvant/1973-07/figures/scan-0019.jpg)
 
 Dĩ nhiên, nghiên cứu như trên về hành vi chất lỏng trong trạng thái không trọng lượng chỉ mang tính chất định tính, còn tính toán thực sự là một bài toán vật lý và toán học phức tạp. Tuy nhiên, khảo sát định tính đó đã giúp ta hình dung đúng đắn hành vi của chất lỏng «không trọng lượng».
 
@@ -425,13 +425,13 @@ Khi hòa tan dù chỉ một lượng nhỏ xà phòng hoặc bột giặt vào 
 
 Chẳng hạn, giả sử trên một bề mặt có một giọt dầu mỡ đang thấm ướt bề mặt đó (hình 10). Góc thấm ướt $$\theta$$, như chúng ta đã biết, được xác định bởi các hệ số sức căng bề mặt trên các ranh giới phân cách. Nếu thêm xà phòng vào nước, các phân tử xà phòng hấp phụ trên các ranh giới nước – dầu mỡ và nước – bề mặt sẽ làm giảm mạnh các hệ số $$\sigma_{\text{n-d}}$$ và $$\sigma_{\text{n-b}}$$. Sức căng $$\sigma_{\text{n-b}}$$ trở nên nhỏ hơn $$\sigma_{\text{d-b}}$$, và tương ứng $$\cos\theta < 0$$, tức là $$\theta > 90^\circ$$. Chất lỏng không còn thấm ướt bề mặt nữa. Việc giảm hệ số $$\sigma_{\text{n-d}}$$ khi đó, như dễ thấy, cũng làm tăng góc thấm ướt.
 
-![Hình 23: Sơ đồ cơ chế xà phòng hấp phụ và tách giọt dầu mỡ khỏi bề mặt](public/kvant/1973-07/figures/scan-0019.jpg)
+![Hình 23: Sơ đồ cơ chế xà phòng hấp phụ và tách giọt dầu mỡ khỏi bề mặt](/public/kvant/1973-07/figures/scan-0019.jpg)
 
 Khi góc thấm ướt $$\theta = 180^\circ$$, dầu mỡ hoàn toàn không thấm ướt bề mặt, và giọt dầu tự tách khỏi nó. Nếu mức giảm sức căng bề mặt chưa lớn đến thế, thì dù sao sau khi góc thấm ướt $$\theta$$ tăng lên, các giọt cũng dễ dàng bị tách khỏi bề mặt nhờ tác động cơ học khi rửa hoặc giặt.
 
 Trên hình 11 là loạt ảnh phóng đại của một sợi len. Ở bức ảnh đầu tiên, sợi bị dính parafin lỏng. Ba bức ảnh tiếp theo cho thấy tác dụng làm sạch của dung dịch bột giặt. Có thể thấy rõ góc thấm ướt giữa bề mặt parafin và sợi len tăng lên như thế nào. Dầu parafin cuộn lại thành các giọt cầu nhỏ và bị nước cuốn đi. Bức ảnh cuối cùng cho thấy sợi len đã hoàn toàn sạch.
 
-![Hình 24: Loạt ảnh phóng đại sợi len dính parafin lỏng dưới tác dụng của dung dịch bột giặt](public/kvant/1973-07/figures/scan-0020.jpg)
+![Hình 24: Loạt ảnh phóng đại sợi len dính parafin lỏng dưới tác dụng của dung dịch bột giặt](/public/kvant/1973-07/figures/scan-0020.jpg)
 
 Các phân tử xà phòng bị hấp phụ bao quanh các giọt dầu mỡ và bề mặt được rửa thành một lớp đơn phân tử dày đặc, có độ bền cơ học cao. Các phân tử xà phòng liên kết chặt với nhau nên rất khó làm rách màng. Do đó khi giặt, các màng phân tử hấp phụ không bị phá hủy và ngăn cản các giọt dầu mỡ đã tách ra bám ngược trở lại bề mặt cũng như hòa nhập vào nhau.
 
@@ -525,7 +525,7 @@ $$203 = 29 + 7 + \underbrace{1 + \dots + 1}_{167 \text{ lần}} = 29 \cdot 7 \cd
 
 Nếu cả bốn đường thẳng đều song song nhau thì có $$5$$ phần. Ta chứng minh rằng trong tất cả các trường hợp còn lại, số phần không nhỏ hơn $$8$$. Ta vẽ một đường tròn đủ lớn sao cho tất cả các giao điểm đều nằm bên trong nó (xem hình 1; để rõ ràng, phần bên trong đường tròn không được vẽ). Từ đường tròn đi ra phía ngoài có tám tia không cắt nhau; chúng chia toàn bộ phần bên ngoài đường tròn thành tám miền. Ta chứng minh rằng cả tám miền này đều thuộc về những phần khác nhau của mặt phẳng. Giả sử hai miền nào đó thuộc cùng một phần (hai miền $$A$$ và $$B$$ trên hình 1). Khi đó bốn tia giới hạn chúng phải thuộc về hai đường thẳng song song (xem hình 1). Nhưng khi đó chắc chắn có một đường thẳng khác cắt chúng và vẫn ngăn cách $$A$$ với $$B$$.
 
-![Hình 25: Tám tia đi ra ngoài đường tròn lớn chia phần bên ngoài thành tám miền khác nhau](public/kvant/1973-07/figures/scan-0023.jpg)
+![Hình 25: Tám tia đi ra ngoài đường tròn lớn chia phần bên ngoài thành tám miền khác nhau](/public/kvant/1973-07/figures/scan-0023.jpg)
 
 Bây giờ ta đánh giá số phần lớn nhất có thể có. Ta lần lượt kẻ từng đường thẳng. Dễ lập luận trong trường hợp tổng quát: giả sử trên mặt phẳng đã có $$n$$ đường thẳng và ta kẻ đường thẳng thứ $$(n + 1)$$. Rõ ràng trên nó có không quá $$n$$ giao điểm, chia nó thành không quá $$n + 1$$ đoạn (hoặc tia). Mỗi đoạn/tia đó chia một phần nào đó thành hai. Như vậy số phần tăng thêm không quá $$n + 1$$. Với một đường thẳng luôn có $$2$$ phần, do đó với bốn đường thẳng số phần không vượt quá:
 
@@ -533,7 +533,7 @@ $$2 + 2 + 3 + 4 = 11.$$
 
 Vậy số phần có thể là $$5$$, hoặc từ $$8$$ đến $$11$$. Các ví dụ trên hình 2 cho thấy tất cả các trường hợp này đều xảy ra được.
 
-![Hình 26: Các cách bố trí bốn đường thẳng chia mặt phẳng thành 5, 8, 9, 10 và 11 phần](public/kvant/1973-07/figures/scan-0023.jpg)
+![Hình 26: Các cách bố trí bốn đường thẳng chia mặt phẳng thành 5, 8, 9, 10 và 11 phần](/public/kvant/1973-07/figures/scan-0023.jpg)
 
 *Ghi chú.* Có thể giải bằng các cách khác như xét trường hợp. Lập luận của chúng ta dễ dàng tổng quát cho trường hợp $$n$$ đường thẳng và cho phép chứng minh rằng số phần hoặc bằng $$n + 1$$, hoặc không nhỏ hơn $$2n$$ và không lớn hơn $$\frac{1}{2}(n^2 + n + 2)$$. Tuy nhiên, với $$n$$ lớn, không phải mọi số trong khoảng đó đều có thể đạt được. (Và những số nào đạt được, những số nào không — hiện vẫn chưa được biết.)
 
@@ -541,7 +541,7 @@ Vậy số phần có thể là $$5$$, hoặc từ $$8$$ đến $$11$$. Các ví
 
 Bài toán này rất tiện giải bằng biểu đồ. Ta vẽ biểu đồ hoạt động của Kolya và Olya. Quá trình hứng nước được đánh dấu bằng màu xanh dương, tưới vườn bằng màu đỏ, chờ đợi bằng màu đen. Nên chọn tỷ lệ: một ô lưới ứng với $$5$$ giây. Phần đầu của biểu đồ được vẽ trên hình 3. Nếu các bạn vẽ biểu đồ đến ô thứ $$50$$ thì sẽ nhận thấy rằng ô thứ $$48$$ về bản chất trùng với ô thứ $$2$$ (Kolya hứng nước thêm $$5\,\text{s}$$, còn Olya chờ); ô thứ $$49$$ trùng với ô thứ $$3$$; ô thứ $$50$$ trùng với ô thứ $$4$$, v.v. Vì vậy hoạt động của Kolya và Olya sẽ lặp lại tuần hoàn sau mỗi $$46$$ ô ($$230\,\text{s}$$). Từ biểu đồ thấy rằng trong một chu kỳ, nước chảy vào thùng trong $$29$$ ô. Vì $$15$$ phút ứng với $$180$$ ô, mà $$180 = 6 \cdot 29 + 6$$, nên phải trải qua $$6$$ chu kỳ đầy đủ và một phần của chu kỳ thứ $$7$$ thì thùng mới đầy.
 
-![Hình 27: Biểu đồ thời gian hoạt động hứng nước, tưới vườn và chờ đợi của Olya và Kolya](public/kvant/1973-07/figures/scan-0024.jpg)
+![Hình 27: Biểu đồ thời gian hoạt động hứng nước, tưới vườn và chờ đợi của Olya và Kolya](/public/kvant/1973-07/figures/scan-0024.jpg)
 
 Dùng biểu đồ của chu kỳ đầu tiên, ta xác định được phần này gồm $$11$$ ô. Tổng cộng, cho đến khi thùng đầy nước, sẽ trôi qua $$6 \cdot 46 + 11 = 287$$ ô, tức là $$23$$ phút $$55$$ giây. Cũng từ biểu đồ đó, ta thấy người đầu tiên hứng nước vào bình sau khi thùng đầy là Olya.
 
@@ -622,13 +622,13 @@ $$\angle CPO = \angle CNO = 90^\circ.$$
 
 *I. F. Sharygin*
 
-![Hình 28: Hình vẽ minh họa lời giải bài M170 với tứ giác nội tiếp OMNA và CONP](public/kvant/1973-07/figures/scan-0027.jpg)
+![Hình 28: Hình vẽ minh họa lời giải bài M170 với tứ giác nội tiếp OMNA và CONP](/public/kvant/1973-07/figures/scan-0027.jpg)
 
 **M171.** *Trên mặt phẳng có vẽ một lục giác đều cạnh bằng $$1$$. Chỉ dùng thước kẻ (không chia vạch), hãy dựng đoạn thẳng có độ dài $$\sqrt{7}$$.*
 
 Các bạn sẽ dễ dàng chứng minh được rằng độ dài các đoạn thẳng màu đỏ trên hình 2 bằng $$\sqrt{7}$$.
 
-![Hình 29: Cách dựng đoạn thẳng có độ dài căn 7 từ lục giác đều cạnh 1 chỉ bằng thước kẻ](public/kvant/1973-07/figures/scan-0027.jpg)
+![Hình 29: Cách dựng đoạn thẳng có độ dài căn 7 từ lục giác đều cạnh 1 chỉ bằng thước kẻ](/public/kvant/1973-07/figures/scan-0027.jpg)
 
 **M172.** *Chứng minh rằng với mọi số nguyên tố $$p$$, số*
 
@@ -678,7 +678,7 @@ $$1 + S_1 + b + b + S_3 + 16 + 16 + S_2 + e + e + S_4 + 1 = 34 \cdot 4$$
 
 (đây là tổng các số ở hàng thứ nhất, cột thứ tư, hàng thứ tư và cột thứ nhất).
 
-![Hình 30: Ký hiệu các ô và tổng Si trong hình vuông ma phương 4 nhân 4 của bài M173](public/kvant/1973-07/figures/scan-0028.jpg)
+![Hình 30: Ký hiệu các ô và tổng Si trong hình vuông ma phương 4 nhân 4 của bài M173](/public/kvant/1973-07/figures/scan-0028.jpg)
 
 Từ hai đẳng thức trên ta thu được $$4(c + d) = 34 \cdot 2$$. Suy ra $$c + d = 17$$, và do đó $$b + e = 17$$, tức là $$d = c'$$, $$e = b'$$.
 
@@ -692,11 +692,11 @@ $$34 \cdot 2 = 34 + 2b + 17$$
 
 — cả hai đẳng thức này đều sai. Giả sử bây giờ $$x'$$ đứng ở một ô đỏ (trường hợp $$y'$$ đứng vào ô đỏ được xét tương tự), ký hiệu số thứ hai trong ô đỏ là $$z$$. Khi đó cộng các số ở hàng thứ nhất và cột thứ nhất, ta thu được $$34 \cdot 2 = 2 + 17 + 17 + y + z$$, suy ra $$y + z = 32$$, điều này là không thể. Như vậy cả $$x'$$ lẫn $$y'$$ đều không thể đứng ở ô đỏ, và cũng không thể cùng đứng ở ô vàng. Suy ra hoặc $$x'$$ hoặc $$y'$$ đứng ở vị trí $$u$$ hoặc $$v$$. Giả sử đó là $$x'$$ (trường hợp $$y'$$ được xét tương tự). Nhưng $$x' \neq u$$, vì $$a \neq c$$, suy ra $$x' = v$$; khi đó $$y' = u$$, còn các số đứng ở ô vàng là phần bù đến $$17$$ của các số đứng ở ô đỏ (hãy tự kiểm tra).
 
-![Hình 31: Tô màu các ô đỏ và ô vàng trong chứng minh tính đối xứng của bài M173](public/kvant/1973-07/figures/scan-0028.jpg)
+![Hình 31: Tô màu các ô đỏ và ô vàng trong chứng minh tính đối xứng của bài M173](/public/kvant/1973-07/figures/scan-0028.jpg)
 
 Cuối cùng, trên hình 5 là một ví dụ về hình vuông ma phương thỏa mãn điều kiện bài toán (tất nhiên sự tồn tại của hình vuông như vậy không suy ra từ các lập luận trên của chúng ta).
 
-![Hình 32: Một ví dụ về hình vuông ma phương 4 nhân 4 thỏa mãn bài M173](public/kvant/1973-07/figures/scan-0028.jpg)
+![Hình 32: Một ví dụ về hình vuông ma phương 4 nhân 4 thỏa mãn bài M173](/public/kvant/1973-07/figures/scan-0028.jpg)
 
 *L. G. Limanov*
 
@@ -720,7 +720,7 @@ trong đó $$k = \frac{1}{4\pi\varepsilon_0} = 9 \cdot 10^9\,\text{N}\cdot\text{
 
 Để tìm cường độ điện trường tổng hợp $$\mathbf{E} = \sum_{i=1}^{n} \Delta \mathbf{E}_i$$, ta cộng lần lượt các vectơ này bằng cách đặt gốc của mỗi vectơ vào ngọn của vectơ trước đó (hình 6b). Độ chính xác xác định độ lớn $$E$$ càng cao khi $$n$$ càng lớn.
 
-![Hình 33: Sơ đồ cộng các vectơ cường độ điện trường do các phần tử điện tích trên nửa cung tròn gây ra](public/kvant/1973-07/figures/scan-0029.jpg)
+![Hình 33: Sơ đồ cộng các vectơ cường độ điện trường do các phần tử điện tích trên nửa cung tròn gây ra](/public/kvant/1973-07/figures/scan-0029.jpg)
 
 Dễ nhận thấy rằng khi $$n$$ đủ lớn, đường gấp khúc tạo bởi các vectơ $$\Delta \mathbf{E}_i$$ có thể thay bằng một nửa đường tròn, trong đó độ lớn vectơ $$E$$ bằng đường kính của nó. Chiều dài của nửa đường tròn bằng:
 
@@ -734,7 +734,7 @@ b) Bài toán đối với cung tròn có góc ở tâm $$\varphi$$ bất kỳ �
 
 $$l = r\varphi, \qquad E = 2r\sin\frac{\varphi}{2}.$$
 
-![Hình 34: Sơ đồ cộng các vectơ cường độ điện trường cho cung tròn có góc ở tâm phi bất kỳ](public/kvant/1973-07/figures/scan-0029.jpg)
+![Hình 34: Sơ đồ cộng các vectơ cường độ điện trường cho cung tròn có góc ở tâm phi bất kỳ](/public/kvant/1973-07/figures/scan-0029.jpg)
 
 Nhưng $$l = n\Delta E_i = kq/R^2$$, do đó:
 
@@ -758,7 +758,7 @@ Nếu lúc ban đầu sợi dây hợp với mặt phẳng mặt bên của than
 
 $$t = \frac{\pi n}{4V} a(n + 1) + \frac{\alpha a n}{V}.$$
 
-![Hình 35: Vật buộc vào sợi dây quấn quanh khối trụ tiết diện vuông cạnh a trong bài F190](public/kvant/1973-07/figures/scan-0030.jpg)
+![Hình 35: Vật buộc vào sợi dây quấn quanh khối trụ tiết diện vuông cạnh a trong bài F190](/public/kvant/1973-07/figures/scan-0030.jpg)
 
 **F191.** *Một ô tô có thể chuyển động đều trên một chiếc cầu vồng có bán kính cong $$R$$ với vận tốc tối đa bằng bao nhiêu, nếu chiều dài cầu là $$l$$ và hệ số ma sát giữa lốp xe và mặt đường là $$k$$?*
 
@@ -766,7 +766,7 @@ Vì ô tô chuyển động với tốc độ không đổi nên thành phần t
 
 $$mg\sin\alpha = F_{\text{ms}}.$$
 
-![Hình 36: Các lực tác dụng lên ô tô chuyển động đều trên cầu vồng trong bài F191](public/kvant/1973-07/figures/scan-0030.jpg)
+![Hình 36: Các lực tác dụng lên ô tô chuyển động đều trên cầu vồng trong bài F191](/public/kvant/1973-07/figures/scan-0030.jpg)
 
 Nhưng $$F_{\text{ms}} \le kN$$, trong đó $$N$$ là phản lực của mặt đường. Suy ra:
 
@@ -872,7 +872,7 @@ và
 
 $$v = \sqrt{gh}.$$
 
-![Hình 1: Hai bình thông nhau chứa nước, được đậy bằng các pit-tông nhẹ để xét khi đặt quả cân lên pit-tông lớn](public/kvant/1973-07/figures/scan-0032.jpg)
+![Hình 1: Hai bình thông nhau chứa nước, được đậy bằng các pit-tông nhẹ để xét khi đặt quả cân lên pit-tông lớn](/public/kvant/1973-07/figures/scan-0032.jpg)
 
 **Bài toán 2.** *Hai bình thông nhau có diện tích tiết diện $$S_1 = 100\text{ cm}^2$$ và $$S_2 = 200\text{ cm}^2$$ chứa đầy nước và được đậy bằng các pit-tông nhẹ. Hệ đang ở trạng thái cân bằng. Ở vị trí này, người ta đặt một quả cân khối lượng $$m = 1\text{ kg}$$ lên pit-tông lớn. Hãy xác định lượng nhiệt tỏa ra trong hệ khi chuyển sang vị trí cân bằng mới (hình 1).*
 
@@ -904,7 +904,7 @@ Giải hệ phương trình (1)–(5), ta tìm được:
 
 $$Q = \frac{m^2 g S_1}{2\rho S_2 (S_1 + S_2)} \approx 0{,}08\text{ J}.$$
 
-![Hình 2: Mạch điện gồm tụ điện C, khóa K chuyển từ vị trí 1 sang vị trí 2 và hai nguồn có suất điện động 2E và E](public/kvant/1973-07/figures/scan-0033.jpg)
+![Hình 2: Mạch điện gồm tụ điện C, khóa K chuyển từ vị trí 1 sang vị trí 2 và hai nguồn có suất điện động 2E và E](/public/kvant/1973-07/figures/scan-0033.jpg)
 
 **Bài toán 3.** *Lượng nhiệt nào tỏa ra trong mạch vẽ ở hình 2 khi chuyển khóa $$K$$ từ vị trí 1 sang vị trí 2?*
 
@@ -918,7 +918,7 @@ Như vậy, lượng nhiệt tỏa ra trong mạch bằng:
 
 $$Q = A = E \cdot 2CE = 2CE^2.$$
 
-![Hình 3: Mạch điện gồm tụ C1 đã tích điện nối với tụ C2 chưa tích điện qua khóa K, điôt D và cuộn cảm L](public/kvant/1973-07/figures/scan-0034.jpg)
+![Hình 3: Mạch điện gồm tụ C1 đã tích điện nối với tụ C2 chưa tích điện qua khóa K, điôt D và cuộn cảm L](/public/kvant/1973-07/figures/scan-0034.jpg)
 
 **Bài toán 4.** *Tụ điện có điện dung $$C_1 = 1\text{ }\mu\text{F}$$ được nạp đến hiệu điện thế $$U_0 = 300\text{ V}$$. Người ta nối vào nó qua điôt $$D$$ và cuộn cảm $$L$$ một tụ điện chưa tích điện có điện dung $$C_2 = 2\text{ }\mu\text{F}$$ (hình 3). Nó sẽ nạp đến hiệu điện thế nào sau khi đóng khóa $$K$$? Điện trở dây dẫn rất nhỏ có thể bỏ qua. Điện trở của điôt theo chiều thuận coi như bằng không, theo chiều ngược lại vô cùng lớn. Giá trị độ tự cảm $$L$$ đủ lớn để quá trình nạp lại diễn ra chậm.*
 
@@ -948,7 +948,7 @@ Về mặt định tính, hành vi của bức xạ ánh sáng bên trong buồn
 
 Vì lỗ nhỏ và hệ số hấp thụ nhỏ nên mỗi "phần" ánh sáng nhỏ, trước khi thoát ra ngoài trở lại qua lỗ hoặc bị thành buồng hấp thụ, thường xuyên đi cắt qua khoang bộ thu nhiều lần theo nhiều hướng khác nhau. Do hướng tán xạ ánh sáng được xác định bởi các yếu tố ngẫu nhiên, nên các dòng năng lượng theo mọi hướng phải san bằng nhau. Trong buồng xuất hiện bức xạ đẳng hướng (phân bố đều theo mọi hướng).
 
-![Hình 4: Buồng thu quang nhiệt rỗng với các tia sáng phản xạ và tán xạ nhiều lần bên trong](public/kvant/1973-07/figures/scan-0034.jpg)
+![Hình 4: Buồng thu quang nhiệt rỗng với các tia sáng phản xạ và tán xạ nhiều lần bên trong](/public/kvant/1973-07/figures/scan-0034.jpg)
 
 Ta viết điều kiện cân bằng năng lượng cho bức xạ như vậy. Giả sử quang thông (năng lượng trong một đơn vị thời gian) đi vào buồng là $$P_0$$, quang thông thoát ngược ra là $$P_1$$, và quang thông bị hấp thụ là $$P_2$$. Theo định luật bảo toàn năng lượng:
 
@@ -966,11 +966,11 @@ $$\frac{P_1}{P_0} = \frac{1}{1 + k\frac{S}{\sigma}} = \frac{1}{3}.$$
 
 Cuối cùng, chúng tôi đề nghị các bạn tự giải những bài toán tương tự như các bài đã phân tích trong bài viết.
 
-![Hình 5: Hai bình giống nhau chứa hai chất lỏng không trộn lẫn có khóa ở ống nối](public/kvant/1973-07/figures/scan-0035.jpg)
+![Hình 5: Hai bình giống nhau chứa hai chất lỏng không trộn lẫn có khóa ở ống nối](/public/kvant/1973-07/figures/scan-0035.jpg)
 
-![Hình 6: Mạch điện gồm ba tụ điện C, nguồn suất điện động E và khóa K chuyển từ vị trí 1 sang vị trí 2](public/kvant/1973-07/figures/scan-0035.jpg)
+![Hình 6: Mạch điện gồm ba tụ điện C, nguồn suất điện động E và khóa K chuyển từ vị trí 1 sang vị trí 2](/public/kvant/1973-07/figures/scan-0035.jpg)
 
-![Hình 7: Mạch điện gồm nguồn E, khóa K, điôt D, cuộn cảm L và tụ điện C](public/kvant/1973-07/figures/scan-0035.jpg)
+![Hình 7: Mạch điện gồm nguồn E, khóa K, điôt D, cuộn cảm L và tụ điện C](/public/kvant/1973-07/figures/scan-0035.jpg)
 
 ### Bài tập
 
@@ -992,7 +992,7 @@ Chẳng hạn, hãy xét bài toán sau.
 
 *Khi giải bài toán bỏ qua trọng lực và ảnh hưởng của electron lên sự phân bố điện tích trên tấm.*
 
-![Hình 8: Electron cách tấm phẳng tích điện đều một khoảng d với vận tốc ban đầu v0 hợp góc alpha với phương thẳng đứng](public/kvant/1973-07/figures/scan-0036.jpg)
+![Hình 8: Electron cách tấm phẳng tích điện đều một khoảng d với vận tốc ban đầu v0 hợp góc alpha với phương thẳng đứng](/public/kvant/1973-07/figures/scan-0036.jpg)
 
 *Lời giải.* Mặt phẳng vô hạn tích điện đều với mật độ điện mặt $$\sigma$$ sẽ tạo ra một điện trường đều có cường độ
 
@@ -1012,7 +1012,7 @@ $$a = \frac{e}{m}E = \frac{e\sigma}{2\varepsilon_0 m} \qquad (2)$$
 
 ($$m$$ là khối lượng electron). Nhưng như chúng ta đã biết, một hạt gần bề mặt Trái Đất, nơi lực hấp dẫn có thể coi là không đổi, cũng chuyển động với gia tốc không đổi. Vì vậy trong trường hợp của chúng ta, electron sẽ chuyển động giống như một hạt được ném lên từ mặt đất theo một góc so với phương ngang. Đặc biệt, điều đó có nghĩa là quỹ đạo chuyển động của electron sẽ là một parabol. Chính xác hơn, không phải một parabol, mà là hai parabol ghép lại với nhau: một ở phía trên mặt phẳng và một ở phía dưới. Vai trò của gia tốc rơi tự do $$g$$ do gia tốc $$a$$ đảm nhận. Để trả lời các câu hỏi còn lại của bài toán, cần xét hai trường hợp: a) tấm tích điện âm và b) tấm tích điện dương.
 
-![Hình 9: Các quỹ đạo có thể có của electron khi tấm tích điện âm](public/kvant/1973-07/figures/scan-0037.jpg)
+![Hình 9: Các quỹ đạo có thể có của electron khi tấm tích điện âm](/public/kvant/1973-07/figures/scan-0037.jpg)
 
 Hãy xét trường hợp a). Trong trường hợp này vectơ cường độ điện trường hướng về phía tấm, còn gia tốc $$\mathbf{a}$$ của electron hướng ra xa tấm. Một vài quỹ đạo chuyển động có thể có của electron (ứng với các giá trị $$\sigma$$ khác nhau) được chỉ ra trên hình 2. Nếu gia tốc "rơi tự do" $$a$$ lớn, electron có thể không chạm tới tấm. Vì thành phần thẳng đứng của vận tốc ban đầu của electron bằng $$v_y = v_0 \cos\alpha$$, nên độ cao "lên" cực đại $$H$$ của nó bằng
 
@@ -1086,7 +1086,7 @@ $$v' = \sqrt{v_0^2 + \frac{2Ee(d - b)}{m}},$$
 
 $$\sin\beta' = \frac{v_0}{\sqrt{v_0^2 + \frac{2Ee(d - b)}{m}}}\sin\alpha.$$
 
-![Hình 10: Hai quỹ đạo có thể có của electron khi tấm tích điện dương](public/kvant/1973-07/figures/scan-0038.jpg)
+![Hình 10: Hai quỹ đạo có thể có của electron khi tấm tích điện dương](/public/kvant/1973-07/figures/scan-0038.jpg)
 
 Bây giờ, khi chúng ta đã phân tích bài toán này kỹ đến như vậy, các bạn sẽ không khó để tự phân tích trường hợp tấm tích điện dương. Hai quỹ đạo chuyển động có thể có của electron trong trường hợp này được vẽ trên hình 3.
 
@@ -1094,7 +1094,7 @@ Hãy giải thêm một bài toán rất phổ biến nữa.
 
 **Bài toán 2.** *Một electron bay vào chính giữa một tụ điện phẳng với vận tốc $$v_0$$ hướng song song với các bản tụ. Khoảng cách giữa hai bản tụ bằng $$d$$, chiều dài các bản bằng $$L$$. Electron sẽ bị lệch một khoảng $$l$$ bao nhiêu so với phương chuyển động ban đầu khi bay ra khỏi tụ điện, nếu tụ điện được tích đến hiệu điện thế $$U$$? Vận tốc $$v$$ của electron khi bay ra khỏi tụ điện bằng bao nhiêu? Bỏ qua trọng lực.*
 
-![Hình 11: Electron bay vào chính giữa tụ điện phẳng](public/kvant/1973-07/figures/scan-0039.jpg)
+![Hình 11: Electron bay vào chính giữa tụ điện phẳng](/public/kvant/1973-07/figures/scan-0039.jpg)
 
 *Lời giải.* Điện trường của tụ điện là đều. Do đó bên trong tụ điện, electron chuyển động giống như vật được ném ngang trong trọng trường đều. Gia tốc "rơi tự do" hướng dọc theo trục $$Y$$ (hình 4) và bằng
 
@@ -1150,7 +1150,7 @@ $$v = \sqrt{\frac{1}{4\pi\varepsilon_0}\frac{e^2}{mr}} \approx 2{,}2 \cdot 10^6\
 
 $$a = \frac{v^2}{r} \approx 9{,}7 \cdot 10^{22}\text{ m/s}^2.$$
 
-![Hình 12: Hai điện tích điểm giống nhau q chuyển động trên đường tròn bán kính R quanh điện tích Q ở hai đầu một đường kính](public/kvant/1973-07/figures/scan-0040.jpg)
+![Hình 12: Hai điện tích điểm giống nhau q chuyển động trên đường tròn bán kính R quanh điện tích Q ở hai đầu một đường kính](/public/kvant/1973-07/figures/scan-0040.jpg)
 
 **Bài toán 4.** *Hai điện tích điểm giống nhau $$q$$ chuyển động trên đường tròn bán kính $$R$$ quanh điện tích $$Q$$. Khi đó các điện tích $$q$$ nằm ở hai đầu của cùng một đường kính (hình 5). Hãy tìm vận tốc góc quay của các điện tích $$q$$ và tỉ số giữa tổng động năng của các điện tích với thế năng.*
 
@@ -1191,7 +1191,7 @@ $$\frac{W_{\text{кин}}}{W_{\text{пот}}} = -\frac{1}{2}.$$
 *Lời giải.* Lực do điện tích $$Q$$ tác dụng lên hạt mang điện
 tích $$q$$ tỉ lệ nghịch với bình phương khoảng cách giữa chúng. Lực hút giữa hành tinh và Mặt Trời cũng phụ thuộc vào khoảng cách giữa chúng như vậy. Theo định luật III Kepler, bình phương chu kỳ quay của các hành tinh quanh Mặt Trời tỉ lệ với lập phương bán trục lớn của quỹ đạo. Hiển nhiên định luật Kepler cũng đúng cho chuyển động của các điện tích quanh điện tích nặng hoặc gắn cố định $$Q$$. Như vậy, nếu ta tìm được chu kỳ quay của điện tích trên một đường tròn có bán kính bất kỳ cho trước, thì ta có thể tìm được đáp số của bài toán.
 
-![Hình 13: Hạt mang điện q chuyển động theo quỹ đạo elip quanh điện tích điểm gắn cố định Q với khoảng cách cực tiểu r và cực đại R](public/kvant/1973-07/figures/scan-0041.jpg)
+![Hình 13: Hạt mang điện q chuyển động theo quỹ đạo elip quanh điện tích điểm gắn cố định Q với khoảng cách cực tiểu r và cực đại R](/public/kvant/1973-07/figures/scan-0041.jpg)
 
 Hiển nhiên rằng các hạt có quỹ đạo với bán trục lớn bằng nhau thì có chu kỳ quay trên các quỹ đạo đó bằng nhau. Điều đó có nghĩa là chu kỳ quay của hạt trong bài toán của chúng ta bằng chu kỳ quay của hạt trên đường tròn bán kính $$\frac{R + r}{2}$$. Hãy tìm chu kỳ đó.
 
@@ -1227,7 +1227,7 @@ $$n = \frac{Q_{\max}}{q} = \frac{2\pi\varepsilon_0 m v_0^2 R}{q^2}\text{[^3]}.$$
 
 Cuối cùng ta giải thêm một bài toán nữa.
 
-![Hình 14: Điện tích +q đặt cách điện tích đứng yên +Q một khoảng l trong điện trường đều E](public/kvant/1973-07/figures/scan-0042.jpg)
+![Hình 14: Điện tích +q đặt cách điện tích đứng yên +Q một khoảng l trong điện trường đều E](/public/kvant/1973-07/figures/scan-0042.jpg)
 
 **Bài toán 7.** *Trong một điện trường đều có cường độ $$\mathbf{E}$$, người ta đặt điện tích đứng yên $$+Q$$ và ở khoảng cách $$l$$ tính từ nó đặt điện tích $$+q$$ (hình 7). Người ta thả điện tích $$q$$ ra. Nó sẽ đạt được vận tốc cực đại bằng bao nhiêu?*
 
@@ -1299,9 +1299,9 @@ $$E_2 = 8{,}0\text{ V}; \quad r_2 = 10\text{ }\Omega; \quad R = 10\text{ }\Omega
 
 7. Một vật được đặt vuông góc với trục chính của một thấu kính hai mặt lồi, cách thấu kính một khoảng $$d = 16\text{ cm}$$. Vật được nhúng trong một bình thành mỏng chứa chất lỏng có chiết suất $$n = 1{,}5$$. Khoảng cách từ thấu kính đến thành bình là $$a = 12\text{ cm}$$. Trục chính của thấu kính vuông góc với thành bình. Ảnh thu được nằm cách thấu kính một khoảng $$f = 8{,}0\text{ cm}$$ và có kích thước dài $$l' = 3{,}0\text{ cm}$$. Hãy xác định kích thước dài $$l$$ của vật.
 
-![Hình 15: Sơ đồ mạch điện gồm hai nguồn E1, r1 và E2, r2 mắc với điện trở R](public/kvant/1973-07/figures/scan-0043.jpg)
+![Hình 15: Sơ đồ mạch điện gồm hai nguồn E1, r1 và E2, r2 mắc với điện trở R](/public/kvant/1973-07/figures/scan-0043.jpg)
 
-![Hình 16: Thanh dẫn chuyển động với vận tốc V trong từ trường đều B, nối với nguồn E = 12 V, r = 0,50 Ohm](public/kvant/1973-07/figures/scan-0043.jpg)
+![Hình 16: Thanh dẫn chuyển động với vận tốc V trong từ trường đều B, nối với nguồn E = 12 V, r = 0,50 Ohm](/public/kvant/1973-07/figures/scan-0043.jpg)
 
 ### Toán học
 
@@ -1385,7 +1385,7 @@ Dưới đây chúng tôi giới thiệu các phiếu đề thi vấn đáp kỳ
 2. Cường độ điện trường. Đường sức điện. Điện trường của điện tích điểm. Điện trường đều.
 3. Một thanh trụ đồng chất mảnh có đầu trên gắn vào bản lề. Người ta đưa một chậu nước từ dưới lên dưới thanh. Thanh nghiêng sao cho một nửa chiều dài của nó ngập trong nước (hình 1). Xác định khối lượng riêng của vật liệu làm thanh.
 
-![Hình 17: Thanh trụ đồng chất mảnh gắn bản lề ở đầu trên, nghiêng sao cho một nửa chiều dài ngập trong nước](public/kvant/1973-07/figures/scan-0046.jpg)
+![Hình 17: Thanh trụ đồng chất mảnh gắn bản lề ở đầu trên, nghiêng sao cho một nửa chiều dài ngập trong nước](/public/kvant/1973-07/figures/scan-0046.jpg)
 
 **Phiếu đề 4**
 
@@ -1393,7 +1393,7 @@ Dưới đây chúng tôi giới thiệu các phiếu đề thi vấn đáp kỳ
 2. Cấu tạo nguyên tử. Các thành phần của hạt nhân nguyên tử. Lớp vỏ electron. Sự hấp thụ và bức xạ năng lượng của nguyên tử. Photon.
 3. Điện trở $$R$$ mắc trong sơ đồ vẽ ở hình 2 phải bằng bao nhiêu để cường độ điện trường tĩnh điện trong tụ điện phẳng bằng $$E = 2250\text{ V/m}$$? Suất điện động của pin $$E_{\text{Б}} = 5\text{ V}$$, điện trở trong $$r = 0{,}5\text{ }\Omega$$. Khoảng cách giữa hai bản tụ điện phẳng $$d = 0{,}2\text{ cm}$$.
 
-![Hình 18: Sơ đồ mạch điện gồm tụ điện phẳng C, điện trở R và pin E_b](public/kvant/1973-07/figures/scan-0046.jpg)
+![Hình 18: Sơ đồ mạch điện gồm tụ điện phẳng C, điện trở R và pin E_b](/public/kvant/1973-07/figures/scan-0046.jpg)
 
 **Phiếu đề 5**
 
@@ -1650,7 +1650,7 @@ Dưới đây chúng tôi đăng các đề thi tuyển sinh năm 1972.
 2. Truyền tải điện năng đi xa. Máy biến áp, nguyên lý cấu tạo và hoạt động.
 3. Một khí áp kế chỉ sai do có một lượng nhỏ không khí phía trên cột thủy ngân. Khi áp suất là $$755\text{ mm Hg}$$ nó chỉ $$748\text{ mm}$$, còn khi áp suất là $$740\text{ mm}$$ nó chỉ $$736\text{ mm}$$. Hãy tìm chiều dài ống khí áp kế, tính từ mặt thủy ngân trong bình.
 
-![Hình 19: Sơ đồ mạch điện đo điện trở R bằng ampe kế A và vôn kế V mắc song song với R](public/kvant/1973-07/figures/scan-0054.jpg)
+![Hình 19: Sơ đồ mạch điện đo điện trở R bằng ampe kế A và vôn kế V mắc song song với R](/public/kvant/1973-07/figures/scan-0054.jpg)
 
 **Phiếu đề 4**
 
@@ -1804,7 +1804,7 @@ Trong tạp chí "Kvant" số 1 năm 1973 (tr. 33) đã nói về các số tự
 
 *Họa sĩ E. V. Nazarov · "Kvant" dành cho học sinh nhỏ tuổi · Trang 56*
 
-![Hình 20: Minh họa của họa sĩ E. V. Nazarov cho các bài toán mục Kvant dành cho học sinh nhỏ tuổi](public/kvant/1973-07/figures/scan-0057.jpg)
+![Hình 20: Minh họa của họa sĩ E. V. Nazarov cho các bài toán mục Kvant dành cho học sinh nhỏ tuổi](/public/kvant/1973-07/figures/scan-0057.jpg)
 
 1. Người ta hỏi hai người câu cá: "Trong giỏ của các anh có bao nhiêu con cá?" "Trong giỏ của tôi có một nửa số cá trong giỏ của anh ấy, cộng thêm 10 con," — người thứ nhất đáp. "Còn trong giỏ của tôi có bằng số cá của anh ấy, cộng thêm 20 con," — người thứ hai nói. Hỏi cả hai người có tất cả bao nhiêu con cá?
 
@@ -1822,7 +1822,7 @@ Trong tạp chí "Kvant" số 1 năm 1973 (tr. 33) đã nói về các số tự
 
 *T. S. Petrova · Thí nghiệm · Trang 57*
 
-![Hình 21: Đèn an toàn Davy — ngọn nến cháy bên trong lồng lưới kim loại mịn](public/kvant/1973-07/figures/scan-0058.jpg)
+![Hình 21: Đèn an toàn Davy — ngọn nến cháy bên trong lồng lưới kim loại mịn](/public/kvant/1973-07/figures/scan-0058.jpg)
 
 Thí nghiệm mà chúng tôi đề nghị các bạn làm gần như là một trò ảo thuật. Để biểu diễn trò ảo thuật này, bạn sẽ cần một thanh kim loại nhẵn, giấy, nến và diêm.
 
@@ -1851,13 +1851,13 @@ Giả sử $$f$$ là phép toán phi tuyến; xét đa thức $$\tilde{f}(x_1, \
 1. Về phía mình. Khi đó lên vùng mặt nước nơi con côn trùng đang đứng, ở phía trước (trước con côn trùng) sẽ có lực căng bề mặt lớn hơn của nước sạch tác dụng.
 2. Giả sử do một nguyên nhân ngẫu nhiên nào đó, bán kính một bong bóng giảm xuống, còn bán kính bong bóng kia tăng lên (hình 1, a). Khi đó theo định luật Laplace, áp suất trong bong bóng nhỏ hơn sẽ lớn hơn, và không khí bắt đầu chảy sang bong bóng lớn hơn. Bong bóng nhỏ sẽ tiếp tục nhỏ đi, vẫn giữ dạng một phần mặt cầu. Kể từ thời điểm bán kính mặt cầu này bằng bán kính ống dẫn, việc tiếp tục giảm thể tích bong bóng nhỏ sẽ làm tăng bán kính cong của nó. Quá trình này tiếp diễn cho đến khi bán kính cong của cả hai bong bóng bằng nhau (hình 1, b). Vị trí này sẽ là vị trí cân bằng bền.
 
-![Hình 22: Hai bong bóng xà phòng ở hai đầu ống nối — a không cân bằng, b cân bằng bền](public/kvant/1973-07/figures/scan-0059.jpg)
+![Hình 22: Hai bong bóng xà phòng ở hai đầu ống nối — a không cân bằng, b cân bằng bền](/public/kvant/1973-07/figures/scan-0059.jpg)
 
-![Hình 23: Mực chất lỏng trong ống mao dẫn — a trường hợp thấm ướt, b trường hợp không thấm ướt](public/kvant/1973-07/figures/scan-0059.jpg)
+![Hình 23: Mực chất lỏng trong ống mao dẫn — a trường hợp thấm ướt, b trường hợp không thấm ướt](/public/kvant/1973-07/figures/scan-0059.jpg)
 
-![Hình 24: Hai que diêm trên mặt nước — a thấm ướt, b không thấm ướt](public/kvant/1973-07/figures/scan-0059.jpg)
+![Hình 24: Hai que diêm trên mặt nước — a thấm ướt, b không thấm ướt](/public/kvant/1973-07/figures/scan-0059.jpg)
 
-![Hình 25: Hình dạng mặt thoáng chất lỏng trong bình trên Trái Đất và trong trạng thái không trọng lượng](public/kvant/1973-07/figures/scan-0059.jpg)
+![Hình 25: Hình dạng mặt thoáng chất lỏng trong bình trên Trái Đất và trong trạng thái không trọng lượng](/public/kvant/1973-07/figures/scan-0059.jpg)
 
 3. Xem hình 2.
 4. Trong trường hợp thấm ướt (hình 3, a) nước giữa hai que diêm dâng lên cao hơn so với phía ngoài que diêm. Áp suất lên que diêm từ phía nước dâng lên nhỏ hơn áp suất khí quyển (xem bài 3). Do đó lên mặt ngoài que diêm tác dụng lực lớn hơn lên mặt trong, và hai que diêm hút nhau. Trong trường hợp không thấm ướt, mặt nước có dạng như trên hình 3, b, và lập luận tương tự cũng dẫn đến cùng đáp số.
@@ -2136,7 +2136,7 @@ $$\lambda = 2\pi c \sqrt{\frac{L \varepsilon \varepsilon_0 S}{d}} \approx 1256\t
 1. Bốn. *Chỉ dẫn.* Cộng các số trên tất cả các đường thẳng; sẽ thu được hai lần tổng các số từ 1 đến 7 cộng với số ở đỉnh. Mặt khác, tổng này phải chia hết cho 5.
 2. Áp suất tại các điểm $$A, B$$ và $$C$$ khác nhau.
 
-![Hình 26: Cách chia hình lưới thành 4 phần bằng nhau, mỗi phần chứa đúng một chấm tròn đỏ](public/kvant/1973-07/figures/scan-0065.jpg)
+![Hình 26: Cách chia hình lưới thành 4 phần bằng nhau, mỗi phần chứa đúng một chấm tròn đỏ](/public/kvant/1973-07/figures/scan-0065.jpg)
 
 3. Xem hình 5.
 4. Khi nhảy vào cát, vận tốc được triệt tiêu trong khoảng thời gian dài hơn.
@@ -2157,7 +2157,7 @@ Nhân kỷ niệm 50 năm Cách mạng Tháng Mười Xã hội Chủ nghĩa Vĩ
 
 Chúng tôi giới thiệu ở đây tờ bloc bưu chính gồm ba con tem kỷ niệm việc xây dựng hệ thống này.
 
-![Hình 27: Bộ tem bưu chính của Liên Xô, Bulgaria, Hungary và Mông Cổ kỷ niệm vệ tinh thông tin liên lạc Molniya-1 và hệ thống trạm Orbita](public/kvant/1973-07/figures/scan-0066.jpg)
+![Hình 27: Bộ tem bưu chính của Liên Xô, Bulgaria, Hungary và Mông Cổ kỷ niệm vệ tinh thông tin liên lạc Molniya-1 và hệ thống trạm Orbita](/public/kvant/1973-07/figures/scan-0066.jpg)
 
 ## Ô chữ {#bai-21}
 
@@ -2165,7 +2165,7 @@ Chúng tôi giới thiệu ở đây tờ bloc bưu chính gồm ba con tem kỷ
 
 Chỉ số 70465 · Giá 30 kopek · Số 7
 
-![Hình 28: Lưới ô chữ của tạp chí Kvant số 7 năm 1973](public/kvant/1973-07/figures/scan-0067.jpg)
+![Hình 28: Lưới ô chữ của tạp chí Kvant số 7 năm 1973](/public/kvant/1973-07/figures/scan-0067.jpg)
 
 ### Hàng ngang
 

@@ -61,7 +61,7 @@ khi đó gia tốc hướng tâm $$a$$ mà Mặt Trăng chịu sẽ bằng
 
 $$\frac{v^2}{R_L} = 0{,}0027\text{ m/s}^2.$$
 
-![Sơ đồ Mặt Trăng chuyển động trên quỹ đạo quanh Trái Đất với khoảng cách xấp xỉ 400000 km](public/kvant/1971-07/figures/scan-0002.jpg)
+![Sơ đồ Mặt Trăng chuyển động trên quỹ đạo quanh Trái Đất với khoảng cách xấp xỉ 400000 km](/public/kvant/1971-07/figures/scan-0002.jpg)
 
 Thế nhưng quả táo lại bị Trái Đất hút với một lực lớn hơn nhiều. Gia tốc rơi tự do trên Trái Đất bằng $$9{,}81\text{ m/s}^2$$.
 
@@ -91,7 +91,7 @@ Nhờ vậy, Newton đã kiểm chứng được định luật vạn vật hấ
 
 Dù hai giá trị gia tốc đã khớp nhau, Newton vẫn chưa hài lòng với phép kiểm chứng đó. Còn cần phải giải bài toán về lực hút tác dụng lên quả táo nằm trên Trái Đất. Liệu có thể coi quả cầu Trái Đất hút quả táo như thể toàn bộ khối lượng Trái Đất tập trung tại tâm hay không? Những phần ở gần quả táo hút nó mạnh hơn những phần ở xa (Hình 2). Hợp lực chỉ có thể được tính bằng phép tính tích phân, nhưng vào thời điểm đó tích phân vẫn chưa được khám phá. Việc nghiên cứu chuyển động của Mặt Trăng bị gác lại trong vài năm. Newton chuyển sang nghiên cứu quang học: ông mài thấu kính, chế tạo một kính thiên văn phản xạ tuyệt vời, say mê nghiên cứu quang phổ... Nhưng những suy nghĩ về lực hấp dẫn không rời bỏ ông. Phải mất nhiều năm để xây dựng phép tính tích phân, và trên cơ sở đó Newton đã chứng minh một định lý kỳ diệu: một vỏ cầu có khối lượng phân bố đều trên bề mặt hút một vật nằm bên ngoài nó giống hệt như thể toàn bộ khối lượng của vỏ cầu tập trung tại tâm mặt cầu (Hình 3, a). Trái Đất có thể được biểu diễn như một tập hợp các vỏ cầu đồng tâm (Hình 3, b). Tác dụng của mỗi vỏ cầu độc lập với các vỏ khác, và lực hấp dẫn không bị vật chất của Trái Đất hấp thụ. Nếu chấp nhận hai luận điểm này — trong đó luận điểm thứ hai là một trong những tính chất đáng kinh ngạc nhất của lực hấp dẫn — thì kết luận tự nhiên là quả táo bị Trái Đất hút đúng như Newton đã giả định.
 
-![Các phần ở gần và ở xa trong lòng Trái Đất hút quả táo với các lực khác nhau F_1 > F_2](public/kvant/1971-07/figures/scan-0003.jpg)
+![Các phần ở gần và ở xa trong lòng Trái Đất hút quả táo với các lực khác nhau F_1 > F_2](/public/kvant/1971-07/figures/scan-0003.jpg)
 
 Như vậy, sự rơi của quả táo xuống Trái Đất và chuyển động của Mặt Trăng trên quỹ đạo đều do một nguyên nhân gây ra — lực hút của Trái Đất. Còn những lực nào chi phối chuyển động của các hành tinh? Các hành tinh chuyển động quanh Mặt Trời, nghĩa là lực hấp dẫn phải xuất phát từ Mặt Trời. Một sự khái quát hóa xa hơn nữa — bất kỳ hai vật nào cũng hút nhau theo cùng một định luật.
 
@@ -109,7 +109,7 @@ $$\gamma \frac{M_S}{R} = \frac{4\pi^2 R^2}{T^2}, \quad \text{hay } \frac{R^3}{T^
 
 *(Ghi chú của người dịch: bản gốc in nhầm $$\frac{R^2}{T^2} = \text{const}$$, nhưng từ đẳng thức phía trước rõ ràng suy ra $$\frac{R^3}{T^2} = \text{const}$$.)*
 
-![Hình (a) một vỏ cầu khối lượng m_1 hút vật m ở khoảng cách r và hình (b) Trái Đất gồm nhiều vỏ cầu đồng tâm hút vật m với lực F = gamma m sum m_n / r^2](public/kvant/1971-07/figures/scan-0003.jpg)
+![Hình (a) một vỏ cầu khối lượng m_1 hút vật m ở khoảng cách r và hình (b) Trái Đất gồm nhiều vỏ cầu đồng tâm hút vật m với lực F = gamma m sum m_n / r^2](/public/kvant/1971-07/figures/scan-0003.jpg)
 
 Khi Halley kết thúc câu chuyện, Wren đề nghị trao một giải thưởng cho ai chứng minh được rằng quy luật suy giảm lực hấp dẫn tỉ lệ nghịch với bình phương khoảng cách cũng đúng cho chuyển động trên quỹ đạo elip.
 
@@ -139,7 +139,7 @@ Hàng thiên niên kỷ qua, nguyên nhân của hiện tượng thủy triều 
 
 Hãy xét chuyển động của ba vật có khối lượng bằng nhau, đặt tự do chồng lên nhau (Hình 4). Giả sử tại một thời điểm nào đó, ba lực $$F_1 > F_2 > F_3$$ bắt đầu tác dụng lên các vật. Khi ấy tấm $$3$$ sẽ bị tụt lại phía sau, còn tấm $$1$$ sẽ vượt lên trước «lõi» $$2$$. Nếu nối các tấm bằng các lò xo với vật ở giữa, thì lực giãn của các lò xo sẽ cân bằng với các lực $$F_1 - F_2$$ và $$F_2 - F_3$$.
 
-![Ba tấm 1, 2, 3 xếp chồng lên nhau và nối với nhau bằng lò xo khi chịu ba lực khác nhau F_1, F_2, F_3](public/kvant/1971-07/figures/scan-0005.jpg)
+![Ba tấm 1, 2, 3 xếp chồng lên nhau và nối với nhau bằng lò xo khi chịu ba lực khác nhau F_1, F_2, F_3](/public/kvant/1971-07/figures/scan-0005.jpg)
 
 Trái Đất cùng lớp thủy quyển của nó có thể được hình dung như ba vật đang «rơi» về phía Mặt Trăng: lõi rắn và hai lớp nước — một lớp hướng về phía Mặt Trăng và một lớp nằm ở phía đối diện với Mặt Trăng. Lực từ Mặt Trăng tác dụng lên ba «vật» quy ước này là khác nhau. Hãy xét tác dụng của lực hút Mặt Trăng lên một đơn vị khối lượng Trái Đất tại điểm $$A$$ (Hình 5). Lực này bằng
 
@@ -153,7 +153,7 @@ Phần «rắn» của Trái Đất và lớp vỏ nước được liên kết 
 
 Ở hai phía đối diện nhau của Trái Đất xuất hiện hai «bướu» thủy triều. Chúng có xu hướng giữ nguyên vị trí đối với Mặt Trăng. Nếu Mặt Trăng đứng yên đối với Trái Đất và Trái Đất không tự quay quanh trục, thì lớp vỏ nước sẽ giữ nguyên hình dạng kéo dài về phía Mặt Trăng. Do sự tự quay của Trái Đất, sóng thủy triều chuyển động tương đối so với các lục địa với vận tốc $$1800\text{ km/h}$$ và hơi trễ so với chuyển động của Mặt Trăng.
 
-![Sơ đồ tác dụng lực thủy triều của Mặt Trăng lên Trái Đất với các điểm A, K, L, O, C, B, bán kính R, góc alpha và khoảng cách r xấp xỉ 60R](public/kvant/1971-07/figures/scan-0005.jpg)
+![Sơ đồ tác dụng lực thủy triều của Mặt Trăng lên Trái Đất với các điểm A, K, L, O, C, B, bán kính R, góc alpha và khoảng cách r xấp xỉ 60R](/public/kvant/1971-07/figures/scan-0005.jpg)
 
 Lực hút của Mặt Trời mạnh hơn lực hút của Mặt Trăng rất nhiều, nhưng tính không đồng nhất của lực hút Mặt Trời lại nhỏ. Vì vậy lực thủy triều của Mặt Trời $$F_S = 2\gamma\frac{M_S}{r_{SE}^3}R$$ nhỏ hơn lực thủy triều của Mặt Trăng. Khối lượng Mặt Trời lớn gấp $$27$$ triệu lần khối lượng Mặt Trăng, nhưng khoảng cách Mặt Trời — Trái Đất $$r_{SE}$$ lại lớn gấp $$389$$ lần khoảng cách $$r$$ từ Trái Đất đến Mặt Trăng. Do đó:
 
@@ -176,7 +176,7 @@ Lời giải cho nhiều bài toán tuyệt vời khác sử dụng định lu�
 
 *A. D. Bendukidze · Trang 7–10 · Nguồn: Kvant 1971, № 7 · https://www.kvant.digital/issues/1971/7/bendukidze-arhimed_i_kvadratura_parabolyi-c0489705/*
 
-![Tượng bán thân Archimedes có khắc tên Hy Lạp ΑΡΧΙΜΗΔΗΣ](public/kvant/1971-07/figures/scan-0007.jpg)
+![Tượng bán thân Archimedes có khắc tên Hy Lạp ΑΡΧΙΜΗΔΗΣ](/public/kvant/1971-07/figures/scan-0007.jpg)
 
 *Ngay từ thời cổ đại xa xưa, các nhà khoa học đã quan tâm đến việc tính diện tích. Khi đó chưa có một phương pháp chung nào. (Phương pháp chung ấy chính là phép tính tích phân.) Vì vậy khi tính diện tích một hình, người ta sử dụng các tính chất đặc thù của hình đó. Bài viết kể về cách Archimedes, dựa trên các tính chất của parabol, đã tính diện tích của một viên phân parabol.*
 
@@ -200,7 +200,7 @@ Chúng tôi sẽ giới thiệu với bạn đọc nội dung của phần thứ
 
 Nếu đường thẳng $$AB$$ tiếp xúc với parabol tại điểm $$P$$ và các dây cung $$A_1B_1, A_2B_2, A_3B_3, \dots$$ song song với tiếp tuyến đó, thì trung điểm của các dây cung — các điểm $$C_1, C_2, C_3, \dots$$ — nằm trên cùng một đường thẳng; đường thẳng này song song với trục của parabol và đi qua điểm $$P$$ (Hình 1).
 
-![Đường thẳng AB tiếp xúc với parabol tại P và các dây cung song song A_1B_1, A_2B_2, A_3B_3, A_4B_4 có trung điểm C_1, C_2, C_3, C_4 cùng nằm trên một đường thẳng song song với trục parabol đi qua P](public/kvant/1971-07/figures/scan-0008.jpg)
+![Đường thẳng AB tiếp xúc với parabol tại P và các dây cung song song A_1B_1, A_2B_2, A_3B_3, A_4B_4 có trung điểm C_1, C_2, C_3, C_4 cùng nằm trên một đường thẳng song song với trục parabol đi qua P](/public/kvant/1971-07/figures/scan-0008.jpg)
 
 Ngoài ra:
 
@@ -212,7 +212,7 @@ Bạn đọc hãy tự thử chứng minh các tính chất này của parabol.
 
 Điểm $$P$$ trên parabol mà tiếp tuyến tại đó song song với dây cung $$AB$$ được gọi là đỉnh của viên phân, còn chính dây cung $$AB$$ được gọi là đáy của viên phân. $$C$$ là trung điểm của đáy. Theo tính chất (1), đường thẳng $$PC$$ song song với trục parabol.
 
-![Viên phân parabol APB với tam giác nội tiếp APB và hình bình hành ngoại tiếp ABMN](public/kvant/1971-07/figures/scan-0008.jpg)
+![Viên phân parabol APB với tam giác nội tiếp APB và hình bình hành ngoại tiếp ABMN](/public/kvant/1971-07/figures/scan-0008.jpg)
 
 Ta nội tiếp trong viên phân tam giác $$APB$$ và ngoại tiếp quanh viên phân hình bình hành $$ABMN$$ ($$AN \parallel BM \parallel PC$$).
 
@@ -224,7 +224,7 @@ Như vậy, bằng cách tiếp tục quá trình này, ta có thể nội tiế
 
 $$PC = \frac{4}{3}ED. \qquad (2)$$
 
-![Viên phân parabol APB với D là trung điểm AC, đường thẳng DE song song PC và EF song song AC](public/kvant/1971-07/figures/scan-0009.jpg)
+![Viên phân parabol APB với D là trung điểm AC, đường thẳng DE song song PC và EF song song AC](/public/kvant/1971-07/figures/scan-0009.jpg)
 
 Thật vậy, nếu vẽ $$EF \parallel AC$$, thì theo các đẳng thức (1) ta có thể viết $$\frac{AC^2}{PC} = \frac{EF^2}{PF}$$.
 
@@ -238,7 +238,7 @@ Ta sẽ chứng minh rằng diện tích tam giác $$APB$$ lớn gấp tám lầ
 
 $$LD = 2EL. \qquad (3)$$
 
-![Các tam giác nội tiếp AEP và PKB trong hai viên phân hai bên với các đoạn phụ ED, L, G, K](public/kvant/1971-07/figures/scan-0009.jpg)
+![Các tam giác nội tiếp AEP và PKB trong hai viên phân hai bên với các đoạn phụ ED, L, G, K](/public/kvant/1971-07/figures/scan-0009.jpg)
 
 Bây giờ hãy xét hai tam giác $$ADL$$ và $$ALE$$. Hai đáy $$DL$$ và $$EL$$ của chúng nằm trên cùng một đường thẳng, và chúng có chung đỉnh $$A$$. Vì vậy, kết hợp với đẳng thức (3), ta có $$S_{\triangle ADL} = 2S_{\triangle ALE}$$.
 
@@ -250,7 +250,7 @@ Từ hai đẳng thức cuối cùng suy ra $$S_{\triangle APD} = 2S_{\triangle 
 
 Nếu ký hiệu diện tích tam giác $$APB$$ là $$s_1$$, và tổng diện tích của hai tam giác $$AEP$$ và $$PKB$$ là $$s_2$$, thì theo điều vừa chứng minh ta có $$s_1 = 4s_2$$. Trên Hình 5, các diện tích này lần lượt được tô màu cam và xanh dương.
 
-![Tam giác APB tô màu cam và hai tam giác AEP, PKB tô màu xanh dương](public/kvant/1971-07/figures/scan-0009.jpg)
+![Tam giác APB tô màu cam và hai tam giác AEP, PKB tô màu xanh dương](/public/kvant/1971-07/figures/scan-0009.jpg)
 
 **5.** Tiếp tục quá trình nội tiếp các tam giác. Ký hiệu diện tích tam giác đầu tiên là $$s_1$$, tổng diện tích các tam giác nội tiếp ở bước thứ hai là $$s_2$$, tổng diện tích bốn tam giác nội tiếp ở bước thứ ba là $$s_3$$, v.v.
 
@@ -318,7 +318,7 @@ Kết quả mà Archimedes đạt được còn đáng chú ý ở chỗ nó ch�
 
 *M. S. Livshits · Trang 11–16 · Nguồn: Kvant 1971, № 7 · https://www.kvant.digital/issues/1971/7/livshits-paradoksyi_reaktivnogo_dvizheniya-25d2a392/*
 
-![Hình minh họa tên lửa đang bay trong không gian vũ trụ](public/kvant/1971-07/figures/scan-0011.jpg)
+![Hình minh họa tên lửa đang bay trong không gian vũ trụ](/public/kvant/1971-07/figures/scan-0011.jpg)
 
 ### Công suất của động cơ tên lửa
 
@@ -408,7 +408,7 @@ Về mặt vật lý, điều này hoàn toàn rõ ràng: khi $$v = u$$, khối 
 
 Đồ thị của $$\eta'$$ có dạng như trình bày trên Hình 1.
 
-![Đồ thị hiệu suất ngoài theo định nghĩa thứ nhất eta' phụ thuộc vào R = v/u, đạt cực đại 1 tại R = 1 và giảm xuống 0,8 tại R = 2](public/kvant/1971-07/figures/scan-0014.jpg)
+![Đồ thị hiệu suất ngoài theo định nghĩa thứ nhất eta' phụ thuộc vào R = v/u, đạt cực đại 1 tại R = 1 và giảm xuống 0,8 tại R = 2](/public/kvant/1971-07/figures/scan-0014.jpg)
 
 Sự suy giảm của hiệu suất bay khi $$v > u$$ được giải thích bởi việc năng lượng do luồng khí mang đi lại xuất hiện và bắt đầu tăng lên.
 
@@ -430,7 +430,7 @@ $$\eta'' = \frac{\mu u v - \frac{\mu v^2}{2}}{\frac{\mu u^2}{2}} = 2R - R^2.$$
 
 Hãy vẽ đồ thị sự phụ thuộc của $$\eta'' = 2R - R^2 = R(2 - R)$$ vào $$R$$. Đó là một parabol cắt trục $$R$$ tại các điểm $$R = 0$$ và $$R = 2$$, đạt cực đại tại $$R = 1$$ (Hình 2). Nghĩa là cực đại của $$\eta''$$ đạt được đúng tại cùng giá trị như cực đại của $$\eta'$$ — tại $$R = 1$$ (khi đó toàn bộ cơ năng của động cơ tên lửa đều chi cho việc làm tăng động năng của tên lửa đang tiến lên phía trước, bởi khối khí phụt ra có vận tốc bằng không và không mang theo bất kỳ năng lượng nào). Từ đồ thị thấy rằng khi $$R > 2$$ ($$v > 2u$$) thì $$\eta'' < 0$$.
 
-![Đồ thị hiệu suất ngoài theo định nghĩa thứ hai eta'' = 2R - R^2 phụ thuộc vào R = v/u, cắt trục hoành tại 0 và 2, đạt cực đại 1 tại R = 1 và giảm xuống -3 tại R = 3](public/kvant/1971-07/figures/scan-0014.jpg)
+![Đồ thị hiệu suất ngoài theo định nghĩa thứ hai eta'' = 2R - R^2 phụ thuộc vào R = v/u, cắt trục hoành tại 0 và 2, đạt cực đại 1 tại R = 1 và giảm xuống -3 tại R = 3](/public/kvant/1971-07/figures/scan-0014.jpg)
 
 Chính tại đây, khi xem xét định nghĩa thứ hai về hiệu suất động cơ tên lửa, một đặc điểm quan trọng nữa của vật lý chuyển động phản lực được bộc lộ: hiệu suất của động cơ tên lửa, xét từ góc độ độ biến thiên động năng của tên lửa đang chuyển động sau khi đạt giá trị vận tốc bay $$v = 2u$$, trở nên *âm*! Lại thêm một nghịch lý nữa...
 
@@ -492,7 +492,7 @@ Sự quan tâm lớn đối với công tác của các nhà thiên văn trẻ t
 
 *A. I. Orlov · Trang 17–21 · Nguồn: Kvant 1971, № 7 · https://www.kvant.digital/issues/1971/7/orlov-printsip_dirihle-be24c12d/*
 
-![Tranh minh họa những chú thỏ trong các chuồng số 1, 2, 3 cho bài Nguyên lý Dirichlet](public/kvant/1971-07/figures/scan-0017.jpg)
+![Tranh minh họa những chú thỏ trong các chuồng số 1, 2, 3 cho bài Nguyên lý Dirichlet](/public/kvant/1971-07/figures/scan-0017.jpg)
 
 Trong hai năm 1969 và 1970, gần Smolensk đã có một trường hè vật lý — toán học hoạt động. Tại đây có 200 học sinh chuyển lên lớp 9–10 theo học. Trường do Hội đồng các nhà khoa học trẻ của Đại học Tổng hợp Quốc gia Moskva (MGU) và Tỉnh đoàn Komsomol Smolensk tổ chức. Các buổi học do sinh viên và nghiên cứu sinh của Khoa Vật lý và Khoa Cơ — Toán phụ trách. Kết quả chính là các em học sinh đã không còn sợ những bài toán lạ.
 
@@ -508,7 +508,7 @@ Khi giải các bài toán «chứng minh», người ta thường thấy rất 
 
 Ở đây «thỏ» là các học sinh, «chuồng» là số lỗi mắc phải.
 
-![Tranh minh họa đám đông nhiều gương mặt học sinh](public/kvant/1971-07/figures/scan-0018.jpg)
+![Tranh minh họa đám đông nhiều gương mặt học sinh](/public/kvant/1971-07/figures/scan-0018.jpg)
 
 Ta «nhốt» vào chuồng 0 tất cả những ai không mắc lỗi nào, vào chuồng 1 những ai mắc một lỗi, vào chuồng 2 những ai mắc hai lỗi, ..., và cứ thế cho đến chuồng 13, nơi có duy nhất Sasha Ivanov.
 
@@ -528,7 +528,7 @@ Ta coi quan hệ quen biết là một quan hệ «đối xứng» giữa ngư�
 
 **4.** Chọn tùy ý 5 người. Chứng minh rằng ít nhất hai người trong số họ có số người quen bằng nhau trong nhóm được chọn.
 
-![Hình minh họa năm chiếc chuồng đánh số 0, 1, 2, 3, 4 biểu thị số người quen](public/kvant/1971-07/figures/scan-0018.jpg)
+![Hình minh họa năm chiếc chuồng đánh số 0, 1, 2, 3, 4 biểu thị số người quen](/public/kvant/1971-07/figures/scan-0018.jpg)
 
 Dựng 5 «chuồng» 0, 1, 2, 3, 4. Cho số hiệu của «chuồng» bằng số người quen của những người «nằm» trong đó. Có thể xảy ra hai trường hợp: có một người không quen ai trong số những người còn lại, hoặc không có người như vậy. Trong trường hợp thứ nhất, trong «chuồng» 4 không có ai (nếu không thì người ở chuồng 4 và người ở chuồng 0 hẳn phải quen nhau), và 5 người được xếp vào 4 «chuồng». Trong trường hợp thứ hai, họ cũng được xếp như vậy (vì «chuồng» 0 trống). Theo nguyên lý Dirichlet, ít nhất hai người nằm trong cùng một chuồng.
 
@@ -580,7 +580,7 @@ Hãy ngoại tiếp một đường tròn quanh hình vuông nhỏ chứa từ b
 
 Bây giờ là vài bài toán mà để giải chúng, ta phải biến đổi nguyên lý Dirichlet theo lối hình học.
 
-![Hình lập phương đầy ruồi với một hình cầu bán kính r = 1/11 bắt được ba con ruồi](public/kvant/1971-07/figures/scan-0020.jpg)
+![Hình lập phương đầy ruồi với một hình cầu bán kính r = 1/11 bắt được ba con ruồi](/public/kvant/1971-07/figures/scan-0020.jpg)
 
 **14.** Một số cung của một đường tròn được tô màu đen. Tổng độ dài các cung đã tô nhỏ hơn nửa chu vi đường tròn. Chứng minh rằng tồn tại một đường kính mà cả hai đầu mút đều không bị tô màu.
 
@@ -634,7 +634,7 @@ Tác giả chưa biết khẳng định đang xét có đúng với $$n = 6, 7, 
 
 **25.** Chứng minh rằng ở bất kỳ cái cây nào cũng có thể bứt đi $$\frac{8}{15}$$ số lá của nó mà vẫn giữ lại không ít hơn $$\frac{7}{15}$$ diện tích bóng râm mà cái cây tạo ra (bỏ qua bóng của thân và cành; có thể coi số lá chia hết cho 15).
 
-![Minh họa bài toán 25: cái cây với bóng râm 1 trừ đi 8/15 số lá vẫn giữ được 7/15 bóng râm](public/kvant/1971-07/figures/scan-0020.jpg)
+![Minh họa bài toán 25: cái cây với bóng râm 1 trừ đi 8/15 số lá vẫn giữ được 7/15 bóng râm](/public/kvant/1971-07/figures/scan-0020.jpg)
 
 **26.** Chia 200 hạt dẻ cho hai mươi mốt cậu bé. Chứng minh rằng dù có chia theo cách nào đi nữa, vẫn luôn có hai cậu bé nhận được số hạt dẻ bằng nhau (có thể cùng nhận 0 hạt).
 
@@ -657,7 +657,7 @@ Hãy thử nghiên cứu những biến thể khác của trò chơi này: khi h
 
 *A. P. Savin*
 
-![Hình 1. Một trong những thế cờ có thể xuất hiện sau nước đi thứ ba (màu đen là dấu nhân và các vòng tròn đặt ở nước thứ nhất, màu đỏ ở nước thứ hai, màu xanh lam ở nước thứ ba).](public/kvant/1971-07/figures/scan-0022.jpg)
+![Hình 1. Một trong những thế cờ có thể xuất hiện sau nước đi thứ ba (màu đen là dấu nhân và các vòng tròn đặt ở nước thứ nhất, màu đỏ ở nước thứ hai, màu xanh lam ở nước thứ ba).](/public/kvant/1971-07/figures/scan-0022.jpg)
 
 **M92.** Petya dự định ở quê trọn vẹn 90 ngày nghỉ hè và tuân thủ nghiêm ngặt lịch sinh hoạt sau: cứ hai ngày một lần (tức là cách nhật) đi tắm ở hồ, cứ ba ngày một lần đi cửa hàng mua thực phẩm và cứ năm ngày một lần làm bài tập toán. (Vào ngày đầu tiên, Petya làm cả việc thứ nhất, việc thứ hai lẫn việc thứ ba và rất mệt.) Hỏi Petya sẽ có bao nhiêu ngày «dễ chịu», khi cậu cần đi tắm nhưng không phải đi cửa hàng hay làm toán? Có bao nhiêu ngày «buồn chán», khi cậu chẳng có việc gì để làm cả?
 
@@ -673,11 +673,11 @@ Hãy chứng minh rằng $$n$$ chia hết cho bốn.
 
 *L. G. Limanov*
 
-![Hình 2. Các đoạn thẳng EF và OK còn giữ lại từ hình thang đã vẽ trên bảng.](public/kvant/1971-07/figures/scan-0023.jpg)
+![Hình 2. Các đoạn thẳng EF và OK còn giữ lại từ hình thang đã vẽ trên bảng.](/public/kvant/1971-07/figures/scan-0023.jpg)
 
 **M95.** Trên bảng người ta đã vẽ một hình thang, kẻ đường trung bình $$EF$$ và hạ đường vuông góc $$OK$$ từ giao điểm $$O$$ của hai đường chéo xuống đáy lớn. Sau đó người ta xóa hình thang đi. Làm thế nào để khôi phục lại hình vẽ từ hai đoạn thẳng $$EF$$ và $$OK$$ còn sót lại (hình 2)?
 
-![Hình 3. Vật nặng khối lượng m gắn vào thanh chiều dài l nối khớp với trục quay thẳng đứng có tốc độ góc ω.](public/kvant/1971-07/figures/scan-0023.jpg)
+![Hình 3. Vật nặng khối lượng m gắn vào thanh chiều dài l nối khớp với trục quay thẳng đứng có tốc độ góc ω.](/public/kvant/1971-07/figures/scan-0023.jpg)
 
 **Ф103.** Từ một khẩu pháo, người ta bắn hai loạt đạn với nòng pháo nghiêng các góc $$30^\circ$$ và $$40^\circ$$ so với phương ngang. Trong trường hợp nào các viên đạn sẽ rơi chụm hơn, nếu sự phân tán là do ngắm bắn không chính xác chứ không phải do độ lệch của vận tốc ban đầu của các viên đạn? Coi sức cản của không khí là không đáng kể.
 
@@ -693,7 +693,7 @@ Hãy chứng minh rằng $$n$$ chia hết cho bốn.
 
 *V. P. Kazantsev*
 
-![Hình 4. Sơ đồ mạch điện có vôn kế mắc song song với điện trở R = 300 kΩ để đo hiệu điện thế.](public/kvant/1971-07/figures/scan-0023.jpg)
+![Hình 4. Sơ đồ mạch điện có vôn kế mắc song song với điện trở R = 300 kΩ để đo hiệu điện thế.](/public/kvant/1971-07/figures/scan-0023.jpg)
 
 **Ф107.** Trong mạch điện vẽ ở hình 4, một vôn kế đo độ giảm thế trên điện trở $$R = 300\text{ k}\Omega$$. Điện trở của vôn kế phải bằng bao nhiêu để số chỉ của nó sai lệch không quá $$2\%$$ so với giá trị thực $$U_R$$?
 
@@ -701,7 +701,7 @@ Hãy chứng minh rằng $$n$$ chia hết cho bốn.
 
 *Mục: Kho bài toán của Kvant · Kvant 1971, Số 7, tr. 24–40 · Nguồn: [kvant.digital](https://www.kvant.digital/issues/1971/7/resheniya-144ae3fc/)*
 
-![Minh họa mở đầu mục Lời giải: cậu bé cầm ngọn nến đứng trước gương phẳng và tấm kính.](public/kvant/1971-07/figures/scan-0024.jpg)
+![Minh họa mở đầu mục Lời giải: cậu bé cầm ngọn nến đứng trước gương phẳng và tấm kính.](/public/kvant/1971-07/figures/scan-0024.jpg)
 
 Trong số báo này chúng tôi đăng lời giải các bài toán **M39–M49**.
 
@@ -757,7 +757,7 @@ Có thể hình dung lời giải này một cách trực quan hơn như sau. Ta
 
 \*) Khái niệm phép biến đổi ngược đã được thảo luận trong bài viết của A. N. Kolmogorov «Hàm số là gì?» (*Kvant*, số 1, 1970).
 
-![Hình 1. Họ các đường hypebol x² − 3xy + y² = c trên mặt phẳng tọa độ; các tứ giác màu trắng ở nửa mặt phẳng trên chuyển sang nhau qua các phép biến đổi T và T⁻¹.](public/kvant/1971-07/figures/scan-0026.jpg)
+![Hình 1. Họ các đường hypebol x² − 3xy + y² = c trên mặt phẳng tọa độ; các tứ giác màu trắng ở nửa mặt phẳng trên chuyển sang nhau qua các phép biến đổi T và T⁻¹.](/public/kvant/1971-07/figures/scan-0026.jpg)
 
 2) Biến mỗi điểm có tọa độ nguyên thành một điểm có tọa độ nguyên.
 
@@ -841,7 +841,7 @@ Mỗi số hạng dạng $$C_{k+m}^k C_{n-m}^k$$ (với $$m = 0, 1, 2, \dots, n-
 
 \*) Xem bài viết của N. Ya. Vilenkin «Tổ hợp» (*Kvant*, số 1, 1971).
 
-![Hình 2. Trong số m+k+1 phần tử, trước hết chọn một phần tử (sao cho bên trái và bên phải nó có ít nhất k phần tử), kẻ một vạch xuyên qua nó, rồi ở bên trái vạch và bên phải vạch mỗi bên chọn k phần tử. Trong hình vẽ, m = 9, k = 3, m+k+1 = 13.](public/kvant/1971-07/figures/scan-0028.jpg)
+![Hình 2. Trong số m+k+1 phần tử, trước hết chọn một phần tử (sao cho bên trái và bên phải nó có ít nhất k phần tử), kẻ một vạch xuyên qua nó, rồi ở bên trái vạch và bên phải vạch mỗi bên chọn k phần tử. Trong hình vẽ, m = 9, k = 3, m+k+1 = 13.](/public/kvant/1971-07/figures/scan-0028.jpg)
 
 Bây giờ không khó để chứng minh rằng
 
@@ -863,7 +863,7 @@ Nếu con đường lập luận trên tỏ ra khó khăn đối với bạn, v�
 
 *Cho một đường tròn, đường kính $$AB$$ của nó và một điểm $$C$$ trên đường kính này. Hãy dựng trên đường tròn hai điểm $$X$$ và $$Y$$ đối xứng nhau qua đường kính $$AB$$ sao cho đường thẳng $$YC$$ vuông góc với đường thẳng $$XA$$.*
 
-![Hình 3. Dựng hai điểm X và Y đối xứng qua AB sao cho YC vuông góc với XA.](public/kvant/1971-07/figures/scan-0028.jpg)
+![Hình 3. Dựng hai điểm X và Y đối xứng qua AB sao cho YC vuông góc với XA.](/public/kvant/1971-07/figures/scan-0028.jpg)
 
 Gọi $$K$$ là giao điểm của hai đoạn thẳng $$XY$$ và $$AB$$; theo giả thiết $$XY \perp AB$$ và $$XK = KY$$. Với mọi điểm $$X$$ trên đường tròn, $$\angle AXB = 90^\circ$$. Vì vậy yêu cầu $$YC \perp AX$$ tương đương với mỗi điều kiện sau:
 
@@ -897,7 +897,7 @@ $$72\,727\,262\,626 + 62\,626\,272\,727 = 135\,353\,535\,353.$$
 
 **Đáp số:** $$n^2 - n + 1$$.
 
-![Hình 4. Tô màu các tam giác nhỏ kiểu bàn cờ và một chuỗi có độ dài lớn nhất.](public/kvant/1971-07/figures/scan-0029.jpg)
+![Hình 4. Tô màu các tam giác nhỏ kiểu bàn cờ và một chuỗi có độ dài lớn nhất.](/public/kvant/1971-07/figures/scan-0029.jpg)
 
 Để chứng minh, như thường thấy trong các kì thi olympiad, chỉ cần làm một bước bất ngờ: tô màu các tam giác nhỏ kiểu bàn cờ như trên hình vẽ. Phần còn lại rất đơn giản. Trong toàn bộ tam giác lớn, số tam giác đỏ nhiều hơn số tam giác vàng là $$n$$ (trong mỗi hàng ngang số tam giác đỏ nhiều hơn số tam giác vàng đúng 1), còn trong một chuỗi hai màu phải luân phiên nhau, nên số tam giác đỏ chỉ có thể nhiều hơn số tam giác vàng tối đa là 1.
 
@@ -939,7 +939,7 @@ Như vậy, để chứng minh khẳng định của bài toán cho một tích 
 
 **Đáp số:** hai, một hoặc không có cạnh nào.
 
-![Hình 5. Trường hợp AB = CD ≥ max{AC, BD} là không thể, vì AB + CD < AE + EB + CE + ED = AC + BD.](public/kvant/1971-07/figures/scan-0031.jpg)
+![Hình 5. Trường hợp AB = CD ≥ max{AC, BD} là không thể, vì AB + CD < AE + EB + CE + ED = AC + BD.](/public/kvant/1971-07/figures/scan-0031.jpg)
 
 Ví dụ cho mỗi trường hợp này rất dễ dựng. Không tồn tại đa giác nào có từ ba cạnh trở lên bằng đường chéo lớn nhất, bởi vì hai cạnh bằng đường chéo lớn nhất bắt buộc phải có chung đỉnh (hình 5), mà ba cạnh đôi một có chung đỉnh thì chỉ có thể là của một tam giác, song tam giác lại không có đường chéo nào.
 
@@ -947,7 +947,7 @@ Ví dụ cho mỗi trường hợp này rất dễ dựng. Không tồn tại đ
 
 *Từ các chữ số 1 và 2 người ta lập ra năm số có $$n$$ chữ số sao cho cứ hai số bất kì thì trùng nhau ở đúng $$m$$ hàng, nhưng không có hàng nào cả năm số đều trùng nhau. Chứng minh rằng $$\frac{2}{5} \le \frac{m}{n} \le \frac{3}{5}$$.*
 
-![Hình 6. Ví dụ về các trường hợp trong đó các bất đẳng thức nêu trong đề bài đạt dấu bằng. Một trong hai màu (chẳng hạn trắng) ứng với chữ số 1, màu kia (đỏ) ứng với chữ số 2.](public/kvant/1971-07/figures/scan-0031.jpg)
+![Hình 6. Ví dụ về các trường hợp trong đó các bất đẳng thức nêu trong đề bài đạt dấu bằng. Một trong hai màu (chẳng hạn trắng) ứng với chữ số 1, màu kia (đỏ) ứng với chữ số 2.](/public/kvant/1971-07/figures/scan-0031.jpg)
 
 Ta viết các số này thành từng dòng dưới nhau. Ở mỗi hàng («cột») có 5 chữ số. Từ đó có thể lập ra 10 cặp (không thứ tự). Xét trên cả $$n$$ cột sẽ có $$10n$$ cặp như vậy. Ta đếm xem trong đó có bao nhiêu cặp gồm hai chữ số giống nhau, tức là cặp $$(1, 1)$$ và $$(2, 2)$$. Trong mỗi cột số cặp như vậy hoặc là 4, hoặc là 6. Do đó tổng số các cặp như vậy không ít hơn $$4n$$ và không nhiều hơn $$6n$$. Mặt khác, số cặp như vậy đúng bằng $$10m$$, bởi khi so sánh hai số bất kì trên cả $$n$$ hàng, theo giả thiết có đúng $$m$$ cặp trùng nhau, mà tất cả các cặp chọn ra từ 5 số là 10.
 
@@ -957,7 +957,7 @@ Vậy $$4n \le 10m \le 6n$$, điều phải chứng minh (xem hình 6).
 
 *Trong tam giác nhọn $$ABC$$, đường phân giác $$AD$$, trung tuyến $$BM$$ và đường cao $$CH$$ đồng quy tại một điểm. Chứng minh rằng góc $$BAC$$ lớn hơn $$45^\circ$$.*
 
-![Hình 7. Tam giác ABC với đường phân giác AD, trung tuyến BM và đường cao CH đồng quy tại O.](public/kvant/1971-07/figures/scan-0032.jpg)
+![Hình 7. Tam giác ABC với đường phân giác AD, trung tuyến BM và đường cao CH đồng quy tại O.](/public/kvant/1971-07/figures/scan-0032.jpg)
 
 Không khó để chứng minh rằng với góc $$\angle BAC = \alpha < \frac{\pi}{2}$$ cho trước, tồn tại duy nhất (sai khác phép đồng dạng) một tam giác $$ABC$$ trong đó đường cao $$CH$$, phân giác $$AD$$ và trung tuyến $$BM$$ đồng quy. Thật vậy, trên một cạnh của góc $$\angle A = \alpha$$ lấy một đoạn $$AC$$ tùy ý, hạ đường vuông góc $$CH$$ xuống cạnh kia và gọi giao điểm của nó với phân giác góc $$A$$ là $$O$$, ta tìm được điểm $$B$$ là giao điểm của cạnh thứ hai của góc với đường thẳng $$OM$$ (với $$M$$ là trung điểm đoạn $$AC$$), nhờ đó dựng được tam giác $$ABC$$ cần tìm — hiển nhiên khi cho trước $$\angle A$$ và $$AC$$ thì tam giác được xác định duy nhất. Lưu ý rằng khi đó góc $$B$$ nhọn (vì $$H$$ — chân đường cao — nằm trên cạnh $$AB$$).
 
@@ -1003,13 +1003,13 @@ Vì tại mọi điểm trong chất điện môi, mọi phương nằm trong m�
 
 *Cần bỏ đi cạnh nào của một hình lập phương bằng dây dẫn để điện trở giữa hai điểm $$A$$ và $$B$$ (hình 8) thay đổi nhiều nhất? Điện trở của tất cả các cạnh hình lập phương đều bằng nhau.*
 
-![Hình 8. Hình lập phương bằng dây dẫn với các cạnh đánh số 1–12 và các đỉnh đánh số 1–6.](public/kvant/1971-07/figures/scan-0033.jpg)
+![Hình 8. Hình lập phương bằng dây dẫn với các cạnh đánh số 1–12 và các đỉnh đánh số 1–6.](/public/kvant/1971-07/figures/scan-0033.jpg)
 
 Ta đánh số tất cả các cạnh và các đỉnh của hình lập phương. Dòng điện đi theo cạnh 1 chia nhánh tại đỉnh 1 thành hai dòng đi tiếp qua cạnh 7 và cạnh 8. Tương tự, dòng điện đi theo cạnh 2 chia thành hai dòng bằng nhau tại đỉnh 2, v.v. Qua cạnh 4 là tổng các dòng từ cạnh 7 và cạnh 12... Các cạnh 5 và 6 tương đương với cạnh 4. Điều đó có nghĩa là qua các cạnh 1, 2, 3, 4, 5 và 6 chạy dòng điện lớn gấp đôi dòng điện qua các cạnh 7, 8, 9, 10, 11 và 12. Rõ ràng điện trở của mạch sẽ thay đổi nhiều nhất nếu ta loại bỏ khỏi mạch đoạn dây dẫn có dòng điện lớn nhất đi qua. Vậy từ hình lập phương dây dẫn cần bỏ đi một trong các cạnh 1, 2, 3, 4, 5 hoặc 6.
 
 Bạn hãy tự kiểm chứng điều này bằng cách tính điện trở của các mạch tương ứng.
 
-![Hình 9. Sơ đồ mạch tương đương khi nối các đỉnh đẳng thế 1, 2, 3 với nhau và 4, 5, 6 với nhau.](public/kvant/1971-07/figures/scan-0034.jpg)
+![Hình 9. Sơ đồ mạch tương đương khi nối các đỉnh đẳng thế 1, 2, 3 với nhau và 4, 5, 6 với nhau.](/public/kvant/1971-07/figures/scan-0034.jpg)
 
 Vài lời khuyên. Không khó để tính điện trở của hình lập phương giữa hai đỉnh $$A$$ và $$B$$. Để làm việc đó chỉ cần nhận xét rằng do tính đối xứng, các đỉnh 1, 2 và 3 có cùng điện thế. Do đó điện trở mạch không đổi nếu ta nối chúng lại với nhau. Đương nhiên, các đỉnh 4, 5 và 6 cũng có cùng điện thế và ta cũng có thể nối chúng lại. Sau đó ta thu được mạch nối tiếp – song song như hình 9 rất dễ tính. Nếu lấy điện trở một cạnh bằng $$1\,\Omega$$ thì điện trở cả mạch là $$\frac{5}{6}\,\Omega$$. Cũng không khó để tìm điện trở mạch khi bỏ đi một trong các cạnh 1, 2, 3, 4, 5 hoặc 6. Ở đây cũng có thể tìm các điểm đẳng thế để nối lại thành mạch nối tiếp – song song. Nhưng trước khi tìm điện trở mạch sau khi bỏ đi một trong các cạnh 7, 8, 9, 10, 11 hoặc 12, hãy đọc kĩ bài viết của A. R. Zilberman «Biến đổi mạch điện» trong *Kvant* số 3 năm 1971. Bạn sẽ cần đến phương pháp trình bày trong bài viết đó.
 
@@ -1019,13 +1019,13 @@ Vài lời khuyên. Không khó để tính điện trở của hình lập phư
 
 Vẽ đường đi của một vài tia sáng, không khó để thấy rằng sau khi đặt bản thủy tinh song song vào giữa ngọn nến và gương, ảnh của ngọn nến sẽ *tiến lại gần gương hơn* (hình 10). Các đường màu xanh lam chỉ đường đi tia sáng khi không có bản kính, màu đỏ — khi có bản kính.
 
-![Hình 10. Đường đi tia sáng khi không có bản thủy tinh (màu xanh lam) và khi có bản thủy tinh hai mặt song song đặt giữa nến và gương phẳng (màu đỏ).](public/kvant/1971-07/figures/scan-0034.jpg)
+![Hình 10. Đường đi tia sáng khi không có bản thủy tinh (màu xanh lam) và khi có bản thủy tinh hai mặt song song đặt giữa nến và gương phẳng (màu đỏ).](/public/kvant/1971-07/figures/scan-0034.jpg)
 
 ### Ф61
 
 *Một khối lập phương trượt không ma sát trên mặt sàn nằm ngang nhẵn, va chạm bằng một trong các mặt bên của nó vào một bức tường thẳng đứng. Hệ số ma sát giữa khối lập phương và tường là $$k$$. Hỏi khối lập phương sẽ bật ra dưới góc bao nhiêu so với tường, nếu trước khi va chạm nó chuyển động theo phương hợp với tường góc $$\alpha$$?*
 
-![Hình 11. Phân tích lực và vận tốc khi khối lập phương va chạm vào tường đứng có ma sát.](public/kvant/1971-07/figures/scan-0034.jpg)
+![Hình 11. Phân tích lực và vận tốc khi khối lập phương va chạm vào tường đứng có ma sát.](/public/kvant/1971-07/figures/scan-0034.jpg)
 
 Khi va chạm vào tường, có hai lực tác dụng lên khối lập phương: phản lực pháp tuyến $$N$$ của tường và lực ma sát $$F_{\text{ms}}$$ (hình 11). Ta phân tích vận tốc của khối lập phương trước và sau va chạm thành các thành phần song song với hai lực này. Các vận tốc $$v_1 = v\sin\alpha$$ và $$u_1$$ vuông góc với tường, còn các vận tốc $$v_2 = v\cos\alpha$$ và $$u_2$$ song song với tường. Theo phương vuông góc với tường, giữa khối lập phương và tường xảy ra va chạm hoàn toàn đàn hồi như thường lệ, do đó thành phần vận tốc vuông góc với tường đổi chiều: $$u_1 = -v_1 = -v\sin\alpha$$. Điều đó có nghĩa là thành phần động lượng vuông góc với tường thay đổi một lượng $$2mv\sin\alpha$$ ($$\lvert u_1 - v_1 \rvert = 2v\sin\alpha$$, với $$m$$ là khối lượng khối lập phương).
 
@@ -1067,9 +1067,9 @@ $$\beta = \begin{cases} \operatorname{arctg}\left(\dfrac{\operatorname{tg}\alpha
 
 *Một sợi dây mảnh không dãn gồm hai phần. Khối lượng trên một đơn vị chiều dài của phần thứ nhất là $$\rho_1$$, của phần thứ hai là $$\rho_2$$. Sợi dây quấn quanh một chiếc vòng rất nhẹ bán kính $$R$$ có khối lượng không đáng kể so với khối lượng phần dây quấn quanh nó, hai đầu dây gắn cố định vào sàn (hình 12). Trên đoạn dây có mật độ dài $$\rho_1$$, vòng lăn với vận tốc $$v_1$$. Hỏi vòng sẽ lăn với vận tốc bao nhiêu trên đoạn dây thứ hai?*
 
-![Hình 12. Vòng nhẹ bán kính R lăn trên sợi dây hai phần có mật độ dài ρ₁ và ρ₂.](public/kvant/1971-07/figures/scan-0036.jpg)
+![Hình 12. Vòng nhẹ bán kính R lăn trên sợi dây hai phần có mật độ dài ρ₁ và ρ₂.](/public/kvant/1971-07/figures/scan-0036.jpg)
 
-![Hình 13. Tâm quay tức thời O và vận tốc của hai điểm đối xứng qua đường kính A và B trên vòng.](public/kvant/1971-07/figures/scan-0036.jpg)
+![Hình 13. Tâm quay tức thời O và vận tốc của hai điểm đối xứng qua đường kính A và B trên vòng.](/public/kvant/1971-07/figures/scan-0036.jpg)
 
 Khi vòng chuyển từ đoạn dây này sang đoạn dây kia, thế năng của dây thay đổi. Thật vậy, khi vòng chuyển động trên đoạn dây có mật độ dài $$\rho_1$$, thế năng của vòng dây là $$m_1 g R = \rho_1 2\pi R g R = 2\pi \rho_1 R^2 g$$ (khối tâm của vòng nằm tại tâm nó). Còn khi vòng chuyển động trên đoạn dây có mật độ dài $$\rho_2$$, thế năng là $$m_2 g R = 2\pi \rho_2 R^2 g$$. Động năng của vòng dây cũng thay đổi tương ứng. Vì không có tổn hao năng lượng, ta có thể dùng định luật bảo toàn năng lượng.
 
@@ -1089,9 +1089,9 @@ từ đây
 
 $$v_2 = \sqrt{\frac{m_1}{m_2} v_1^2 + gR\left(\frac{m_1}{m_2} - 1\right)} = \sqrt{\frac{\rho_1}{\rho_2} v_1^2 + gR\left(\frac{\rho_1}{\rho_2} - 1\right)}.$$
 
-![Hình 14. Chuyển động của vòng khi ρ₁ > ρ₂ và v₁ = 0.](public/kvant/1971-07/figures/scan-0037.jpg)
+![Hình 14. Chuyển động của vòng khi ρ₁ > ρ₂ và v₁ = 0.](/public/kvant/1971-07/figures/scan-0037.jpg)
 
-![Hình 15. Khi ρ₁ < ρ₂ và vận tốc ban đầu đủ nhỏ, vòng dừng lại rồi lăn ngược.](public/kvant/1971-07/figures/scan-0037.jpg)
+![Hình 15. Khi ρ₁ < ρ₂ và vận tốc ban đầu đủ nhỏ, vòng dừng lại rồi lăn ngược.](/public/kvant/1971-07/figures/scan-0037.jpg)
 
 Hãy xem ta đã thu được kết quả gì. Nếu $$\rho_1 > \rho_2$$ thì $$\frac{\rho_1}{\rho_2} - 1 > 0$$ và biểu thức dưới căn luôn dương với mọi $$v_1$$, kể cả $$v_1 = 0$$. Đáp số khi $$v_1 = 0$$ có ý nghĩa như sau: nếu vòng đứng ở vị trí như hình 14 và vì lí do ngẫu nhiên bắt đầu dịch sang phải với vận tốc nhỏ vô cùng, thì khi đoạn dây đỏ rời khỏi vòng và đoạn dây xanh quấn hết vào vòng, vận tốc của vòng sẽ là $$v_2 = \sqrt{gR\left(\frac{\rho_1}{\rho_2} - 1\right)}$$.
 
@@ -1103,7 +1103,7 @@ Lời giải đúng được gửi về từ *V. Yakir* (Kishinev), *A. Vlasov* 
 
 *Để không bị trượt ngã trên một con dốc đóng băng, người ta thường chạy xuống dốc. Vì sao việc đó là hợp lí?*
 
-![Hình 16. Các lực tác dụng lên người trên dốc băng: a) đứng yên khi ma sát lớn; b) trượt không ma sát; c) chạy xuống dốc khi ma sát nhỏ.](public/kvant/1971-07/figures/scan-0038.jpg)
+![Hình 16. Các lực tác dụng lên người trên dốc băng: a) đứng yên khi ma sát lớn; b) trượt không ma sát; c) chạy xuống dốc khi ma sát nhỏ.](/public/kvant/1971-07/figures/scan-0038.jpg)
 
 Trên con dốc, người chịu tác dụng của hai lực: trọng lực $$\vec{F}_{\text{t}} = m\vec{g}$$ và lực $$\vec{F}_{\text{p}}$$ bằng tổng lực ma sát $$\vec{F}_{\text{ms}}$$ và phản lực pháp tuyến $$\vec{N}$$ của dốc (hình 16, a).
 
@@ -1123,7 +1123,7 @@ Như vậy, người có thể giữ thăng bằng nếu chạy xuống với gi
 
 *Với một quả cầu bằng gỗ và một bình cao đựng nước, người ta tiến hành bốn thí nghiệm: ở thí nghiệm thứ nhất chúng được cân khi quả cầu đang nổi trong bình (hình 17, a); ở thí nghiệm thứ hai quả cầu được buộc xuống đáy bình khi cân (hình 17, b); ở thí nghiệm thứ ba nó được giữ chìm trong bình bằng một thanh mảnh (hình 17, c); và cuối cùng, ở thí nghiệm thứ tư quả cầu đang nổi lên trong khi cân (hình 17, d). Trong thí nghiệm nào khối lượng quả cân dùng để cân bằng bình và quả cầu là lớn nhất?*
 
-![Hình 17. Bốn thí nghiệm cân bình nước và quả cầu gỗ: a) nổi tự do; b) buộc xuống đáy; c) ấn giữ bằng thanh mảnh; d) đang nổi lên.](public/kvant/1971-07/figures/scan-0038.jpg)
+![Hình 17. Bốn thí nghiệm cân bình nước và quả cầu gỗ: a) nổi tự do; b) buộc xuống đáy; c) ấn giữ bằng thanh mảnh; d) đang nổi lên.](/public/kvant/1971-07/figures/scan-0038.jpg)
 
 Ở thí nghiệm thứ nhất và thứ hai, đáp số là hiển nhiên: khối lượng quả cân phải bằng tổng khối lượng bình, nước và quả cầu. Ở thí nghiệm thứ hai mực nước cao hơn thí nghiệm thứ nhất nên áp lực nước lên đáy bình lớn hơn, nhưng bù lại đáy bình chịu một lực kéo hướng lên trên do quả cầu tác dụng qua sợi dây.
 
@@ -1141,7 +1141,7 @@ Chúng tôi nhận được rất nhiều thư giải bài toán này, nhưng ch
 
 *Hai bản của một tụ điện phẳng được tích điện tới điện thế $$+\varphi$$ và $$-\varphi$$ so với đất. Điện dung của tụ tạo bởi hai bản là $$C$$, còn điện dung của tụ tạo bởi mỗi bản với đất là $$C_1$$. Hỏi cường độ điện trường giữa hai bản sẽ thay đổi bao nhiêu lần nếu nối đất một trong hai bản?*
 
-![Hình 18 và 19. Sơ đồ mạch tương đương trước khi nối đất (trái) và sau khi nối đất bản I (phải).](public/kvant/1971-07/figures/scan-0040.jpg)
+![Hình 18 và 19. Sơ đồ mạch tương đương trước khi nối đất (trái) và sau khi nối đất bản I (phải).](/public/kvant/1971-07/figures/scan-0040.jpg)
 
 Ta vẽ sơ đồ mạch tương đương (hình 18). Vì hiệu điện thế giữa hai bản tụ điện dung $$C$$ bằng $$2\varphi$$, nên điện tích trên mỗi bản là
 
@@ -1191,7 +1191,7 @@ Các bài toán về trắc quang thường gây nhiều khó khăn cho thí sin
 
 Và độ rọi là gì? Như đã biết, đó là tỉ số giữa quang thông và diện tích bề mặt mà nó chiếu vào; nếu ánh sáng phát ra từ điểm $$O$$ (hình 1) và truyền đều về mọi phía, thì chẳng hạn, hai mặt nhỏ $$P_1$$ và $$P_2$$ nhìn thấy từ điểm $$O$$ dưới những góc khối bằng nhau sẽ nhận được những quang thông bằng nhau. Còn diện tích của chúng lại tỉ lệ với bình phương khoảng cách từ điểm $$O$$. Cần lưu ý rằng lập luận này đúng đối với một nguồn sáng điểm phát sáng đẳng hướng theo mọi phương, tức là vào bất kì hai góc khối bằng nhau nào cũng phát ra các quang thông bằng nhau.
 
-![Hình 1. Quang thông phát ra từ nguồn điểm O chiếu vào hai diện tích P₁ và P₂ nằm trong hai góc khối bằng nhau.](public/kvant/1971-07/figures/scan-0041.jpg)
+![Hình 1. Quang thông phát ra từ nguồn điểm O chiếu vào hai diện tích P₁ và P₂ nằm trong hai góc khối bằng nhau.](/public/kvant/1971-07/figures/scan-0041.jpg)
 
 Nếu nguồn sáng có những tính chất như vậy thì định luật bình phương nghịch đảo đơn giản là biểu hiện cụ thể của định luật bảo toàn năng lượng: do tính truyền thẳng của ánh sáng, cùng một năng lượng (cùng một quang thông) sẽ rơi lên một diện tích chắn một góc khối đã cho, không phụ thuộc vào việc diện tích đó cách nguồn sáng bao xa.
 
@@ -1199,13 +1199,13 @@ Vì vậy, đặc trưng đầy đủ của một nguồn sáng điểm là *cư
 
 Đáng tiếc là nhiều người thường cho rằng hiển nhiên cường độ sáng của ảnh luôn bằng cường độ sáng của nguồn. Có thật như vậy không? Hoàn toàn không phải lúc nào cũng đúng. Ở đây ta chưa nói đến sự hấp thụ và tán xạ ánh sáng của thấu kính và gương; ta sẽ bỏ qua các tổn hao đó. Có những nguyên nhân khác gây ra sự khác biệt giữa cường độ sáng của nguồn và ảnh của nó.
 
-![Hình 2. Nguồn sáng và ảnh của nó trong gương phẳng chiếu sáng điểm A, nhưng ảnh không chiếu sáng được điểm B.](public/kvant/1971-07/figures/scan-0042.jpg)
+![Hình 2. Nguồn sáng và ảnh của nó trong gương phẳng chiếu sáng điểm A, nhưng ảnh không chiếu sáng được điểm B.](/public/kvant/1971-07/figures/scan-0042.jpg)
 
 Thứ nhất, ảnh hầu như không bao giờ phát sáng đều theo mọi phương; điều này liên quan đặc biệt đến kích thước hữu hạn của thấu kính và gương. Chẳng hạn, gương phẳng không làm thay đổi cường độ sáng: cường độ sáng của ảnh bằng cường độ sáng của nguồn. Tuy nhiên cần lưu ý rằng ảnh không phát sáng theo mọi hướng. Thật vậy, điểm $$A$$ (hình 2) được chiếu sáng bởi cả bóng đèn lẫn ảnh của nó trong gương, còn điểm $$B$$ thì ảnh không thể chiếu sáng được. Cường độ sáng của ảnh theo hướng đó bằng không.
 
 Xét một ví dụ khác. Nguồn sáng $$O$$ chiếu sáng màn $$P$$ qua một thấu kính phân kì $$L$$ (hình 3). Ảnh $$O'$$ của nguồn nằm gần màn hơn so với nguồn; nếu ảnh có cùng cường độ sáng như nguồn thì màn phải sáng hơn khi không có thấu kính. Thế nhưng việc xét trực tiếp quang thông cho kết quả gì?
 
-![Hình 3. Nguồn sáng O chiếu màn P qua thấu kính phân kì L.](public/kvant/1971-07/figures/scan-0042.jpg)
+![Hình 3. Nguồn sáng O chiếu màn P qua thấu kính phân kì L.](/public/kvant/1971-07/figures/scan-0042.jpg)
 
 Khi không có thấu kính, toàn bộ ánh sáng đi trong hình nón $$AOB$$ đều chiếu lên màn. Khi có thấu kính, một phần ánh sáng đó đi ra ngoài màn, nên độ rọi của màn phải *giảm xuống*.
 
@@ -1219,7 +1219,7 @@ $$E_1 = \frac{I_1}{(O'C)^2} = \frac{E_0 (O'L)^2 (OC)^2}{(OL)^2 (O'C)^2} < E_0.$$
 
 *Tỉ số giữa cường độ sáng của ảnh và của nguồn luôn bằng tỉ số bình phương khoảng cách từ chúng đến phần tử quang học tạo ảnh.* Ta hãy chứng minh điều này, chẳng hạn, cho ảnh tạo bởi gương cầu lõm.
 
-![Hình 4. Nguồn sáng O và ảnh O' của nó trong gương cầu lõm AB, chiếu sáng hai mặt nhỏ P và P₁.](public/kvant/1971-07/figures/scan-0042.jpg)
+![Hình 4. Nguồn sáng O và ảnh O' của nó trong gương cầu lõm AB, chiếu sáng hai mặt nhỏ P và P₁.](/public/kvant/1971-07/figures/scan-0042.jpg)
 
 Gọi $$O$$ là nguồn sáng, $$O'$$ là ảnh của nó trong gương $$AB$$ (hình 4). Khi đó quang thông do nguồn phát ra trong hình nón $$AOB$$, sau khi phản xạ khỏi gương và đi qua điểm $$O'$$, tỏa ra trong hình nón $$A'O'B'$$ có độ lớn bằng $$AO'B$$. (Độ lớn của hình nón dĩ nhiên hiểu là góc khối tương ứng.)
 
@@ -1255,7 +1255,7 @@ Vì sao lại phải nói kèm điều kiện «nguồn sáng thực»? Hãy ki�
 
 \*) Lưu ý rằng khi giải bài toán ta đã coi một số khoảng cách là bằng nhau, chẳng hạn $$OA, OB, OC$$ và $$OD$$, dĩ nhiên chúng không bằng nhau chính xác. Hiệu giữa chúng có thể coi là nhỏ nếu so với chúng thì các khoảng cách $$AC, CD$$, v.v. là nhỏ.
 
-![Hình 5. Hệ gồm thấu kính hội tụ L₁ và thấu kính phân kì L₂ có cùng độ lớn tiêu cự F.](public/kvant/1971-07/figures/scan-0044.jpg)
+![Hình 5. Hệ gồm thấu kính hội tụ L₁ và thấu kính phân kì L₂ có cùng độ lớn tiêu cự F.](/public/kvant/1971-07/figures/scan-0044.jpg)
 
 Chúng tôi dành lại cho bạn đọc tự kiểm chứng rằng ảnh $$O''$$ cũng có đúng cường độ sáng như vậy.
 
@@ -1277,7 +1277,7 @@ Nói chung bao giờ cũng có thể thay thế nhiều thấu kính bằng mộ
 
 *Kvant 1971, Số 7, tr. 44 · Nguồn: [kvant.digital](https://www.kvant.digital/issues/1971/7/obmanyi_zreniya-fff0c02d/)*
 
-![Hình minh họa Ảo giác thị giác: hai đoạn thẳng vuông góc bằng nhau và hai hình vuông kẻ sọc dọc và sọc ngang bằng nhau.](public/kvant/1971-07/figures/scan-0044.jpg)
+![Hình minh họa Ảo giác thị giác: hai đoạn thẳng vuông góc bằng nhau và hai hình vuông kẻ sọc dọc và sọc ngang bằng nhau.](/public/kvant/1971-07/figures/scan-0044.jpg)
 
 Hãy nhìn vào hình bên trái, nơi có hai đoạn thẳng — một nằm ngang và một thẳng đứng. Chắc hẳn bạn cảm thấy đoạn thẳng đứng dài hơn đoạn nằm ngang ít nhất $$\frac{1}{3}$$, trong khi thực ra chúng hoàn toàn bằng nhau.
 
@@ -1367,7 +1367,7 @@ $$V = \frac{1}{3} \cdot \frac{c^2\sin 2\alpha}{4} \cdot \frac{c}{2}\operatorname
 
 **Đáp số:** $$V = \frac{1}{24} c^3 \sin 2\alpha \operatorname{tg}\varphi$$.
 
-![Hình minh họa bài 4 đề thi MTI: hình chóp D.ABC có đáy là tam giác vuông ABC nội tiếp đường tròn tâm O.](public/kvant/1971-07/figures/scan-0046.jpg)
+![Hình minh họa bài 4 đề thi MTI: hình chóp D.ABC có đáy là tam giác vuông ABC nội tiếp đường tròn tâm O.](/public/kvant/1971-07/figures/scan-0046.jpg)
 
 Trong bài toán không khó này, một số thí sinh gặp lúng túng khi vẽ hình (biểu diễn sai vị trí đường cao).
 
@@ -1845,7 +1845,7 @@ Cuối buổi họp, đại diện các giáo viên, thư kí khoa học ban Tru
 
 *A. V. Altykis · Mục: Góc của nhà sưu tập · Kvant 1971, Số 7, tr. 60–61 · Nguồn: [kvant.digital](https://www.kvant.digital/issues/1971/7/altyikis-marki_posvyaschennyie_marii_i_peru_kyuri-d90419a7/)*
 
-![Các con tem bưu chính kỉ niệm Marie và Pierre Curie của Pháp và Ba Lan (trang 60).](public/kvant/1971-07/figures/scan-0060.jpg)
+![Các con tem bưu chính kỉ niệm Marie và Pierre Curie của Pháp và Ba Lan (trang 60).](/public/kvant/1971-07/figures/scan-0060.jpg)
 
 Marie Skłodowska-Curie (1867–1934) sinh ra tại Warszawa. Năm 1883 *(trên bản in gốc tr. 60 bị lỗi in là «1833»)*, bà tốt nghiệp trung học phổ thông với huy chương vàng nhưng không thể theo học bậc đại học ở Ba Lan. Sau nhiều khó khăn, bà mới vào được Đại học Paris năm 1891.
 
@@ -1861,7 +1861,7 @@ Con tem đầu tiên in chân dung Marie Curie phát hành năm 1935 tại Thổ
 
 Con tem in chân dung Marie và Pierre Curie cũng được Công quốc Monaco phát hành năm 1938. Chân dung Marie Curie còn xuất hiện trên tem của Suriname (phát hành năm 1950). Nhiều con tem kỉ niệm Marie Curie đã ra đời tại quê hương bà — Ba Lan. Những con tem đầu tiên trong số đó in chân dung Marie Curie (năm 1947) được giới thiệu trong ảnh (con tem màu xanh lam cũng nằm trong tờ blốc kỉ niệm các danh nhân văn hóa Ba Lan). Các con tem mang chân dung Marie Curie còn được Ba Lan phát hành vào các năm 1951, 1963 và 1967 (hai con tem sau được in trên ảnh). Ngoài ra, năm 1955 và 1967, Ba Lan đã phát hành tem in tượng đài Marie Curie tại Warszawa và tem kỉ niệm việc bà được trao giải Nobel năm 1903 và 1911.
 
-![Các con tem bưu chính kỉ niệm Marie và Pierre Curie của Pháp, CHDC Đức, Liên Xô, Bulgaria và Thụy Điển (trang 61).](public/kvant/1971-07/figures/scan-0061.jpg)
+![Các con tem bưu chính kỉ niệm Marie và Pierre Curie của Pháp, CHDC Đức, Liên Xô, Bulgaria và Thụy Điển (trang 61).](/public/kvant/1971-07/figures/scan-0061.jpg)
 
 Trên ảnh cũng có các con tem in chân dung Marie Curie phát hành ở Pháp và CHDC Đức năm 1967 nhân kỉ niệm 100 năm ngày sinh của bà.
 
@@ -1901,7 +1901,7 @@ Cuốn sách được viết bằng ngôn ngữ sinh động và giàu sức bi�
 
 \*) V. I. Levantovsky. *Cơ học chuyển động vũ trụ trình bày sơ cấp*. M., Nxb. *Nauka*, 1970. Số lượng in 15 000 bản.
 
-![Bìa cuốn sách «Cơ học chuyển động vũ trụ trình bày sơ cấp» của V. I. Levantovsky.](public/kvant/1971-07/figures/scan-0062.jpg)
+![Bìa cuốn sách «Cơ học chuyển động vũ trụ trình bày sơ cấp» của V. I. Levantovsky.](/public/kvant/1971-07/figures/scan-0062.jpg)
 
 ## Đáp số, chỉ dẫn, lời giải {#bai-16}
 
@@ -2031,4 +2031,4 @@ Nếu Kolya mua một cái kẹo thì còn thừa một kôpếch, còn nếu c�
 
 Trước mắt bạn là bản đồ một thành phố. Liệu có thể vạch ra một lộ trình đi dạo sao cho đi qua mỗi cây cầu đúng một lần hay không?
 
-![Bản đồ thành phố với các khu đất A, B, C, D, E, F, G, H nối với nhau bởi các cây cầu (bìa 4).](public/kvant/1971-07/figures/scan-0064_b.jpg)
+![Bản đồ thành phố với các khu đất A, B, C, D, E, F, G, H nối với nhau bởi các cây cầu (bìa 4).](/public/kvant/1971-07/figures/scan-0064_b.jpg)

@@ -94,7 +94,7 @@ Cũng cần nhắc lại rằng góc quay $$\varphi$$ được đo bằng rađia
 
 Tuy nhiên, việc mô tả chuyển động quay sẽ chưa đầy đủ nếu ta chỉ biết giá trị số của các đại lượng góc nêu trên. Để mô tả đầy đủ chuyển động quay, còn cần biết vật quay quanh trục nào và theo chiều nào (cùng chiều hay ngược chiều kim đồng hồ). Cả hai điều này đều sẽ được xác định nếu ta coi cả góc quay lẫn vận tốc góc là những đại lượng vectơ đặc biệt. Người ta quy ước rằng vectơ $$\vec{\varphi}$$, cũng như vectơ $$\vec{\omega}$$, hướng dọc theo trục quay; vì thế, nếu đã cho vectơ của một trong các đại lượng này thì đồng thời trục quay cũng được xác định. Còn chiều quay được xác định bằng cái gọi là quy tắc đinh ốc (hoặc quy tắc cái mở nút chai — đây hoàn toàn không phải là trường hợp duy nhất trong vật lý mà người ta phải nhờ đến «sự phục vụ» của một dụng cụ như vậy). Quy tắc phát biểu như sau: nếu ta tưởng tượng vặn tay cầm của cái đinh ốc theo cùng chiều quay của vật, thì chiều tiến tịnh tiến của đinh ốc sẽ chỉ chiều của vectơ vận tốc góc $$\vec{\omega}$$. Chẳng hạn, nếu mũi tên đỏ trên hình 1 biểu diễn vectơ $$\vec{\omega}$$ của một đĩa đang quay, thì điều đó có nghĩa là đĩa quay theo chiều được chỉ bởi mũi tên vàng. Như thường lệ, độ dài của vectơ theo tỷ lệ xích đã chọn cho ta giá trị số của đại lượng góc tương ứng.
 
-![Vectơ vận tốc góc và quy tắc đinh ốc cho đĩa quay](public/kvant/1971-01/figures/scan-0003.jpg)
+![Vectơ vận tốc góc và quy tắc đinh ốc cho đĩa quay](/public/kvant/1971-01/figures/scan-0003.jpg)
 
 Gia tốc góc cũng là một đại lượng vectơ. Nếu phương của trục quay trong không gian không thay đổi theo thời gian, thì vectơ $$\vec{\alpha}$$, cũng như vectơ $$\vec{\omega}$$, hướng dọc theo trục quay. Trong trường hợp này, nếu vận tốc góc tăng theo thời gian thì chiều của vectơ $$\vec{\alpha}$$ trùng với chiều của vectơ $$\vec{\omega}$$; còn nếu vận tốc góc giảm thì hai vectơ $$\vec{\alpha}$$ và $$\vec{\omega}$$ ngược chiều nhau.
 
@@ -102,9 +102,9 @@ Gia tốc góc cũng là một đại lượng vectơ. Nếu phương của tr�
 
 Như đã biết, động lực học của chuyển động tịnh tiến nghiên cứu nguyên nhân gây ra gia tốc của vật và cho phép xác định độ lớn cùng hướng của chúng. Động lực học của chuyển động quay cũng làm điều tương tự đối với gia tốc góc. Nếu gia tốc của vật chuyển động tịnh tiến do lực tác dụng lên nó gây ra, thì nguyên nhân gây ra gia tốc góc của vật là mômen của lực tác dụng lên nó. Độc giả đã quen với khái niệm này trong chương trình vật lý lớp 8 hoặc lớp 9. Nhắc lại rằng giá trị số của mômen lực đối với một trục nào đó bằng tích của lực tác dụng lên vật với độ dài đoạn vuông góc hạ từ trục xuống đường tác dụng của lực (cánh tay đòn). Chẳng hạn, nếu tác dụng lên vành một đĩa phẳng như ở hình 2 một lực $$F$$ có vectơ nằm trong mặt phẳng đĩa, thì mômen của lực này đối với trục vuông góc với mặt phẳng đĩa và đi qua điểm $$O$$ bằng $$Fr$$. Nếu trục không đi qua $$O$$ mà đi qua điểm $$O_1$$, thì mômen của chính lực đó đối với trục mới sẽ khác: nó bằng $$Fr_1$$. Nếu chính lực đó được đặt như ở hình 3, thì mômen của nó đối với trục đi qua điểm $$O$$ bằng không, vì đường tác dụng của lực đi qua điểm này. Một lực như vậy không thể gây ra sự quay quanh trục này và không thể làm thay đổi gia tốc góc. Nhưng chính lực đó lại có thể gây ra chuyển động quay của đĩa quanh trục đi qua điểm $$O_1$$.
 
-![Mômen của lực tác dụng lên vành đĩa phẳng đối với các trục O và O1](public/kvant/1971-01/figures/scan-0004.jpg)
+![Mômen của lực tác dụng lên vành đĩa phẳng đối với các trục O và O1](/public/kvant/1971-01/figures/scan-0004.jpg)
 
-![Lực có đường tác dụng đi qua trục O không tạo ra mômen quay đối với trục O](public/kvant/1971-01/figures/scan-0004.jpg)
+![Lực có đường tác dụng đi qua trục O không tạo ra mômen quay đối với trục O](/public/kvant/1971-01/figures/scan-0004.jpg)
 
 Mômen lực cũng là một đại lượng vectơ. Chiều của vectơ mômen lực cũng được xác định nhờ cùng cái đinh ốc đó. Cụ thể, người ta quy ước chiều của mômen lực là chiều tiến dọc theo trục của đinh ốc (vít) nếu quay tay cầm của nó theo chiều mà vật sẽ quay dưới tác dụng của lực đặt vào. Chẳng hạn, vectơ mômen lực $$\vec{F}$$ đối với trục đi qua điểm $$O$$ trên hình 2 hướng vuông góc với mặt phẳng hình vẽ «đi vào trong» (ra xa chúng ta).
 
@@ -128,11 +128,11 @@ $$M = mr^2\alpha.$$
 
 Khi xét toàn bộ vật, phát sinh một khó khăn. Biết làm thế nào với khoảng cách $$r$$ đến trục quay? Vì trong vật rắn có vô số điểm. Chẳng hạn, nếu vật đang quay là một cái đĩa (hình 4) có trục quay đi qua tâm của nó, thì phải đo $$r$$ từ điểm nào của đĩa? Có lẽ từ điểm đặt của lực? Nhưng lực có thể được đặt tại nhiều điểm khác nhau mà vẫn cho cùng một giá trị mômen!
 
-![Đĩa quay quanh trục đi qua tâm](public/kvant/1971-01/figures/scan-0005.jpg)
+![Đĩa quay quanh trục đi qua tâm](/public/kvant/1971-01/figures/scan-0005.jpg)
 
 Cũng chưa rõ phải làm thế nào với khối lượng của vật. Nó phân bố khắp toàn bộ vật, còn bán kính quay $$r$$ lại chỉ gắn với một điểm nào đó. Để hiểu cách tìm lối thoát khỏi những khó khăn cản trở chúng ta vận dụng định luật II Newton cho chuyển động quay này, tạm gác câu hỏi về sự quay của đĩa lại và xét một trường hợp đơn giản hơn: sự quay quanh điểm $$O$$ của một quả cầu nhỏ gắn vào một thanh cứng mảnh (hình 5). Ta coi thanh mảnh đến mức có thể bỏ qua khối lượng của nó, còn quả cầu nhỏ đến mức so với chiều dài thanh có thể coi nó là một chất điểm.
 
-![Quả cầu nhỏ gắn trên thanh mảnh quay quanh điểm O](public/kvant/1971-01/figures/scan-0005.jpg)
+![Quả cầu nhỏ gắn trên thanh mảnh quay quanh điểm O](/public/kvant/1971-01/figures/scan-0005.jpg)
 
 Bây giờ mọi khó khăn lập tức biến mất. Trong công thức
 
@@ -152,9 +152,9 @@ Cũng giống như gia tốc của vật chuyển động tịnh tiến phụ th
 
 Tất cả những điều này tưởng chừng chỉ áp dụng cho một quả cầu nhỏ quay trên thanh mảnh. Nhưng trên thực tế, công thức đó hóa ra vẫn đúng cả khi vật quay là đĩa, bánh xe, hình trụ và nói chung là bất kỳ vật rắn «thực thụ» nào, vốn cũng sở hữu một mômen quán tính xác định. Để tìm mômen quán tính của vật đối với một trục nào đó, ta cần tưởng tượng chia nó thành rất nhiều phần nhỏ (trong giới hạn là vô cùng bé), đối với mỗi phần xác định tích khối lượng của nó với bình phương khoảng cách đến trục đó, rồi cộng tất cả các tích lại. Đó sẽ là mômen quán tính của toàn bộ vật. Rõ ràng mômen quán tính của vật càng lớn nếu khối lượng của các phần nằm xa trục càng lớn. Nói cách khác, mômen quán tính của vật phụ thuộc vào cách khối lượng của vật phân bố trong thể tích của nó. Đối với các trục khác nhau, mômen quán tính của cùng một vật sẽ khác nhau. Chẳng hạn, mômen quán tính của một thanh dài $$l$$ và có khối lượng $$m$$ đối với trục vuông góc với thanh và đi qua trung điểm của nó (hình 6) bằng $$\dfrac{ml^2}{12}$$. Còn mômen quán tính của chính thanh đó đối với trục đi qua một đầu (hình 7) lớn gấp 4 lần và bằng $$\dfrac{ml^2}{3}$$: quay thanh quanh một đầu khó hơn quanh trung điểm. «Khó hơn» nghĩa là để tạo ra cùng một gia tốc góc thì cần một mômen lực lớn hơn.
 
-![Mômen quán tính của thanh đối với trục đi qua trung điểm](public/kvant/1971-01/figures/scan-0006.jpg)
+![Mômen quán tính của thanh đối với trục đi qua trung điểm](/public/kvant/1971-01/figures/scan-0006.jpg)
 
-![Mômen quán tính của thanh đối với trục đi qua một đầu](public/kvant/1971-01/figures/scan-0006.jpg)
+![Mômen quán tính của thanh đối với trục đi qua một đầu](/public/kvant/1971-01/figures/scan-0006.jpg)
 
 Tính mômen quán tính thường là một bài toán khó. Tuy nhiên, đối với các vật đồng chất có hình dạng hình học đều đặn, việc tính toán này đối với một số trục quay là khả thi, dù không phải lúc nào cũng bằng các cách đơn giản. Chúng ta sẽ trình bày phép tính đó cho một trường hợp đặc biệt đơn giản.
 
@@ -212,9 +212,9 @@ Một biểu hiện thú vị của định luật bảo toàn mômen động l�
 
 Chẳng hạn, khi một nữ vận động viên trượt băng nghệ thuật (hình 8) cần tăng tốc độ quay của mình, cô ấy khép hai tay sát vào thân và qua đó làm giảm mômen quán tính của cơ thể đối với trục quay thẳng đứng (khối lượng hai tay ở gần trục này hơn). Vì sự giảm mômen quán tính $$I$$ này đạt được nhờ nội lực chứ không phải ngoại lực, nên mômen động lượng $$I \omega$$ không thể thay đổi. Do đó vận tốc góc $$\omega$$ tăng lên đúng bằng số lần mà nữ vận động viên giảm được mômen quán tính của mình. Ngược lại, trước khi kết thúc động tác xoay, khi cần giảm tốc độ, nữ vận động viên dang rộng hai tay ra, làm tăng mômen quán tính của cơ thể. Các vũ công khi thực hiện động tác xoay pirouette, các vận động viên nhào lộn khi lộn nhào trên không, v.v. cũng làm như vậy. Những thí nghiệm thú vị thuộc loại này có thể thực hiện bằng cái gọi là ghế Giucốpxki (Zhukovsky). Đó là một bệ đứng có thể quay quanh trục thẳng đứng với ma sát rất nhỏ (hình 9). Đứng trên bệ quay như thế, người ta có thể thay đổi rõ rệt vận tốc góc quay chỉ bằng cách cử động hai tay.
 
-![Nữ vận động viên trượt băng nghệ thuật khép và dang tay khi xoay](public/kvant/1971-01/figures/scan-0009.jpg)
+![Nữ vận động viên trượt băng nghệ thuật khép và dang tay khi xoay](/public/kvant/1971-01/figures/scan-0009.jpg)
 
-![Thí nghiệm bảo toàn mômen động lượng trên ghế quay Zhukovsky](public/kvant/1971-01/figures/scan-0009.jpg)
+![Thí nghiệm bảo toàn mômen động lượng trên ghế quay Zhukovsky](/public/kvant/1971-01/figures/scan-0009.jpg)
 
 Bảo toàn mômen động lượng không chỉ có nghĩa là bảo toàn giá trị số của đại lượng $$I \omega$$. Không được quên rằng mômen động lượng là một đại lượng vectơ. Do đó bảo toàn mômen động lượng còn có nghĩa là bảo toàn phương và chiều của nó. Nhưng như ta đã biết, mômen động lượng hướng dọc theo trục quay. Vì vậy, mọi vật đang quay không chịu tác dụng của mômen ngoại lực đều không thể thay đổi phương của trục quay. Đây chính là «bí mật» về sự ổn định của bánh xe đang lăn, của con quay, v.v. Chính vì vậy các vận động viên ném đĩa khi ném dụng cụ của mình đều làm cho nó quay. Điều đó cho phép cái đĩa bay đi mà không bị lộn nhào. Khả năng giữ nguyên phương trục quay của vật đang quay (khi không có mômen ngoại lực) được ứng dụng rộng rãi trong kỹ thuật. Việc sử dụng cái gọi là la bàn con quay hồi chuyển, đủ loại bộ ổn định con quay, v.v. đều dựa trên tính chất này. La bàn con quay hồi chuyển thực chất là một vật đang quay. Nếu khi khởi động, nó được đặt sao cho trục quay hướng về phía bắc, thì nó sẽ giữ hướng đó tốt hơn cả la bàn từ — thứ vốn bị ảnh hưởng bởi thân tàu bằng sắt và những biến đổi của từ trường Trái Đất. Trên tàu thủy đôi khi người ta lắp các bộ ổn định con quay hồi chuyển, là những bánh xe khổng lồ nặng hàng chục tấn được dẫn động quay bởi các động cơ mạnh. Với xu hướng giữ nguyên phương của trục quay, bộ ổn định như vậy ngăn cản sự lắc lư của con tàu. Các bộ ổn định con quay hồi chuyển tìm thấy những ứng dụng quan trọng trong kỹ thuật du hành vũ trụ và trong các thiết bị tự động có mục đích rất đa dạng.
 
@@ -355,7 +355,7 @@ Có bao nhiêu tập con $$k$$ phần tử ($$k$$-подмножество) tron
 
 Việc chọn một tập con từ tập hợp $$N$$ cho trước có thể hình dung trực quan như sau. Cho các phần tử của tập hợp $$N$$ vào một cái túi, sau đó thò tay vào túi và bốc ra một tập con. Dĩ nhiên, cả $$k$$ phần tử của tập con được bốc ra cùng một lúc và không thể thiết lập một thứ tự nào có ý nghĩa cho chúng.
 
-![Minh họa việc chọn tập con k phần tử từ một chiếc túi chứa tập hợp N](public/kvant/1971-01/figures/scan-0015.jpg)
+![Minh họa việc chọn tập con k phần tử từ một chiếc túi chứa tập hợp N](/public/kvant/1971-01/figures/scan-0015.jpg)
 
 Ký hiệu số tập con $$k$$ trong một tập hợp gồm $$n$$ phần tử là $$C_n^k$$.
 
@@ -497,7 +497,7 @@ Ngay cả hiện nay, các định luật Kepler cũng không quá hiển nhiên
 
 Chúng ta sẽ không chứng minh định luật này mà chỉ phát biểu nó cho trường hợp chuyển động của một hạt dưới tác dụng của lực hấp dẫn từ Mặt Trời hoặc Trái Đất.
 
-![Quỹ đạo hạt và cánh tay đòn ρ (tham số va chạm) trong trường hấp dẫn](public/kvant/1971-01/figures/scan-0020.jpg)
+![Quỹ đạo hạt và cánh tay đòn ρ (tham số va chạm) trong trường hấp dẫn](/public/kvant/1971-01/figures/scan-0020.jpg)
 
 Nếu một hạt có khối lượng $$m$$ chuyển động trong trường hấp dẫn của Mặt Trời hoặc Trái Đất (điểm $$O$$ trên hình 1) với vận tốc $$\overrightarrow{v}$$, thì động lượng của nó là:
 
@@ -539,7 +539,7 @@ $$\lvert F \rvert = \gamma \dfrac{mM}{R^2},$$
 
 trong đó $$\gamma$$ là hằng số hấp dẫn, $$M$$ là khối lượng Trái Đất và $$R$$ là khoảng cách từ vật đến tâm Trái Đất.
 
-![Vật rơi từ độ cao R2 xuống độ cao R1 so với tâm Trái Đất](public/kvant/1971-01/figures/scan-0021.jpg)
+![Vật rơi từ độ cao R2 xuống độ cao R1 so với tâm Trái Đất](/public/kvant/1971-01/figures/scan-0021.jpg)
 
 Nếu sử dụng biểu thức chính xác của trọng lực, thì phải thay thế năng bằng $$U = -\gamma\dfrac{mM}{R}$$. Hãy kiểm tra điều này. Nhớ rằng công do vật thực hiện khi chuyển động bằng độ giảm thế năng của nó. Hãy tính công do vật thực hiện khi rơi từ độ cao $$R_2$$ xuống độ cao $$R_1$$ tính từ tâm Trái Đất (hình 2). Để làm điều đó cần tính hiệu thế năng của vật:
 
@@ -559,15 +559,15 @@ $$E = \dfrac{mv^2}{2} - \gamma\dfrac{mM}{R} = m\left(\dfrac{v^2}{2} - \gamma\dfr
 
 Ta bắt đầu bằng định nghĩa quen thuộc của elip (hình 3). Elip là quỹ tích những điểm có tổng khoảng cách đến hai điểm cố định (các tiêu điểm của elip) không đổi.
 
-![Định nghĩa elip qua tổng khoảng cách đến hai tiêu điểm](public/kvant/1971-01/figures/scan-0022.jpg)
+![Định nghĩa elip qua tổng khoảng cách đến hai tiêu điểm](/public/kvant/1971-01/figures/scan-0022.jpg)
 
 Từ định nghĩa này có thể suy ra một tính chất «quang học» thú vị của elip: nếu đặt một nguồn sáng tại một trong hai tiêu điểm của một mặt elipxoit gương, thì mọi tia sáng phát ra từ đó sẽ hội tụ tại tiêu điểm kia của elipxoit. Điều này có nghĩa là các góc tạo bởi hai đường thẳng nối một điểm trên elip với hai tiêu điểm của nó và tiếp tuyến của elip tại điểm đó bằng nhau (hình 4).
 
-![Tính chất quang học của elip](public/kvant/1971-01/figures/scan-0022.jpg)
+![Tính chất quang học của elip](/public/kvant/1971-01/figures/scan-0022.jpg)
 
 Hãy chứng minh rằng elip còn có một tính chất nữa, thậm chí rất tiện để chọn làm định nghĩa elip. Để làm điều đó, ta kẻ tiếp tuyến $$t$$ của elip tại điểm $$A$$ và hạ từ cả hai tiêu điểm các đường vuông góc xuống tiếp tuyến này (hình 5). Kéo dài một trong hai đường vuông góc ra phía bên kia đường thẳng $$t$$ một đoạn $$F_2' N_2$$ bằng $$N_2 F_2$$. Bây giờ nối $$F_2'$$ và $$F_1$$ với $$A$$. Ta sẽ chứng minh $$F_2' A F_1$$ là một đường thẳng.
 
-![Chứng minh tích khoảng cách từ hai tiêu điểm đến tiếp tuyến elip không đổi](public/kvant/1971-01/figures/scan-0023.jpg)
+![Chứng minh tích khoảng cách từ hai tiêu điểm đến tiếp tuyến elip không đổi](/public/kvant/1971-01/figures/scan-0023.jpg)
 
 Điều đó thấy ngay từ việc $$\alpha_1 = \alpha_2$$ (theo cách dựng) và $$\alpha_1 = \alpha_3$$ (theo tính chất quang học của elip). Do đó $$\alpha_2 = \alpha_3$$, nghĩa là $$F_2' A F_1$$ là một đường thẳng.
 
@@ -581,7 +581,7 @@ $$\rho_1 \rho_2 = a^2 - c^2.$$
 
 Như vậy, tích $$\rho_1 \rho_2$$ không phụ thuộc vào điểm kẻ tiếp tuyến. Ta kẻ tiếp tuyến tại đầu mút của bán trục nhỏ (hình 6). Trong trường hợp này $$a^2 - b^2 = c^2$$. Do đó $$\rho_1 \rho_2 = b^2$$.
 
-![Tiếp tuyến tại đầu mút bán trục nhỏ của elip](public/kvant/1971-01/figures/scan-0023.jpg)
+![Tiếp tuyến tại đầu mút bán trục nhỏ của elip](/public/kvant/1971-01/figures/scan-0023.jpg)
 
 Như vậy chúng ta thu được định lý cơ bản:
 
@@ -593,7 +593,7 @@ Bây giờ chúng ta có thể xét chuyển động của hành tinh. Để đ�
 
 Đánh dấu hai vị trí của hành tinh là $$A$$ và $$A'$$, đối xứng nhau qua tâm elip (hình 7). Cũng có thể nói cách khác: điểm $$A$$ là vị trí thực của hành tinh tại một thời điểm nào đó, còn $$A'$$ thu được từ vị trí đầu bằng cách dời Mặt Trời sang tiêu điểm kia trong khi hành tinh vẫn ở nguyên chỗ cũ.
 
-![Hai vị trí A và A' của hành tinh đối xứng qua tâm elip](public/kvant/1971-01/figures/scan-0024.jpg)
+![Hai vị trí A và A' của hành tinh đối xứng qua tâm elip](/public/kvant/1971-01/figures/scan-0024.jpg)
 
 Hãy viết định luật bảo toàn năng lượng. Đánh dấu các đại lượng bằng chỉ số $$1$$ cho điểm $$A$$ và chỉ số $$2$$ cho điểm $$A'$$, ta được ($$E_1 = E_2 = E$$):
 
@@ -687,7 +687,7 @@ $$\beta_1 = \dfrac{1}{\beta_2}.$$
 
 Trước đây ta mô tả quỹ đạo của hành tinh bằng cách cho vị trí (tọa độ) của nó tại mỗi thời điểm. Cũng có thể làm khác: cho các vận tốc của hành tinh. Đường cong thu được khi đó gọi là *tốc đồ* (hodograph) của vận tốc (có thể nói đó là quỹ đạo trong không gian vận tốc). Vì tích các đoạn $$\beta_1$$ và $$\beta_2$$ là không đổi, nên tốc đồ của hành tinh là một đường tròn (hình 8) (hãy nhớ định lý: «Cho một điểm nằm bên trong đường tròn. Khi đó đối với mọi dây cung đi qua điểm này, tích độ dài hai đoạn thẳng mà điểm đó chia dây cung ra là bằng nhau»).
 
-![Tốc đồ (hodograph) vận tốc của hành tinh là một đường tròn](public/kvant/1971-01/figures/scan-0025.jpg)
+![Tốc đồ (hodograph) vận tốc của hành tinh là một đường tròn](/public/kvant/1971-01/figures/scan-0025.jpg)
 
 Nếu ta thay vận tốc $$\beta$$ bằng $$\dfrac{1}{\beta}$$ tại mọi điểm của tốc đồ, tốc đồ không thay đổi mà chỉ đơn giản là vận tốc quay đi $$180^\circ$$. Tính chất này gọi là *tính bất biến của chuyển động đối với phép nghịch đảo vận tốc*.
 
@@ -737,7 +737,7 @@ Tại một trong hai tiêu điểm của một mặt elipxoit có bề mặt tr
 
 Hãy chứng minh rằng elip là quỹ tích tâm của các đường tròn đi qua một tiêu điểm và tiếp xúc với một đường tròn cho trước (đường tròn chuẩn) (hình 9).
 
-![Elip là quỹ tích tâm các đường tròn đi qua tiêu điểm và tiếp xúc đường tròn chuẩn](public/kvant/1971-01/figures/scan-0026.jpg)
+![Elip là quỹ tích tâm các đường tròn đi qua tiêu điểm và tiếp xúc đường tròn chuẩn](/public/kvant/1971-01/figures/scan-0026.jpg)
 
 Trên hình vẽ thấy rằng chân các đường vuông góc $$\rho_1$$ và $$\rho_2$$ nằm trên «đường tròn chính». Điều đó có ngẫu nhiên không?
 
@@ -753,7 +753,7 @@ Hình vẽ trên bìa tạp chí được dựng như sau: bên trong một đư
 
 **Bài toán quang học.** Nếu nguồn sáng nằm ở tiêu điểm $$F_1$$ (hình 1 phần đáp số), thì đối với mọi điểm $$A$$ trên elipxoit mà tia sáng xuất phát từ $$F_1$$ chiếu tới, khoảng cách $$F_2 F_1'$$ giữa tiêu điểm $$F_2$$ và ảnh $$F_1'$$ của nguồn sáng bằng $$2a$$ ($$F_1'$$ là ảnh đối xứng của $$F_1$$ qua tiếp tuyến $$t$$). Việc $$F_1' A F_2$$ là một đường thẳng đã được chứng minh trong bài. Do đó, ảnh của nguồn sáng $$F_1$$ sẽ là một mặt cầu bán kính $$2a$$ có tâm tại tiêu điểm $$F_2$$.
 
-![Minh họa lời giải bài toán quang học và bài toán hình học](public/kvant/1971-01/figures/scan-0027.jpg)
+![Minh họa lời giải bài toán quang học và bài toán hình học](/public/kvant/1971-01/figures/scan-0027.jpg)
 
 **Bài toán hình học.** Giả sử đường tròn lớn trên hình 1 (phần đáp số) là «đường tròn chuẩn», còn đường tròn nhỏ đi qua tiêu điểm $$F_1$$ và tiếp xúc với đường tròn lớn. $$A_1$$ là tâm đường tròn nhỏ. Chúng ta cần chứng minh $$F_1 A_1 + A_1 F_2 = 2a$$ không phụ thuộc vào vị trí của điểm $$A_1$$.
 
@@ -777,7 +777,7 @@ Trong buổi sinh hoạt tiếp theo của câu lạc bộ toán học, chúng t
 
 **Ví dụ 1.** Trong tam giác nhọn kẻ các đường cao $$AP$$, $$BQ$$ và $$CR$$. Chứng minh rằng $$\angle ABQ = \angle APR$$.
 
-![Đường tròn ngoại tiếp tứ giác BPHR có đường kính BH](public/kvant/1971-01/figures/p1-fig21.png)
+![Đường tròn ngoại tiếp tứ giác BPHR có đường kính BH](/public/kvant/1971-01/figures/p1-fig21.png)
 
 **Lời giải.** Gọi $$H$$ là giao điểm các đường cao của tam giác $$ABC$$ (hình 1). Vì $$\angle APB$$ và $$\angle CRB$$ vuông nên tứ giác $$BPHR$$ nội tiếp đường tròn nhận $$BH$$ làm đường kính. Dựng đường tròn này, ta nhận thấy $$\angle ABQ = \angle APR$$ (vì là hai góc nội tiếp cùng chắn một cung).
 
@@ -795,7 +795,7 @@ Hãy tự giải một số bài toán tương tự sau đây.
 
 **Ví dụ 2.** Chứng minh rằng đoạn thẳng nối chân hai đường cao của một tam giác nhọn cắt ra từ nó một tam giác đồng dạng với tam giác đã cho.
 
-![Đường tròn đường kính AB đi qua hai chân đường cao A1 và B1](public/kvant/1971-01/figures/p1-fig22.png)
+![Đường tròn đường kính AB đi qua hai chân đường cao A1 và B1](/public/kvant/1971-01/figures/p1-fig22.png)
 
 **Lời giải.** Giả sử $$AA_1$$ và $$BB_1$$ là các đường cao của tam giác nhọn $$ABC$$ (hình 2). Các góc $$\angle AA_1B$$ và $$\angle AB_1B$$ đều vuông, do đó đường tròn dựng trên cạnh $$AB$$ làm đường kính sẽ đi qua các điểm $$A_1$$ và $$B_1$$. Tiếp theo, $$\angle ABC = 180^\circ - \angle AB_1A_1$$ và $$\angle A_1B_1C = 180^\circ - \angle AB_1A_1$$, do đó $$\angle ABC = \angle A_1B_1C$$, và hai tam giác $$ABC$$ và $$A_1B_1C$$ đồng dạng.
 
@@ -813,7 +813,7 @@ Hãy giải mỗi bài trong hai bài toán sau bằng cả hai cách.
 
 **Ví dụ 3.** Chứng minh rằng bình phương độ dài đường phân giác của một tam giác bằng hiệu giữa tích hai cạnh kề nó và tích hai đoạn thẳng mà nó chia cạnh thứ ba thành.
 
-![Đường tròn ngoại tiếp tam giác ABC để chứng minh công thức đường phân giác](public/kvant/1971-01/figures/p1-fig23.png)
+![Đường tròn ngoại tiếp tam giác ABC để chứng minh công thức đường phân giác](/public/kvant/1971-01/figures/p1-fig23.png)
 
 **Lời giải.** Ngoại tiếp đường tròn quanh tam giác $$ABC$$ và kéo dài đường phân giác $$CD$$ cắt đường tròn tại điểm $$E$$ (hình 3). Đặt $$BC = a$$, $$AC = b$$, $$AD = m$$, $$BD = n$$, $$CD = l$$, $$DE = x$$.
 
@@ -821,7 +821,7 @@ Theo giả thiết $$\angle ACE = \angle BCE$$; ngoài ra $$\angle AEC = \angle 
 
 **Ví dụ 4.** Đường cao và đường trung tuyến của một tam giác kẻ từ cùng một đỉnh nằm bên trong tam giác là khác nhau và tạo với hai cạnh xuất phát từ đỉnh đó những góc bằng nhau. Chứng minh rằng tam giác đó là tam giác vuông.
 
-![Đường tròn ngoại tiếp tam giác ABC với đường cao CH và trung tuyến CM](public/kvant/1971-01/figures/p1-fig24.png)
+![Đường tròn ngoại tiếp tam giác ABC với đường cao CH và trung tuyến CM](/public/kvant/1971-01/figures/p1-fig24.png)
 
 **Lời giải.** Giả sử đường cao $$CH$$ và đường trung tuyến $$CM$$ của tam giác $$ABC$$ tạo với hai cạnh $$AC$$ và $$BC$$ những góc bằng nhau (hình 4). Ngoại tiếp đường tròn quanh tam giác $$ABC$$ và kéo dài đường trung tuyến $$CM$$ cắt đường tròn tại điểm $$D$$. Xét hai tam giác $$ACH$$ và $$BCD$$. Vì $$\angle ACH = \angle BCM$$ theo giả thiết và $$\angle A = \angle D$$ (hai góc nội tiếp cùng chắn một cung), nên $$\angle AHC = \angle CBD = 90^\circ$$. Do đó $$CD$$ là đường kính của đường tròn.
 
@@ -841,7 +841,7 @@ Hãy sử dụng kết quả vừa thu được để giải hai bài toán sau.
 
 Đã có nhiều lời giải cho bài toán thú vị này bằng phép quay quanh một điểm, phép đồng dạng và phương pháp đại số. Một lời giải hết sức ngắn gọn thu được nhờ dựng đường tròn phụ.
 
-![Dựng tam giác đều có ba đỉnh nằm trên ba đường thẳng song song bằng đường tròn phụ](public/kvant/1971-01/figures/p1-fig25.png)
+![Dựng tam giác đều có ba đỉnh nằm trên ba đường thẳng song song bằng đường tròn phụ](/public/kvant/1971-01/figures/p1-fig25.png)
 
 **Lời giải.** Giả sử $$ABC$$ là tam giác đều cần dựng, có các đỉnh lần lượt nằm trên các đường thẳng song song $$a$$, $$b$$ và $$c$$ (hình 5). Đường tròn ngoại tiếp tam giác này cắt đường thẳng $$c$$ ngoài điểm $$C$$ còn tại một điểm $$D$$ nào đó. Khi đó, theo tính chất góc nội tiếp, ta có $$\angle ADC = \angle ABC = 60^\circ$$.
 
@@ -857,9 +857,9 @@ Hãy xét thêm một bài toán khó hơn, mà điểm khó nhất khi giải l
 
 **Lời giải.** Nếu $$\angle ACB = 90^\circ$$, tính đúng đắn của định lý là hiển nhiên. Các đường thẳng $$AB_1$$ và $$A_1B$$ vuông góc nhau và mỗi đường đều cắt đường thẳng $$A_2B_2$$ tại điểm $$C$$ dưới góc $$45^\circ$$ (hình 6).
 
-![Trường hợp góc ACB bằng 90 độ](public/kvant/1971-01/figures/p1-fig26.png)
+![Trường hợp góc ACB bằng 90 độ](/public/kvant/1971-01/figures/p1-fig26.png)
 
-![Trường hợp góc ACB khác 90 độ với hai đường tròn ngoại tiếp hai hình vuông](public/kvant/1971-01/figures/p1-fig27.png)
+![Trường hợp góc ACB khác 90 độ với hai đường tròn ngoại tiếp hai hình vuông](/public/kvant/1971-01/figures/p1-fig27.png)
 
 Nếu $$\angle ACB \ne 90^\circ$$, thì các đường tròn ngoại tiếp hai hình vuông có thêm một điểm chung thứ hai $$C_1$$ ngoài điểm $$C$$, và chính điểm $$C_1$$ hóa ra là giao điểm của các đường thẳng $$AB_1$$, $$A_1B$$ và $$A_2B_2$$ (hình 7). Thật vậy, $$\angle A_2C_1C = 90^\circ$$ vì là góc nội tiếp chắn nửa đường tròn. Tương tự $$\angle CC_1B_2 = 90^\circ$$. Do đó $$\angle A_2C_1C + \angle CC_1B_2 = 180^\circ$$, tức là hai tia $$C_1A_2$$ và $$C_1B_2$$ tạo thành một đường thẳng.
 
@@ -906,23 +906,23 @@ Trước hết cần một bình đựng nước. Để các sóng phản xạ t
 
 Cần cố định chuông phía trên đĩa sao cho bằng cách xoay chuông có thể nhúng viên bi bần vào nước sát mép đĩa. Nguồn điện tốt nhất nên cấp cho chuông qua biến áp tự ngẫu (autotransformer). Điều đó cho phép điều chỉnh biên độ dao động. Biến áp của bộ đồ chơi đường sắt trẻ em rất tiện dụng. Biến áp của dụng cụ khắc gỗ bằng nhiệt cũng dùng được. Bật thiết bị lên, ta sẽ thấy trên mặt nước các sóng tròn với khoảng cách giữa hai gợn sóng liên tiếp — bước sóng — khoảng $$1\ \text{cm}$$ (hình 1).
 
-![Sóng tròn trên mặt nước trong đĩa nông từ một nguồn điểm](public/kvant/1971-01/figures/scan-0033.jpg)
+![Sóng tròn trên mặt nước trong đĩa nông từ một nguồn điểm](/public/kvant/1971-01/figures/scan-0033.jpg)
 
 Quan sát sóng tốt nhất là qua bóng đổ dưới đáy đĩa dưới ánh nắng trực tiếp hoặc ánh sáng của một bóng đèn sáng. Mỗi gợn sóng hoạt động như một thấu kính trụ, tạo ra trên đáy đĩa một dải sáng lặp lại hình dạng của mặt sóng. Tuy nhiên, sóng chạy với tốc độ khoảng $$10\ \text{cm/s}$$ sẽ nhòe lẫn vào nhau trước ánh mắt cố định nhìn vào chiếc đĩa đứng yên. Chúng chỉ nhìn thấy được ở gần nguồn, nơi biên độ lớn. Để nhìn thấy sóng trên toàn mặt nước, cần quay đầu thật nhanh. Cũng giống hệt như khi quay đầu nhanh ta có thể nhìn thấy các nan hoa của bánh xe đang lăn. Quan sát sóng trên kính mờ của máy ảnh, nhất là máy ảnh khổ lớn, trông rất ấn tượng. Cầm máy trên tay và lắc nhẹ đều đặn, ta dễ dàng làm cho sóng hiện rõ trên toàn bộ bề mặt; khi đó có cảm giác sóng chạy rất chậm. Cũng có thể nhìn ảnh phản chiếu mặt nước trong gương. Những chuyển động nhẹ của gương cũng làm sóng hiện rõ trên toàn mặt nước. Nhưng thuận tiện nhất để quan sát sóng là dùng ánh sáng hoạt nghiệm (stroboscopic). Nếu chiếu sáng thiết bị bằng những chớp sáng ngắn có tần số đúng bằng tần số của nguồn sóng, thì từ chớp sáng này sang chớp sáng kế tiếp sóng sẽ dịch đi đúng một bước sóng, và hình ảnh sóng sẽ có vẻ đứng yên. Kiểu chiếu sáng này cực kỳ dễ thực hiện. Chỉ cần mắc song song với cuộn dây nam châm điện của chuông một bóng đèn nhỏ. Từ khoảng cách $$0{,}5\text{–}1\ \text{m}$$, nó sẽ chiếu sáng tốt và đều cho thiết bị, và bóng sóng đứng yên sẽ hiện ra rõ nét. Để chụp ảnh, tốt nhất nên dùng ánh nắng mặt trời trực tiếp.
 
 Bây giờ hãy gắn vào búa chuông một chiếc nĩa uốn bằng dây thép có hai mẩu bần ở hai đầu. Khoảng cách giữa hai đầu nĩa là $$2\text{–}3\ \text{cm}$$. Nếu hai đầu cùng nhúng xuống nước đồng thời, ta sẽ có hai nguồn sóng dao động không chỉ đồng bộ (cùng nhịp) mà còn *đồng pha*, tức là sóng từ cả hai nguồn phát sinh cùng một thời điểm. Hình ảnh thu được gần giống hình 2. Từ hai nguồn sóng tỏa ra hình nan quạt những vùng biên độ lớn, xen kẽ với những vùng «yên lặng». Vùng biên độ lớn trung tâm nằm vuông góc với đường thẳng nối hai nguồn. Cả các vùng yên lặng lẫn các vùng biên độ lớn đều đi qua khoảng giữa hai nguồn.
 
-![Hình ảnh giao thoa của hai nguồn sóng đồng pha trên mặt nước](public/kvant/1971-01/figures/scan-0034.jpg)
+![Hình ảnh giao thoa của hai nguồn sóng đồng pha trên mặt nước](/public/kvant/1971-01/figures/scan-0034.jpg)
 
 Đo hình ảnh giao thoa bằng thước kẻ sẽ cho thấy khoảng cách giữa hai cực đại trên đường thẳng nối hai nguồn bằng một nửa khoảng cách giữa hai gợn sóng, tức là bằng một nửa bước sóng. Nếu thay đổi khoảng cách giữa hai nguồn thì số dải biên độ lớn cũng thay đổi (hình 3). Khoảng cách giữa hai nguồn càng lớn thì «nan quạt» càng có nhiều «cánh». Nhưng khoảng cách giữa hai cực đại trên đường nối hai nguồn luôn bằng nửa bước sóng. Vì thế tổng số dải có biên độ cực đại sẽ lớn gấp đôi số bước sóng xếp vừa trên khoảng cách giữa hai nguồn. Từ đó suy ra nếu khoảng cách giữa hai nguồn nhỏ hơn nửa bước sóng thì sẽ hoàn toàn không có giao thoa. Những nguồn như vậy hoạt động như một nguồn duy nhất, tạo ra một hệ sóng tròn duy nhất. Có thể quan sát điều này bằng cách giảm dần khoảng cách giữa hai nguồn. Hãy lưu ý thêm một điều nữa: nếu ta đi tiếp theo một mặt sóng đi qua đỉnh sóng trong một vùng biên độ lớn nào đó sang vùng lân cận, ta sẽ gặp một hõm sóng. Nói cách khác: khi đi qua vùng triệt tiêu (vùng cực tiểu), pha của sóng đổi đi nửa chu kỳ dao động.
 
-![Sự phụ thuộc của số cực đại giao thoa vào khoảng cách giữa hai nguồn](public/kvant/1971-01/figures/scan-0035.jpg)
+![Sự phụ thuộc của số cực đại giao thoa vào khoảng cách giữa hai nguồn](/public/kvant/1971-01/figures/scan-0035.jpg)
 
 Bây giờ hãy tưởng tượng ta không có hai đầu búa mà có hai nguồn sáng phát ra sóng ánh sáng, và đặt một màn chắn vuông góc với mặt nước. Ta sẽ thấy những vùng được chiếu sáng tương ứng với giao tuyến của màn và các vùng biên độ lớn, và những vùng tối không được chiếu sáng. Ta sẽ thấy các vân giao thoa sáng và tối. Cách thực hiện thí nghiệm giao thoa trong quang học chúng ta sẽ bàn vào dịp khác; bây giờ hãy thử giải thích những gì ta vừa nhìn thấy.
 
 Vẽ lên tờ giấy cả hai hệ sóng như thể chúng đứng yên tại một thời điểm nào đó (hình 4). Các đỉnh sóng được đánh dấu màu đỏ, các hõm sóng màu xanh. Đánh số các sóng sao cho những sóng rời khỏi nguồn cùng một lúc có cùng số thứ tự. Từ hình vẽ thấy rằng tại đường thẳng cách đều hai nguồn, các sóng có cùng số thứ tự luôn đến đồng thời. Điều đó rất dễ hiểu vì đến các điểm trên đường thẳng này sóng đã đi những quãng đường bằng nhau. Theo nguyên lý chồng chất, ta có thể kết luận rằng trên đường thẳng này cả độ cao của đỉnh sóng lẫn độ sâu của hõm sóng đều tăng gấp đôi. Bên phải và bên trái đường thẳng này là những điểm tại đó đỉnh của hệ sóng này trùng với hõm của hệ sóng kia. Trong khi sóng từ một nguồn gây ra độ lệch hướng lên tại các điểm đó, sóng từ nguồn kia tại đúng thời điểm đó lại gây ra độ lệch hướng xuống. Độ lệch tổng hợp tại các điểm này sẽ gần bằng không. Nối tất cả các điểm như thế bằng một đường liên tục. Nếu theo dõi cách đánh số các đỉnh và hõm, dễ dàng kết luận rằng để đến mọi điểm trên đường bên phải, sóng từ nguồn trái đi quãng đường dài hơn sóng từ nguồn phải nửa bước sóng. Với đường bên trái, sóng từ nguồn phải chậm hơn nửa bước sóng.
 
-![Sơ đồ giải thích các đường cực đại và cực tiểu giao thoa (hypebol)](public/kvant/1971-01/figures/scan-0036.jpg)
+![Sơ đồ giải thích các đường cực đại và cực tiểu giao thoa (hypebol)](/public/kvant/1971-01/figures/scan-0036.jpg)
 
 Bên phải và bên trái các đường triệt tiêu là các giao điểm của đỉnh thứ nhất với đỉnh thứ hai, đỉnh thứ hai với đỉnh thứ ba, v.v. Dễ hiểu rằng đó cũng là các vùng cực đại. Nối các điểm này lại, ta nhận được một đường mà tại mọi điểm của nó hệ sóng này chậm hơn hệ sóng kia đúng một bước sóng.
 
@@ -980,7 +980,7 @@ Và điều cuối cùng. Nghĩ ra một bài toán thường khó hơn là gi�
 
 Lời giải và các bài toán mới xin gửi về địa chỉ: Moskva, V-71, đại lộ Leninsky, 15, ban biên tập tạp chí «Kvant», «Chuyên mục bài toán của Kvant», toán học (hoặc vật lí). Lời giải của mỗi bài toán (nếu bạn gửi cùng lúc nhiều bài) phải được viết trên tờ giấy (các tờ giấy) riêng, có đánh số trang. Ở cuối hãy ghi rõ họ, tên, tên đệm, cũng như lớp và trường học của mình. Lời giải chỉ được xét nếu đến tòa soạn không muộn hơn một tháng rưỡi sau khi số tạp chí tương ứng phát hành.
 
-![Hình 1: Cách lát hình vuông bằng 18 viên gạch kích thước 1×2 có đường nối thẳng AB đi qua mép các viên gạch](public/kvant/1971-01/figures/scan-0039.jpg)
+![Hình 1: Cách lát hình vuông bằng 18 viên gạch kích thước 1×2 có đường nối thẳng AB đi qua mép các viên gạch](/public/kvant/1971-01/figures/scan-0039.jpg)
 
 **M61.** Hai nhà thông thái chơi một trò chơi mới như sau. Người ta viết ra các số $$0, 1, 2, \dots, 1024$$. Nhà thông thái thứ nhất gạch bỏ $$512$$ số tùy ý theo lựa chọn của mình, người thứ hai gạch bỏ $$256$$ số trong các số còn lại, sau đó người thứ nhất lại gạch bỏ thêm $$128$$ số, tiếp theo người thứ hai gạch bỏ thêm $$64$$ số, và cứ như vậy. Ở nước đi thứ năm cuối cùng của mình, người thứ hai gạch bỏ một số. Còn lại hai số, và người thứ hai trả cho người thứ nhất hiệu của hai số đó. Người chơi thứ nhất phải chơi như thế nào để thu được càng nhiều càng tốt? Người thứ hai phải chơi như thế nào để thua càng ít càng tốt? Người thứ hai sẽ trả cho người thứ nhất bao nhiêu nếu cả hai đều chơi một cách tối ưu?
 
@@ -992,7 +992,7 @@ Lời giải và các bài toán mới xin gửi về địa chỉ: Moskva, V-71
 
 *A. A. Kirillov*
 
-![Hình 2: Tam giác ABC với các điểm E, F, G nằm trên các cạnh AB, BC, CA và tam giác tạo bởi các đường thẳng AF, BG, CE](public/kvant/1971-01/figures/scan-0039.jpg)
+![Hình 2: Tam giác ABC với các điểm E, F, G nằm trên các cạnh AB, BC, CA và tam giác tạo bởi các đường thẳng AF, BG, CE](/public/kvant/1971-01/figures/scan-0039.jpg)
 
 **M64.** Trên mặt phẳng cho đường thẳng $$l$$ và hai điểm $$P$$ và $$Q$$ nằm về cùng một phía đối với $$l$$. Tìm trên đường thẳng $$l$$ điểm $$M$$ sao cho khoảng cách giữa hai chân đường cao của tam giác $$PQM$$ hạ xuống các cạnh $$PM$$ và $$QM$$ là nhỏ nhất.
 
@@ -1004,7 +1004,7 @@ b) Hãy cắt một tam giác bằng sáu đường thẳng thành những mản
 
 *A. L. Soifer*
 
-![Hình 3: Ống thủy tinh chứa dung dịch đường có màng bán thấm nhúng trong nước tinh khiết](public/kvant/1971-01/figures/scan-0040.jpg)
+![Hình 3: Ống thủy tinh chứa dung dịch đường có màng bán thấm nhúng trong nước tinh khiết](/public/kvant/1971-01/figures/scan-0040.jpg)
 
 **F72.** Tại sao vào tháng Ba độ dài ban ngày thay đổi nhanh hơn so với vào tháng Mười hai?
 
@@ -1016,7 +1016,7 @@ b) Hãy cắt một tam giác bằng sáu đường thẳng thành những mản
 
 *A. R. Zilberman*
 
-![Hình 4: Pít-tông diện tích S nối bản lề với vòng đệm C trượt không ma sát trên đòn bẩy AB dài L](public/kvant/1971-01/figures/scan-0040.jpg)
+![Hình 4: Pít-tông diện tích S nối bản lề với vòng đệm C trượt không ma sát trên đòn bẩy AB dài L](/public/kvant/1971-01/figures/scan-0040.jpg)
 
 **F75.** Một pít-tông có diện tích $$S$$ được nối bản lề với vòng đệm $$C$$ trượt không ma sát dọc theo đòn bẩy $$AB$$. Chiều dài của đòn bẩy là $$L$$. Cần tác dụng lên đòn bẩy $$AB$$ một lực nhỏ nhất bằng bao nhiêu để làm tăng áp suất trong chất lỏng thêm $$\Delta p$$ (hình 4)?
 
@@ -1123,7 +1123,7 @@ $$\begin{aligned} x &= \rho \cos \varphi, \\ y &= \rho \sin \varphi. \end{aligne
 
 Bạn đọc nào khá quen thuộc với phương pháp tọa độ trên mặt phẳng sẽ hiểu rằng nếu $$x$$ và $$y$$ là tọa độ Đề-các của một điểm nào đó, thì $$\rho$$ và $$\varphi$$ gọi là tọa độ cực của cùng điểm đó. Ý nghĩa hình học của tọa độ cực và mối liên hệ với tọa độ Đề-các sẽ trở nên rõ ràng từ hình vẽ mà chúng tôi khuyên mọi người xem kĩ:
 
-![Hình minh họa ý nghĩa hình học của tọa độ cực (ρ, φ) và liên hệ với tọa độ Đề-các (x, y)](public/kvant/1971-01/figures/scan-0043.jpg)
+![Hình minh họa ý nghĩa hình học của tọa độ cực (ρ, φ) và liên hệ với tọa độ Đề-các (x, y)](/public/kvant/1971-01/figures/scan-0043.jpg)
 
 Ta nhận xét rằng gốc tọa độ $$O$$ có $$\rho = 0$$, còn góc $$\varphi$$ đối với nó không có giá trị xác định. Mọi điểm còn lại của mặt phẳng đều được gắn với duy nhất một cặp tọa độ cực $$(\rho, \varphi)$$ nếu ta yêu cầu:
 $$0 \leqslant \rho < +\infty, \qquad 0 \leqslant \varphi < 2\pi.$$
@@ -1183,7 +1183,7 @@ $$\sqrt{1 + 2x} - \sqrt{x + 4} < 1.$$
 4. Giải phương trình:
 $$\frac{3(\cos 2x + \operatorname{ctg} 2x)}{\operatorname{ctg} 2x - \cos 2x} - 2(\sin 2x + 1) = 0.$$
 
-![Hình minh họa lời giải bài 1: hình chóp KABCD ngoại tiếp hình nón đỉnh K, đáy hình thoi ABCD tâm O](public/kvant/1971-01/figures/scan-0046.jpg)
+![Hình minh họa lời giải bài 1: hình chóp KABCD ngoại tiếp hình nón đỉnh K, đáy hình thoi ABCD tâm O](/public/kvant/1971-01/figures/scan-0046.jpg)
 
 **Lời giải**
 
@@ -1374,11 +1374,11 @@ Ba đề toán mà chúng tôi in trong số tạp chí này đã được ra tr
 3. Một tàu vũ trụ bay về phía Mặt Trăng dưới tác dụng lực hấp dẫn của nó. Ở khoảng cách rất xa, vận tốc của tàu đối với Mặt Trăng bằng không. Gia tốc trọng trường trên bề mặt Mặt Trăng nhỏ hơn trên Trái Đất $$n = 6$$ lần ($$g_{\text{T}} = \frac{g}{6}$$). Bán kính Mặt Trăng $$R$$ khoảng $$1700\,\text{km}$$. Cần bật động cơ hãm ở độ cao $$h$$ nào để thực hiện hạ cánh mềm, nếu coi rằng động cơ tạo ra quá tải gấp năm lần ($$5g$$)? Có thể bỏ qua sự thay đổi khối lượng tàu khi hãm do cháy nhiên liệu và bỏ qua sự phụ thuộc lực hấp dẫn của Mặt Trăng vào khoảng cách trong giai đoạn hãm ($$h$$ rất nhỏ so với $$R$$). *83, 14, 39 (7).*
 4. Một quả cầu nhỏ khối lượng $$m$$ rơi xuống một cái nêm nhẵn khối lượng $$M$$ chỉ có thể trượt theo phương ngang (hình 3). Quả cầu va chạm đàn hồi vào mặt nghiêng tạo góc $$\alpha$$ với phương ngang. Vận tốc quả cầu ngay trước va chạm bằng $$v_0$$ và hướng thẳng đứng xuống dưới. Tìm vận tốc của nêm sau va chạm. Bỏ qua ma sát. *7, 2, 4 (7).*
 
-![Hình 1 (Đề 1 bài 2): Khung dây chữ nhật có cạnh a, b đặt trong từ trường đều thẳng đứng B](public/kvant/1971-01/figures/scan-0051.jpg)
+![Hình 1 (Đề 1 bài 2): Khung dây chữ nhật có cạnh a, b đặt trong từ trường đều thẳng đứng B](/public/kvant/1971-01/figures/scan-0051.jpg)
 
-![Hình 2 (Đề 1 bài 3): Tàu vũ trụ đang hạ cánh xuống bề mặt Mặt Trăng](public/kvant/1971-01/figures/scan-0051.jpg)
+![Hình 2 (Đề 1 bài 3): Tàu vũ trụ đang hạ cánh xuống bề mặt Mặt Trăng](/public/kvant/1971-01/figures/scan-0051.jpg)
 
-![Hình 3 (Đề 1 bài 4): Quả cầu khối lượng m rơi thẳng đứng xuống cái nêm nhẵn khối lượng M nghiêng góc α](public/kvant/1971-01/figures/scan-0051.jpg)
+![Hình 3 (Đề 1 bài 4): Quả cầu khối lượng m rơi thẳng đứng xuống cái nêm nhẵn khối lượng M nghiêng góc α](/public/kvant/1971-01/figures/scan-0051.jpg)
 
 **Lời giải đề 1**
 
@@ -1433,11 +1433,11 @@ $$u = \frac{v_0 \sin 2\alpha}{\dfrac{M}{m} + \sin^2 \alpha}.$$
 3. Sơ đồ mạch điện trên hình 5 được mắc vào nguồn điện xoay chiều có biên độ $$220\,\text{V}$$ và chu kì $$\frac{1}{50}\,\text{s}$$. Tìm giá trị cực đại của điện áp trên điện trở $$R$$ và tỉ phần của chu kì trong đó dòng điện trong mạch khác không. Vẽ đồ thị sự phụ thuộc của độ sụt thế trên điện trở $$R$$ theo thời gian. Coi rằng sự phụ thuộc của dòng điện qua đi-ốt vào điện áp đặt lên nó có dạng như hình 6. *83, 14, 39 (7).*
 4. Khi chụp ảnh một vật ở rất xa, người ta đặt trước ống kính máy ảnh ở khoảng cách bằng ba lần tiêu cự một chiếc thước mỏng có bề rộng $$D$$. Mặt phẳng của thước vuông góc với trục quang học của ống kính. Ống kính được coi là một thấu kính mỏng đường kính $$d$$ ($$d < D$$). Xác định bề rộng bóng tối trên phim (bề rộng của vùng mà tất cả các tia sáng đi từ vật chụp đều bị thước che khuất). *29, 5, 14 (8).*
 
-![Hình 4 (Đề 2 bài 2): Con lật đật có trọng tâm A đặt trên đỉnh một quả cầu cố định](public/kvant/1971-01/figures/scan-0053.jpg)
+![Hình 4 (Đề 2 bài 2): Con lật đật có trọng tâm A đặt trên đỉnh một quả cầu cố định](/public/kvant/1971-01/figures/scan-0053.jpg)
 
-![Hình 5 (Đề 2 bài 3): Sơ đồ mạch điện xoay chiều gồm đi-ốt, điện trở R = 10 Om, nguồn ~220 V và pin 200 V](public/kvant/1971-01/figures/scan-0053.jpg)
+![Hình 5 (Đề 2 bài 3): Sơ đồ mạch điện xoay chiều gồm đi-ốt, điện trở R = 10 Om, nguồn ~220 V và pin 200 V](/public/kvant/1971-01/figures/scan-0053.jpg)
 
-![Hình 6 (Đề 2 bài 3): Đồ thị đặc trưng vôn–ampe của đi-ốt (ngưỡng mở 10 V, cotg α = 10)](public/kvant/1971-01/figures/scan-0053.jpg)
+![Hình 6 (Đề 2 bài 3): Đồ thị đặc trưng vôn–ampe của đi-ốt (ngưỡng mở 10 V, cotg α = 10)](/public/kvant/1971-01/figures/scan-0053.jpg)
 
 **Lời giải đề 2**
 
@@ -1454,7 +1454,7 @@ Tìm độ dịch chuyển của trọng tâm:
 $$\Delta h = AD - O'B + A'C = \frac{3}{2} R - 2R\cos \alpha + \frac{R}{2}\cos 2\alpha = R(1 - \cos \alpha)^2 > 0.$$
 Như vậy ta thấy trọng tâm của con lật đật đã hạ thấp xuống. Con lật đật sẽ rơi khỏi quả cầu.
 
-![Hình 7 (Lời giải đề 2 bài 2): Hình học xác định độ hạ trọng tâm của con lật đật khi nghiêng góc α](public/kvant/1971-01/figures/scan-0054.jpg)
+![Hình 7 (Lời giải đề 2 bài 2): Hình học xác định độ hạ trọng tâm của con lật đật khi nghiêng góc α](/public/kvant/1971-01/figures/scan-0054.jpg)
 
 **3.** Đồ thị phụ thuộc của dòng điện qua đi-ốt vào điện áp được giải mã rất đơn giản: không có dòng điện đi qua đi-ốt cho đến khi điện áp đặt vào nó đạt $$+10\,\text{V}$$. Khi điện áp tiếp tục tăng, đi-ốt tương đương với một điện trở $$10\,\Omega$$.
 
@@ -1463,12 +1463,12 @@ $$\frac{t}{T} = \frac{1}{2\pi} \arccos \frac{21}{22}.$$
 
 Điện áp cực đại trên điện trở $$R$$ bằng $$5\,\text{V}$$ ($$10\,\text{V}$$ chia đều cho đi-ốt và điện trở $$R$$). Đồ thị định tính sự phụ thuộc của độ sụt thế trên điện trở $$R$$ theo thời gian được biểu diễn trên hình 8.
 
-![Hình 8 (Lời giải đề 2 bài 3): Đồ thị điện áp UR trên điện trở R theo thời gian t](public/kvant/1971-01/figures/scan-0054.jpg)
+![Hình 8 (Lời giải đề 2 bài 3): Đồ thị điện áp UR trên điện trở R theo thời gian t](/public/kvant/1971-01/figures/scan-0054.jpg)
 
 **4.** Dựng ảnh của bóng tối, lưu ý rằng phim trong máy ảnh nằm ở mặt phẳng tiêu (hình 9). Vì ta chụp một vật ở rất xa nên ống kính hội tụ tại tiêu điểm một chùm tia song song. Từ hình vẽ suy ra:
 $$x = \frac{D - d}{3}.$$
 
-![Hình 9 (Lời giải đề 2 bài 4): Sơ đồ dựng ảnh vùng tối của chiếc thước trên phim đặt tại mặt phẳng tiêu](public/kvant/1971-01/figures/scan-0054.jpg)
+![Hình 9 (Lời giải đề 2 bài 4): Sơ đồ dựng ảnh vùng tối của chiếc thước trên phim đặt tại mặt phẳng tiêu](/public/kvant/1971-01/figures/scan-0054.jpg)
 
 Bây giờ bạn hãy thử tự giải các bài của đề 3.
 
@@ -1479,9 +1479,9 @@ Bây giờ bạn hãy thử tự giải các bài của đề 3.
 3. Khi treo một tụ điện trọng lượng $$P$$ lên lò xo thì chiều dài lò xo tăng thêm $$l$$. Chiều dài lò xo sẽ còn thay đổi thêm bao nhiêu nữa nếu vào tụ điện đó, theo phương song song với hai bản tụ, có một chùm êlectron bay vào? Cường độ dòng điện của chùm là $$I$$, vận tốc các hạt là $$v$$. Sau khi đi qua tụ điện, chùm tia đổi hướng một góc $$\alpha$$. Điện tích êlectron là $$e$$, khối lượng là $$m$$. *87, 29, 51 (7).*
 4. Trên một mái nhà nghiêng góc $$\varphi$$ có một tấm chì trọng lượng $$P$$. Hệ số ma sát giữa chì và mái nhà là $$k > \operatorname{tg} \varphi$$. Hệ số nở dài của chì là $$\alpha$$. Coi rằng trong một ngày đêm nhiệt độ tăng lên đạt giá trị cao nhất $$t_1^\circ\,\text{C}$$, rồi hạ xuống đến $$t_2^\circ\,\text{C}$$, hãy xác định vị trí các điểm đứng yên tương ứng khi nung nóng và khi làm nguội tấm chì trong ngày đêm, nếu chiều dài tấm chì ở nhiệt độ thấp nhất $$t_1^\circ\,\text{C}$$ *(bản gốc in nhầm chỉ số $$t_1$$ và $$t_2$$, xem lời giải ở trang 61)* bằng $$l$$. Tìm quãng đường tấm chì trượt xuống sau $$N$$ ngày đêm thời tiết ổn định. *42, 4, 19 (9).*
 
-![Hình 10 (Đề 3 bài 1): Mạch cầu điện trở R1, R2, R3, R4 với nguồn U giữa a, b và vôn kế giữa c, d](public/kvant/1971-01/figures/scan-0054.jpg)
+![Hình 10 (Đề 3 bài 1): Mạch cầu điện trở R1, R2, R3, R4 với nguồn U giữa a, b và vôn kế giữa c, d](/public/kvant/1971-01/figures/scan-0054.jpg)
 
-![Hình 11 (Đề 3 bài 2): Vật hình chữ Γ đặt dưới đáy bình chứa chất lỏng độ cao h](public/kvant/1971-01/figures/scan-0055.jpg)
+![Hình 11 (Đề 3 bài 2): Vật hình chữ Γ đặt dưới đáy bình chứa chất lỏng độ cao h](/public/kvant/1971-01/figures/scan-0055.jpg)
 
 ## Chú ý dành cho học sinh lớp 8! Trường Toán học Hàm thụ thông báo tuyển sinh {#bai-11}
 
@@ -1638,7 +1638,7 @@ b) Ở đây ghi lại số cách chọn trong một tập gồm $$n$$ phần t�
 
 ### Cho bài «Chuyển động của các hành tinh»
 
-![Hình 1 (Chuyển động của các hành tinh): Elip với các tiêu điểm F1, F2, ảnh đối xứng F1' qua tiếp tuyến t và đường tròn chuẩn](public/kvant/1971-01/figures/scan-0059.jpg)
+![Hình 1 (Chuyển động của các hành tinh): Elip với các tiêu điểm F1, F2, ảnh đối xứng F1' qua tiếp tuyến t và đường tròn chuẩn](/public/kvant/1971-01/figures/scan-0059.jpg)
 
 **Bài toán quang học**
 
@@ -1738,7 +1738,7 @@ $$\Delta L = N\alpha l(t_2 - t_1)\frac{\operatorname{tg}\varphi}{k}.$$
 
 **1.** Người ta quấn chặt quanh đường xích đạo Trái Đất một chiếc đai thép, sau đó tăng đường kính của đai sao cho chu vi đai tăng thêm $$1\,\text{m}$$. Hỏi một con mèo có thể chui qua khe hở tạo thành giữa Trái Đất và chiếc đai hay không (coi Trái Đất là hình cầu bán kính $$6400\,\text{km}$$) (hình 1)?
 
-![Hình 1: Con mèo chui qua khe hở giữa Trái Đất và chiếc đai thép quấn quanh xích đạo](public/kvant/1971-01/figures/scan-0061.jpg)
+![Hình 1: Con mèo chui qua khe hở giữa Trái Đất và chiếc đai thép quấn quanh xích đạo](/public/kvant/1971-01/figures/scan-0061.jpg)
 
 **2.** Dưới đây là phép chia hai số trong hệ cơ số ba. Hãy giải mã phép chia này!
 
@@ -1757,7 +1757,7 @@ $$\Delta L = N\alpha l(t_2 - t_1)\frac{\operatorname{tg}\varphi}{k}.$$
 
 **3.** Có năm hòn đá có khối lượng khác nhau và một chiếc cân đĩa có cấu tạo như hình 2. Mỗi đĩa cân chỉ chứa vừa một hòn đá. Bằng không quá bảy lần cân, hãy sắp xếp các hòn đá theo thứ tự khối lượng giảm dần.
 
-![Hình 2: Chiếc cân đĩa thăng bằng và năm hòn đá có khối lượng khác nhau](public/kvant/1971-01/figures/scan-0061.jpg)
+![Hình 2: Chiếc cân đĩa thăng bằng và năm hòn đá có khối lượng khác nhau](/public/kvant/1971-01/figures/scan-0061.jpg)
 
 ## Những con tem tưởng niệm Nicolaus Copernicus {#bai-14}
 
@@ -1789,7 +1789,7 @@ Tem có hình Copernicus cũng được phát hành ở nhiều nước khác, �
 
 Nhà bác học Ba Lan rất nổi tiếng ở Liên Xô. Nhân kỉ niệm $$10$$ năm (1955) Hiệp ước hữu nghị, tương trợ và hợp tác sau chiến tranh giữa Liên Xô và Cộng hòa Nhân dân Ba Lan, tại Liên Xô đã phát hành một bộ tem. Trên một con tem bạn có thể thấy bức tranh «Nicolaus Copernicus» của Jan Matejko đã nhắc tới ở trên.
 
-![Bộ sưu tập các con tem bưu chính tưởng niệm Nicolaus Copernicus của Ba Lan, Yemen và Liên Xô](public/kvant/1971-01/figures/scan-0063.jpg)
+![Bộ sưu tập các con tem bưu chính tưởng niệm Nicolaus Copernicus của Ba Lan, Yemen và Liên Xô](/public/kvant/1971-01/figures/scan-0063.jpg)
 
 ## Các bài toán, trò chơi, thí nghiệm {#bai-15}
 
@@ -1856,7 +1856,7 @@ Bản báo cáo đã bị loại bỏ. Tại sao?
 
 Ai đi nước cuối đưa quân cờ vào ô góc trên bên phải sẽ thắng. Người đi trước phải chơi như thế nào để giành chiến thắng?
 
-![Hình 1: Bàn cờ với quân cờ ở góc dưới bên trái và các mũi tên chỉ các hướng di chuyển được phép](public/kvant/1971-01/figures/scan-0064_a.jpg)
+![Hình 1: Bàn cờ với quân cờ ở góc dưới bên trái và các mũi tên chỉ các hướng di chuyển được phép](/public/kvant/1971-01/figures/scan-0064_a.jpg)
 
 **3.** Khi thay các chữ số bằng các chữ cái trong tiếng Nga, ta được:
 $$\text{три} + \text{три} + \text{три} = \text{дыра}$$
@@ -1864,7 +1864,7 @@ trong đó $$(ы + ы) : ы = ы$$. Hỏi các chữ cái trong những đẳng 
 
 **4.** Hãy thử vẽ lại hình trên hình 2 mà không nhấc bút chì khỏi giấy và không đi qua bất kì nét nào hai lần.
 
-![Hình 2: Hình vẽ gồm ba đường tròn giao nhau với các đoạn nối bên trong cần vẽ bằng một nét liền](public/kvant/1971-01/figures/scan-0064_a.jpg)
+![Hình 2: Hình vẽ gồm ba đường tròn giao nhau với các đoạn nối bên trong cần vẽ bằng một nét liền](/public/kvant/1971-01/figures/scan-0064_a.jpg)
 
 **Ban biên tập tạp chí Kvant (1971, № 1)**
 
@@ -1898,4 +1898,4 @@ Dưới đây là một số tính chất của nó:
 
 Một bài viết chi tiết về hàm mũ tự nhiên sẽ được đăng trong một trong các số sắp tới của «Kvant».
 
-![Đồ thị hàm mũ y = e^x trên bìa 4 cùng các tiếp tuyến tại các điểm có hoành độ x = 0, 1, 2](public/kvant/1971-01/figures/scan-0064_b.jpg)
+![Đồ thị hàm mũ y = e^x trên bìa 4 cùng các tiếp tuyến tại các điểm có hoành độ x = 0, 1, 2](/public/kvant/1971-01/figures/scan-0064_b.jpg)

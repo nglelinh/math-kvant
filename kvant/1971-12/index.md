@@ -54,7 +54,7 @@ Trong bài viết này, chúng ta sẽ nói về các tính chất của đườ
 
 Từ bài «Chuyển động của các hành tinh», các bạn biết rằng nếu một hành tinh quay quanh Mặt Trời theo quỹ đạo elip thì năng lượng toàn phần của nó là âm (hình 1). Điều đó có nghĩa là thế năng của nó cũng âm và có giá trị tuyệt đối lớn hơn động năng.
 
-![Hình 1: Đồ thị thế năng U(r) và các mức năng lượng dương (hypebol) và âm (elip)](public/kvant/1971-12/figures/scan-0002.jpg)
+![Hình 1: Đồ thị thế năng U(r) và các mức năng lượng dương (hypebol) và âm (elip)](/public/kvant/1971-12/figures/scan-0002.jpg)
 
 Tuy nhiên, khẳng định cuối cùng đó cần được phát biểu chính xác hơn. Cần nói thêm rằng công thức tính thế năng được viết sao cho thế năng tiến tới không khi khoảng cách $$r$$ giữa hành tinh và Mặt Trời tiến tới vô cùng:
 
@@ -84,7 +84,7 @@ Giả sử hạt nặng mang điện tích dương và nằm tại tiêu điểm
 
 Tiếp theo ta sẽ lập luận giống như trong bài «Chuyển động của các hành tinh».
 
-![Hình 2: Lưới hai họ đường tròn đồng tâm tại F1 và F2 minh họa cách dựng elip và hypebol cùng quỹ đạo các hạt mang điện](public/kvant/1971-12/figures/scan-0003.jpg)
+![Hình 2: Lưới hai họ đường tròn đồng tâm tại F1 và F2 minh họa cách dựng elip và hypebol cùng quỹ đạo các hạt mang điện](/public/kvant/1971-12/figures/scan-0003.jpg)
 
 Hãy xét đồng thời hai bài toán. Trong bài toán thứ nhất — điện tích dương $$+z_1 e$$ đặt tại $$F_1$$; trong bài toán thứ hai — điện tích âm $$-z_2 e$$ đặt tại $$F_2$$. Giả sử trong cả hai trường hợp, năng lượng và mômen động lượng của hạt bay theo cùng một quỹ đạo «$$-$$» đều như nhau. Hãy lập các biểu thức năng lượng (*):
 
@@ -130,11 +130,11 @@ $$\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1,$$
 
 thì ta sẽ thấy rằng phương trình đường hypebol nhận được từ phương trình đường elip bằng cách đổi dấu của $$b^2$$, tức là như thể làm cho bán trục nhỏ trở thành ảo ($$(ib)^2 = -b^2$$). Vì vậy, đối với hypebol, $$a$$ cũng được gọi giống như ở elip là bán trục lớn hay bán trục thực, còn $$b$$ được gọi là bán trục ảo.
 
-![Hình 3: Hai hypebol liên hợp đỏ và xanh lam cùng các tiệm cận và hình chữ nhật nội tiếp](public/kvant/1971-12/figures/scan-0004.jpg)
+![Hình 3: Hai hypebol liên hợp đỏ và xanh lam cùng các tiệm cận và hình chữ nhật nội tiếp](/public/kvant/1971-12/figures/scan-0004.jpg)
 
 Để so sánh, trên hình 4 vẽ hai elip liên hợp cùng các phương trình của chúng. Hãy nhớ lại rằng elip là quỹ tích các điểm có tổng khoảng cách đến hai điểm cho trước (hai tiêu điểm) không đổi và bằng $$2a$$, còn hypebol là quỹ tích các điểm có hiệu khoảng cách đến hai điểm cho trước không đổi và bằng $$2a$$.
 
-![Hình 4: Hai elip liên hợp để so sánh với hypebol](public/kvant/1971-12/figures/scan-0004.jpg)
+![Hình 4: Hai elip liên hợp để so sánh với hypebol](/public/kvant/1971-12/figures/scan-0004.jpg)
 
 Các đường thẳng xiên gọi là các tiệm cận của hypebol. Chúng nghiêng so với các trục tọa độ một góc sao cho $$\operatorname{tg} \alpha = \frac{b}{a}$$ (xem hình 3 và 5).
 
@@ -148,7 +148,7 @@ Hãy tính độ dài $$p$$ của đường vuông góc hạ từ tiêu điểm 
 
 $$p = c \sin \alpha = c \frac{\operatorname{tg} \alpha}{\sqrt{1 + \operatorname{tg}^2 \alpha}} = c \frac{b}{\sqrt{a^2 + b^2}} = b.$$
 
-![Hình 5: Đường vuông góc hạ từ tiêu điểm hypebol xuống tiệm cận](public/kvant/1971-12/figures/scan-0005.jpg)
+![Hình 5: Đường vuông góc hạ từ tiêu điểm hypebol xuống tiệm cận](/public/kvant/1971-12/figures/scan-0005.jpg)
 
 Như vậy, bán trục ảo của hypebol chính là khoảng cách từ tiêu điểm đến tiệm cận. Nếu coi tiệm cận như tiếp tuyến tại một điểm ở vô cực, thì điểm đó có thể đối chiếu với đầu mút của bán trục nhỏ của elip (hình 4), nơi tiếp tuyến cũng đi qua ở khoảng cách $$b$$ tính từ tiêu điểm.
 
@@ -166,7 +166,7 @@ Hãy xét một chùm hạt sao cho qua mỗi $$1\text{ cm}^2$$ tiết diện c�
 
 $$\operatorname{ctg} \frac{\theta}{2} = \rho \cdot \frac{m v_0^2}{z_1 z_2 e^2}.$$
 
-![Hình 6: Vành khuyên có bán kính ρ và độ dày Δρ mà các hạt bay qua](public/kvant/1971-12/figures/scan-0006.jpg)
+![Hình 6: Vành khuyên có bán kính ρ và độ dày Δρ mà các hạt bay qua](/public/kvant/1971-12/figures/scan-0006.jpg)
 
 $$\theta$$ là góc giữa các tiệm cận của đường hypebol.
 
@@ -176,7 +176,7 @@ Vì $$\theta$$ là độ biến thiên toàn phần của góc khi tán xạ (g�
 
 $$\theta = \pi - 2\alpha.$$
 
-![Hình 7: Góc tán xạ θ, góc tiệm cận α và tham số va chạm ρ trong thí nghiệm tán xạ](public/kvant/1971-12/figures/scan-0006.jpg)
+![Hình 7: Góc tán xạ θ, góc tiệm cận α và tham số va chạm ρ trong thí nghiệm tán xạ](/public/kvant/1971-12/figures/scan-0006.jpg)
 
 Khi đó, sử dụng các công thức (8) và (9), ta tìm được:
 
@@ -230,7 +230,7 @@ Trong các thí nghiệm mà Rutherford cùng các cộng sự tiến hành vào
 
 *A. Einstein · Lịch sử khoa học · Trang 8–10, 27*
 
-![Hình 8: Chân dung Johannes Kepler](public/kvant/1971-12/figures/scan-0008.jpg)
+![Hình 8: Chân dung Johannes Kepler](/public/kvant/1971-12/figures/scan-0008.jpg)
 
 Ngày 27 tháng 12 kỷ niệm 400 năm ngày sinh của Johannes Kepler (1571–1630). Tên tuổi Kepler đã đi sâu vào lịch sử vật lý và thiên văn học. Trước hết, nó gắn liền với ba định luật nổi tiếng rộng rãi đã đặt nền móng cho cơ học thiên thể.
 
@@ -264,11 +264,11 @@ Nhưng bạn sẽ hỏi: Kepler lấy ngọn đèn $$M$$ từ đâu ra? Ở đâ
 
 Ngay khi quỹ đạo Trái Đất được tìm thấy bằng thực nghiệm, ta đã có thể xác định được vị trí thực và độ dài của đoạn thẳng $$SE$$. Về nguyên tắc, đối với Kepler không còn khó khăn gì nữa trong việc thiết lập từ các quan sát về quỹ đạo và chuyển động của các hành tinh.
 
-![Hình 9: Mặt Trời S, Trái Đất E và ngọn đèn M nằm trên cùng một đường thẳng](public/kvant/1971-12/figures/scan-0010.jpg)
+![Hình 9: Mặt Trời S, Trái Đất E và ngọn đèn M nằm trên cùng một đường thẳng](/public/kvant/1971-12/figures/scan-0010.jpg)
 
-![Hình 10: Tam giác SEM dùng để dựng vị trí Trái Đất E theo các góc E và S](public/kvant/1971-12/figures/scan-0010.jpg)
+![Hình 10: Tam giác SEM dùng để dựng vị trí Trái Đất E theo các góc E và S](/public/kvant/1971-12/figures/scan-0010.jpg)
 
-![Hình 11: Các vị trí E1, E2, E3, E4 của Trái Đất trên quỹ đạo sau mỗi chu kỳ năm Sao Hỏa](public/kvant/1971-12/figures/scan-0010.jpg)
+![Hình 11: Các vị trí E1, E2, E3, E4 của Trái Đất trên quỹ đạo sau mỗi chu kỳ năm Sao Hỏa](/public/kvant/1971-12/figures/scan-0010.jpg)
 
 *(Phần kết — trang 27)*
 
@@ -292,7 +292,7 @@ Tuy nhiên, vẫn còn cả những «tầng» khó khăn bản chất hơn nhi�
 
 Khó khăn ngữ nghĩa đầu tiên nằm ở chỗ một từ duy nhất có thể biểu thị nhiều sự vật khác nhau, hơn nữa trong các ngôn ngữ khác nhau lại không giống nhau: các ý nghĩa khác nhau gắn với các từ không trùng khớp. Từ tiếng Nga «стол» thường phải dịch sang tiếng Anh là «table», nhưng đôi khi nó lại có nghĩa là «food» («thức ăn»), và ngược lại, từ tiếng Anh «table» đôi khi lại phải dịch sang tiếng Nga là «таблица» («bảng»).
 
-![Hình 12: Minh họa từ bàn và bảng](public/kvant/1971-12/figures/scan-0011.jpg)
+![Hình 12: Minh họa từ bàn và bảng](/public/kvant/1971-12/figures/scan-0011.jpg)
 
 Ngoài ra, trong mọi ngôn ngữ đều gặp những từ gọi là từ đồng âm — những từ viết giống nhau nhưng có nghĩa khác nhau:
 
@@ -300,11 +300,11 @@ Ngoài ra, trong mọi ngôn ngữ đều gặp những từ gọi là từ đ�
 
 nhưng để làm gì — để bắn (cái cung) hay để nấu súp (củ hành)?
 
-![Hình 13: Minh họa từ đồng âm cung và hành](public/kvant/1971-12/figures/scan-0011.jpg)
+![Hình 13: Minh họa từ đồng âm cung và hành](/public/kvant/1971-12/figures/scan-0011.jpg)
 
 Hơn nữa, trong các ngôn ngữ khác nhau, các từ mang sắc thái cảm xúc khác nhau và có khả năng được dùng theo nghĩa bóng khác nhau. Trong tiếng Nga và nhiều ngôn ngữ châu Âu khác, từ «trái tim» ngoài nghĩa đen còn chỉ cơ quan mà ý thức dân gian từ lâu coi là quan trọng nhất và gán cho khả năng cảm nhận, rung động. Thế nhưng trong tiếng Kabbalaka (Tây Phi), chức năng đó lại do từ «gan» đảm nhiệm; còn trong tiếng Khonob (một nhánh của tiếng Maya ở Guatemala), người ta lại dùng từ chỉ khoang bụng theo nghĩa đó. Hãy tưởng tượng rằng máy dịch từ tiếng Kabbalaka sang tiếng Nga và xuất ra cho bạn câu sau: *«Cô ấy có một lá gan thật nhân hậu»*.
 
-![Hình 14: Minh họa từ sudara trong tiếng Mã Lai](public/kvant/1971-12/figures/scan-0012.jpg)
+![Hình 14: Minh họa từ sudara trong tiếng Mã Lai](/public/kvant/1971-12/figures/scan-0012.jpg)
 
 Sự phiền toái tiếp theo: trong các ngôn ngữ khác nhau, «dung lượng nghĩa» gắn với một từ không trùng nhau. Hãy lấy chẳng hạn các khái niệm «anh/em trai» và «chị/em gái» rồi đối chiếu với các khái niệm «lớn hơn» và «nhỏ hơn». Ta nhận được bảng sau:
 
@@ -352,7 +352,7 @@ Hạnh phúc, ta chờ bản dịch. Và ta nhận được:
 
 *«Tổng thống nói rằng bài báo đó là một tin vịt (dối trá, nhảm nhí)».*
 
-![Hình 15: Minh họa thành ngữ cá trích đỏ được hiểu thành tin vịt](public/kvant/1971-12/figures/scan-0013.jpg)
+![Hình 15: Minh họa thành ngữ cá trích đỏ được hiểu thành tin vịt](/public/kvant/1971-12/figures/scan-0013.jpg)
 
 Mọi thứ lập tức sáng tỏ. Vậy là ta thêm vào máy một quy tắc nữa (trời biết đã ghi vào đó bao nhiêu quy tắc rồi!): thay cụm từ «cá trích đỏ» bằng từ «tin vịt» (mà còn tốt hơn — vì «vịt» không chỉ có vịt báo chí mà còn có vịt quay — nên thay bằng «dối trá» hoặc «nhảm nhí»). Nhưng thành ngữ nhiều vô kể, chẳng lẽ với mỗi thành ngữ lại phải viết một quy tắc riêng? Thế mà một người biết ngôn ngữ lại dịch dễ dàng và đơn giản đến thế!
 
@@ -360,7 +360,7 @@ Mọi thứ lập tức sáng tỏ. Vậy là ta thêm vào máy một quy tắc
 
 «Công việc dịch máy đã đụng phải rào cản ngữ nghĩa. Chúng ta buộc phải nhận ra rằng chúng ta chỉ nhận được bản dịch tự động thỏa đáng khi nào máy có thể “hiểu” được những gì nó đang dịch, và đó thực sự là một bài toán khó.»
 
-![Hình 16: Minh họa khái niệm Ngữ nghĩa học](public/kvant/1971-12/figures/scan-0013.jpg)
+![Hình 16: Minh họa khái niệm Ngữ nghĩa học](/public/kvant/1971-12/figures/scan-0013.jpg)
 
 Mà để máy hiểu được những gì nó đang dịch, nhà ngôn ngữ học phải nạp vào máy thông tin về *ý nghĩa* của các từ, phải đưa ra một cách ghi chép ngữ nghĩa chính xác, hình thức và rõ ràng mà máy có thể xử lý dễ dàng như đối với từ điển và các quy tắc xử lý. Dịch máy khẩn thiết đòi hỏi ngôn ngữ học một cách ghi chép như vậy. Nhưng... các nhà ngôn ngữ học hiện vẫn chưa thể trả xong món nợ này.
 
@@ -390,7 +390,7 @@ Tất cả các từ trong tập con 1*a* đều có chung một đặc trưng n
 
 Có lẽ hơi nhiều yêu cầu, nhưng vẫn còn một câu hỏi nữa: bài toán này có gợi cho bạn nhớ đến Bài toán 1 không? Nếu có thì ở điểm nào?
 
-![Hình 17: Minh họa khó khăn trong việc hình thức hóa ý nghĩa từ ngữ](public/kvant/1971-12/figures/scan-0014.jpg)
+![Hình 17: Minh họa khó khăn trong việc hình thức hóa ý nghĩa từ ngữ](/public/kvant/1971-12/figures/scan-0014.jpg)
 
 Ngữ nghĩa học là lĩnh vực trẻ nhất của ngôn ngữ học. Nó mới chỉ khoảng một trăm năm tuổi, trong khi ngôn ngữ học đã có hàng nghìn năm... Mối quan tâm đến ngữ nghĩa học tăng mạnh trong những thập niên gần đây, phần nào dưới tác động của các bài toán ứng dụng. Hiện nay ngữ nghĩa học đã tiến lên vị trí trung tâm trong các ngành ngôn ngữ học. Phía trước là một công việc to lớn và phức tạp nhằm nghiên cứu mặt ý nghĩa của ngôn ngữ. Đã đến lúc con người phải hiểu xem thực chất *cái gì* là thứ mà mình đang hiểu. Chẳng hạn, hiểu xem từ «cái bàn» thực chất có nghĩa là gì? — Đồ nội thất à? (thế cái tủ thì sao?), có bốn chân à? (thế loại ba chân không có à?), để ăn à? (thế bàn viết thì sao?), hình vuông à? (nếu tròn thì sao?) — hóa ra vô cùng khó khăn. Còn hiểu thế nào là «tốt» và thế nào là «xấu»?!... Khi nào ngữ nghĩa học chưa tích lũy đủ tri thức cần thiết và chưa biểu diễn chúng dưới dạng chính xác, dễ hiểu đối với máy, thì xem ra cú nhảy vượt qua rào cản ngữ nghĩa là không thể.
 
@@ -447,7 +447,7 @@ Một bảng nữa (bảng cuối cùng). Giải thích cột cuối cùng: theo
 | Dịch «có máy trợ giúp» | Tuyệt vời | 310 000 |
 | Chuyên gia biết ngôn ngữ | — | 0 |
 
-![Hình 18: Minh họa sự hợp tác giữa con người và máy tính trong dịch có máy trợ giúp](public/kvant/1971-12/figures/scan-0016.jpg)
+![Hình 18: Minh họa sự hợp tác giữa con người và máy tính trong dịch có máy trợ giúp](/public/kvant/1971-12/figures/scan-0016.jpg)
 
 Bản dịch tốt thì đắt, dịch máy «thô» thì rẻ nhưng «tệ». Cần tìm một giải pháp dung hòa. Ánh mắt chúng ta hướng về dòng áp chót. Thế nào là «dịch có máy trợ giúp» và nó khác dịch máy ở chỗ nào? Đó là sự phân công thông minh nhiệm vụ giữa người và máy. Máy được giao làm những gì nó làm tốt và nhanh. Con người làm phần còn lại. Trên thực tế, việc đó diễn ra như sau: người dịch đọc văn bản cần dịch và đánh dấu những từ chưa hiểu. Người ta đưa chúng vào máy. Máy trả về nghĩa dịch của chúng. Tất cả những thao tác đó đối với máy đều đơn giản. Các thao tác còn lại, vốn như ta đã thấy rất khó dạy cho máy, do con người đảm nhiệm. Chất lượng bản dịch — tuyệt vời. Chi phí — thấp hơn không chỉ các bản dịch «tốt» mà cả các bản dịch «khá».
 
@@ -457,7 +457,7 @@ Nhiều nước đã chi những khoản tiền lớn cho nghiên cứu dịch m
 
 Ngôn ngữ học ứng dụng, đúng như tên gọi của nó, là việc ứng dụng các tri thức ngôn ngữ học vào thực tiễn. Một trong những ứng dụng đó là *tìm kiếm thông tin*.
 
-![Hình 19: Minh họa sự gia tăng theo hàm mũ của khối lượng thông tin in ấn](public/kvant/1971-12/figures/scan-0016.jpg)
+![Hình 19: Minh họa sự gia tăng theo hàm mũ của khối lượng thông tin in ấn](/public/kvant/1971-12/figures/scan-0016.jpg)
 
 Người ta ước tính rằng khối lượng thông tin in ấn tích lũy trên toàn thế giới tăng gấp đôi sau mỗi mười năm. Năm 1961 khối lượng đó chỉ bằng một nửa hiện nay, còn đến năm 1981 nó sẽ gấp đôi tất cả những gì đã tích lũy được từ đầu cho tới hiện tại. Nói cách khác, trong giai đoạn từ năm 1971 đến năm 1981 sẽ tạo ra số sách và bài báo ngang bằng với tổng số sách báo được sáng tạo từ thời cổ đại cho tới nay. Không một thủ thư giàu kinh nghiệm và giỏi giang nhất nào đủ sức lập một danh mục hệ thống đáp ứng được nhu cầu của chuyên gia — vì muốn thế người đó phải biết tất cả! Không một chuyên gia nào có thể đọc hết mọi tài liệu thuộc chuyên ngành mình quan tâm.
 
@@ -511,7 +511,7 @@ $$\begin{array}{r} \text{два} \\ \times \text{два} \\ \hline \text{деб�
 
 Hai hình trụ cùng bán kính $$R$$ giao nhau dưới một góc vuông (xem hình vẽ). Hãy tìm thể tích phần chung của chúng.
 
-![Hình 20: Hai hình trụ cùng bán kính R giao nhau vuông góc](public/kvant/1971-12/figures/scan-0017.jpg)
+![Hình 20: Hai hình trụ cùng bán kính R giao nhau vuông góc](/public/kvant/1971-12/figures/scan-0017.jpg)
 
 
 ## Mô hình các phân tử {#bai-5}
@@ -564,7 +564,7 @@ Tùy vào mục đích và sở thích cá nhân mà người ta sử dụng lo�
 
 Như vậy, khi tìm đến nhà hóa học để xin chỉ dẫn, ta nhận được thông tin về cách các nguyên tử liên kết với nhau. Chẳng hạn, công thức của phân tử rượu etylic $$\text{C}_2\text{H}_6\text{O}$$ chưa nói lên điều gì về cách các nguyên tử nối với nhau. Công thức đó — gọi là công thức phân tử (công thức thô) — chỉ cho biết thông tin về thành phần. Giải thích cấu tạo phân tử, nhà hóa học sẽ chỉ cho ta: hãy nối ba nguyên tử hydro (hình 21) bằng các gạch nối với một nguyên tử cacbon. (Nhóm nguyên tử này gọi là nhóm metyl.) Tiếp theo, xin hãy nối bằng một gạch hóa trị nguyên tử cacbon của nhóm này với nguyên tử cacbon thứ hai. Nguyên tử thứ hai này ngoài ra còn phải nối với một cặp nguyên tử hydro, và gạch thứ tư (vì có bốn gạch xuất phát từ một nguyên tử, tức nó có hóa trị bốn) hãy dẫn tới nguyên tử oxy. Nguyên tử hydro còn lại cần nối với nguyên tử oxy.
 
-![Hình 21: Công thức cấu tạo mô hình khung của phân tử rượu etylic](public/kvant/1971-12/figures/scan-0019.jpg)
+![Hình 21: Công thức cấu tạo mô hình khung của phân tử rượu etylic](/public/kvant/1971-12/figures/scan-0019.jpg)
 
 Nhà vật lý sẽ lập tức đặt câu hỏi: thế các nguyên tử cách nhau bao xa, các gạch hóa trị hợp với nhau những góc nào? Câu trả lời cho những câu hỏi tương tự có thể thu được bằng các nghiên cứu vật lý. Tạm gác sang một bên vấn đề làm thế nào xác lập hình học phân tử bằng thí nghiệm vật lý. Các dữ liệu phong phú được tập hợp trong những cuốn sổ tay dày cộm. Trong đó có thể tìm thấy thông tin về khoảng cách giữa các nguyên tử liên kết hóa học và các góc (gọi là *góc hóa trị*) hợp bởi các «thanh nối» biểu thị lực hóa trị hóa học. Nếu không quá câu nệ những khác biệt tinh tế, ta sẽ thấy rằng khoảng cách giữa các nguyên tử cùng loại khá phổ quát, còn các góc hóa trị thì biến đổi nhiều hơn. Vì vậy không phải lúc nào cũng dễ dự đoán cấu trúc phân tử. Nhưng điều đó ta sẽ bàn tới sau.
 
@@ -580,7 +580,7 @@ Thay vì lực tương tác, sẽ thuận tiện hơn nhiều nếu nói về n�
 
 Đường cong năng lượng tương tác điển hình được biểu diễn trên hình 22. Mọi đường cong đều có dạng như vậy. Nhưng đối với những mục đích cụ thể cần biết các tham số của đường cong. Trước hết điều quan trọng là độ sâu của hố thế và hoành độ của nó — tức khoảng cách cân bằng. Nhưng trong một số trường hợp cần biết chi tiết hơn về độ dốc của đường cong ở bên trái và bên phải vị trí cân bằng. Toàn bộ thông tin về vật chất đều ẩn giấu trong đường cong tương tác của các hạt. Biết dạng đường cong này, ta có thể tính được các tính chất nhiệt và cơ học của vật chất.
 
-![Hình 22: Đường cong năng lượng tương tác điển hình theo khoảng cách r](public/kvant/1971-12/figures/scan-0020.jpg)
+![Hình 22: Đường cong năng lượng tương tác điển hình theo khoảng cách r](/public/kvant/1971-12/figures/scan-0020.jpg)
 
 Đường cong năng lượng tương tác mà chúng ta vừa làm quen là sự phụ thuộc của năng lượng vào khoảng cách. Nhưng đó là khoảng cách nào? Nếu ta quan tâm đến trạng thái khí của vật chất thì bức tranh rất rõ ràng. Các phân tử nằm cách nhau những khoảng lớn hơn rất nhiều so với kích thước riêng của chúng. Vì thế có thể coi rằng năng lượng chỉ phụ thuộc vào khoảng cách giữa tâm các phân tử. Nhưng trong chất lỏng và chất rắn thì mọi chuyện không đơn giản như vậy. Ở đây khoảng cách giữa tâm các phân tử xấp xỉ bằng kích thước phân tử. Trong trường hợp này năng lượng tương tác sẽ phụ thuộc vào sự định hướng tương đối giữa các phân tử. Đường cong năng lượng của chúng ta mất ý nghĩa vật lý nếu hiểu khoảng cách là khoảng cách giữa tâm các phân tử.
 
@@ -592,7 +592,7 @@ Việc kiểm chứng giả thiết này chỉ trở nên khả thi khi máy tí
 
 Hãy lấy một phân tử tương đối nhỏ gồm, chẳng hạn, hai mươi nguyên tử. Phân tử lân cận cũng có hai mươi nguyên tử. Vậy thì tương tác chỉ giữa riêng hai phân tử này là một tổng gồm $$20 \times 20 = 400$$ số hạng. Nhưng có tới vài phân tử lân cận gần nhất. Nếu phân tử có dạng ít nhiều giống hình cầu thì số lân cận gần nhất là 12 (bằng số lân cận của mỗi quả cầu trong cách xếp chặt các quả cầu — hình 23: trong một lớp mỗi quả cầu có sáu lân cận, cộng thêm ba quả cầu có thể đặt lên trên và ba quả cầu ở dưới lớp đó), và như vậy số tương tác của một phân tử chỉ riêng với các lân cận gần nhất đã lên tới nhiều nghìn. Mỗi số hạng phải được ước lượng theo đường cong năng lượng, mà bây giờ mang ý nghĩa đường cong tương tác giữa các nguyên tử chứ không phải giữa các phân tử.
 
-![Hình 23: Cách xếp chặt các quả cầu với 12 lân cận gần nhất](public/kvant/1971-12/figures/scan-0021.jpg)
+![Hình 23: Cách xếp chặt các quả cầu với 12 lân cận gần nhất](/public/kvant/1971-12/figures/scan-0021.jpg)
 
 Đối với mỗi cặp nguyên tử cần biết đường cong năng lượng tương tác. Đối với lớp chất hidrocacbon khổng lồ — những chất chỉ gồm hai loại nguyên tử là cacbon và hydro — cần biết ba đường cong tương tác: cacbon — cacbon, hydro — hydro và cacbon — hydro.
 
@@ -616,9 +616,9 @@ Dựng xong «bộ khung» phân tử theo dữ liệu thực nghiệm, ta có t
 
 Sau khi làm rõ giá trị các bán kính, ta có thể bắt đầu bao viền phân tử như trên hình 24. Các bán kính liên phân tử lớn hơn khoảng cách liên nguyên tử. Do đó các hình cầu vẽ bằng bán kính liên phân tử sẽ cắt nhau. Những phần mặt cầu nằm bên trong các mặt cầu lân cận không được ta quan tâm. Những phần phía ngoài tạo nên bề mặt phân tử (hình 25). Nếu cần lắp ráp mô hình không gian ba chiều của phân tử, sẽ hợp lý hơn nếu làm bằng các phần hình cầu đã cắt gọt. Mỗi hình cầu được cắt phù hợp với hóa trị. Từ những hình cầu bị cắt gọt như vậy có thể lắp nhanh mô hình của bất kỳ phân tử nào.
 
-![Hình 24: Bao viền bộ khung phân tử bằng các hình cầu có bán kính liên phân tử](public/kvant/1971-12/figures/scan-0023.jpg)
+![Hình 24: Bao viền bộ khung phân tử bằng các hình cầu có bán kính liên phân tử](/public/kvant/1971-12/figures/scan-0023.jpg)
 
-![Hình 25: Mô hình không gian ba chiều của phân tử ghép từ các mặt cầu bị cắt gọt](public/kvant/1971-12/figures/scan-0023.jpg)
+![Hình 25: Mô hình không gian ba chiều của phân tử ghép từ các mặt cầu bị cắt gọt](/public/kvant/1971-12/figures/scan-0023.jpg)
 
 Việc thiết kế mô hình phân tử và nghiên cứu các lực liên phân tử được đơn giản hóa rất nhiều nếu có thể coi phân tử là cứng. Tuy nhiên sự gần đúng đó hoàn toàn không phải lúc nào cũng dùng được.
 
@@ -797,7 +797,7 @@ Một chiếc hộp như vậy phóng ra những vòng xoáy không khí có l�
 
 Để làm cho các vòng xoáy nhìn thấy được, cần bơm đầy hộp bằng hỗn hợp amoniac và hydro clorua thông qua các ống cao su nối với hai bình cầu đựng dung dịch $$\text{NH}_4\text{OH}$$ và $$\text{HCl}$$ đang đun sôi. Phương pháp này cho kết quả tốt. Hình 26 được vẽ lại từ ảnh chụp các vòng lớn tạo ra bằng cách ấy. Hình nhìn nghiêng đặc biệt thú vị: nó cho thấy phần đuôi (giống đuôi sao chổi) hình thành do ma sát của các phần ngoài vòng xoáy với khí quyển khi chuyển động về phía trước.
 
-![Hình 26: Hình vẽ lại từ ảnh chụp các vòng xoáy khói lớn nhìn thẳng và nhìn nghiêng có đuôi](public/kvant/1971-12/figures/scan-0028.jpg)
+![Hình 26: Hình vẽ lại từ ảnh chụp các vòng xoáy khói lớn nhìn thẳng và nhìn nghiêng có đuôi](/public/kvant/1971-12/figures/scan-0028.jpg)
 
 Lực của các vòng không khí có thể được biểu diễn như sau: hướng chúng vào một chiếc hộp các-tông dẹt đặt cách thiết bị một khoảng nhất định. Chiếc hộp lập tức bị lật nhào hoặc thậm chí rơi xuống sàn. Bằng cú đập của vòng xoáy, người ta có thể dập tắt ngọn lửa đèn khí. Sau một thời gian luyện tập, có thể học cách phóng ra liên tiếp hai vòng thật nhanh sao cho vòng thứ hai bay nhanh hơn vòng thứ nhất một chút. Khi đó vòng thứ hai đuổi kịp vòng thứ nhất, va vào nó và bật ngược lại; cả hai vòng đều còn nguyên vẹn và biến thành những hình elip đang rung động. Điều này cho thấy vòng xoáy khí có tính đàn hồi. Mọi thí nghiệm tôi làm với hai chiếc hộp đều cho kết quả không đạt yêu cầu.
 
@@ -805,21 +805,21 @@ Tuy các vòng xoáy lớn tạo bởi thiết bị mô tả trên thích hợp 
 
 *Chú thích (\*): Có thể tạo khói bằng cách, chẳng hạn, đặt giấy cháy âm ỉ vào một hộp kín.*
 
-![Hình 27: Vòng xoáy khói cấu tạo từ lớp khói và lớp không khí cuộn thành đường xoắn ốc](public/kvant/1971-12/figures/scan-0029.jpg)
+![Hình 27: Vòng xoáy khói cấu tạo từ lớp khói và lớp không khí cuộn thành đường xoắn ốc](/public/kvant/1971-12/figures/scan-0029.jpg)
 
 Rõ ràng vận tốc góc quay tăng lên khi tiến gần tâm vòng xoáy, trong khi các phần bên trong được bảo vệ khỏi ma sát (nếu có thể dùng thuật ngữ này) bởi các lớp đang quay tiếp giáp. Điều đó có thể chứng minh dễ dàng bằng cách biến đổi thí nghiệm, chẳng hạn tạo ra vòng không khí có lõi bằng khói. Nếu ta làm một hộp xoáy nhỏ có lỗ đường kính khoảng $$2\text{ cm}$$, bơm đầy khói và gõ nhẹ vào thành hộp, thoạt nhìn sẽ thấy một vòng dày quay rất chậm. Tuy nhiên, nếu ta làm sạch khói trong không khí, đổ vào hộp vài giọt amoniac và bôi $$\text{HCl}$$ đặc lên phần dưới mép lỗ hộp, khi đó khói sẽ tạo thành một lớp mỏng ở mép dưới của lỗ. Sau cú gõ nhẹ vào thành hộp, khói chuyển vào lõi của vòng xoáy, còn phần còn lại của vòng trở nên vô hình. Phần nhìn thấy được của xoáy lại quay với vận tốc lớn đến kinh ngạc. Cần rất khéo léo mới tạo được những vòng xoáy mỏng giống hình lưỡi liềm như thế. Kết quả tốt nhất thường đạt được sau vài lần thử. Hình dạng một lõi khói như vậy được biểu diễn trên hình 28. Kích thước thực của vòng xoáy được đánh dấu bằng các đường nét đứt. Thí nghiệm này không thực hiện được trên quy mô lớn, mặc dù tôi đã đạt được một số thành công khi phun amoni clorua ở mép trên của lỗ bằng một dây sắt hình chữ chi được nung nóng bằng dòng điện.
 
-![Hình 28: Lõi khói hình lưỡi liềm của vòng xoáy không khí](public/kvant/1971-12/figures/scan-0029.jpg)
+![Hình 28: Lõi khói hình lưỡi liềm của vòng xoáy không khí](/public/kvant/1971-12/figures/scan-0029.jpg)
 
 Nếu áp dụng một số biện pháp thận trọng, ta có thể tạo được nửa vòng xoáy khói như trên hình 29. Đây là minh họa tuyệt vời cho thấy sự hình thành vòng xoáy hoàn toàn không phụ thuộc vào sự có mặt của khói. Cách tốt nhất để tạo nửa vòng là thở khói thật nhẹ vào một ống giấy, để khói chảy dọc theo đáy ống tới tận đầu mút. Sau đó đẩy vòng ra bằng một hơi thở nhẹ. Có lẽ sẽ tốt hơn nếu làm thí nghiệm trong một ống khí động lực lớn có lỗ ở đáy, vì khi đó có thể quan sát các hiện tượng diễn ra bên trong. Khá dễ tạo ra một vòng mà phần lớn khói tập trung ở nửa dưới; nhưng tạo ra một vòng mà một nửa hoàn toàn vô hình và ranh giới khói sắc nét (như trên hình 29) đòi hỏi rất nhiều luyện tập. Tôi đã thử nhiều sơ đồ khác nhau để tạo các nửa vòng này ở quy mô lớn, nhưng không sơ đồ nào cho kết quả đáng nhắc tới. Có vẻ dùng dây nung nóng với amoni clorua là phương pháp hứa hẹn nhất, song tôi vẫn không thu được ranh giới khói sắc nét, vốn chính là đặc điểm nổi bật của các vòng nhỏ tạo bằng ống.
 
-![Hình 29: Nửa vòng xoáy khói với ranh giới sắc nét](public/kvant/1971-12/figures/scan-0030.jpg)
+![Hình 29: Nửa vòng xoáy khói với ranh giới sắc nét](/public/kvant/1971-12/figures/scan-0030.jpg)
 
 Khi giải thích sự hình thành vòng xoáy, người ta thường quy chuyển động quay cho ma sát giữa các tia khí thoát ra và mép lỗ. Tuy nhiên, phần lớn sự hình thành vòng xoáy là do ma sát với không khí khí quyển. Để minh họa quan điểm này, tôi đã nghĩ ra một hộp xoáy không có ma sát với mép lỗ, hay đúng hơn là ma sát được san đều trên toàn bộ tiết diện ngang của tia khí thoát ra.
 
 Trên đáy một hộp thiếc hình trụ, người ta khoan khoảng 200 lỗ có đường kính $$1,7\text{ mm}$$ mỗi lỗ (hình 30). Nếu bơm đầy khói vào hộp và phóng ra một luồng khí mạnh, từ bề mặt giống chiếc rây đó sẽ tách ra một vòng xoáy rất đẹp. Cũng có thể đơn giản bịt đầu ống giấy bằng một mảnh vải lanh căng chặt và thổi vòng khói xuyên qua nó.
 
-![Hình 30: Hộp xoáy hình trụ có đáy đục khoảng 200 lỗ nhỏ và vòng xoáy tạo ra](public/kvant/1971-12/figures/scan-0030.jpg)
+![Hình 30: Hộp xoáy hình trụ có đáy đục khoảng 200 lỗ nhỏ và vòng xoáy tạo ra](/public/kvant/1971-12/figures/scan-0030.jpg)
 
 Trong các thí nghiệm với chiếc hộp có hai lỗ tròn, tôi đã quan sát thấy sự hợp nhất của hai vòng bay cạnh nhau thành một vòng lớn duy nhất. Nếu các vòng có vận tốc quay lớn, chúng bật ra khỏi nhau; nhưng nếu chúng quay chậm, chúng kết hợp lại. Vào thời điểm hợp nhất, hình dạng xoáy rất không ổn định. Hai vòng đã hợp nhất đột ngột chuyển từ tư thế nằm ngang sang thẳng đứng nhanh đến mức khó nhận ra, rồi sau đó từ từ thu lại dạng hình vòng. Cũng có thể làm tương tự bằng hai ống giấy ngậm ở hai khóe miệng gần như song song với nhau. Trong mọi trường hợp, không khí trong phòng phải hầu như đứng yên.
 
@@ -839,7 +839,7 @@ b) diện tích không nhỏ hơn nửa diện tích của $$M$$ ($$n \ge 4$$).
 
 *G. A. Galperin*
 
-![Hình 1: Đa giác lồi M và đa giác tạo thành khi nối các trung điểm các cạnh liên tiếp của M](public/kvant/1971-12/figures/scan-0031.jpg)
+![Hình 1: Đa giác lồi M và đa giác tạo thành khi nối các trung điểm các cạnh liên tiếp của M](/public/kvant/1971-12/figures/scan-0031.jpg)
 
 **M117.** Một số người quan sát một con ốc sên trong $$t$$ phút. Mỗi người quan sát nó đúng 1 phút và nhận thấy rằng trong phút đó con ốc sên bò được đúng 1 mét. Không có thời điểm nào con ốc sên không được quan sát. Quãng đường ngắn nhất và quãng đường dài nhất mà con ốc sên có thể bò được trong $$t$$ phút đó là bao nhiêu?
 
@@ -879,7 +879,7 @@ $$(a * b) * c = a * (b * c).$$
 
 ### Các bài toán Vật lý
 
-![Hình 2: Thanh đồng chất tựa trên hai mặt phẳng nghiêng hợp với phương ngang các góc alpha và beta và hợp với nhau góc 90 độ](public/kvant/1971-12/figures/scan-0032.jpg)
+![Hình 2: Thanh đồng chất tựa trên hai mặt phẳng nghiêng hợp với phương ngang các góc alpha và beta và hợp với nhau góc 90 độ](/public/kvant/1971-12/figures/scan-0032.jpg)
 
 **Ф128.** Người ta đặt một thanh mỏng đồng chất sao cho nó tựa lên hai mặt phẳng nghiêng với phương ngang những góc $$\alpha$$ và $$\beta$$; góc giữa hai mặt phẳng bằng $$90^\circ$$ (hình 2). Điều gì sẽ xảy ra với thanh? Vị trí cuối cùng của nó sẽ như thế nào nếu ma sát giữa thanh và hai mặt phẳng rất nhỏ?
 
@@ -897,7 +897,7 @@ $$(a * b) * c = a * (b * c).$$
 
 **Ф132.** Một hình trụ khối lượng $$m$$ được làm quay rồi đặt vào giữa hai mặt phẳng cố định hợp với nhau một góc $$2\alpha$$ (hình 3). Biết hệ số ma sát giữa hình trụ và các mặt phẳng bằng $$k$$, hãy xác định lực mà hình trụ tác dụng lên các thành phẳng.
 
-![Hình 3: Hình trụ quay đặt giữa hai mặt phẳng cố định hợp với nhau góc 2 alpha](public/kvant/1971-12/figures/scan-0032.jpg)
+![Hình 3: Hình trụ quay đặt giữa hai mặt phẳng cố định hợp với nhau góc 2 alpha](/public/kvant/1971-12/figures/scan-0032.jpg)
 
 ## Lời giải các bài toán M74–M76; Ф83–Ф88 {#bai-10}
 
@@ -989,7 +989,7 @@ Giả sử $$A$$ và $$B$$ quen nhau (hình 4). Ký hiệu $$M_A$$ là tập h�
 
 (3) mỗi người trong $$M_B$$ có đúng một người quen trong $$M_A$$.
 
-![Hình 4: Sơ đồ tương ứng giữa tập người quen M_A của A và tập người quen M_B của B](public/kvant/1971-12/figures/scan-0035.jpg)
+![Hình 4: Sơ đồ tương ứng giữa tập người quen M_A của A và tập người quen M_B của B](/public/kvant/1971-12/figures/scan-0035.jpg)
 
 Khẳng định (1) suy ngay từ giả thiết: $$A$$ và $$B$$ không thể có người quen chung. Ta chứng minh (2); (3) chứng minh hoàn toàn tương tự. Giả sử $$X \in M_A$$ (ký hiệu này nghĩa là «$$X$$ thuộc tập $$M_A$$»). Hoặc $$X$$ là $$B$$, và khi đó theo (1), $$X$$ chỉ có một người quen trong $$M_B$$ là chính $$A$$. Hoặc $$X \ne B$$, khi đó theo (1), $$X$$ không quen $$B$$, và do đó $$X$$ và $$B$$ phải có ngoài $$A$$ ra còn đúng một người quen chung nữa, tức là $$X$$ có đúng một người quen trong $$M_B$$, điều cần chứng minh. Từ (2) và (3) suy ra giữa $$M_A$$ và $$M_B$$ có thể thiết lập một tương ứng một-một, do đó $$m_A = m_B$$.
 
@@ -1009,7 +1009,7 @@ $$n = 1 + x + \frac{x(x - 1)}{2}$$
 
 Thật thú vị khi tìm hiểu với những giá trị $$n$$ nào thì các nhóm như vậy thực sự tồn tại. Câu trả lời đầy đủ cho câu hỏi này chúng tôi chưa biết. Ta đã thấy $$n = \frac{m(m + 1)}{2} + 1$$, trong đó $$m$$ là số người quen của một người, nhưng không phải với mọi $$n$$ như thế đều tồn tại nhóm thỏa mãn. Chẳng hạn, không khó chứng minh rằng không tồn tại nhóm như vậy với $$m = 3$$, $$m = 4$$ và nói chung với $$m = 4k + 3$$. Ngoài các ví dụ hiển nhiên với $$m = 1, n = 2$$ và $$m = 2, n = 4$$, chúng tôi chỉ biết thêm một ví dụ nữa; nó được vẽ ở hình 5 và — dưới một góc nhìn khác — trên trang bìa số báo này. Ở đây $$m = 5, n = 16$$.
 
-![Hình 5: Cấu hình gồm 16 điểm và 40 đoạn thẳng biểu diễn ví dụ m = 5, n = 16](public/kvant/1971-12/figures/scan-0036.jpg)
+![Hình 5: Cấu hình gồm 16 điểm và 40 đoạn thẳng biểu diễn ví dụ m = 5, n = 16](/public/kvant/1971-12/figures/scan-0036.jpg)
 
 Cấu hình gồm 16 điểm và 40 đoạn thẳng này có thể mô tả như sau: tập hợp các đỉnh, các cạnh và các đường chéo lớn của hình lập phương bốn chiều. (Về hình lập phương bốn chiều, xem chẳng hạn sách «Phương pháp tọa độ» của I. M. Gelfand, E. G. Glagoleva và A. A. Kirillov, NXB «Nauka», 1971.) Hãy chứng minh rằng có thể ánh xạ nó lên chính nó theo 1920 cách sao cho điểm biến thành điểm, đoạn thẳng biến thành đoạn thẳng.
 
@@ -1023,7 +1023,7 @@ Cấu hình gồm 16 điểm và 40 đoạn thẳng này có thể mô tả như
 
 $$A = \frac{1}{2} kmgl\alpha.$$
 
-![Hình 6: Quay tấm ván góc alpha quanh đầu này rồi quanh đầu kia để tịnh tiến song song](public/kvant/1971-12/figures/scan-0036.jpg)
+![Hình 6: Quay tấm ván góc alpha quanh đầu này rồi quanh đầu kia để tịnh tiến song song](/public/kvant/1971-12/figures/scan-0036.jpg)
 
 Đa số bạn đọc giải bài toán bằng cách phức tạp hơn. Cách đó như sau:
 
@@ -1031,13 +1031,13 @@ Phần tử $$\Delta x$$ của tấm ván có khối lượng $$\Delta m = \frac
 
 $$A = \frac{kmg}{l} \sum y_x \Delta x.$$
 
-![Hình 7: Phần tử chiều dài Delta x đi được quãng đường y_x = x alpha khi quay](public/kvant/1971-12/figures/scan-0036.jpg)
+![Hình 7: Phần tử chiều dài Delta x đi được quãng đường y_x = x alpha khi quay](/public/kvant/1971-12/figures/scan-0036.jpg)
 
 Để tính tổng $$\sum y_x \Delta x$$, ta vẽ đồ thị phụ thuộc của $$y$$ theo $$x$$ (hình 8). Tích $$y_x \Delta x$$ có giá trị số bằng diện tích hình thang tô đen trên hình 8, còn $$\sum y_x \Delta x$$ có giá trị số bằng diện tích tam giác mà đồ thị $$y(x)$$ tạo với trục $$x$$. Do đó
 
 $$A = \frac{1}{2} kmgl\alpha.$$
 
-![Hình 8: Đồ thị y theo x dùng để tính tổng diện tích tam giác dưới đường y = x alpha](public/kvant/1971-12/figures/scan-0036.jpg)
+![Hình 8: Đồ thị y theo x dùng để tính tổng diện tích tam giác dưới đường y = x alpha](/public/kvant/1971-12/figures/scan-0036.jpg)
 
 Khoảng 50 bạn đọc tạp chí đã gửi lời giải đúng.
 
@@ -1045,7 +1045,7 @@ Khoảng 50 bạn đọc tạp chí đã gửi lời giải đúng.
 
 *Lời giải:* Trong hộp có một bộ chia điện áp (hình 9) gồm hai điện trở bằng nhau $$R_1 = R_2$$.
 
-![Hình 9: Mạch điện bộ chia điện áp với hai điện trở R1 = R2 bên trong hộp đen](public/kvant/1971-12/figures/scan-0037.jpg)
+![Hình 9: Mạch điện bộ chia điện áp với hai điện trở R1 = R2 bên trong hộp đen](/public/kvant/1971-12/figures/scan-0037.jpg)
 
 Đáp số này được gửi bởi *O. Zaumyslova* (Zelenograd, tỉnh Moskva), *A. Zelenyi* (Izmail, tỉnh Odessa), *V. Rozhin* (Perm), *N. Fedin* (Omsk), *A. Demidov* (Moskva), *A. Zhukov* (Kirovsk, huyện Khartsyzsk, tỉnh Donetsk), *V. Kovtun* (Kiev), *A. Vorobyev* (Torzhok, tỉnh Kalinin).
 
@@ -1067,7 +1067,7 @@ $$T_2 \frac{V_1}{V_2} = T_1 \frac{V_2}{V_1},$$
 
 tức là nếu $$V_2 = V_1 \sqrt{\frac{T_2}{T_1}}$$. Nhiệt độ của khí tại hai điểm $$A$$ và $$B$$ của chu trình trong trường hợp này bằng $$T = \frac{p_2 V_2 \mu}{mR} = \sqrt{T_1 T_2}$$ (vì $$p_2 V_2 = p_2 V_1 \sqrt{\frac{T_2}{T_1}}$$, còn $$p_2 V_1 = \frac{m}{\mu} R T_1$$).
 
-![Hình 10: Chu trình của khí lý tưởng trên đồ thị P–V giữa hai đường đẳng nhiệt T1 và T2](public/kvant/1971-12/figures/scan-0037.jpg)
+![Hình 10: Chu trình của khí lý tưởng trên đồ thị P–V giữa hai đường đẳng nhiệt T1 và T2](/public/kvant/1971-12/figures/scan-0037.jpg)
 
 Lời giải đúng do *N. Fedin* (Omsk) gửi về.
 
@@ -1085,7 +1085,7 @@ Lời giải đúng do *N. Fedin* (Omsk) gửi về.
 
 $$\sin \alpha = \frac{v}{u}.$$
 
-![Hình 11: Hình ảnh sóng trên mặt nước khi nguồn đứng yên (a), chuyển động chậm hơn tốc độ sóng (b) và nhanh hơn tốc độ sóng (c)](public/kvant/1971-12/figures/scan-0038.jpg)
+![Hình 11: Hình ảnh sóng trên mặt nước khi nguồn đứng yên (a), chuyển động chậm hơn tốc độ sóng (b) và nhanh hơn tốc độ sóng (c)](/public/kvant/1971-12/figures/scan-0038.jpg)
 
 Lời giải đúng được gửi bởi *A. Zlotnik* (Zhukovsky, tỉnh Moskva), *V. Kovtun* (Kiev), *N. Fedin* (Omsk), *A. Demidov* (Moskva), *A. Zelenyi* (Izmail, tỉnh Odessa), *O. Zaumyslova* (Zelenograd, tỉnh Moskva), *G. Zaytsev* (Gagra), *V. Belov* (Vologda), *N. Sidelev* (Tsyurupinsk, tỉnh Kherson), *O. Trupov* (Dzhalal-Abad, CHXHCN Kirghizia), *G. Furman* (Chernovtsy, CHXHCN Ukraina), *S. Araslanova* (Nizhne-Ivkino, huyện Kumeny, tỉnh Kirov).
 
@@ -1097,7 +1097,7 @@ Lời giải đúng được gửi bởi *A. Zlotnik* (Zhukovsky, tỉnh Moskva)
 
 $$\operatorname{tg} \alpha = \frac{a}{g}.$$
 
-![Hình 12: Các lực tác dụng lên một phần tử chất lỏng trong bình chuyển động có gia tốc ngang a](public/kvant/1971-12/figures/scan-0038.jpg)
+![Hình 12: Các lực tác dụng lên một phần tử chất lỏng trong bình chuyển động có gia tốc ngang a](/public/kvant/1971-12/figures/scan-0038.jpg)
 
 Các lập luận này không phụ thuộc vào việc phần tử chất lỏng được chọn nằm ở đâu. Ta hãy chọn nó nằm trên mặt thoáng. Khi đó rõ ràng nó chỉ nằm cân bằng đối với bình và nước trong trường hợp mặt thoáng vuông góc với lực $$\vec{N}$$: nếu không, thành phần của $$\vec{N}$$ song song với mặt thoáng sẽ làm phần tử chất lỏng chuyển động dọc theo mặt thoáng. Như vậy, mặt thoáng chất lỏng trong bình đang chuyển động nghiêng với phương ngang một góc $$\alpha = \operatorname{arctg} \frac{a}{g}$$.
 
@@ -1155,7 +1155,7 @@ Tìm bước sóng của sóng điện từ do mạch phát ra.
 
 **8.** Tìm lực tác dụng tại điểm treo $$B$$ của ròng rọc cố định vào trần nhà, nếu một vật nặng $$M$$ khối lượng $$60\text{ kg}$$ treo vào ròng rọc như hình vẽ được một người giữ lơ lửng bằng cách kéo sợi dây thẳng đứng xuống dưới.
 
-![Hình 13: Hệ thống ròng rọc cố định và ròng rọc động treo vật nặng M, điểm treo B gắn vào trần nhà](public/kvant/1971-12/figures/scan-0040.jpg)
+![Hình 13: Hệ thống ròng rọc cố định và ròng rọc động treo vật nặng M, điểm treo B gắn vào trần nhà](/public/kvant/1971-12/figures/scan-0040.jpg)
 
 **9.** Cần thực hiện công bằng bao nhiêu để đưa ba điện tích điểm giống nhau, ban đầu đứng yên ở vô cực, mỗi điện tích có độ lớn $$q = 5 \cdot 10^{-8}\text{ C}$$, về đặt tại ba đỉnh của một tam giác đều cạnh $$5\text{ cm}$$ ($$\varepsilon = 1$$)?
 
@@ -1177,7 +1177,7 @@ Hãy bắt đầu bằng một bài toán rất đơn giản mà ta sẽ giải 
 
 **Bài toán 1.** *Tìm đường phân giác $$CD$$ của góc vuông $$C$$ trong tam giác vuông $$ACB$$ có hai cạnh góc vuông $$AC = 2$$ và $$BC = 3$$ (hình 14).*
 
-![Hình 14: Tam giác vuông ACB với AC = 2, BC = 3 và đường phân giác CD](public/kvant/1971-12/figures/scan-0041.jpg)
+![Hình 14: Tam giác vuông ACB với AC = 2, BC = 3 và đường phân giác CD](/public/kvant/1971-12/figures/scan-0041.jpg)
 
 *Lời giải I.* Theo định lý Pythagoras, $$AB = \sqrt{AC^2 + BC^2} = \sqrt{13}$$. Theo tính chất đường phân giác trong của tam giác:
 
@@ -1216,7 +1216,7 @@ Trước khi đưa ra các ví dụ tiếp theo, hãy nhắc lại những biể
 - $$p$$ — nửa chu vi;
 - $$S$$ — diện tích tam giác $$ABC$$.
 
-![Hình 15: Tam giác ABC với đường tròn nội tiếp tâm O và bán kính r](public/kvant/1971-12/figures/scan-0042.jpg)
+![Hình 15: Tam giác ABC với đường tròn nội tiếp tâm O và bán kính r](/public/kvant/1971-12/figures/scan-0042.jpg)
 
 Các công thức mà ta sẽ sử dụng được viết theo những ký hiệu này như sau:
 
@@ -1260,11 +1260,11 @@ ta nhận ngay được đáp số:
 
 $$MP + MQ + MR = \frac{a\sqrt{3}}{2}.$$
 
-![Hình 16: Điểm M bất kỳ bên trong tam giác đều ABC và các đoạn vuông góc MP, MQ, MR hạ xuống ba cạnh](public/kvant/1971-12/figures/scan-0043.jpg)
+![Hình 16: Điểm M bất kỳ bên trong tam giác đều ABC và các đoạn vuông góc MP, MQ, MR hạ xuống ba cạnh](/public/kvant/1971-12/figures/scan-0043.jpg)
 
 **Bài toán 4.** *Đường thẳng $$AD$$ chia tam giác $$ABC$$ thành hai tam giác. Chứng minh rằng bán kính $$r$$ của đường tròn nội tiếp tam giác $$ABC$$ nhỏ hơn tổng bán kính $$r_1$$ và $$r_2$$ của hai đường tròn nội tiếp hai tam giác $$ABD$$ và $$ACD$$ tương ứng.*
 
-![Hình 17: Đường thẳng AD chia tam giác ABC thành hai tam giác ABD và ACD với các đường tròn nội tiếp tương ứng](public/kvant/1971-12/figures/scan-0043.jpg)
+![Hình 17: Đường thẳng AD chia tam giác ABC thành hai tam giác ABD và ACD với các đường tròn nội tiếp tương ứng](/public/kvant/1971-12/figures/scan-0043.jpg)
 
 *Lời giải.* Trong đẳng thức $$S_{\triangle ABC} = S_{\triangle ABD} + S_{\triangle ACD}$$ (hình 17), ta biểu diễn mọi số hạng nhờ công thức (6):
 
@@ -1286,7 +1286,7 @@ Sử dụng công thức (2), lưu ý rằng $$\angle ACD = \angle DCE = \angle 
 
 $$\frac{AC \cdot DC \sin \frac{\alpha}{3}}{2} + \frac{DC \cdot BC \sin \frac{2\alpha}{3}}{2} = \frac{AC \cdot EC \sin \frac{2\alpha}{3}}{2} + \frac{EC \cdot BC \sin \frac{\alpha}{3}}{2}.$$
 
-![Hình 18: Tam giác ABC với hai tia CD và CE chia góc ACB thành ba phần bằng nhau](public/kvant/1971-12/figures/scan-0044.jpg)
+![Hình 18: Tam giác ABC với hai tia CD và CE chia góc ACB thành ba phần bằng nhau](/public/kvant/1971-12/figures/scan-0044.jpg)
 
 Từ đó ta nhận ngay:
 
@@ -1324,7 +1324,7 @@ Qua ví dụ này ta thấy đặc biệt rõ nét đặc trưng cơ bản của
 
 **Bài toán 7.** *(ĐHQG Moskva, khoa Vật lý, 1966.) Chứng minh rằng nếu độ dài các cạnh của một tam giác lập thành cấp số cộng, thì tâm đường tròn nội tiếp tam giác và giao điểm các đường trung tuyến của nó nằm trên một đường thẳng song song với cạnh có độ dài trung bình của tam giác.*
 
-![Hình 19: Tam giác ABC có các cạnh lập thành cấp số cộng, trọng tâm M, tâm nội tiếp O và đường vuông góc MM' xuống AC](public/kvant/1971-12/figures/scan-0045.jpg)
+![Hình 19: Tam giác ABC có các cạnh lập thành cấp số cộng, trọng tâm M, tâm nội tiếp O và đường vuông góc MM' xuống AC](/public/kvant/1971-12/figures/scan-0045.jpg)
 
 *Lời giải.* Giả sử các cạnh của tam giác $$ABC$$ được ký hiệu sao cho $$a \le b \le c$$. Khi đó theo giả thiết, $$a + c = 2b$$. Gọi $$O$$ là tâm đường tròn nội tiếp và $$M$$ là giao điểm các đường trung tuyến $$AA_1, BB_1, CC_1$$ (hình 19).
 
@@ -1334,7 +1334,7 @@ $$S_{\triangle BB_1 C} = \frac{1}{2} S_{\triangle ABC}, \quad B_1 M = \frac{1}{3
 
 Tương tự, ta tìm được diện tích của các tam giác còn lại.
 
-![Hình 20: Ba đường trung tuyến chia tam giác ABC thành 6 tam giác nhỏ có diện tích bằng nhau](public/kvant/1971-12/figures/scan-0045.jpg)
+![Hình 20: Ba đường trung tuyến chia tam giác ABC thành 6 tam giác nhỏ có diện tích bằng nhau](/public/kvant/1971-12/figures/scan-0045.jpg)
 
 Bây giờ ta tính độ dài đường vuông góc $$MM'$$ hạ từ điểm $$M$$ xuống cạnh $$AC$$:
 
@@ -1348,7 +1348,7 @@ Phương pháp diện tích cũng thường tỏ ra tiện lợi ở từng bư�
 
 **Bài toán 8.** *(ĐHQG Moskva, khoa Cơ–Toán, 1969.) Một hình chóp nội tiếp trong một mặt cầu có các cạnh bên bằng $$c$$. Đáy hình chóp là một hình chữ nhật có các cạnh lần lượt chắn các cung $$\alpha$$ và $$\beta$$ radian trên các thiết diện của mặt cầu cắt bởi các mặt phẳng chứa mặt bên. Hãy xác định bán kính mặt cầu ngoại tiếp.*
 
-![Hình 21: Hình chóp QABCD đáy hình chữ nhật nội tiếp mặt cầu tâm O](public/kvant/1971-12/figures/scan-0045.jpg)
+![Hình 21: Hình chóp QABCD đáy hình chữ nhật nội tiếp mặt cầu tâm O](/public/kvant/1971-12/figures/scan-0045.jpg)
 
 *Lời giải* (hình 21). Vì góc nội tiếp có số đo bằng nửa cung bị chắn nên
 
@@ -1413,13 +1413,13 @@ Bây giờ xét hai ô nằm trên cùng một đường thẳng: e1 và e8 trê
 
 $$1 + A_7^2 + C_7^2 \cdot C_5^2 + C_7^3 \cdot C_4^3 = 393.$$
 
-![Hình 22: Bàn cờ minh họa đường đi ngắn nhất của vua từ e1 đến a5 và các đường zích-zắc từ e1 đến e8 trong 7 nước](public/kvant/1971-12/figures/scan-0047.jpg)
+![Hình 22: Bàn cờ minh họa đường đi ngắn nhất của vua từ e1 đến a5 và các đường zích-zắc từ e1 đến e8 trong 7 nước](/public/kvant/1971-12/figures/scan-0047.jpg)
 
 Như vậy, trong trường hợp cần thiết, chuyển động của vua theo đường thẳng có thể thay bằng chuyển động theo đường gấp khúc. Sau đây là minh họa thực tế cho nhận xét quan trọng này.
 
 Trên hình 23, tốt a7 không có quân bảo vệ, và cơ hội duy nhất của Đen là đáp lại nước đi tất yếu `Kxa7` bằng `Kc7` để hòa, vì vua Trắng không thoát ra khỏi nơi bị giam lỏng được. Đường đi của vua Trắng tới quân tốt mất 5 nước. Tuy nhiên chỉ có một lộ trình chiến thắng duy nhất: **1. Kf7–e6! Kb2–c3 2. Ke6–d5!!**, và việc Đen không thể đi `2... Kd4` hóa ra chí mạng cho Đen. (Không được, chẳng hạn: `1. Ke6 Kc3 2. Kd6 Kd4 3. Kc6 Ke5! 4. Kb7 Kd6 5. Kxa7 Kc7`.)
 
-![Hình 23: Thế cờ I. Maizelis, 1921 — Trắng đi trước và thắng](public/kvant/1971-12/figures/scan-0048.jpg)
+![Hình 23: Thế cờ I. Maizelis, 1921 — Trắng đi trước và thắng](/public/kvant/1971-12/figures/scan-0048.jpg)
 
 Tất nhiên, trong thực tế còn gặp những tình huống tinh tế hơn nhiều.
 
@@ -1427,19 +1427,19 @@ Các nhà toán học từ lâu đã bỏ cuộc trong việc xây dựng một 
 
 Trong thế cờ trên hình 24, vua Trắng không tham gia vào cuộc chơi, và mọi thứ phụ thuộc vào việc vua Đen có kịp đuổi bắt tốt h3 hay không. Các kỳ thủ thiếu kinh nghiệm thường lập luận kiểu «đếm ngón tay»: tốt đi lên đây, vua sang kia, tốt lên đây, vua sang kia... Khi đó họ thường bị nhầm lẫn (nhất là khi trên bàn cờ còn vài quân tốt khác) và tính sai. Hóa ra có thể đánh giá kết cục ván đấu rất dễ dàng bằng «quy tắc hình vuông»: chỉ cần xem khi đến lượt đi, vua có bước vào được «hình vuông» của quân tốt hay không — trong trường hợp này là hình vuông `c3–c8–h8–h3` trên hình 24. Thậm chí còn đơn giản hơn: trong đầu chỉ cần kẻ một đường thẳng là đường chéo của hình vuông (`h3–c8`). Từ đó suy ra trong thế cờ hình 24, Đen đi trước thì hòa (bước vào được hình vuông), còn Trắng đi trước thì Đen thua.
 
-![Hình 24: Minh họa quy tắc hình vuông c3–c8–h8–h3 của quân tốt h3](public/kvant/1971-12/figures/scan-0048.jpg)
+![Hình 24: Minh họa quy tắc hình vuông c3–c8–h8–h3 của quân tốt h3](/public/kvant/1971-12/figures/scan-0048.jpg)
 
 Bây giờ xét thế cờ trên hình 25. Nếu đến lượt Đen đi thì Đen thua ngay, vì vua Trắng đi vào `b6` và ăn tốt `a6`. Như vậy Trắng cần nhường lượt đi cho đối phương. Làm điều đó bằng cách nào? Sau `1. Kd5 Kc8` không mang lại gì vì `2. Kd6 (2... Kd8 3. c7+ Kc8 4. Kc6 hòa pat!)`, còn `2. Kc5 Kc7` quay về thế cờ ban đầu. Việc giành được *têmp* (nhịp) đạt được nhờ «phương pháp tam giác». Trong trường hợp này tam giác ấy (`c4–d4–d5`) được vẽ ngay trên hình 25.
 
-![Hình 25: Minh họa phương pháp tam giác c4–d4–d5 trong cờ tàn tốt](public/kvant/1971-12/figures/scan-0048.jpg)
+![Hình 25: Minh họa phương pháp tam giác c4–d4–d5 trong cờ tàn tốt](/public/kvant/1971-12/figures/scan-0048.jpg)
 
 Sau **1. Kc5–d5 Kc7–c8 2. Kd5–d4 Kc8–b8 3. Kd4–c4! Kb8–c8 4. Kc4–d5**, Trắng đạt được mục đích, vì đáp lại `4... Kc8–d8` bây giờ Trắng thắng bằng `5. Kd5–d6`, còn đáp lại `4... Kc8–c7` thì `5. Kd5–c5`.
 
 Bây giờ ta chuyển sang thế cờ trên hình 26. Dù Trắng hơn tới hai quân tốt, thắng được ở đây lại vô cùng khó. Để phân tích những thế cờ có cấu trúc tốt bị phong tỏa, người ta dùng nhiều phương pháp khác nhau: «khoảng cách tới hạn của Bianchetti», «hệ tọa độ Ebers», v.v. Lý thuyết tổng quát về cờ tàn tốt bị phong tỏa mang tên *lý thuyết các ô tương ứng*. Nghiên cứu từng thế cờ cụ thể có thể coi như giải một bài toán tinh tế, song đến nay người ta vẫn chưa xây dựng được một lý thuyết toán học tổng quát. Dĩ nhiên trong những ghi chép này chúng ta không thể trình bày hết mọi chi tiết của lý thuyết các ô tương ứng (đọc chi tiết hơn, chẳng hạn, trong sách «Cờ tàn», tập 1, do Yu. Averbakh chủ biên, Moskva, 1956), mà chỉ giới hạn ở việc nghiên cứu thế cờ hình 26 và đánh dấu kết quả phân tích lên hình 27.
 
-![Hình 26: Thế cờ R. Bianchetti, 1925 — Trắng đi trước và thắng](public/kvant/1971-12/figures/scan-0049.jpg)
+![Hình 26: Thế cờ R. Bianchetti, 1925 — Trắng đi trước và thắng](/public/kvant/1971-12/figures/scan-0049.jpg)
 
-![Hình 27: Bảng các ô tương ứng được đánh số cho thế cờ ở hình 26](public/kvant/1971-12/figures/scan-0049.jpg)
+![Hình 27: Bảng các ô tương ứng được đánh số cho thế cờ ở hình 26](/public/kvant/1971-12/figures/scan-0049.jpg)
 
 Trắng dự định đột phá qua ô `d6` hoặc qua ô `f4`, vua Đen phải cố gắng ngăn chặn kịp thời cả hai kế hoạch này. Như vậy, nếu vua Trắng tới ô `c5`, thì vua Đen phải đón nó ở ô `e7` (nếu vua ở `d7`, Đen không kịp bảo vệ tốt `g4`: `Kc5–d4–e3–f4`). Nói cách khác, ô `c5` tương ứng với ô `e7`. Khi vua Trắng ở `f4`, Đen phải kịp sang `h5`, tức là ô `f4` tương ứng với ô `h5`.
 
@@ -1457,7 +1457,7 @@ Rõ ràng nhờ hình 27 có thể dễ dàng đánh giá thế cờ với cả 
 
 Kết thúc chuyến dạo ngắn vào lý thuyết cờ tàn, chúng tôi mời các bạn tự nghiên cứu thế cờ ở hình 28. Lưu ý rằng nếu ai đó trong các bạn xây dựng được một lý thuyết toán học chặt chẽ cho dạng cờ tàn vừa xét thì đó sẽ là một đóng góp đáng kể cho cả lý thuyết cờ vua.
 
-![Hình 28: Thế cờ W. Lake, 1939 — Trắng đi trước và hòa](public/kvant/1971-12/figures/scan-0050.jpg)
+![Hình 28: Thế cờ W. Lake, 1939 — Trắng đi trước và hòa](/public/kvant/1971-12/figures/scan-0050.jpg)
 
 **Vị vua bất khả xâm phạm.** *Vua Trắng đứng ở ô `c3` và không có quyền di chuyển (bởi vậy nó được gọi là bất khả xâm phạm). Trắng còn có một quân hậu. Liệu Trắng có thể chiếu bí vua Đen đơn độc không?*
 
@@ -1465,7 +1465,7 @@ Bài toán này do tiến sĩ toán–lý A. Brudno nghĩ ra. Điều thú vị 
 
 Trước hết dồn vua Đen vào góc, chẳng hạn `a8` (hình 29) — việc này một quân hậu làm được. Nếu bây giờ là lượt Đen đi, thì sau `1... Kb8 2. Qc6`, Trắng thắng sau 10 nước (các bạn hãy tự kiểm tra).
 
-![Hình 29: Thế cờ vua Trắng bất khả xâm phạm ở c3 với hậu d7 chống vua Đen ở a8](public/kvant/1971-12/figures/scan-0050.jpg)
+![Hình 29: Thế cờ vua Trắng bất khả xâm phạm ở c3 với hậu d7 chống vua Đen ở a8](/public/kvant/1971-12/figures/scan-0050.jpg)
 
 Như vậy, Trắng cần nhường lượt đi cho đối phương. Điều này đạt được bằng một phương pháp rất gợi nhớ đến phương pháp «tam giác»:
 
@@ -1475,7 +1475,7 @@ Các bạn hãy thử tìm hiểu xem có thể chiếu bí vua đối phương 
 
 Vào năm 1968 tại Moskva đã diễn ra trận đấu truyền thống Moskva – Leningrad. Khi tỉ số đang là $$39\frac{1}{2} : 39\frac{1}{2}$$ (trận đấu diễn ra trên 40 bàn theo thể thức hai lượt), chỉ còn một ván chưa kết thúc, ván cờ quyết định số phận cả trận đấu. Cầm quân Đen là kỳ thủ Leningrad, hơn một quân tốt, và nếu thắng thì đội Leningrad thắng chung cuộc. Việc đấu nốt ván cờ hoãn kéo dài đúng đến phút mà đoàn Leningrad có nguy cơ bị trễ tàu. Kết quả xuất hiện thế cờ vẽ trên hình 30.
 
-![Hình 30: Thế cờ trong ván A. Volovich – V. Lyavdansky tại trận đấu Moskva – Leningrad năm 1968](public/kvant/1971-12/figures/scan-0050.jpg)
+![Hình 30: Thế cờ trong ván A. Volovich – V. Lyavdansky tại trận đấu Moskva – Leningrad năm 1968](/public/kvant/1971-12/figures/scan-0050.jpg)
 
 Một ủy ban đại kiện tướng có uy tín đã phải đứng ra phán xử ván cờ. Tuy nhiên, khổ nỗi thế cờ «hậu và tốt mã chống hậu» đã được các kỳ thủ nghiên cứu hàng chục năm trời mà vẫn chưa có kết luận cuối cùng. Sự cố kể trên đã thúc đẩy những nghiên cứu mới, nhưng mỗi phân tích sau lại bác bỏ phân tích trước. Trong lúc đó, ban giám khảo quyết định xử ván cờ hòa, gây ra sự phản đối từ phía các kỳ thủ Leningrad. Chuyện kết thúc bằng việc chuyến viếng thăm đáp lễ của đoàn Moskva tới Leningrad đã không diễn ra. Đã ba năm trôi qua kể từ khi truyền thống lâu đời ấy bị gián đoạn. Giá mà máy tính biết đánh giá những thế cờ tàn như hình 30 thì cuộc «cãi vã» giữa hai thành phố đã không xảy ra…
 
@@ -1555,7 +1555,7 @@ Lời giải phải được trình bày bằng tiếng Nga trong vở học sin
 
 *I. S. Petrakov, V. A. Skvortsov · Thông tin · Trang 53–54*
 
-![Hình 31: Biểu trưng chính thức của Olympic Toán học Quốc tế lần thứ XIII tại Žilina, Tiệp Khắc, từ ngày 10 đến 21 tháng 7 năm 1971](public/kvant/1971-12/figures/scan-0053.jpg)
+![Hình 31: Biểu trưng chính thức của Olympic Toán học Quốc tế lần thứ XIII tại Žilina, Tiệp Khắc, từ ngày 10 đến 21 tháng 7 năm 1971](/public/kvant/1971-12/figures/scan-0053.jpg)
 
 Từ ngày 7 đến 20 tháng 7 năm 1971 tại Tiệp Khắc đã diễn ra kỳ thi Olympic Toán học Quốc tế lần thứ XIII dành cho học sinh phổ thông. Đơn vị trực tiếp tổ chức kỳ thi là Bộ Giáo dục nước Cộng hòa Xã hội chủ nghĩa Slovakia.
 
@@ -1629,7 +1629,7 @@ Ngày 10 tháng 7, đội tuyển chúng tôi tới Bratislava. Tại nhà ga, b
 
 Sáng hôm sau, các thí sinh được đưa tới Žilina, nơi diễn ra kỳ thi. Trên đường đi, ai nấy đều thích thú ngắm khu nghỉ dưỡng hiện đại Piešťany và thị trấn cổ Trenčín. Máy ảnh bấm liên tục không ngừng. Tại Žilina, việc đầu tiên chúng tôi làm là tham quan tòa nhà trường trung cấp xây dựng — nơi sẽ diễn ra kỳ thi — rồi đi chơi hồ Bojnice. Trên đường về, tại một đoạn đường đèo, chiếc xe buýt chở các đội Áo, Bulgaria, Cuba và CHDC Đức bị «nằm nghiêng». Mọi người vội chạy lại giúp đỡ, nhưng khi biết chắc không ai bị thương thì máy ảnh lại tiếp tục kêu tách tách. Sự cố giúp chúng tôi tạm quên nỗi lo về kỳ thi sắp tới và chứng tỏ rằng cử chỉ diễn tả «xe buýt bị lật» ở mọi ngôn ngữ đều «nghe» na ná nhau.
 
-![Hình 32: Các thành viên đội tuyển Liên Xô dự IMO XIII: hàng trước từ trái sang V. Erokhin, D. Logachev, O. Lyashko, I. S. Petrakov, A. Aleksandrov; hàng sau: S. Gashkov, E. Sallinen, A. Chistov, M. Tsfasman](public/kvant/1971-12/figures/scan-0055.jpg)
+![Hình 32: Các thành viên đội tuyển Liên Xô dự IMO XIII: hàng trước từ trái sang V. Erokhin, D. Logachev, O. Lyashko, I. S. Petrakov, A. Aleksandrov; hàng sau: S. Gashkov, E. Sallinen, A. Chistov, M. Tsfasman](/public/kvant/1971-12/figures/scan-0055.jpg)
 
 Những ngày chính thức đã tới — những ngày thi đấu. Ngày 13 diễn ra lễ khai mạc trọng thể. Trên đoàn chủ tịch có ban tổ chức và các trưởng đoàn, trong đó có hai trưởng đoàn đội chúng tôi là V. A. Skvortsov và I. S. Petrakov. Họ chúc chúng tôi thi tốt. Trước đó chúng tôi đã được thông báo số báo danh (theo thứ tự bảng chữ cái tiếng Slovakia): 1. Aleksandrov Aleksey, 2. Tsfasman Mikhail, 3. Chistov Aleksandr, 4. Gashkov Sergey, 5. Erokhin Vasily, 6. Logachev Dmitry, 7. Lyashko Oleg, 8. Sallinen Evgeny. Các bạn đội khác cũng nhận số tương tự. Tất cả thí sinh số 1 ngồi phòng 1, số 2 phòng 2, v.v. Trong những chiếc phong bì đặt sẵn trên bàn là đề thi ngày thứ nhất.
 
@@ -1687,7 +1687,7 @@ Tụ điện $$C_2$$ sẽ có điện tích $$q_2$$ bằng bao nhiêu nếu nố
 
 Số liệu: $$E_1 = 4\text{ V}$$, $$E_2 = 8\text{ V}$$, $$E_3 = 12\text{ V}$$, $$E_4 = 16\text{ V}$$; $$C_1 = C_2 = C_3 = C_4 = 1\ \mu\text{F}$$.
 
-![Hình 33: Sơ đồ mạch điện hình lập phương gồm 4 nguồn E1–E4, 4 tụ C1–C4 và 4 điện trở R cho bài 3 Olympic Vật lý Quốc tế lần thứ V](public/kvant/1971-12/figures/scan-0057.jpg)
+![Hình 33: Sơ đồ mạch điện hình lập phương gồm 4 nguồn E1–E4, 4 tụ C1–C4 và 4 điện trở R cho bài 3 Olympic Vật lý Quốc tế lần thứ V](/public/kvant/1971-12/figures/scan-0057.jpg)
 
 **4.** Trước một gương phẳng đặt thẳng đứng có một bể cá hình cầu bằng thủy tinh mỏng chứa đầy nước. Bán kính bể cá là $$R$$, khoảng cách từ tâm bể cá đến gương là $$3R$$. Một người quan sát ở rất xa phía trước bể cá và gương, nhìn theo phương đi qua tâm bể cá và vuông góc với gương. Tại điểm trên bể cá đối xứng với người quan sát qua tâm bể có một con cá nhỏ bắt đầu chuyển động vuông góc với trục dọc theo thành bể với vận tốc $$v$$. Hai ảnh của con cá mà người quan sát nhìn thấy sẽ tách xa nhau với vận tốc tương đối $$v_{\text{tđ}}$$ bằng bao nhiêu? Chiết suất của nước là $$n = \frac{3}{4}$$. *(Ghi chú đúng nguyên văn đề bài in trong tạp chí.)*
 
@@ -1735,7 +1735,7 @@ Hội nghị đã diễn ra hết sức thú vị và chắc chắn mang lại n
 
 *V. A. Altykys · Góc nhà sưu tập · Trang 59*
 
-![Hình 34: Bộ sưu tập tem thư kỷ niệm Johannes Kepler và Tycho Brahe của Vương quốc/Cộng hòa Ả Rập Yemen, CHDC Đức (DDR 1971) và Đan Mạch](public/kvant/1971-12/figures/scan-0059.jpg)
+![Hình 34: Bộ sưu tập tem thư kỷ niệm Johannes Kepler và Tycho Brahe của Vương quốc/Cộng hòa Ả Rập Yemen, CHDC Đức (DDR 1971) và Đan Mạch](/public/kvant/1971-12/figures/scan-0059.jpg)
 
 Johannes Kepler (1571–1630), người mà năm nay tròn 400 năm ngày sinh, là một nhà thiên văn học kiệt xuất và nhà toán học lỗi lạc.
 
@@ -1765,43 +1765,43 @@ Nhân dịp các kỳ thi Olympic, người ta phát hành những huy hiệu đ
 
 **IMO II** diễn ra từ 18 đến 25 tháng 7 năm 1960 tại thị trấn Sinaia (Romania). Trên hình 35 là huy hiệu của kỳ thi Olympic quốc gia Romania được trao tặng cho các thí sinh IMO I và IMO II.
 
-![Hình 35: Huy hiệu Olympic Quốc gia Romania trao tặng cho các thí sinh IMO I và II](public/kvant/1971-12/figures/scan-0060.jpg)
+![Hình 35: Huy hiệu Olympic Quốc gia Romania trao tặng cho các thí sinh IMO I và II](/public/kvant/1971-12/figures/scan-0060.jpg)
 
 **IMO III** diễn ra từ 7 đến 13 tháng 7 năm 1961 tại Budapest (Hungary). Không phát hành huy hiệu riêng cho kỳ thi này. Đội tuyển Liên Xô không tham dự IMO II và III.
 
 **IMO IV** diễn ra từ 7 đến 13 tháng 7 năm 1962 tại Praha (Tiệp Khắc). Trên hình 36 là huy hiệu kỷ niệm kỳ thi này. Đội tuyển Liên Xô gồm: *I. Bernstein* (giải Nhất), *L. Goncharova* (giải Nhất), *A. Potepun* (giải Nhì), *G. Margulis* (giải Nhì), *G. Kuranov* (giải Ba), *D. Mushtari* (giải Ba), *E. Pankratyev* và *A. Shermenev*.
 
-![Hình 36: Huy hiệu IMO IV tại Praha, Tiệp Khắc năm 1962](public/kvant/1971-12/figures/scan-0060.jpg)
+![Hình 36: Huy hiệu IMO IV tại Praha, Tiệp Khắc năm 1962](/public/kvant/1971-12/figures/scan-0060.jpg)
 
 **IMO V** diễn ra từ 5 đến 13 tháng 7 năm 1963 tại Wrocław (Ba Lan). Ngoài các nước kể trên, lần này còn có đội tuyển Nam Tư tham dự. Đội tuyển Liên Xô gồm: *G. Maloletkin* (giải Nhất), *A. Tolpygo* (giải Nhất), *A. Zaytsev* (giải Nhất), *V. Fishman* (giải Nhì), *A. Zvyagintsev* (giải Nhì), *S. Smirnov* (giải Nhì) và *K. Andreev* (giải Ba). Không có huy hiệu riêng.
 
 **IMO VI** diễn ra từ 30 tháng 6 đến 10 tháng 7 năm 1964 tại Moskva. Trên hình 37 là huy hiệu của kỳ thi này. Đội tuyển Mông Cổ lần đầu tiên tham dự. Đội tuyển Liên Xô gồm: *D. Bernstein* (giải Nhất), *G. Arkhipov* (giải Nhất), *Yu. Matiyasevich* (giải Nhất), *V. Alekseev* (giải Nhì), *A. Vilenkin* (giải Ba), *V. Ivlev* (giải Ba), *A. Florensov* (giải Ba) và *I. Rips*.
 
-![Hình 37: Huy hiệu IMO VI tại Moskva năm 1964](public/kvant/1971-12/figures/scan-0060.jpg)
+![Hình 37: Huy hiệu IMO VI tại Moskva năm 1964](/public/kvant/1971-12/figures/scan-0060.jpg)
 
 **IMO VII** diễn ra từ 3 đến 13 tháng 7 năm 1965 tại Berlin (CHDC Đức). Lần đầu tiên có đội tuyển Phần Lan tham dự. Huy hiệu phát hành cho kỳ thi này nằm trên hình 38. Đội tuyển Liên Xô gồm: *P. Blekher* (giải Nhất), *S. Vallander* (giải Nhất), *A. Zubkov* (giải Nhất), *A. Peresetsky* (giải Nhất), *N. Shirokov* (giải Nhất), *A. Karzanov* (giải Nhì), *V. Stoyanovsky* (giải Nhì) và *Yu. Muravyev*.
 
-![Hình 38: Huy hiệu IMO VII tại Berlin, CHDC Đức năm 1965](public/kvant/1971-12/figures/scan-0060.jpg)
+![Hình 38: Huy hiệu IMO VII tại Berlin, CHDC Đức năm 1965](/public/kvant/1971-12/figures/scan-0060.jpg)
 
 **IMO VIII** diễn ra từ 3 đến 13 tháng 7 năm 1966 tại Sofia (Bulgaria). Trên hình 39 là huy hiệu của kỳ thi này. Đội tuyển Liên Xô gồm: *Yu. Bogdansky* (giải Nhất), *S. Gusein-Zade* (giải Nhất), *A. Marchenko* (giải Nhất), *M. Fokin* (giải Nhất), *G. Rozenblyum* (giải Nhất), *B. Matikainen* (giải Nhì), *A. Zaimskikh* (giải Ba) và *S. Liber*.
 
-![Hình 39: Huy hiệu IMO VIII tại Sofia, Bulgaria năm 1966](public/kvant/1971-12/figures/scan-0061.jpg)
+![Hình 39: Huy hiệu IMO VIII tại Sofia, Bulgaria năm 1966](/public/kvant/1971-12/figures/scan-0061.jpg)
 
 **IMO IX** diễn ra từ 2 đến 13 tháng 7 năm 1967 tại Cetinje (Nam Tư). Trên hình 40 là huy hiệu của kỳ thi này. Lần đầu tiên các đội tuyển Anh, Ý, Pháp và Thụy Điển tham dự. Đội tuyển Liên Xô gồm: *A. Livshits* (giải Nhất), *V. Turchaninov* (giải Nhất), *A. Suslin* (giải Nhất), *M. Boshernitsan* (giải Nhì), *Yu. Zharinov* (giải Nhì), *I. Krichever* (giải Nhì), *S. Sobolev* (giải Ba) và *V. Kharlamov* (giải Ba).
 
-![Hình 40: Huy hiệu IMO IX tại Cetinje, Nam Tư năm 1967](public/kvant/1971-12/figures/scan-0061.jpg)
+![Hình 40: Huy hiệu IMO IX tại Cetinje, Nam Tư năm 1967](/public/kvant/1971-12/figures/scan-0061.jpg)
 
 **IMO X** diễn ra từ 5 đến 18 tháng 7 năm 1968 tại Moskva. Huy hiệu của kỳ thi này được vẽ trên hình 41. Đội tuyển Liên Xô gồm: *M. Blyudze* (giải Nhất), *P. Kurchanov* (giải Nhất), *V. Ponomarenko* (giải Nhất), *S. Sobolev* (giải Nhất), *V. Fedotov* (giải Nhất), *V. Kumarin* (giải Nhì), *V. Makarychev* (giải Ba) và *G. Belyi*.
 
-![Hình 41: Huy hiệu IMO X tại Moskva năm 1968](public/kvant/1971-12/figures/scan-0061.jpg)
+![Hình 41: Huy hiệu IMO X tại Moskva năm 1968](/public/kvant/1971-12/figures/scan-0061.jpg)
 
 Trên các hình 42, 43, 44 lần lượt giới thiệu huy hiệu của các kỳ IMO XI, XII và XIII. Thông tin chi tiết về các kỳ thi này bạn đọc có thể xem trên «Kvant» № 4 năm 1970, № 2 và № 12 năm 1971.
 
-![Hình 42: Huy hiệu IMO XI tại Bucharest, Romania năm 1969](public/kvant/1971-12/figures/scan-0061.jpg)
+![Hình 42: Huy hiệu IMO XI tại Bucharest, Romania năm 1969](/public/kvant/1971-12/figures/scan-0061.jpg)
 
-![Hình 43: Huy hiệu IMO XII tại Keszthely, Hungary năm 1970](public/kvant/1971-12/figures/scan-0061.jpg)
+![Hình 43: Huy hiệu IMO XII tại Keszthely, Hungary năm 1970](/public/kvant/1971-12/figures/scan-0061.jpg)
 
-![Hình 44: Huy hiệu IMO XIII tại Tiệp Khắc năm 1971](public/kvant/1971-12/figures/scan-0061.jpg)
+![Hình 44: Huy hiệu IMO XIII tại Tiệp Khắc năm 1971](/public/kvant/1971-12/figures/scan-0061.jpg)
 
 ## Đáp số, hướng dẫn, lời giải {#bai-22}
 
@@ -2068,7 +2068,7 @@ Trên các hình 42, 43, 44 lần lượt giới thiệu huy hiệu của các k
 
 *Giá 30 kop. · Chỉ số 70465 · Kvant 12*
 
-![Hình 45: Hai mặt huy chương kỷ niệm 400 năm ngày sinh Johannes Kepler (1571–1630) phát hành nhân dịp Hội thảo quốc tế Kepler tại Leningrad ngày 26–28 tháng 8 năm 1971](public/kvant/1971-12/figures/scan-0064_b.jpg)
+![Hình 45: Hai mặt huy chương kỷ niệm 400 năm ngày sinh Johannes Kepler (1571–1630) phát hành nhân dịp Hội thảo quốc tế Kepler tại Leningrad ngày 26–28 tháng 8 năm 1971](/public/kvant/1971-12/figures/scan-0064_b.jpg)
 
 Từ ngày 26 đến 28 tháng 8 tại Leningrad đã diễn ra Hội thảo quốc tế kỷ niệm 400 năm ngày sinh nhà vật lý, thiên văn học và toán học vĩ đại Johannes Kepler. Các nhà khoa học đến từ nhiều quốc gia đã trình bày báo cáo.
 

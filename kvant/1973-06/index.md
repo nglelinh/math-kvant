@@ -120,7 +120,7 @@ Nhà xuất bản «Nauka», 1973.
 
 *Ban biên tập · Tưởng niệm · Trang 2–3*
 
-![Hình 1: Chân dung Viện sĩ Lev Andreevich Artsimovich](public/kvant/1973-06/figures/scan-0003.jpg)
+![Hình 1: Chân dung Viện sĩ Lev Andreevich Artsimovich](/public/kvant/1973-06/figures/scan-0003.jpg)
 
 Ngày 1 tháng 3 năm 1973, thành viên Hội đồng biên tập tạp chí «Kvant», nhà vật lý xuất sắc, nhà tổ chức khoa học và hoạt động xã hội lỗi lạc, ủy viên Đoàn Chủ tịch Viện Hàn lâm Khoa học Liên Xô, viện sĩ – thư ký Ban Vật lý Đại cương và Thiên văn học của Viện Hàn lâm Khoa học Liên Xô, trưởng bộ phận khoa học của Viện Năng lượng Nguyên tử mang tên I. V. Kurchatov, chủ tịch Ủy ban Quốc gia các nhà vật lý Xô viết, chủ tịch hội đồng khoa học về bài toán tổng hợp «Vật lý plasma», giáo sư Đại học Moskva, Anh hùng Lao động Xã hội Chủ nghĩa, người đoạt Giải thưởng Lenin và Giải thưởng Nhà nước Liên Xô — Viện sĩ Lev Andreevich Artsimovich đã qua đời.
 
@@ -145,7 +145,7 @@ Lev Andreevich đã không sống đến ngày chế tạo được lò phản �
 
 *B. S. Eppel · Bài báo khoa học · Trang 4–8*
 
-![Hình 2: Tranh minh họa mở đầu bài về các vật tròn xoay](public/kvant/1973-06/figures/scan-0005.jpg)
+![Hình 2: Tranh minh họa mở đầu bài về các vật tròn xoay](/public/kvant/1973-06/figures/scan-0005.jpg)
 
 Chúng tôi đề nghị độc giả giải (hoặc ít nhất là thử giải) một bài toán rất không khó từ sách bài tập hình học của N. A. Rybkin (chú thích: N. A. Rybkin, *Tuyển tập bài tập hình học*, phần 2, Moskva, «Prosveshchenie», 1972) (bài № 5 § 24).
 
@@ -183,7 +183,7 @@ $$V = S \cdot 2\pi R,$$
 
 Cần nhấn mạnh rằng trong định lý thứ nhất, ta nói đến trọng tâm của các khối lượng phân bố đều theo chiều dài đường; còn trong định lý thứ hai — trọng tâm của các khối lượng phân bố đều trên toàn bộ diện tích hình.
 
-![Hình 3: Minh họa hình nón cụt và hình trụ khi quay tam giác đều ABC quanh trục ngoài (Hình 1 trong bài)](public/kvant/1973-06/figures/scan-0006.jpg)
+![Hình 3: Minh họa hình nón cụt và hình trụ khi quay tam giác đều ABC quanh trục ngoài (Hình 1 trong bài)](/public/kvant/1973-06/figures/scan-0006.jpg)
 
 Do các định lý Guldin không được chứng minh trong chương trình phổ thông (chúng được chứng minh bằng phương pháp tích phân; xem bài của V. G. Boltyansky ở trang 9), nên trong thực tế trường học hay thi cử người ta không dùng trực tiếp chúng để giải bài. Nhưng việc nêu trước kết quả tìm nhanh bằng các định lý Guldin, không giấu việc mình biết các định lý đó, rồi sau đó trình bày lời giải sơ cấp là hoàn toàn được, không có gì đáng chê trách. Hơn nữa, việc biết trước đáp số giúp nhẹ bớt những phép biến đổi dài dòng cồng kềnh và quan trọng nhất là mang lại sự tự tin khi làm bài.
 
@@ -193,7 +193,7 @@ Trong những trường hợp mà ta sẽ gặp, điều đó không khó. Chẳ
 
 Cũng không khó để tìm trọng tâm của các hình phẳng đơn giản nhất. Chẳng hạn, trọng tâm của hình tròn và đa giác đều là tâm của chúng; trọng tâm của tam giác là giao điểm các đường trung tuyến; trọng tâm của hình bình hành (hình vuông, hình thoi, hình chữ nhật) là giao điểm hai đường chéo.
 
-![Hình 4: Xác định trọng tâm của một đa giác bằng cách chia thành các tam giác (Hình 2 trong bài)](public/kvant/1973-06/figures/scan-0007.jpg)
+![Hình 4: Xác định trọng tâm của một đa giác bằng cách chia thành các tam giác (Hình 2 trong bài)](/public/kvant/1973-06/figures/scan-0007.jpg)
 
 Trọng tâm của một $$n$$-giác bất kỳ được dựng như sau. Ta chia $$n$$-giác thành các tam giác, tìm trọng tâm của mỗi tam giác. Sau đó, tại trọng tâm mỗi tam giác ta đặt một khối lượng có trị số bằng diện tích tam giác đó. Trọng tâm của hệ khối lượng này chính là trọng tâm của đa giác ban đầu (Hình 2).
 
@@ -225,7 +225,7 @@ $$R = AO \cdot \sin(30^\circ + \alpha) = \frac{a\sqrt{3}}{3}\sin(30^\circ + \alp
 
 $$S = P \cdot 2\pi R = 2\pi a^2\sqrt{3}\sin(30^\circ + \alpha).$$
 
-![Hình 5: Tam giác đều ABC quay quanh trục m đi qua A (Hình 3 trong bài)](public/kvant/1973-06/figures/scan-0007.jpg)
+![Hình 5: Tam giác đều ABC quay quanh trục m đi qua A (Hình 3 trong bài)](/public/kvant/1973-06/figures/scan-0007.jpg)
 
 So sánh lời giải này với cách giải thông thường, bạn sẽ cảm nhận đầy đủ hơn sự ngắn gọn của phép kiểm tra.
 
@@ -241,7 +241,7 @@ Thật vậy, dễ thấy trọng tâm của đường gấp khúc nằm cách t
 
 $$S = P \cdot 2\pi R = na \cdot \pi na \sin\frac{\alpha}{2} = \pi n^2 a^2 \sin\frac{\alpha}{2}.$$
 
-![Hình 6: Đường gấp khúc zic-zac gồm n đoạn bằng nhau quay quanh trục MN (Hình 4 trong bài)](public/kvant/1973-06/figures/scan-0008.jpg)
+![Hình 6: Đường gấp khúc zic-zac gồm n đoạn bằng nhau quay quanh trục MN (Hình 4 trong bài)](/public/kvant/1973-06/figures/scan-0008.jpg)
 
 Tuy nhiên, từ Hình 4 cũng không khó nhận ra một lời giải tinh tế theo phương pháp truyền thống: dễ đoán rằng diện tích mặt tròn xoay cần tìm bằng diện tích xung quanh của hình nón có đường sinh $$AM$$ — phần kéo dài của đoạn cuối cùng $$AB$$. Bởi vì diện tích mặt tròn xoay của đoạn $$BC'$$ bằng diện tích mặt tròn xoay của đoạn $$BC$$ (hai mặt này đối xứng nhau qua mặt phẳng vuông góc với trục quay đi qua điểm $$B$$). Diện tích mặt tròn xoay của các đoạn $$DC$$ và $$D'C'$$ cũng bằng nhau (chúng trùng nhau qua phép tịnh tiến song song). Chỉ còn phải tìm diện tích xung quanh của hình nón có đường sinh $$AM$$:
 
@@ -251,7 +251,7 @@ Thêm một bài toán nữa.
 
 **Bài toán 4.** *Một hình chữ nhật quay quanh một trục đi qua một đỉnh của nó và song song với một đường chéo. Hãy xác định thể tích và diện tích bề mặt của vật tròn xoay, biết đường chéo hình chữ nhật bằng $$d$$ và góc giữa hai đường chéo bằng $$\varphi$$.*
 
-![Hình 7: Hình chữ nhật ABCD quay quanh trục đi qua A song song với đường chéo BD (Hình 5 trong bài)](public/kvant/1973-06/figures/scan-0009.jpg)
+![Hình 7: Hình chữ nhật ABCD quay quanh trục đi qua A song song với đường chéo BD (Hình 5 trong bài)](/public/kvant/1973-06/figures/scan-0009.jpg)
 
 Ở đây diện tích hình chữ nhật bằng $$\frac{d^2}{2}\sin\varphi$$, chu vi của nó bằng
 
@@ -295,7 +295,7 @@ Bây giờ ta có thể thay thế hệ chất điểm $$M_1, M_2, \dots, M_{n-1
 
 $$(r - r^*) : (r^* - r_n) = 1 : (n - 1),$$
 
-![Hình 8: Xác định khoảng cách từ trọng tâm O của hai chất điểm P và M_n đến đường thẳng l (Hình 1 trong bài)](public/kvant/1973-06/figures/scan-0010.jpg)
+![Hình 8: Xác định khoảng cách từ trọng tâm O của hai chất điểm P và M_n đến đường thẳng l (Hình 1 trong bài)](/public/kvant/1973-06/figures/scan-0010.jpg)
 
 từ đó
 
@@ -315,9 +315,9 @@ trong đó
 
 $$R = \frac{r_1 + r_2 + \dots + r_n}{n}. \qquad (2)$$
 
-![Hình 9: Đường gấp khúc n cạnh bằng nhau đặt về một phía của trục l (Hình 2 trong bài)](public/kvant/1973-06/figures/scan-0011.jpg)
+![Hình 9: Đường gấp khúc n cạnh bằng nhau đặt về một phía của trục l (Hình 2 trong bài)](/public/kvant/1973-06/figures/scan-0011.jpg)
 
-![Hình 10: Bề mặt tròn xoay tạo bởi đường gấp khúc gồm n hình nón cụt (Hình 3 trong bài)](public/kvant/1973-06/figures/scan-0011.jpg)
+![Hình 10: Bề mặt tròn xoay tạo bởi đường gấp khúc gồm n hình nón cụt (Hình 3 trong bài)](/public/kvant/1973-06/figures/scan-0011.jpg)
 
 Nhưng trọng tâm của đường gấp khúc — tức là trọng tâm của hệ điểm $$M_1, M_2, \dots, M_n$$, tại mỗi điểm tập trung một khối lượng $$m$$ — theo bổ đề, cách đường thẳng $$l$$ một khoảng $$R$$. Điều đó có nghĩa là trong trường hợp riêng đang xét, định lý Guldin thứ nhất là đúng.
 
@@ -325,9 +325,9 @@ Bây giờ ta xét trường hợp tổng quát. Giả sử $$K$$ là một đư
 
 Như ta đã biết, diện tích $$S$$ của bề mặt $$T$$ được tính theo công thức (1), trong đó $$P$$ là độ dài đường $$L$$, còn $$R$$ là khoảng cách từ trọng tâm đường $$L$$ đến đường thẳng $$l$$. Trong phép dựng này, hãy cho $$m \to 0$$. Khi đó độ dài $$P$$ của đường gấp khúc $$L$$ sẽ tiến tới độ dài đường $$K$$, diện tích bề mặt $$T$$ sẽ tiến tới diện tích bề mặt $$\Pi$$, và trọng tâm của đường gấp khúc $$L$$ sẽ tiến gần tới trọng tâm của đường $$K$$. Vì với mọi $$m$$, hệ thức (1) đều đúng đối với đường gấp khúc $$L$$, nên chuyển qua giới hạn khi $$m \to 0$$, ta thấy hệ thức (1) cũng đúng đối với đường $$K$$. Điều đó hoàn tất chứng minh định lý Guldin thứ nhất.
 
-![Hình 11: Vạch các dấu chia đều khoảng m bằng compa dọc theo đường cong K (Hình 4 trong bài)](public/kvant/1973-06/figures/scan-0011.jpg)
+![Hình 11: Vạch các dấu chia đều khoảng m bằng compa dọc theo đường cong K (Hình 4 trong bài)](/public/kvant/1973-06/figures/scan-0011.jpg)
 
-![Hình 12: Đường gấp khúc L nội tiếp trong đường cong K (Hình 5 trong bài)](public/kvant/1973-06/figures/scan-0011.jpg)
+![Hình 12: Đường gấp khúc L nội tiếp trong đường cong K (Hình 5 trong bài)](/public/kvant/1973-06/figures/scan-0011.jpg)
 
 Hãy chuyển sang chứng minh định lý Guldin thứ hai. Trước hết ta xét một *vòng đệm* (шайба), tức là vật thể thu được khi quay một hình chữ nhật quanh một đường thẳng không cắt hình chữ nhật và song song với hai cạnh của nó (Hình 6). Thể tích vòng đệm dễ dàng tính được như hiệu thể tích của hai hình trụ. Chúng tôi dành cho độc giả tự tính thể tích $$V$$ này và kiểm chứng rằng đối với vòng đệm, định lý Guldin thứ hai là đúng, nghĩa là
 
@@ -335,15 +335,15 @@ $$V = S \cdot 2\pi r, \qquad (3)$$
 
 trong đó $$S$$ là diện tích hình chữ nhật quay, còn $$r$$ là khoảng cách từ trọng tâm của nó đến trục quay $$l$$.
 
-![Hình 13: Vòng đệm tạo thành khi quay một hình chữ nhật quanh trục song song với hai cạnh của nó (Hình 6 trong bài)](public/kvant/1973-06/figures/scan-0012.jpg)
+![Hình 13: Vòng đệm tạo thành khi quay một hình chữ nhật quanh trục song song với hai cạnh của nó (Hình 6 trong bài)](/public/kvant/1973-06/figures/scan-0012.jpg)
 
 Bây giờ giả sử $$F$$ là một hình phẳng có diện tích $$S$$, còn $$l$$ là một đường thẳng nằm trong mặt phẳng của nó và không cắt hình $$F$$. Ta lấy một số tự nhiên $$n$$ tùy ý và kẻ $$n - 1$$ đường thẳng vuông góc với $$l$$, chia hình $$F$$ thành $$n$$ «mảnh nhỏ», mỗi mảnh có cùng diện tích $$\frac{1}{n}S$$ (Hình 7). Mỗi «mảnh» được giới hạn bởi hai đoạn thẳng vuông góc với $$l$$ và hai cung nối các đầu mút của hai đoạn thẳng đó. (Thật ra, nếu hình $$F$$ không lồi thì có thể xuất hiện những «mảnh» phức tạp hơn, chẳng hạn như trên Hình 8; tuy nhiên, các lập luận đang tiến hành vẫn áp dụng được cho trường hợp này.) Ta thay các cung này bằng những đoạn thẳng song song với $$l$$ sao cho diện tích mảnh không đổi (tức là biến «mảnh» thành một hình chữ nhật có cùng diện tích $$\frac{1}{n}S$$). Làm như vậy với từng «mảnh», ta biến hình $$F$$ thành một hình «bậc thang» $$G$$ sai khác rất ít so với hình $$F$$. Hình $$G$$ được tạo thành từ $$n$$ hình chữ nhật, mỗi hình có diện tích $$\frac{1}{n}S$$. Ký hiệu trọng tâm của các hình chữ nhật này là $$M_1, M_2, \dots, M_n$$ (Hình 9), và khoảng cách từ chúng đến đường thẳng $$l$$ là $$r_1, r_2, \dots, r_n$$.
 
-![Hình 14: Chia hình phẳng F thành n mảnh có diện tích bằng nhau (Hình 7 trong bài)](public/kvant/1973-06/figures/scan-0012.jpg)
+![Hình 14: Chia hình phẳng F thành n mảnh có diện tích bằng nhau (Hình 7 trong bài)](/public/kvant/1973-06/figures/scan-0012.jpg)
 
-![Hình 15: Trường hợp hình phẳng không lồi với mảnh có dạng phức tạp hơn (Hình 8 trong bài)](public/kvant/1973-06/figures/scan-0012.jpg)
+![Hình 15: Trường hợp hình phẳng không lồi với mảnh có dạng phức tạp hơn (Hình 8 trong bài)](/public/kvant/1973-06/figures/scan-0012.jpg)
 
-![Hình 16: Hình bậc thang G xấp xỉ hình F với các trọng tâm M_1, M_2, ..., M_n (Hình 9 trong bài)](public/kvant/1973-06/figures/scan-0012.jpg)
+![Hình 16: Hình bậc thang G xấp xỉ hình F với các trọng tâm M_1, M_2, ..., M_n (Hình 9 trong bài)](/public/kvant/1973-06/figures/scan-0012.jpg)
 
 Khi quay hình $$F$$ quanh đường thẳng $$l$$ ta thu được vật thể $$X$$ cần tìm thể tích, còn khi quay hình $$G$$ quanh đường thẳng $$l$$ ta thu được vật thể $$Y$$ sai khác rất ít so với vật thể $$X$$. Vì hình $$G$$ gồm $$n$$ hình chữ nhật nên vật thể $$Y$$ gồm $$n$$ vòng đệm. Tính thể tích từng vòng đệm theo công thức (3), ta dễ dàng tìm được thể tích $$V$$ của vật thể $$Y$$:
 
@@ -385,7 +385,7 @@ $$V = S \cdot 2\pi R.$$
 
 Đặc biệt, khi $$k = 1$$ (tức là trường hợp hình $$F$$ gồm một vài đoạn thẳng, Hình 10), công thức này cho phép tính tổng diện tích của một vài hình vành khăn đồng tâm. (Ở bản gốc ghi $$k = 1$$, thực tế với các đoạn thẳng $$F$$ có chiều $$k - 1 = 1$$ nên $$k = 2$$.)
 
-![Hình 17: Các hình vành khăn đồng tâm tạo thành khi quay các đoạn thẳng quanh điểm O (Hình 10 trong bài)](public/kvant/1973-06/figures/scan-0014.jpg)
+![Hình 17: Các hình vành khăn đồng tâm tạo thành khi quay các đoạn thẳng quanh điểm O (Hình 10 trong bài)](/public/kvant/1973-06/figures/scan-0014.jpg)
 
 ## Tạp lục — Các bài toán khác nhau {#bai-5}
 
@@ -419,7 +419,7 @@ $$b^{\lg x} = a^{\lg y}.$$
 
 *M. I. Kaganov, G. Ya. Lyubarsky · Vật lý · Trang 14–19*
 
-![Hình 18: Minh họa mở đầu bài với tượng bán thân Aristotle và dòng electron chuyển động trong mạng tinh thể](public/kvant/1973-06/figures/scan-0015.jpg)
+![Hình 18: Minh họa mở đầu bài với tượng bán thân Aristotle và dòng electron chuyển động trong mạng tinh thể](/public/kvant/1973-06/figures/scan-0015.jpg)
 
 ### Mở đầu
 
@@ -493,7 +493,7 @@ Cần nhấn mạnh thêm một điều nữa. Việc đưa vào độ linh đ�
 
 Nếu đặt một vật dẫn có dòng điện chạy qua vào trong từ trường $$\mathbf{B}$$ như trên hình vẽ, thì theo phương trục $$y$$ sẽ xuất hiện một hiệu điện thế tỷ lệ thuận với cường độ dòng điện và từ trường. Hiện tượng này gọi là *hiệu ứng Hall*.
 
-![Hình 19: Sơ đồ thí nghiệm quan sát hiệu ứng Hall trên thanh dẫn đặt trong từ trường B](public/kvant/1973-06/figures/scan-0018.jpg)
+![Hình 19: Sơ đồ thí nghiệm quan sát hiệu ứng Hall trên thanh dẫn đặt trong từ trường B](/public/kvant/1973-06/figures/scan-0018.jpg)
 
 Lên một electron nằm trong vật dẫn có dòng điện, ngoài lực do điện trường tác dụng, còn có lực Lorentz
 
@@ -585,7 +585,7 @@ Rõ ràng, bằng cách thay thế các electron chuyển động hỗn loạn b
 
 *M. L. Gerver · Toán học · Trang 20–27*
 
-![Hình 20: Minh họa các chai với công thức P_6 = 720 cách sắp xếp](public/kvant/1973-06/figures/scan-0021.jpg)
+![Hình 20: Minh họa các chai với công thức P_6 = 720 cách sắp xếp](/public/kvant/1973-06/figures/scan-0021.jpg)
 
 > *Xoay xở xong hết: hâm nóng bữa trưa,*
 > *Ăn nhanh — ngồi học bài,*
@@ -631,7 +631,7 @@ Máy đóng nút sẽ xong chai 1 sau $$7 + 10 = 17\text{ s}$$ và chỉ khi đ�
 
 Hãy lập bảng phụ 2.
 
-![Hình 21: Sơ đồ thời gian hoạt động của hai máy I và II với lô 6 chai theo thứ tự ban đầu (in là Рис. 2 ở tr. 21)](public/kvant/1973-06/figures/scan-0022.jpg)
+![Hình 21: Sơ đồ thời gian hoạt động của hai máy I và II với lô 6 chai theo thứ tự ban đầu (in là Рис. 2 ở tr. 21)](/public/kvant/1973-06/figures/scan-0022.jpg)
 
 **Bảng 2**
 
@@ -672,7 +672,7 @@ Trong ví dụ của chúng ta, $$50\text{ s}$$ là số lớn nhất ở cột 
 
 *Chứng minh.* Kẻ hai đường thẳng nằm ngang: $$I$$ và $$II$$ (Hình 2). Trên đường $$I$$, đặt (từ trái sang phải) các đoạn thẳng $$P_0P_1, P_1P_2, \dots, P_{N-1}P_N$$ (có độ dài $$a_1, a_2, \dots, a_N$$). Trên đường $$II$$, đặt (cũng từ trái sang phải) các đoạn thẳng $$H_1K_1, H_2K_2, \dots, H_NK_N$$ (có độ dài $$b_1, b_2, \dots, b_N$$). Trong đó đặt điểm $$H_1$$ trên cùng đường thẳng đứng với $$P_1$$, và tiếp theo — với mọi $$i$$, $$1 < i \le N$$ — đặt điểm $$H_i$$ trên cùng đường thẳng đứng với điểm nằm bên phải hơn trong hai điểm $$P_i$$ và $$K_{i-1}$$ (điều này tương ứng với việc máy II bắt đầu đóng nút chai tiếp theo khi chai đó đã rót đầy và chai trước đó đã đóng nút xong). Chiếu vuông góc xuống trục thời gian $$t$$ nằm ngang các điểm $$P_0, P_1, \dots, P_N$$ thành các điểm $$O, A_1, \dots, A_N$$ và điểm $$K_N$$ thành điểm $$T_N$$. Rõ ràng $$T_N$$ là thời gian làm việc của dây chuyền tự động trong trường hợp ta đang xét.
 
-![Hình 22: Sơ đồ chứng minh tổng quát thời gian làm việc của hai máy I và II trên trục thời gian t (Рис. 2 ở tr. 22)](public/kvant/1973-06/figures/scan-0023.jpg)
+![Hình 22: Sơ đồ chứng minh tổng quát thời gian làm việc của hai máy I và II trên trục thời gian t (Рис. 2 ở tr. 22)](/public/kvant/1973-06/figures/scan-0023.jpg)
 
 Ký hiệu độ dài đoạn $$A_iT_N$$ trên trục $$t$$ là $$C_i$$ ($$i = 1, \dots, N$$); khi đó $$T_N = A_i + C_i$$.
 
@@ -910,7 +910,7 @@ Bây giờ Dutka và các cộng sự dự định bắt tay vào số $$\pi$$ �
 
 *(The Sciences, Aug–Sept, 1971, tr. 25–26, B. I. Silkin dịch và biên soạn lại)*
 
-![Hình 23: Tấm bảng đất sét Babylon gần 4000 năm tuổi lưu giữ tại Đại học Yale ghi giá trị căn bậc hai của 2 trong hệ lục thập phân](public/kvant/1973-06/figures/scan-0030.jpg)
+![Hình 23: Tấm bảng đất sét Babylon gần 4000 năm tuổi lưu giữ tại Đại học Yale ghi giá trị căn bậc hai của 2 trong hệ lục thập phân](/public/kvant/1973-06/figures/scan-0030.jpg)
 
 Trên bức ảnh, bạn thấy một tấm bảng đất sét có niên đại gần bốn nghìn năm. Nó được lưu giữ trong bộ sưu tập Babylon tại Đại học Yale. Trên đó, trong hệ đếm cơ số 60 được sử dụng ở Babylon, người ta đã ghi giá trị $$\sqrt{2}$$ với độ chính xác đến chữ số thứ năm.
 
@@ -938,9 +938,9 @@ $$\ln b = \begin{cases} \displaystyle\int_1^b \frac{1}{x}\,dx, & \text{nếu } b
 
 Đôi khi chúng tôi sẽ nhắc đến hai bài «Về số $$e$$» và «Tích phân», nhưng chỉ để đối chiếu: không đòi hỏi độc giả phải biết trước về chúng. Độc giả muốn theo dõi chi tiết, chặt chẽ mọi lập luận và giải các bài tập (mà một phần đáng kể nội dung bài viết nằm trong đó) sẽ cần nắm vững các tính chất cơ bản của số thực (xem chẳng hạn sách giáo khoa thử nghiệm của B. E. Veits và I. T. Demidov *Đại số và giải tích*, lớp 9, Moskva, «Prosveshchenie», 1969). Tuy nhiên, bài viết được trình bày hết sức cố gắng sao cho các sự kiện chính về tính chất của lôgarit và hàm mũ đều có thể hiểu được chỉ nhờ những hình dung trực quan về số thực, tính liên tục, giới hạn, v.v., mà không cần đi sâu vào những tinh vi gắn với định nghĩa chặt chẽ của các khái niệm đó.
 
-![Hình 24: Định nghĩa hình học của lôgarit tự nhiên ln b qua diện tích dưới đường hypebol y = 1/x với b > 1 và b < 1 (Hình 1 trong bài)](public/kvant/1973-06/figures/scan-0032.jpg)
+![Hình 24: Định nghĩa hình học của lôgarit tự nhiên ln b qua diện tích dưới đường hypebol y = 1/x với b > 1 và b < 1 (Hình 1 trong bài)](/public/kvant/1973-06/figures/scan-0032.jpg)
 
-![Hình 25: Xấp xỉ diện tích hình thang cong bằng hai hình bậc thang nội tiếp và ngoại tiếp (Hình 2 trong bài)](public/kvant/1973-06/figures/scan-0032.jpg)
+![Hình 25: Xấp xỉ diện tích hình thang cong bằng hai hình bậc thang nội tiếp và ngoại tiếp (Hình 2 trong bài)](/public/kvant/1973-06/figures/scan-0032.jpg)
 
 ### 2. Diện tích
 
@@ -961,9 +961,9 @@ $$S''_n - S'_n = \frac{b - a}{n}(a^{-1} - b^{-1}),$$
 
 tức là khi $$n$$ đủ lớn, hiệu giữa $$S''_n$$ và $$S'_n$$ có thể nhỏ tùy ý. Do đó tồn tại duy nhất một số $$S$$ nằm giữa $$S'_n$$ và $$S''_n$$ với mọi $$n$$ (từ đây cũng suy ra rằng khi $$n$$ tăng, cả hai dãy $$S'_n$$ và $$S''_n$$ đều tiến tới $$S$$, nghĩa là $$S$$ là giới hạn chung của chúng).
 
-![Hình 26: Các hình thang cong S trên đoạn AB và bảo toàn diện tích giữa đoạn từ a đến b và đoạn từ ka đến kb (Hình 3 và 4 trong bài)](public/kvant/1973-06/figures/scan-0033.jpg)
+![Hình 26: Các hình thang cong S trên đoạn AB và bảo toàn diện tích giữa đoạn từ a đến b và đoạn từ ka đến kb (Hình 3 và 4 trong bài)](/public/kvant/1973-06/figures/scan-0033.jpg)
 
-![Hình 27: Phép biến đổi mặt phẳng biến điểm (x, y) thành điểm (kx, y/k) trên đường hypebol (Hình 5 trong bài)](public/kvant/1973-06/figures/scan-0033.jpg)
+![Hình 27: Phép biến đổi mặt phẳng biến điểm (x, y) thành điểm (kx, y/k) trên đường hypebol (Hình 5 trong bài)](/public/kvant/1973-06/figures/scan-0033.jpg)
 
 Vậy là định nghĩa diện tích «hình thang» dưới đường hypebol, và cùng với nó là định nghĩa hàm số $$y = \ln x$$, đã được làm rõ.
 
@@ -991,7 +991,7 @@ Vậy $$S[a, b] = S[ka, kb]$$. (Những ai đã đọc bài về tích phân h�
 
 Tiếp theo, bạn sẽ không khó chứng minh rằng $$S[a, b] = \ln b - \ln a$$ (Hình 6).
 
-![Hình 28: Ba vị trí tương đối của a, b so với 1 chứng minh S từ a đến b bằng ln b - ln a (Hình 6 trong bài)](public/kvant/1973-06/figures/scan-0034.jpg)
+![Hình 28: Ba vị trí tương đối của a, b so với 1 chứng minh S từ a đến b bằng ln b - ln a (Hình 6 trong bài)](/public/kvant/1973-06/figures/scan-0034.jpg)
 
 Nhưng khi đó:
 
@@ -1022,11 +1022,11 @@ nên khi $$0 < x < \frac{1}{2^n}$$ ta có $$\ln x < -n\ln 2$$, tức là với $
 
 Bây giờ ta có thể vẽ đồ thị gần đúng của $$y = \ln x$$ (Hình 7).
 
-![Hình 29: Đồ thị hàm số y = ln x (Hình 7 trong bài)](public/kvant/1973-06/figures/scan-0034.jpg)
+![Hình 29: Đồ thị hàm số y = ln x (Hình 7 trong bài)](/public/kvant/1973-06/figures/scan-0034.jpg)
 
 ### 5. Hàm mũ (Exponent)
 
-![Hình 30: Đồ thị đối xứng của hàm số y = exp x và y = ln x qua đường thẳng y = x (Hình 8 trong bài)](public/kvant/1973-06/figures/scan-0035.jpg)
+![Hình 30: Đồ thị đối xứng của hàm số y = exp x và y = ln x qua đường thẳng y = x (Hình 8 trong bài)](/public/kvant/1973-06/figures/scan-0035.jpg)
 
 Có thể chứng minh rằng hàm số mà ta nghiên cứu ở các mục trước nhận mọi giá trị thực (chú thích: ta không chứng minh điều này, nhưng lưu ý nó gần như hiển nhiên «từ tính liên tục»; chứng minh chặt chẽ tương tự chứng minh sự tồn tại của $$\sqrt{a}$$ với mọi $$a \ge 0$$). Đồng thời, mỗi giá trị dĩ nhiên chỉ nhận đúng một lần, tức là với mọi $$x$$, phương trình $$\ln y = x$$ có nghiệm duy nhất. Số $$y$$ là nghiệm của phương trình này thường được ký hiệu là
 
@@ -1125,7 +1125,7 @@ Hãy bắt đầu bằng một vài định nghĩa. *Số gia* $$\Delta f$$ củ
 
 $$\operatorname{tg}\alpha = \frac{f(x_1) - f(x_0)}{x_1 - x_0}.$$
 
-![Hình 31: Ý nghĩa hình học của đạo hàm qua cát tuyến M_0M_1 và góc nghiêng alpha (Hình 9 trong bài)](public/kvant/1973-06/figures/scan-0037.jpg)
+![Hình 31: Ý nghĩa hình học của đạo hàm qua cát tuyến M_0M_1 và góc nghiêng alpha (Hình 9 trong bài)](/public/kvant/1973-06/figures/scan-0037.jpg)
 
 Khi điểm $$x_1$$ tiến gần tới $$x_0$$, cát tuyến tiến tới vị trí giới hạn — tiếp tuyến của đường cong $$y = f(x)$$ tại điểm $$x_0$$. Như vậy, giá trị đạo hàm tại $$x = x_0$$ bằng hệ số góc của tiếp tuyến đồ thị tại điểm $$(x_0, f(x_0))$$.
 
@@ -1169,7 +1169,7 @@ $$\left\lvert x - \frac{x^2}{x + 1} \right\rvert = \left\lvert \frac{x}{x + 1} \
 
 Với $$-1 < x < 0$$, bạn hãy tự tiến hành chứng minh.
 
-![Hình 32: So sánh diện tích hình thang cong ABCD với hai hình chữ nhật AD'CB và ADC'B (Hình 10 trong bài)](public/kvant/1973-06/figures/scan-0037.jpg)
+![Hình 32: So sánh diện tích hình thang cong ABCD với hai hình chữ nhật AD'CB và ADC'B (Hình 10 trong bài)](/public/kvant/1973-06/figures/scan-0037.jpg)
 
 Các bất đẳng thức (14) cho phép đánh giá tốc độ biến thiên trung bình của lôgarit (9) như sau ($$x_1 > x_0$$):
 
@@ -1181,7 +1181,7 @@ Như vậy công thức (12) cho đạo hàm của lôgarit đã được chứn
 
 Để tìm hệ số góc tiếp tuyến đồ thị hàm mũ, ta sử dụng việc đồ thị đó thu được từ đồ thị lôgarit qua phép đối xứng với đường thẳng $$y = x$$. Từ Hình 11 thấy rằng $$\alpha_0 + \beta_0 = \frac{\pi}{2}$$, mà $$\alpha_0$$ là góc nghiêng tiếp tuyến đồ thị lôgarit tại điểm $$(x_0, y_0)$$ nên $$\operatorname{tg}\alpha_0 = \frac{1}{x_0}$$.
 
-![Hình 33: Mối liên hệ giữa góc nghiêng tiếp tuyến alpha_0 của y = ln x và beta_0 của y = exp x (Hình 11 trong bài)](public/kvant/1973-06/figures/scan-0038.jpg)
+![Hình 33: Mối liên hệ giữa góc nghiêng tiếp tuyến alpha_0 của y = ln x và beta_0 của y = exp x (Hình 11 trong bài)](/public/kvant/1973-06/figures/scan-0038.jpg)
 
 Cuối cùng ta thu được:
 
@@ -1338,9 +1338,9 @@ Khá thú vị là phương pháp dùng để nuôi tinh thể các hợp chất
 
 Chúng tôi đã chọn cách đơn giản nhất — làm bay hơi dung môi. Bộ dụng cụ là một bình bằng thủy tinh hữu cơ (plexiglass) có dung tích khoảng 750 ml. Trong đó rót chừng 600 ml dung dịch bão hòa đồng sunfat. Khi dung môi bay hơi, chúng tôi rót thêm những phần dung dịch mới vào bình. Phần trên thành bình được chúng tôi bôi một lớp mỏng dầu vaseline. Nhờ vậy dung dịch không làm ướt thành bình, và các tinh thể ký sinh hầu như không mọc lên đó.
 
-![Hình 34: Ảnh chụp tinh thể mọc trong tự nhiên gồm các tinh thể nhỏ pyrit và canxit (Hình 1 trong bài)](public/kvant/1973-06/figures/scan-0042.jpg)
+![Hình 34: Ảnh chụp tinh thể mọc trong tự nhiên gồm các tinh thể nhỏ pyrit và canxit (Hình 1 trong bài)](/public/kvant/1973-06/figures/scan-0042.jpg)
 
-![Hình 35: Tinh thể muối mỏ (halit) nuôi nhân tạo (Hình 2 trong bài)](public/kvant/1973-06/figures/scan-0042.jpg)
+![Hình 35: Tinh thể muối mỏ (halit) nuôi nhân tạo (Hình 2 trong bài)](/public/kvant/1973-06/figures/scan-0042.jpg)
 
 Ban đầu, từ khối đa tinh thể đồng sunfat, chúng tôi chọn ra bảy tinh thể nhỏ có hình dạng tương đối chuẩn. Mỗi tinh thể được thả bằng một sợi dây cước mảnh (0,15 mm) vào bình đựng dung dịch bão hòa đồng sunfat. Khi chúng lớn lên, các tinh thể không đạt — bị tinh thể ký sinh bám đầy và mất dạng đặc trưng của đơn tinh thể đồng sunfat — bị loại bỏ dần. Sau hai tuần chỉ còn ba tinh thể tốt nhất, và sau một tháng — chỉ còn duy nhất một tinh thể. Lúc này nó đã khá lớn nên tốc độ tăng trưởng tuyến tính chậm lại do bề mặt kết tinh lớn. Thay vì khuấy dung dịch như thường làm trong các trường hợp như vậy, chúng tôi quyết định cho bản thân tinh thể quay. Để làm điều đó, chúng tôi treo nó trên một sợi dây cước (dài khoảng 0,7 m), đầu trên gắn vào trục một động cơ điện nhỏ. Chỉ cần động cơ chạy 10–12 giây là sợi cước đã xoắn chặt đến mức sau khi cố định trục, nó bảo đảm cho đơn tinh thể quay chậm suốt khoảng nửa giờ. Có lẽ sẽ đơn giản hơn nếu chỉ khuấy dung dịch bằng cánh khuấy quay nhờ động cơ điện nhỏ. Trong suốt thời gian thí nghiệm, bình được đậy bằng giấy bóng kính (cellophane) để bụi không rơi vào.
 
@@ -1407,13 +1407,13 @@ Toàn bộ hệ được cách nhiệt. Áp suất khí quyển là $$P_{\text{a
 
 **Ф220.** Một màn ảnh được chiếu sáng bởi một chùm tia song song vuông góc với mặt phẳng màn. Độ rọi của màn sẽ thay đổi như thế nào nếu trên đường đi của ánh sáng ta đặt một lăng kính $$ABC$$ có góc chiết quang nhỏ $$\alpha$$ và chiết suất $$n$$, sao cho mặt $$AB$$ song song với màn (Hình 1)? Bỏ qua sự phản xạ ánh sáng ở lăng kính.
 
-![Hình 1: Chùm tia sáng song song vuông góc với màn đi qua lăng kính ABC có góc chiết quang nhỏ alpha](public/kvant/1973-06/figures/scan-0044.jpg)
+![Hình 1: Chùm tia sáng song song vuông góc với màn đi qua lăng kính ABC có góc chiết quang nhỏ alpha](/public/kvant/1973-06/figures/scan-0044.jpg)
 
 **Ф221.** Trên một hình trụ tròn cố định bán kính $$R$$ đặt một tấm ván như trên Hình 2. Bề dày của tấm ván là $$h$$. Với điều kiện nào giữa $$h$$ và $$R$$ thì cân bằng của tấm ván là bền? Ma sát giữa tấm ván và hình trụ rất lớn.
 
 *V. D. Krivchenkov*
 
-![Hình 2: Tấm ván dày h đặt thăng bằng trên đỉnh một hình trụ tròn bán kính R](public/kvant/1973-06/figures/scan-0044.jpg)
+![Hình 2: Tấm ván dày h đặt thăng bằng trên đỉnh một hình trụ tròn bán kính R](/public/kvant/1973-06/figures/scan-0044.jpg)
 
 **Ф222\*.** Một cột thu lôi được nối đất bằng một ống thành mỏng đường kính $$2 \text{ cm}$$ và bề dày thành $$2 \text{ mm}$$. Sau khi sét đánh, chiếc ống tức thì biến thành một thanh tròn đặc. Hãy giải thích hiện tượng này và ước lượng cường độ dòng điện phóng sét, biết rằng khi chịu nén, một mẫu hình trụ đường kính $$3 \text{ mm}$$ làm từ cùng vật liệu với ống bị phá hủy dưới tác dụng của lực $$140\,000 \text{ N}$$.
 
@@ -1434,11 +1434,11 @@ Dễ kiểm tra rằng hệ cung đã nêu thỏa mãn điều kiện bài toán
 
 Nếu coi một điểm trên đường tròn là một cung có độ dài bằng không, thì khi thay tất cả các cung trong ví dụ trên (trừ cung cuối cùng) bằng các điểm, ta thu được tập $$F$$ có tổng độ dài các cung bằng $$\frac{180^\circ}{n}$$ (Hình 1).
 
-![Hình 3: Ví dụ sắp xếp các cung và điểm trên đường tròn để đạt tổng độ dài bằng 180 độ chia n](public/kvant/1973-06/figures/scan-0045.jpg)
+![Hình 3: Ví dụ sắp xếp các cung và điểm trên đường tròn để đạt tổng độ dài bằng 180 độ chia n](/public/kvant/1973-06/figures/scan-0045.jpg)
 
 Ta chứng minh rằng tổng độ dài $$S$$ của các cung không thể nhỏ hơn số này. Hãy tưởng tượng ta có hai bản sao của đường tròn đó, trên mỗi đường tròn đặt đúng $$n$$ cung ấy. Quay một trong hai đường tròn đi một góc $$\varphi$$, $$0 < \varphi < 360^\circ$$. Xét tập $$U_{ij}$$ gồm tất cả các giá trị $$\varphi$$ sao cho khi quay góc $$\varphi$$, cung thứ $$i$$ của đường tròn bị quay giao với cung thứ $$j$$ của đường tròn đứng yên. Vẽ riêng một đường tròn «kiểm tra» (với điểm gốc $$\varphi = 0$$ được chọn sẵn, Hình 2) và đánh dấu trên đó các tập $$U_{ij}$$ với mọi $$i, j$$ từ $$1$$ đến $$n$$. Rõ ràng $$U_{ij}$$ là một cung có độ dài bằng tổng độ dài cung thứ $$i$$ và cung thứ $$j$$.
 
-![Hình 4: Hai đường tròn quay góc phi và đường tròn kiểm tra với cung U_ij](public/kvant/1973-06/figures/scan-0045.jpg)
+![Hình 4: Hai đường tròn quay góc phi và đường tròn kiểm tra với cung U_ij](/public/kvant/1973-06/figures/scan-0045.jpg)
 
 Các tập $$U_{ij}$$ được đánh dấu phải phủ kín toàn bộ đường tròn «kiểm tra», vì với mọi phép quay đều có hai cung nào đó của tập giao nhau; do đó tổng độ dài của tất cả các $$U_{ij}$$ không nhỏ hơn $$360^\circ$$. Mặt khác, tổng này bằng $$2n \cdot S$$, vì mỗi cung của tập xuất hiện trong tổng đúng $$2n$$ lần.
 
@@ -1454,7 +1454,7 @@ Không khó nhận thấy bất đẳng thức phải là bất đẳng thức n
 
 *б) Giả sử trong chuyến đi thứ $$i$$ ($$i = 1, 2, \ldots, n$$), số học sinh nam chiếm phần $$\alpha_i$$ tổng số người tham gia chuyến đó. Hỏi tỷ lệ lớn nhất mà học sinh nam có thể chiếm tại buổi gặp mặt chung của tất cả các du khách (những người tham gia ít nhất một trong $$n$$ chuyến) là bao nhiêu?*
 
-![Hình 5: Biểu đồ Venn biểu diễn học sinh nam và nữ trong hai chuyến du lịch dã ngoại](public/kvant/1973-06/figures/scan-0046.jpg)
+![Hình 5: Biểu đồ Venn biểu diễn học sinh nam và nữ trong hai chuyến du lịch dã ngoại](/public/kvant/1973-06/figures/scan-0046.jpg)
 
 а) Trong chuyến đi thứ nhất, như thấy từ giả thiết, số học sinh nam ít hơn $$2/3$$ số học sinh nữ tham gia chuyến đó. Do đó nó càng ít hơn $$2/3$$ tổng số học sinh nữ của cả lớp. Tương tự, số học sinh nam tham gia chuyến thứ hai cũng ít hơn $$2/3$$ tổng số học sinh nữ của cả lớp. Vì mỗi học sinh đều đi ít nhất một chuyến nên tổng số học sinh nam trong lớp ít hơn $$4/3$$ số học sinh nữ. Do đó, số học sinh nam trong lớp không vượt quá (thực tế ít hơn) $$4/7$$ tổng số học sinh.
 
@@ -1514,7 +1514,7 @@ Lập luận này đã từng được trình bày trong bài báo «Định lý
 
 **M168.** *Trong một hình chóp cụt đều (Hình 4), điểm $$K$$ là trung điểm của một cạnh $$AB$$ ở đáy trên, điểm $$L$$ là trung điểm của một cạnh $$CD$$ ở đáy dưới. Chứng minh rằng hình chiếu của các đoạn $$AB$$ và $$CD$$ lên đường thẳng $$KL$$ có độ dài bằng nhau.*
 
-![Hình 6: Hình chóp cụt đều với điểm K là trung điểm AB trên đáy trên và L là trung điểm CD trên đáy dưới](public/kvant/1973-06/figures/scan-0047.jpg)
+![Hình 6: Hình chóp cụt đều với điểm K là trung điểm AB trên đáy trên và L là trung điểm CD trên đáy dưới](/public/kvant/1973-06/figures/scan-0047.jpg)
 
 Nếu $$a$$ và $$b$$ là hai đoạn thẳng (trên mặt phẳng hoặc trong không gian), ta sẽ ký hiệu hình chiếu của đoạn $$a$$ lên đường thẳng chứa đoạn $$b$$ là $$\text{pr}_b a$$. Khi đó (Hình 5):
 
@@ -1526,7 +1526,7 @@ $$a \operatorname{pr}_a b = b \operatorname{pr}_b a, \qquad (2)$$
 
 rất hữu ích khi giải bài toán.
 
-![Hình 7: Hình chiếu của đoạn thẳng a lên đường thẳng chứa đoạn thẳng b với góc alpha](public/kvant/1973-06/figures/scan-0047.jpg)
+![Hình 7: Hình chiếu của đoạn thẳng a lên đường thẳng chứa đoạn thẳng b với góc alpha](/public/kvant/1973-06/figures/scan-0047.jpg)
 
 Ký hiệu $$P$$ là tâm đáy trên và $$Q$$ là tâm đáy dưới của hình chóp cụt. Ta sẽ chứng minh một mệnh đề tổng quát hơn khẳng định trong bài M168.
 
@@ -1534,7 +1534,7 @@ Ký hiệu $$P$$ là tâm đáy trên và $$Q$$ là tâm đáy dưới của hì
 
 $$\text{pr}_s k = \text{pr}_s l. \qquad (3)$$
 
-![Hình 8: Hai tam giác cân đồng dạng ABP và CDQ nằm trong hai mặt phẳng song song vuông góc với PQ](public/kvant/1973-06/figures/scan-0048.jpg)
+![Hình 8: Hai tam giác cân đồng dạng ABP và CDQ nằm trong hai mặt phẳng song song vuông góc với PQ](/public/kvant/1973-06/figures/scan-0048.jpg)
 
 Dùng $$(2)$$, thay vì $$(3)$$ ta có thể chứng minh đẳng thức sau:
 
@@ -1546,7 +1546,7 @@ $$\text{pr}_{A'B'} K'L = \text{pr}_{A'B'} KL = \text{pr}_{AB} KL = \text{pr}_k s
 
 trong đó $$A', B'$$ và $$K'$$ là hình chiếu của $$A, B$$ và $$K$$ lên mặt phẳng $$CDQ$$ (Hình 7). Như vậy ta đã đưa bài toán về trường hợp cả hai tam giác nằm trong cùng một mặt phẳng (và có chung đỉnh $$Q$$).
 
-![Hình 9: Hình chiếu A', B', K' của A, B, K lên mặt phẳng CDQ](public/kvant/1973-06/figures/scan-0048.jpg)
+![Hình 9: Hình chiếu A', B', K' của A, B, K lên mặt phẳng CDQ](/public/kvant/1973-06/figures/scan-0048.jpg)
 
 Nếu hai đoạn $$AB$$ và $$CD$$ song song, thì đẳng thức $$(4)$$ hiển nhiên đúng vì cả hai hình chiếu đều bằng không. Nếu hai đoạn đó không song song, ta thu được:
 
@@ -1644,7 +1644,7 @@ $$M_x = \frac{M}{L} x, \qquad (2)$$
 
 trong đó $$M$$ là khối lượng và $$L$$ là chiều dài toàn bộ lò xo.
 
-![Hình 10: Lực kế chuyển động trượt trên mặt phẳng nằm ngang nhẵn dưới tác dụng của lực kéo F](public/kvant/1973-06/figures/scan-0050.jpg)
+![Hình 10: Lực kế chuyển động trượt trên mặt phẳng nằm ngang nhẵn dưới tác dụng của lực kéo F](/public/kvant/1973-06/figures/scan-0050.jpg)
 
 Nếu gia tốc của lực kế là $$a$$, thì theo định luật II Newton, lực đàn hồi tại tiết diện $$x$$ có thể viết là:
 
@@ -1702,9 +1702,9 @@ $$T = k \cdot \frac{3F}{4k} = \frac{3}{4} F = 3 \text{ N}.$$
 
 Giả sử ta muốn truyền một bức ảnh như trên Hình 9. Độ sáng của bức ảnh theo phương ngang biến thiên theo quy luật hình sin. Gọi số cực đại độ sáng là $$m$$; số dòng quét của bức ảnh là $$n$$, và tần số thay đổi khung hình là $$f_k$$. Tín hiệu điện mang thông tin về bức ảnh có dạng như trên Hình 10.
 
-![Hình 11: Bức ảnh mẫu có độ sáng biến thiên hình sin theo phương ngang](public/kvant/1973-06/figures/scan-0051.jpg)
+![Hình 11: Bức ảnh mẫu có độ sáng biến thiên hình sin theo phương ngang](/public/kvant/1973-06/figures/scan-0051.jpg)
 
-![Hình 12: Dạng tín hiệu điện tần số thấp mang thông tin về độ sáng của bức ảnh](public/kvant/1973-06/figures/scan-0051.jpg)
+![Hình 12: Dạng tín hiệu điện tần số thấp mang thông tin về độ sáng của bức ảnh](/public/kvant/1973-06/figures/scan-0051.jpg)
 
 Trong thời gian truyền một dòng, tín hiệu có $$m$$ cực đại; trong thời gian truyền một khung hình có $$nm$$ cực đại; và trong $$1$$ giây có $$nmf_k$$ cực đại. Vậy tần số góc $$\Omega$$ của tín hiệu bằng:
 
@@ -1722,7 +1722,7 @@ $$u_\Omega = U_0 + U_1 \sin \Omega t = U_0 (1 + k \sin \Omega t), \quad \text{tr
 
 Kết quả của sự điều biến là biên độ của tín hiệu cao tần không còn không đổi nữa mà biến thiên theo thời gian giống như tín hiệu điều biến tần số thấp (Hình 11).
 
-![Hình 13: Dạng tín hiệu cao tần sau khi được điều biên bởi tín hiệu tần số thấp](public/kvant/1973-06/figures/scan-0051.jpg)
+![Hình 13: Dạng tín hiệu cao tần sau khi được điều biên bởi tín hiệu tần số thấp](/public/kvant/1973-06/figures/scan-0051.jpg)
 
 Như vậy:
 
@@ -1794,7 +1794,7 @@ tức là bằng một nửa trọng lượng của hành khách.
 
 Bây giờ xét điều gì xảy ra khi máy bay rẽ. Lên máy bay đang bay ngang, trong mặt phẳng vuông góc với hướng bay, có hai lực tác dụng: trọng lực $$P$$ và lực nâng khí động học $$N$$. Khi máy bay rẽ, hợp lực $$F$$ của hai lực này phải hướng về tâm quỹ đạo tròn của máy bay. Điều này có nghĩa là lực $$N$$ không thẳng đứng mà hợp với phương thẳng đứng một góc $$\alpha$$ (Hình 12). Nhưng lực $$N$$ là tổng lực nâng của hai cánh và vuông góc với cánh, do đó thân máy bay nghiêng về phía rẽ (chú thích: máy bay nghiêng được như vậy là vì khi xoay bánh lái hướng, do áp suất không khí tác dụng lên cánh đuôi đứng, máy bay quay quanh trục thẳng đứng đi qua trọng tâm. Khi đó một bên cánh chuyển động nhanh hơn bên kia đối với dòng khí tới. Lực nâng khí động học tác dụng lên cánh đó lớn hơn — vì nó tỷ lệ với vận tốc chuyển động — nên máy bay nghiêng về phía rẽ).
 
-![Hình 14: Các lực tác dụng lên máy bay khi rẽ: trọng lực P, lực nâng N nghiêng góc alpha và hợp lực hướng tâm F](public/kvant/1973-06/figures/scan-0053.jpg)
+![Hình 14: Các lực tác dụng lên máy bay khi rẽ: trọng lực P, lực nâng N nghiêng góc alpha và hợp lực hướng tâm F](/public/kvant/1973-06/figures/scan-0053.jpg)
 
 Lực $$F$$ truyền cho máy bay gia tốc hướng tâm cần thiết.
 
@@ -1840,7 +1840,7 @@ và lực đẩy từ điện tích $$Q$$ trên bản kim loại, bằng:
 
 $$F_2 = Q_1 \cdot E_0 = Q \frac{\varepsilon - 1}{2\varepsilon} \cdot \frac{Q}{2\varepsilon_0 S} = \frac{Q^2}{2\varepsilon_0 S} \left( \frac{\varepsilon - 1}{2\varepsilon} \right).$$
 
-![Hình 15: Bản kim loại tích điện đặt trong lớp chất điện môi lỏng với các điện tích phân cực +Q_1 trên mặt thoáng và -Q_1 sát bản](public/kvant/1973-06/figures/scan-0053.jpg)
+![Hình 15: Bản kim loại tích điện đặt trong lớp chất điện môi lỏng với các điện tích phân cực +Q_1 trên mặt thoáng và -Q_1 sát bản](/public/kvant/1973-06/figures/scan-0053.jpg)
 
 Hai lực $$F_1$$ và $$F_2$$ ngược chiều nhau.
 
@@ -1888,7 +1888,7 @@ Do đó số $$z_1 = (a + 3) + (b - 2)i$$ được biểu diễn bởi điểm $
 
 Điểm $$2z + 1 - 3i$$ nhận được từ điểm $$2z$$ bằng cách dịch sang phải $$1$$ đơn vị và xuống dưới $$3$$ đơn vị. Do đó các điểm $$2z + 1 - 3i$$, với $$\lvert z \rvert = 2$$, tạo thành đường tròn tâm $$(1, -3)$$ và bán kính $$4$$.
 
-![Hình 16: Đường tròn bán kính 2, đường tròn đồng tâm bán kính 4 và đường tròn dịch chuyển tâm (1, -3) bán kính 4](public/kvant/1973-06/figures/scan-0056.jpg)
+![Hình 16: Đường tròn bán kính 2, đường tròn đồng tâm bán kính 4 và đường tròn dịch chuyển tâm (1, -3) bán kính 4](/public/kvant/1973-06/figures/scan-0056.jpg)
 
 **Bài toán 4.** *Tập hợp điểm nào trên mặt phẳng phức được xác định bởi điều kiện $$2 < \lvert z + 1 - 2i \rvert \leqslant 3$$?*
 
@@ -1898,7 +1898,7 @@ $$2 < \lvert z_1 \rvert \leqslant 3. \qquad (1)$$
 
 Các điểm $$z_1$$ thỏa mãn $$\lvert z_1 \rvert = 3$$ nằm trên đường tròn bán kính $$3$$ tâm tại gốc tọa độ. Điều kiện $$\lvert z_1 \rvert \leqslant 3$$ được thỏa mãn bởi tất cả các điểm bên trong và trên đường tròn bán kính $$3$$ tâm gốc tọa độ. Điều kiện $$\lvert z_1 \rvert > 2$$ được thỏa mãn bởi tất cả các điểm nằm ngoài hình tròn bán kính $$2$$ tâm gốc tọa độ. Như vậy, tập hợp các điểm $$z_1$$ thỏa mãn $$(1)$$ là hình vành khăn giữa hai đường tròn đồng tâm gốc tọa độ bán kính $$2$$ và $$3$$ (Hình 2); các điểm trên đường tròn trong không thuộc tập này.
 
-![Hình 17: Hình vành khăn giữa hai đường tròn đồng tâm bán kính 2 và 3 và hình vành khăn dịch chuyển tâm (-1, 2)](public/kvant/1973-06/figures/scan-0056.jpg)
+![Hình 17: Hình vành khăn giữa hai đường tròn đồng tâm bán kính 2 và 3 và hình vành khăn dịch chuyển tâm (-1, 2)](/public/kvant/1973-06/figures/scan-0056.jpg)
 
 Vì $$z = z_1 - 1 + 2i$$ nên điểm $$z$$ nhận được từ điểm $$z_1$$ bằng cách dịch sang trái $$1$$ đơn vị và lên trên $$2$$ đơn vị. Do đó kết quả cuối cùng là hình vành khăn giữa hai đường tròn đồng tâm bán kính $$2$$ và $$3$$ có tâm tại điểm $$(-1, 2)$$ (loại trừ đường tròn trong).
 
@@ -1922,7 +1922,7 @@ $$3x - y \geqslant 0, \qquad x - 3y \geqslant 0. \qquad (3)$$
 
 Miền trên mặt phẳng $$xOy$$ xác định bởi các bất đẳng thức này thuận tiện nhất là biểu diễn hình học (Hình 3; miền cần tìm được gạch chéo kép).
 
-![Hình 18: Miền xác định bởi 3x - y >= 0, x - 3y >= 0 và đoạn thẳng AB nằm trên đường thẳng x - y = 1](public/kvant/1973-06/figures/scan-0056.jpg)
+![Hình 18: Miền xác định bởi 3x - y >= 0, x - 3y >= 0 và đoạn thẳng AB nằm trên đường thẳng x - y = 1](/public/kvant/1973-06/figures/scan-0056.jpg)
 
 Vì số $$(2)$$ phải nằm trên đường tròn bán kính $$2$$ tâm gốc tọa độ nên:
 
@@ -1948,7 +1948,7 @@ $$\lvert z - 2i \rvert \leqslant \frac{3}{2}, \qquad \frac{\pi}{3} < \arg z < \f
 
 *Lời giải.* Các điểm biểu diễn số phức thỏa mãn điều kiện đầu của $$(5)$$ lấp đầy hình tròn (kể cả biên) bán kính $$3/2$$ tâm $$(0, 2)$$ (Hình 4). Điều kiện thứ hai được thỏa mãn bởi các điểm nằm giữa hai tia xuất phát từ gốc tọa độ hợp với trục hoành các góc $$\frac{\pi}{3}$$ và $$\frac{2\pi}{3}$$ (không kể chính hai tia đó). Do đó, cả hai điều kiện $$(5)$$ được thỏa mãn bởi các điểm đồng thời thuộc cả hai tập đã nêu (tập cần tìm trên Hình 4 được gạch chéo kép).
 
-![Hình 19: Phần giao của hình tròn tâm (0, 2) bán kính 3/2 và miền góc giữa hai tia pi/3 và 2pi/3](public/kvant/1973-06/figures/scan-0057.jpg)
+![Hình 19: Phần giao của hình tròn tâm (0, 2) bán kính 3/2 và miền góc giữa hai tia pi/3 và 2pi/3](/public/kvant/1973-06/figures/scan-0057.jpg)
 
 **Bài toán 9** *(ĐHTH Moskva, khoa tâm lý học, 1966). Chỉ ra nơi các điểm biểu diễn số phức $$z$$ nằm, nếu:*
 
@@ -2299,7 +2299,7 @@ Bạn có thể khôi phục lộ trình mà Moses đã đi qua thị trấn kh�
 
 Nếu đi thẳng, ở ngã tư tiếp theo bạn có thể rẽ xuống phía nam hoặc tiếp tục đi về phía đông. Tuy tại ngã tư thứ hai có đường cong hướng lên phía bắc, nhưng không có mũi tên nào dẫn lên phía bắc, nên rời khỏi ngã tư thứ hai theo hướng bắc là bị cấm.
 
-![Hình 20: Bản đồ mê cung giao thông một chiều ở thị trấn Floyds-Knob với lối vào bên trái và lối ra bên phải](public/kvant/1973-06/figures/scan-0064.jpg)
+![Hình 20: Bản đồ mê cung giao thông một chiều ở thị trấn Floyds-Knob với lối vào bên trái và lối ra bên phải](/public/kvant/1973-06/figures/scan-0064.jpg)
 
 ### Trò chơi dây
 
@@ -2315,7 +2315,7 @@ Dùng ngón cái và ngón trỏ tay phải cầm lấy dây tại điểm $$A$$
 
 Mọi thứ đã sẵn sàng cho động tác cuối cùng. Gập hai ngón trỏ, đưa đầu ngón vào hai hình tam giác nhỏ đánh dấu chữ $$A$$ trên hình 2, *з*. Thả ngón út khỏi các vòng dây và đồng thời xoay hai bàn tay hướng ra ngoài, xoè rộng ngón cái và ngón trỏ hết mức có thể. (Khi làm động tác cuối, hãy chú ý để dây có đủ độ chùng, nếu không hoa văn sẽ không mở hết ra.) Kéo căng dây. Nếu làm đúng mọi bước, bạn sẽ thấy một chuỗi các hình thoi như trên hình 2, *и*. Sự xuất hiện đột ngột của các hoa văn tuyệt đẹp từ mớ dây rối là một trong những điểm thú vị nhất của trò chơi dây.
 
-![Hình 21: Các bước từ a đến u tạo hình thoi thang Jacob bằng dây](public/kvant/1973-06/figures/scan-0066.jpg)
+![Hình 21: Các bước từ a đến u tạo hình thoi thang Jacob bằng dây](/public/kvant/1973-06/figures/scan-0066.jpg)
 
 Những ai thành thạo nghệ thuật đan dây có thể thấy thú vị khi biểu diễn «đôi», trong đó hai người cùng giữ chung một vòng dây: một người bằng tay phải, người kia bằng tay trái. Hai người chơi không khó để đồng thời đan hai hoa văn giống hệt nhau trên hai vòng dây (vòng thứ nhất lồng vào tay phải người thứ nhất và tay trái người thứ hai, vòng thứ hai lồng vào tay trái người thứ nhất và tay phải người thứ hai). Khó hơn nhiều là cùng lúc đan hai hoa văn khác nhau. Kỹ xảo đó đòi hỏi sự điêu luyện và phối hợp động tác cực kỳ chính xác.
 
@@ -2448,7 +2448,7 @@ Cần nhắc đến cả tập sách của viện sĩ P. L. Kapitsa, hơi khác 
 
 Các bài toán trong tập này khác nhiều so với bài tập vật lý thông thường. Đề bài thường không cung cấp đủ mọi dữ kiện cần thiết, nên học sinh phải tự tra cứu từ sổ tay và bảng số liệu. Giải những bài này đòi hỏi không chỉ kỹ năng vận dụng công thức học thuộc lòng mà cả sự hiểu biết sâu sắc bản chất hiện tượng vật lý. Giải thích lý do soạn những bài toán khác thường này, tác giả viết: «Ai cũng biết rằng để nghiên cứu khoa học có kết quả, không chỉ cần kiến thức và hiểu biết, mà quan trọng nhất là tư duy phân tích độc lập và sáng tạo. Các bài toán này được biên soạn như một phương tiện hiệu quả để rèn luyện, phát hiện và đánh giá những phẩm chất đó khi đào tạo lớp trẻ.»
 
-![Hình 22: Bìa ba tập sách mỏng loạt Vật lý của NXB Znanie gồm Enrico Fermi, Sự hình thành vật lý và Các nhà vật lý viết về vật lý](public/kvant/1973-06/figures/scan-0070.jpg)
+![Hình 22: Bìa ba tập sách mỏng loạt Vật lý của NXB Znanie gồm Enrico Fermi, Sự hình thành vật lý và Các nhà vật lý viết về vật lý](/public/kvant/1973-06/figures/scan-0070.jpg)
 
 Hãy điểm qua các tập sách ra mắt trong năm 1973. Hai tập đầu là tổng quan phổ thông về các thành tựu trong những lĩnh vực khác nhau của vật lý. Một trong đó do giáo sư vật lý lý thuyết M. I. Kaganov viết: *«Magnon và plasmon»* (№ 1, 1973), dành cho việc nghiên cứu các giả hạt (quasiparticle). Tác giả viết rằng khái niệm «giả hạt», được nhà vật lý lý thuyết Liên Xô Ya. I. Frenkel đề xuất từ thập niên 1930, tỏ ra cực kỳ hiệu quả trong vật lý chất rắn để mô tả chuyển động của các hạt nguyên tử trong môi trường ngưng tụ.
 
@@ -2593,7 +2593,7 @@ Khối lượng riêng của vật liệu hình trụ thứ nhất lớn gấp $
 
 **2.** Hai xilanh $$A$$ và $$B$$ có đường kính bằng nhau chứa hai pít-tông khối lượng nhỏ chuyển động tự do nối với nhau bằng một thanh chung. Thanh này là một ống ngắn có gắn van khóa ban đầu đóng kín. Xilanh $$A$$ cùng pít-tông được cách nhiệt, còn xilanh $$B$$ đặt trong bình ổn nhiệt có nhiệt độ $$t = 27^\circ\text{C}$$ (Hình 1).
 
-![Hình 23: Hai xilanh A và B có pít-tông nối chung bằng ống có khóa van](public/kvant/1973-06/figures/scan-0074.jpg)
+![Hình 23: Hai xilanh A và B có pít-tông nối chung bằng ống có khóa van](/public/kvant/1973-06/figures/scan-0074.jpg)
 
 Ban đầu pít-tông xilanh $$A$$ được giữ cố định và trong xilanh chứa $$32 \text{ kg}$$ agon dưới áp suất lớn hơn áp suất khí quyển. Xilanh $$B$$ thể tích $$V = 5{,}54 \text{ m}^3$$ chứa một lượng oxy dưới áp suất khí quyển.
 
@@ -2619,7 +2619,7 @@ trong đó $$f_1$$ và $$f_2$$ là tiêu cự trong không khí và trong môi t
 
 2) Cắt thấu kính theo mặt phẳng vuông góc với mặt phẳng của nó thành hai nửa bằng nhau rồi tách ra một khoảng $$\delta \ll r$$ (lưỡng thấu kính Billet). Trên trục đối xứng của hệ, cách trục một khoảng $$p_1$$ ($$p_1 > f_1$$) đặt nguồn sáng điểm (Hình 2). Bên phải hệ, trên màn $$E$$ đặt song song với thấu kính ở khoảng cách $$d$$, xuất hiện $$N$$ vân giao thoa (bên phải lúc này cũng là không khí).
 
-![Hình 24: Lưỡng thấu kính Billet với nguồn sáng S và màn giao thoa E](public/kvant/1973-06/figures/scan-0074.jpg)
+![Hình 24: Lưỡng thấu kính Billet với nguồn sáng S và màn giao thoa E](/public/kvant/1973-06/figures/scan-0074.jpg)
 
 Xác định số vân giao thoa $$N$$ theo bước sóng $$\lambda$$. *Chú thích:* Tất cả các chiết suất đều là chiết suất tuyệt đối.
 
@@ -2684,7 +2684,7 @@ và cứ tiếp tục như vậy?
 
 **6.** Một khối gỗ và một khối gang lần lượt được cân bằng trong không khí với quả cân $$10 \text{ kg}$$. Chuyện gì sẽ xảy ra nếu đặt hai khối này lên hai đĩa cân rồi đưa cả chiếc cân vào dưới chuông thủy tinh và hút hết không khí ra?
 
-![Hình 25: Minh họa 5 bài toán dành cho học sinh nhỏ tuổi gồm tam giác số, bình thông nhau, hình chữ T, nhảy xuống cát và cân dưới chuông thủy tinh](public/kvant/1973-06/figures/scan-0075.jpg)
+![Hình 25: Minh họa 5 bài toán dành cho học sinh nhỏ tuổi gồm tam giác số, bình thông nhau, hình chữ T, nhảy xuống cát và cân dưới chuông thủy tinh](/public/kvant/1973-06/figures/scan-0075.jpg)
 
 ## Ngón tay — chiếc máy tính {#bai-25}
 *A. S. Varpakhovsky · «Kvant» dành cho học sinh nhỏ tuổi · Trang 75–77*
@@ -2697,7 +2697,7 @@ Các xã hội nguyên thủy khác nhau không chỉ ở cơ số của hệ đ
 
 Dù đại đa số các hệ đếm trên ngón tay lấy cơ số mười (hệ thập phân), người ta cũng dễ dàng đếm trên ngón tay theo các cơ số khác. Ngón tay đặc biệt thuận tiện cho hệ đếm đơn giản nhất — **hệ nhị phân** (chú thích: hệ nhị phân là hệ có cơ số $$2$$, chỉ dùng hai chữ số $$0$$ và $$1$$, và số $$2$$ chính là một đơn vị của hàng tiếp theo. Số $$2$$ viết là $$10$$, số $$3$$ là $$11$$, số $$4$$ là $$100$$, số $$1000$$ là $$1\,111\,101\,000$$, v.v. Bảng cộng: $$0 + 0 = 0$$; $$0 + 1 = 1$$; $$1 + 1 = 10$$. Bảng nhân: $$0 \cdot 0 = 0$$; $$0 \cdot 1 = 0$$; $$1 \cdot 1 = 1$$. Đọc thêm về hệ nhị phân trong sách của S. V. Fomin *«Hệ đếm»*, M., «Nauka», 1968). Ngón tay duỗi thẳng và gập lại giống hệt một trigơ trong máy tính điện tử hiện đại vốn dùng hệ nhị phân. Khi đếm nhị phân trên ngón tay, ngón duỗi có thể biểu thị số $$1$$, ngón gập là số $$0$$. Khi đó số lớn nhất biểu diễn bằng mười ngón tay sẽ là $$1111111111$$, tức $$2^{10} - 1 = 1023$$ trong hệ thập phân, với hàng đơn vị nhỏ nhất là ngón út bàn tay phải. Số $$2$$ trong hệ nhị phân viết là $$10$$, tức ngón út gập và ngón áp út duỗi. Nếu duỗi thêm cả ngón út thì là $$11$$, tức số $$3$$ trong hệ thập phân. Trên Hình 1 cho thấy cách biểu diễn số $$500$$ trong hệ nhị phân trên mười ngón tay. Chỉ cần luyện tập đôi chút, bạn không chỉ biểu diễn được các số thập phân sang nhị phân trên ngón tay mà còn cộng, trừ được trực tiếp trên đó.
 
-![Hình 26: Biểu diễn số 500 trong hệ nhị phân trên mười ngón tay (0111110100)](public/kvant/1973-06/figures/scan-0077.jpg)
+![Hình 26: Biểu diễn số 500 trong hệ nhị phân trên mười ngón tay (0111110100)](/public/kvant/1973-06/figures/scan-0077.jpg)
 
 Ngay từ thời Trung cổ, người ta đã biết phương pháp nhân các số từ $$6$$ đến $$10$$ (tức lớn hơn $$5$$). Năm 1492 đã xác lập quy tắc chung dùng phần bù của hai số đến $$10$$. (Phần bù của $$n$$ là $$10 - n$$.) Để nhân $$7$$ với $$8$$, ta lấy phần bù của chúng là $$3$$ và $$2$$. Hiệu giữa một trong hai số ban đầu và phần bù của số kia cho chữ số hàng chục (ở đây là $$5$$), còn tích hai phần bù cho chữ số hàng đơn vị ($$2 \times 3 = 6$$); kết quả là $$50 + 6 = 56$$. Áp dụng lên ngón tay như sau: các ngón mỗi bàn tay được đánh số từ $$6$$ đến $$10$$ kể từ ngón út. Để nhân $$7$$ với $$8$$, ta chạm ngón số $$7$$ bàn tay này vào ngón số $$8$$ bàn tay kia (Hình 2). Phần bù của $$7$$ là ba ngón trên ở bàn tay trái, phần bù của $$8$$ là hai ngón trên ở bàn tay phải. Tổng số các ngón còn lại (gồm cả hai ngón đang chạm nhau) của hai bàn tay cho chữ số hàng chục, tức $$5$$. Cộng năm mươi với tích các ngón trên ($$2 \times 3 = 6$$), ta được $$56$$. Phương pháp đơn giản này dùng rất rộng rãi thời Phục hưng và nghe nói đến nay nông dân ở một số vùng châu Âu vẫn còn dùng. Thay vì dùng phần bù đến $$10$$, ta cũng có thể viết $$7$$ và $$8$$ thành nhị thức $$(5 + 2)$$ và $$(5 + 3)$$ rồi nhân:
 
@@ -2705,17 +2705,17 @@ $$\begin{array}{r} 5 + 2 \\ \times \; 5 + 3 \\ \hline 25 + 10 \\ 15 + 6 \\ \hlin
 
 *(Trong bản in gốc dòng tổng ghi nhầm là $$25 + 25 + 5 = 56$$.)*
 
-![Hình 27: Minh họa phép nhân các số từ 6 đến 10 trên ngón tay: 7x8 = 56, 6x6 = 36, 7x10 = 70](public/kvant/1973-06/figures/scan-0077.jpg)
+![Hình 27: Minh họa phép nhân các số từ 6 đến 10 trên ngón tay: 7x8 = 56, 6x6 = 36, 7x10 = 70](/public/kvant/1973-06/figures/scan-0077.jpg)
 
 Cách nhân trên ngón tay có thể dễ dàng mở rộng cho các nửa thập kỷ (nhóm $$5$$ số) tiếp theo, tuy với các nhóm kết thúc bằng $$5$$ thì quy tắc hơi khác một chút. Xét nhóm $$11$$–$$15$$ và giả sử cần nhân $$14$$ với $$13$$. Đánh số các ngón tay từ $$11$$ đến $$15$$ và chạm ngón ứng với hai thừa số vào nhau (Hình 3). Bảy ngón phía dưới nhân với $$10$$ được $$70$$. Tiếp đó lấy tích các ngón dưới của hai tay: $$4 \times 3 = 12$$, cộng $$70 + 12 = 82$$. Rồi cộng thêm $$100$$. Đáp số cuối cùng là $$182$$. Giải thích quy tắc này dễ nhất qua phép nhân nhị thức:
 
 $$\begin{array}{r} 10 + 3 \\ \times \; 10 + 4 \\ \hline 100 + 30 \\ 40 + 12 \\ \hline 100 + 70 + 12 = 182 \end{array}$$
 
-![Hình 28: Minh họa phép nhân 13x14 = 70 + 12 + 100 = 182 trên ngón tay](public/kvant/1973-06/figures/scan-0078.jpg)
+![Hình 28: Minh họa phép nhân 13x14 = 70 + 12 + 100 = 182 trên ngón tay](/public/kvant/1973-06/figures/scan-0078.jpg)
 
 Nếu nhóm kết thúc bằng chữ số $$0$$ thì làm phép cộng theo cách đầu tiên! Với nhóm từ $$16$$ đến $$20$$, mỗi ngón phía dưới có giá trị $$20$$ và ta phải cộng thêm $$200$$. Chẳng hạn khi nhân $$17 \times 19$$ (Hình 4), sáu ngón phía dưới nhân với $$20$$ được $$120$$. Tích các ngón trên bằng $$3$$, do đó $$17 \times 19 = 120 + 3 + 200 = 323$$.
 
-![Hình 29: Minh họa phép nhân 17x19 = 120 + 3 + 200 = 323 trên ngón tay](public/kvant/1973-06/figures/scan-0078.jpg)
+![Hình 29: Minh họa phép nhân 17x19 = 120 + 3 + 200 = 323 trên ngón tay](/public/kvant/1973-06/figures/scan-0078.jpg)
 
 Cũng có thể nhân trên ngón tay hai số thuộc hai nhóm khác nhau, nhưng quy trình phức tạp hơn nhiều vì các ngón tương ứng trên hai bàn tay có giá trị khác nhau. Tuy nhiên, luôn có thể tách số lớn thành các số nhỏ hơn, thực hiện vài phép nhân rồi cộng kết quả lại. Chẳng hạn, $$9 \times 13 = (9 \times 6) + (9 \times 7)$$.
 
@@ -2825,7 +2825,7 @@ $$t = \frac{5}{2} \Delta t = 2{,}5 \text{ s}; \qquad H_1 = \frac{gt^2}{2} \appro
 
 Đồ thị phụ thuộc của vận tốc vật theo thời gian được vẽ trên hình.
 
-![Hình 30: Đồ thị vận tốc theo thời gian v(t) biểu diễn các quãng đường H_2 và H_1 trong hai giây cuối của sự rơi tự do](public/kvant/1973-06/figures/scan-0080.jpg)
+![Hình 30: Đồ thị vận tốc theo thời gian v(t) biểu diễn các quãng đường H_2 và H_1 trong hai giây cuối của sự rơi tự do](/public/kvant/1973-06/figures/scan-0080.jpg)
 
 ### Cho bài «Học viện Kỹ thuật Điện tử Moskva»
 
@@ -2924,7 +2924,7 @@ Mười năm trước, vào ngày 16 tháng 6 năm 1963, trên con tàu vũ tr�
 
 Bày tỏ lòng kính trọng sâu sắc trước chiến công của nữ phi hành gia đầu tiên, nhiều quốc gia đã phát hành tem bưu chính kỷ niệm chuyến bay này. Chúng tôi giới thiệu tại đây các con tem của Liên Xô, Bulgaria, CHDC Đức, Cuba, Ba Lan và Romania.
 
-![Hình 31: Bộ tem bưu chính của Liên Xô, Bulgaria, CHDC Đức, Cuba, Ba Lan và Romania kỷ niệm nữ phi hành gia đầu tiên Valentina Tereshkova](public/kvant/1973-06/figures/scan-0082.jpg)
+![Hình 31: Bộ tem bưu chính của Liên Xô, Bulgaria, CHDC Đức, Cuba, Ba Lan và Romania kỷ niệm nữ phi hành gia đầu tiên Valentina Tereshkova](/public/kvant/1973-06/figures/scan-0082.jpg)
 
 *V. A. Leshkovtsev*
 
@@ -2933,7 +2933,7 @@ Bày tỏ lòng kính trọng sâu sắc trước chiến công của nữ phi h
 
 Giá 30 kôpêch. Mã số bưu chính: 70465.
 
-![Hình 32: Ảnh các học sinh đang trao đổi và giải toán trước bảng đen](public/kvant/1973-06/figures/scan-0083.jpg)
+![Hình 32: Ảnh các học sinh đang trao đổi và giải toán trước bảng đen](/public/kvant/1973-06/figures/scan-0083.jpg)
 
 **Tiếp tục nhận đặt mua nửa cuối năm 1973 tạp chí vật lý – toán phổ thông khoa học «Kvant».**
 

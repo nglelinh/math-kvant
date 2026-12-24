@@ -48,15 +48,15 @@ Trong hệ vân giao thoa hình thành do sự tổng hợp của hai chùm sán
 
 Trên Hình 1 biểu diễn sự phụ thuộc của mật độ dòng năng lượng trong hệ vân giao thoa theo độ dịch chuyển trên màn quan sát. Hệ vân được tạo thành khi tổng hợp hai chùm sáng kết hợp có năng lượng bằng nhau. Đường nét đứt nằm ngang biểu diễn tổng mật độ dòng năng lượng của các chùm sáng thành phần. Các phần đường cong nằm phía trên đường thẳng này tương ứng với các vân giao thoa sáng, còn các phần nằm phía dưới tương ứng với các vân tối. Tổng năng lượng phân bố trong hệ vân giao thoa được biểu diễn bằng diện tích nằm dưới đường cong. Diện tích này đúng bằng diện tích nằm dưới đường nét đứt. Yêu cầu của "người kế toán nghiêm khắc của tự nhiên" — định luật bảo toàn năng lượng — được tuân thủ một cách nghiêm ngặt.
 
-![Hình 1. Đồ thị phân bố mật độ dòng năng lượng trong hệ vân giao thoa theo độ dịch chuyển trên màn.](public/kvant/1971-02/figures/scan-0001.jpg)
+![Hình 1. Đồ thị phân bố mật độ dòng năng lượng trong hệ vân giao thoa theo độ dịch chuyển trên màn.](/public/kvant/1971-02/figures/scan-0001.jpg)
 
 Bây giờ hãy chuyển sang nghịch lý S. I. Vavilov. Hãy tưởng tượng hai chùm sáng kết hợp hoàn toàn giống nhau, bị giới hạn sắc nét, có bề rộng $$a$$, cắt nhau dưới một góc nhỏ $$\alpha$$. Trong vùng $$ABCD$$ xảy ra hiện tượng giao thoa (Hình 2).
 
-![Hình 2. Giao thoa của hai chùm sáng song song kết hợp bị giới hạn sắc nét cắt nhau dưới góc nhỏ alpha.](public/kvant/1971-02/figures/scan-0002.jpg)
+![Hình 2. Giao thoa của hai chùm sáng song song kết hợp bị giới hạn sắc nét cắt nhau dưới góc nhỏ alpha.](/public/kvant/1971-02/figures/scan-0002.jpg)
 
 Để quan sát hệ vân giao thoa, ta có thể đặt một màn vuông góc với mặt phẳng hình vẽ, đi qua hai điểm $$A$$ và $$C$$. Hệ vân giao thoa sẽ gồm các vân sáng và vân tối thẳng xen kẽ nhau, lấp đầy màn từ điểm $$A$$ đến điểm $$C$$ (Hình 3).
 
-![Hình 3. Ảnh các vân giao thoa sáng và tối xen kẽ trên màn từ A đến C.](public/kvant/1971-02/figures/scan-0002.jpg)
+![Hình 3. Ảnh các vân giao thoa sáng và tối xen kẽ trên màn từ A đến C.](/public/kvant/1971-02/figures/scan-0002.jpg)
 
 Sự phân bố mật độ dòng năng lượng trong hệ vân giao thoa tương ứng với đồ thị trên Hình 1. Nếu hai chùm sáng có cùng pha ban đầu của các dao động ánh sáng, thì hiệu pha của các sóng ánh sáng thuộc chùm thứ nhất và chùm thứ hai tại các điểm nằm trên đường thẳng $$BD$$ sẽ bằng không. Như vậy, đường thẳng này ứng với chính giữa vân sáng trung tâm. Ở chính giữa vân tối lân cận, hiệu pha phải bằng $$\pi$$, nói cách khác, các dao động ánh sáng của hai chùm phải ngược pha nhau. Hiệu pha $$\Delta\varphi$$ bằng hiệu quang lộ $$\Delta L$$ của hai sóng tới điểm đang xét, chia cho bước sóng và nhân với $$2\pi$$:
 
@@ -100,7 +100,7 @@ Tuy nhiên, còn có những thí nghiệm giao thoa khác trong đó nảy sinh
 
 *I. M. Yaglom · Tạp chí Kvant, 1971, № 2, tr. 4–10 · Bản gốc: https://www.kvant.digital/issues/1971/2/yaglom-dve_igryi_so_spichkami-afa955e6/*
 
-![Minh họa đầu bài: Trò chơi dân gian Trung Hoa nhặt đá.](public/kvant/1971-02/figures/scan-0004.jpg)
+![Minh họa đầu bài: Trò chơi dân gian Trung Hoa nhặt đá.](/public/kvant/1971-02/figures/scan-0004.jpg)
 
 Trong bài viết này, chúng tôi sẽ kể cho các bạn nghe về hai trò chơi "nim" và "tsyan-shitszy" (còn gọi là trò Wythoff). Cả "nim" lẫn "tsyan-shitszy" đều là những trò chơi dân gian Trung Hoa; dịch nghĩa, "tsyan-shitszy" có nghĩa là "chọn đá" (tất nhiên, việc thay đá bằng que diêm trong luật chơi không làm thay đổi bản chất của trò chơi). Về sau, các trò chơi này du nhập vào châu Âu; đã có một thời gian trò "nim" rất phổ biến ở Tây Âu.
 
@@ -118,13 +118,13 @@ Bài toán đặt ra là *xác định xem với những vị trí ban đầu n�
 
 Trong thực tế, chơi nim hoặc tsyan-shitszy trên bảng đen rất tiện lợi — không cần que diêm nào cả, chỉ cần phấn và giẻ lau trong tay. Chẳng hạn, có thể vẽ trên bảng ba hàng ô kết thúc ở mép phải bảng và ba quân cờ — mỗi hàng một quân (Hình 1). Mỗi lượt, người chơi xóa một quân cờ và "dịch chuyển" nó sang phải một số ô bất kỳ (đây là nói về trò nim); người thắng cuộc là người thực hiện nước đi cuối cùng. Tương tự cũng có thể chơi tsyan-shitszy — chỉ khác là bàn chơi lúc này gồm hai hàng ô và mỗi người chơi trong lượt của mình dịch chuyển hoặc một quân cờ, hoặc đồng thời cả hai quân cờ cùng một số ô như nhau.
 
-![Hình 1. Bàn chơi trò "Nim" gồm ba hàng ô với các quân cờ.](public/kvant/1971-02/figures/scan-0005.jpg)
+![Hình 1. Bàn chơi trò "Nim" gồm ba hàng ô với các quân cờ.](/public/kvant/1971-02/figures/scan-0005.jpg)
 
 ### Bắt đầu chơi "nim"
 
 Giả sử trong ba đống diêm lần lượt có $$a$$, $$b$$ và $$c$$ que diêm, trong đó $$a \le b \le c$$; bộ ba số $$(a, b, c)$$ gọi là *trạng thái* hay *vị trí* trong trò chơi ở thời điểm hiện tại. Rõ ràng vị trí $$(0, 1, 1)$$ là *vị trí thua* đối với người đi trước: ở nước đi của mình, anh ta buộc phải lấy một trong hai que diêm hiện có; nhưng sau đó đối thủ sẽ lấy que thứ hai và thắng. Tất cả các vị trí ban đầu còn lại $$(0, 1, c)$$, với $$c \ge 2$$, đều *thắng* đối với người đi trước: ngay ở nước đầu tiên, anh ta bốc $$c - 1$$ que từ đống thứ ba, qua đó để lại cho đối thủ vị trí chắc chắn thua $$(0, 1, 1)$$. Vị trí *thua* tiếp theo đối với người đi trước được cho bởi bộ ba $$(0, 2, 2)$$: thật vậy, nếu ở vị trí này anh ta bốc một que, thì ở nước tiếp theo đối thủ sẽ để lại cho anh ta vị trí $$(0, 1, 1)$$, còn nếu anh ta bốc hai que thì đối thủ sẽ kết thúc trò chơi ở nước tiếp theo (tức là thắng). Tất cả các vị trí còn lại $$(0, 2, c)$$, với $$c \ge 3$$, đều thắng đối với người đi trước, vì ngay nước đầu anh ta có thể bốc $$c - 2$$ que, để lại cho đối thủ vị trí (thua!) $$(0, 2, 2)$$. Các vị trí tiếp theo *thua* đối với người đi trước sẽ có dạng $$(1, 2, 3)$$ và $$(0, 3, 3)$$: ở đây sau mỗi nước đi của người đi trước, đối thủ hoặc thắng ngay, hoặc đưa trò chơi về một trong các vị trí đã xét ở trên là $$(0, 1, 1)$$ và $$(0, 2, 2)$$ (xem Hình 2, trong đó các chữ số màu đỏ ký hiệu các vị trí thua đối với người đi trước và các mũi tên biểu thị các nước đi).
 
-![Hình 2. Sơ đồ chuyển đổi giữa các vị trí thắng và thua trong trò "Nim".](public/kvant/1971-02/figures/scan-0005.jpg)
+![Hình 2. Sơ đồ chuyển đổi giữa các vị trí thắng và thua trong trò "Nim".](/public/kvant/1971-02/figures/scan-0005.jpg)
 
 Tiếp tục lập luận theo cách tương tự, ta có thể lập bảng các vị trí ban đầu thua đối với người đi trước: *người chơi buộc phải đi từ một vị trí như vậy nhất thiết phải chuyển sang vị trí thắng đối với người đi tới (tức là không nằm trong bảng chúng ta đã lập); ngược lại, nếu vị trí không phải là vị trí thua, thì người chơi bằng nước đi của mình có thể hoặc thắng ngay, hoặc chuyển về một vị trí thua, qua đó "đẩy" nó cho đối thủ.* 15 vị trí đầu tiên trong số này được tập hợp trong bảng dưới đây:
 
@@ -557,7 +557,7 @@ Tất cả những điều này rất thú vị, nhưng tôi vẫn chưa hiểu 
 
 Tạm thời chúng ta mới chỉ xác định được năng lượng tối thiểu của một nguyên tử hay phân tử. Tuy nhiên điều đó chưa xác định được động năng của vật chất. Cần lưu ý điều sau đây. Theo các định luật của cơ học lượng tử, năng lượng của một hạt không thể nhận giá trị tùy ý. Nó chỉ có thể nhận những giá trị hoàn toàn xác định, hay người ta còn nói, các hạt có thể nằm ở những mức năng lượng xác định. Người ta thường biểu diễn chúng dưới dạng các đường thẳng nằm ngang xếp chồng lên nhau (Hình 1). Hệ các mức năng lượng giống như một chiếc tủ sách có nhiều ngăn. Sách có thể đặt trên các ngăn, chứ không thể lơ lửng giữa hai ngăn.
 
-![Hình 1. Sơ đồ các mức năng lượng rời rạc của hạt trong cơ học lượng tử.](public/kvant/1971-02/figures/scan-0016.jpg)
+![Hình 1. Sơ đồ các mức năng lượng rời rạc của hạt trong cơ học lượng tử.](/public/kvant/1971-02/figures/scan-0016.jpg)
 
 **Độc giả**
 
@@ -571,13 +571,13 @@ Tồn tại hai loại hạt khác nhau về nguyên tắc: một loại "độc
 
 Để trực quan, tôi sẽ nói về các hạt-sách trong tủ sách, nơi số thứ tự ngăn xác định năng lượng của hạt. "Nhiệt độ" của sách trong tủ xác định sự phân bố của chúng theo các ngăn (Hình 2): nhiệt độ càng cao, càng nhiều sách "bò" lên phía trên. Với một số lượng sách cho trước, nhiệt độ có thể đóng vai trò thước đo tính đãng trí của người chủ tủ sách vốn định chỉ xếp sách vào những ngăn thấp nhất có thể. Sự ngăn nắp tuyệt đối tương ứng với $$T = 0$$, còn sự bừa bộn tuyệt đối khi sách được rải đều trên mọi ngăn tương ứng với $$T \to \infty$$.
 
-![Hình 2. Phân bố sách trên kệ tương ứng với nhiệt độ dương.](public/kvant/1971-02/figures/scan-0017.jpg)
+![Hình 2. Phân bố sách trên kệ tương ứng với nhiệt độ dương.](/public/kvant/1971-02/figures/scan-0017.jpg)
 
 **Độc giả**
 
 Thế nhưng hóa ra trong tủ sách có thể thiết lập cả nhiệt độ âm, nếu trên các ngăn cao lại có nhiều sách hơn trên các ngăn thấp (Hình 3)? Và nhiệt độ âm đó về mặt năng lượng lại cao hơn nhiệt độ dương à? Bởi để đạt tới nó, ta phải truyền năng lượng cho hệ bằng cách chuyển sách lên các ngăn cao hơn. Hơn nữa nhiệt độ cao nhất sẽ là khi chỉ các ngăn trên cùng chứa đầy sách?
 
-![Hình 3. Phân bố đảo ngược sách trên kệ tương ứng với nhiệt độ âm.](public/kvant/1971-02/figures/scan-0017.jpg)
+![Hình 3. Phân bố đảo ngược sách trên kệ tương ứng với nhiệt độ âm.](/public/kvant/1971-02/figures/scan-0017.jpg)
 
 **Tác giả**
 
@@ -595,7 +595,7 @@ $$\frac{n}{n_0} = e^{-\frac{E}{kT}}.$$
 
 Ở đây $$n_0$$ là số hạt ở trạng thái được ta chọn làm mốc tính năng lượng $$E$$ của hạt; $$n$$ là số hạt có năng lượng $$E$$; $$e = 2,718$$ là cơ số của logarit tự nhiên, $$k$$ là hằng số Boltzmann, $$T$$ là nhiệt độ của chất khí.
 
-![Hình 4. Đồ thị phân bố Boltzmann cổ điển với nhiệt độ dương.](public/kvant/1971-02/figures/scan-0018.jpg)
+![Hình 4. Đồ thị phân bố Boltzmann cổ điển với nhiệt độ dương.](/public/kvant/1971-02/figures/scan-0018.jpg)
 
 **Độc giả**
 
@@ -613,7 +613,7 @@ Nếu cung cấp năng lượng cho khí, ta sẽ làm tăng nhiệt độ của
 
 Nếu ta chỉ xét một vài mức năng lượng, thì ta có thể làm sao cho trên các mức cao có nhiều phân tử khí hơn trên các mức thấp. Tuy nhiên không thể đạt được sự phân bố theo năng lượng của các phân tử như trên Hình 5: sự phụ thuộc của số hạt vào năng lượng là hàm mũ và ở các mức đủ cao lại có nhiều hạt hơn ở các mức thấp.
 
-![Hình 5. Đồ thị phân bố theo hàm mũ tăng tương ứng với nhiệt độ âm.](public/kvant/1971-02/figures/scan-0018.jpg)
+![Hình 5. Đồ thị phân bố theo hàm mũ tăng tương ứng với nhiệt độ âm.](/public/kvant/1971-02/figures/scan-0018.jpg)
 
 Toàn bộ vấn đề nằm ở chỗ kết luận của chúng ta về khả năng tồn tại nhiệt độ âm không đúng với mọi hệ hạt, mà chỉ đúng với hệ có số mức năng lượng hữu hạn. Bởi thông thường, một thành phần cấu tạo của năng lượng là động năng, mà nó có thể lớn tùy ý. Theo ngôn ngữ lượng tử, điều đó có nghĩa là số mức năng lượng lớn vô hạn. Nhưng trong trường hợp đó, ta thậm chí không thể phân bố đều một số hữu hạn hạt lên vô số mức năng lượng, nói gì đến việc thu được nhiệt độ âm. Nghĩa là lập luận của chúng ta chỉ đúng đối với những hệ mà năng lượng không gắn với động năng.
 
@@ -687,7 +687,7 @@ $$L_1L_2 = \sqrt{\frac{a^2 + b^2}{2}}.$$
 
 Lưu ý (2), ta có $$h_1 < h_2$$, do đó đoạn thẳng $$L_1L_2$$ nằm gần đáy lớn $$AB$$ của hình thang hơn đường trung bình $$K_1K_2$$ bằng $$\frac{a + b}{2}$$ của nó. Nhưng độ dài đoạn $$x$$ song song với hai đáy hình thang có hai đầu mút nằm trên hai cạnh bên luôn nằm giữa độ dài hai đáy (điều này suy ra từ tính chất đồng dạng). Như vậy, với $$a > b$$ ta có $$\frac{a + b}{2} < \sqrt{\frac{a^2 + b^2}{2}}$$. Bất đẳng thức này vẫn giữ nguyên khi $$a < b$$ (chỉ cần đổi ký hiệu: $$a$$ thành $$b$$ và $$b$$ thành $$a$$). Do đó, với mọi $$a$$ và $$b$$ ta có $$\frac{a + b}{2} \le \sqrt{\frac{a^2 + b^2}{2}}$$.
 
-![Hình 1. Hình thang ABCD với đoạn thẳng chia đôi diện tích biểu diễn trung bình bình phương.](public/kvant/1971-02/figures/scan-0021.jpg)
+![Hình 1. Hình thang ABCD với đoạn thẳng chia đôi diện tích biểu diễn trung bình bình phương.](/public/kvant/1971-02/figures/scan-0021.jpg)
 
 Hãy chuyển sang so sánh $$N$$ và $$K$$. Để làm điều này, kẻ đường thẳng cắt $$n$$ sao cho nó chia hình thang đã cho thành hai hình thang đồng dạng (vị tự) $$T_1' (ABN_2N_1)$$ và $$T_2' (N_1N_2CD)$$ (Hình 2). Ký hiệu độ dài đoạn $$N_1N_2$$ là $$y$$. Từ sự đồng dạng của hai hình thang $$T_1'$$ và $$T_2'$$ suy ra $$a : y = y : b$$, hay
 
@@ -701,7 +701,7 @@ $$AN_1 : N_1D = a : y = \sqrt{\frac{a}{b}} > 1. \qquad (5)$$
 
 $$\sqrt{ab} \le \frac{a + b}{2}.$$
 
-![Hình 2. Hình thang ABCD với đoạn thẳng chia thành hai hình thang đồng dạng biểu diễn trung bình nhân.](public/kvant/1971-02/figures/scan-0021.jpg)
+![Hình 2. Hình thang ABCD với đoạn thẳng chia thành hai hình thang đồng dạng biểu diễn trung bình nhân.](/public/kvant/1971-02/figures/scan-0021.jpg)
 
 Cuối cùng, qua giao điểm $$O$$ của hai đường chéo hình thang đã cho, kẻ đường thẳng $$m$$ song song với hai đáy và cắt hai cạnh bên tại các điểm $$M_1$$ và $$M_2$$ (Hình 3). Rõ ràng là
 
@@ -721,11 +721,11 @@ $$\frac{2ab}{a + b} \le \sqrt{ab}.$$
 
 Như vậy tính đúng đắn của các bất đẳng thức (1) đã được chứng minh.
 
-![Hình 3. Hình thang ABCD với đoạn thẳng đi qua giao điểm hai đường chéo biểu diễn trung bình điều hòa.](public/kvant/1971-02/figures/scan-0022.jpg)
+![Hình 3. Hình thang ABCD với đoạn thẳng đi qua giao điểm hai đường chéo biểu diễn trung bình điều hòa.](/public/kvant/1971-02/figures/scan-0022.jpg)
 
 Bằng cách đó, cả bốn số trung bình của hai đoạn thẳng $$a$$ và $$b$$ đều đã nhận được một cách diễn giải hình học: nếu hai đoạn thẳng đó đóng vai trò hai đáy của một hình thang, thì gần đáy lớn nhất là trung bình bình phương, tiếp theo là trung bình cộng, rồi tới trung bình nhân và cuối cùng là trung bình điều hòa (Hình 4). Rõ ràng độ dài của các đoạn thẳng này không phụ thuộc vào hình dạng cụ thể của hình thang — ở mọi hình thang có độ dài hai đáy là $$a$$ và $$b$$, các số trung bình nói trên đều lần lượt bằng các đoạn đó. Khi $$a = b$$, hình thang biến thành hình bình hành và cả bốn số trung bình đều trùng nhau và bằng $$a$$.
 
-![Hình 4. So sánh trực quan cả bốn số trung bình trong cùng một hình thang.](public/kvant/1971-02/figures/scan-0022.jpg)
+![Hình 4. So sánh trực quan cả bốn số trung bình trong cùng một hình thang.](/public/kvant/1971-02/figures/scan-0022.jpg)
 
 $$M_1M_2 = M = \frac{2ab}{a + b};\quad N_1N_2 = N = \sqrt{ab};$$
 
@@ -737,7 +737,7 @@ Trên một đường thẳng, về cùng một phía đối với điểm $$O$$
 
 $$OS = a + \frac{b - a}{2} \quad \text{hay} \quad OS = \frac{a + b}{2} = K.$$
 
-![Hình 5. Cách dựng hình học bốn số trung bình bằng đường tròn đường kính AB.](public/kvant/1971-02/figures/scan-0023.jpg)
+![Hình 5. Cách dựng hình học bốn số trung bình bằng đường tròn đường kính AB.](/public/kvant/1971-02/figures/scan-0023.jpg)
 
 $$OC = M = \frac{2ab}{a + b};\quad OP = N = \sqrt{ab};\quad OS = K = \frac{a + b}{2};$$
 
@@ -815,7 +815,7 @@ Hãy tìm công thức tổng quát bao quát tất cả các trường hợp nh
 
 **M67.** Một người thợ kim hoàn được đặt làm một chiếc nhẫn vàng có bề rộng $$h$$, mang hình dạng vật thể giới hạn bởi mặt cầu tâm $$O$$ và mặt trụ bán kính $$r$$ có trục đi qua điểm $$O$$ (hình 1). Người thợ đã làm xong chiếc nhẫn như vậy, nhưng chọn bán kính $$r$$ quá nhỏ. Hỏi người thợ phải thêm vào bao nhiêu vàng nếu cần tăng $$r$$ lên $$k$$ lần trong khi vẫn giữ nguyên bề rộng $$h$$?
 
-![Hình 1: Chiếc nhẫn vàng có bề rộng h và bán kính trong r](public/kvant/1971-02/figures/scan-0024.jpg)
+![Hình 1: Chiếc nhẫn vàng có bề rộng h và bán kính trong r](/public/kvant/1971-02/figures/scan-0024.jpg)
 
 **M68.** Lưới đường vẽ trên bìa số tạp chí này gồm các đường tròn đồng tâm bán kính $$1, 2, 3, 4, \dots$$ có tâm tại điểm $$O$$, đường thẳng $$l$$ đi qua điểm $$O$$ và tất cả các tiếp tuyến với các đường tròn song song với $$l$$. Toàn bộ mặt phẳng được chia bởi các đường đó thành các ô, tô màu kiểu bàn cờ. Trong chuỗi các điểm màu đỏ được chỉ ra trên hình vẽ, cứ hai điểm kề nhau là hai đỉnh đối diện của một ô màu xanh lam. Hãy chứng minh rằng tất cả các điểm của chuỗi vô hạn như vậy đều nằm trên cùng một parabol (vì thế toàn bộ hình vẽ trông như được dệt từ các parabol trắng và xanh lam).
 
@@ -837,7 +837,7 @@ sao cho với mọi $$n$$, bình phương của số «$$a_n a_{n-1} \dots a_3 a
 
 Hãy thử phát biểu và chứng minh định lý tương tự trong không gian.
 
-![Hình 2: Ví dụ minh họa bốn đường thẳng l1, l2, l3, l4 và các điểm X1, X2, X3, X4](public/kvant/1971-02/figures/scan-0024.jpg)
+![Hình 2: Ví dụ minh họa bốn đường thẳng l1, l2, l3, l4 và các điểm X1, X2, X3, X4](/public/kvant/1971-02/figures/scan-0024.jpg)
 
 *N. B. Vasilyev*
 
@@ -847,7 +847,7 @@ Hãy thử phát biểu và chứng minh định lý tương tự trong không g
 
 **F78.** $$20\text{ g}$$ khí heli chứa trong một xi lanh dưới piston được chuyển rất chậm từ trạng thái $$I$$ ($$P_1 = 4{,}1\text{ atm}$$, $$V_1 = 32\text{ l}$$) sang trạng thái $$II$$ ($$P_2 = 15{,}5\text{ atm}$$, $$V_2 = 9\text{ l}$$). Hỏi khí đạt nhiệt độ lớn nhất bằng bao nhiêu trong quá trình này, nếu đồ thị phụ thuộc của áp suất vào thể tích là một đoạn thẳng (hình 3)?
 
-![Hình 3: Đồ thị áp suất P theo thể tích V của quá trình biến đổi tuyến tính](public/kvant/1971-02/figures/scan-0025.jpg)
+![Hình 3: Đồ thị áp suất P theo thể tích V của quá trình biến đổi tuyến tính](/public/kvant/1971-02/figures/scan-0025.jpg)
 
 **F79.** Mực nước tràn vào bên trong một chiếc thuyền ngang bằng với mực nước ngoài hồ. Hỏi mực nước ở đâu sẽ cao hơn nếu ta thả một khúc gỗ vào trong thuyền?
 
@@ -855,7 +855,7 @@ Hãy thử phát biểu và chứng minh định lý tương tự trong không g
 
 **F80.** Người ta ném một khối lập phương dọc theo mặt phẳng nghiêng hợp với phương dốc xuống một góc $$\beta$$ (hình 4). Hãy tìm vận tốc ổn định của khối lập phương nếu hệ số ma sát trượt giữa nó với mặt phẳng là $$k = \operatorname{tg} \alpha$$, trong đó $$\alpha$$ là góc nghiêng của mặt phẳng so với phương ngang.
 
-![Hình 4: Khối lập phương chuyển động trên mặt phẳng nghiêng góc alpha hợp với phương dốc xuống góc beta](public/kvant/1971-02/figures/scan-0025.jpg)
+![Hình 4: Khối lập phương chuyển động trên mặt phẳng nghiêng góc alpha hợp với phương dốc xuống góc beta](/public/kvant/1971-02/figures/scan-0025.jpg)
 
 **F81.** Hiện nay người ta sử dụng các ống dây (solenoid) có cuộn dây siêu dẫn. Những ống dây như vậy có thể duy trì từ trường trong thời gian dài mà không tiêu tốn năng lượng. Tuy nhiên, nếu vì một nguyên nhân nào đó một đoạn cuộn dây mất tính siêu dẫn, sự cố sẽ xảy ra: tại đoạn đó sẽ tỏa ra một lượng nhiệt rất lớn và gây nổ.
 
@@ -865,7 +865,7 @@ Hãy nghĩ ra một thiết bị đơn giản nhất để ngăn ngừa những 
 
 **F82.** Hãy tìm điều kiện để không có dòng điện chạy qua điện trở $$r$$ mắc giữa hai điểm $$A$$ và $$B$$ trong sơ đồ vẽ ở hình 5. (Ngoài nghiệm đối xứng, còn có một nghiệm khác nữa.)
 
-![Hình 5: Sơ đồ mạch điện gồm hai nguồn E1, E2 và các điện trở r1, r2, r3, r4, r](public/kvant/1971-02/figures/scan-0025.jpg)
+![Hình 5: Sơ đồ mạch điện gồm hai nguồn E1, E2 và các điện trở r1, r2, r3, r4, r](/public/kvant/1971-02/figures/scan-0025.jpg)
 
 *K. I. Konstantinov*
 
@@ -881,7 +881,7 @@ Trong mục này của tạp chí, chúng tôi tiếp tục đăng lời giải 
 
 Chọn một cạnh $$AB$$ nào đó của hình vuông và chiếu tất cả các đường tròn lên cạnh này. Giả sử không thể kẻ được đường thẳng thỏa mãn yêu cầu. Khi đó mọi điểm trên cạnh $$AB$$ bị phủ bởi không quá ba hình chiếu của các đường tròn (hình 1), nếu không thì đường thẳng đi qua điểm đó và vuông góc với $$AB$$ sẽ cắt hơn ba đường tròn. Do đó, tổng độ dài tất cả các hình chiếu — tức là tổng độ dài các đường kính của các đường tròn — không vượt quá $$3$$; vì vậy tổng chu vi các đường tròn không vượt quá $$3\pi$$, trong khi theo giả thiết tổng này bằng $$10 > 3\pi$$. Mâu thuẫn thu được chứng minh điều cần tìm.
 
-![Hình 1: Hình chiếu của các đường tròn bên trong hình vuông lên cạnh AB](public/kvant/1971-02/figures/scan-0026.jpg)
+![Hình 1: Hình chiếu của các đường tròn bên trong hình vuông lên cạnh AB](/public/kvant/1971-02/figures/scan-0026.jpg)
 
 Lời giải như vậy đã được *D. Grigoryev* (Leningrad) và *N. Rassikhin* (Moskva) gửi về.
 
@@ -901,9 +901,9 @@ từ đó suy ra
 
 $$A_1 T_1 + A_1 T_2 = A_2 T_1 + A_2 T_2, \quad 2 A_1 T_1 + T_1 T_2 = 2 A_2 T_2 + T_1 T_2, \quad A_1 T_1 = A_2 T_2.$$
 
-![Hình 2: Tiếp tuyến chung trong T1T2 của hai đường tròn nội tiếp góc](public/kvant/1971-02/figures/scan-0027.jpg)
+![Hình 2: Tiếp tuyến chung trong T1T2 của hai đường tròn nội tiếp góc](/public/kvant/1971-02/figures/scan-0027.jpg)
 
-![Hình 3: Đường thẳng K1L2 cắt hai đường tròn nội tiếp góc](public/kvant/1971-02/figures/scan-0027.jpg)
+![Hình 3: Đường thẳng K1L2 cắt hai đường tròn nội tiếp góc](/public/kvant/1971-02/figures/scan-0027.jpg)
 
 b) Gọi $$P$$ là giao điểm của $$K_1 L_2$$ với đường tròn tiếp xúc hai cạnh góc tại $$K_1$$ và $$K_2$$; gọi $$Q$$ là giao điểm của $$K_1 L_2$$ với đường tròn thứ hai (hình 3). Ta dùng tính chất bình phương đoạn tiếp tuyến bằng tích các đoạn cát tuyến kẻ từ cùng một điểm:
 
@@ -1039,7 +1039,7 @@ Ta sử dụng mô hình khí lý tưởng sau: mọi phân tử khí có cùng 
 
 $$M = \frac{1}{6} v \tau S \rho. \qquad (*)$$
 
-![Hình 4: Mô hình bình lập phương cạnh l chứa khí lý tưởng](public/kvant/1971-02/figures/scan-0031.jpg)
+![Hình 4: Mô hình bình lập phương cạnh l chứa khí lý tưởng](/public/kvant/1971-02/figures/scan-0031.jpg)
 
 Vận tốc phân tử hơi có thể biểu diễn qua áp suất và khối lượng riêng của nó. Xét bình lập phương cạnh $$l$$ có các mặt vuông góc với các trục tọa độ (hình 4). Khi phân tử va chạm đàn hồi với thành bình, động lượng của nó biến thiên một lượng $$2mv$$ — trước va chạm là $$mv$$, sau va chạm là $$-mv$$ (phân tử bật ngược khỏi thành bình). Vì thời gian giữa hai va chạm liên tiếp của một phân tử lên cùng một thành là $$t = \frac{2l}{v}$$, theo định luật II Newton có thể coi thành bình tác dụng lên phân tử lực trung bình $$f = \frac{2mv}{2l / v} = \frac{mv^2}{l}$$. Theo định luật III Newton, lực có cùng độ lớn tác dụng lên thành bình. Vì dọc theo mỗi trục có $$N = \frac{1}{3} n l^3$$ phân tử cùng đóng góp vào áp suất lên thành bình, nên tổng lực tác dụng lên thành bình bằng
 
@@ -1105,7 +1105,7 @@ hoặc
 
 $$\omega_{\text{lùi}} = 16\left(n + \frac{3}{4}\right)\pi\text{ rad/s}.$$
 
-![Hình 5: Chuỗi khung hình minh họa hiệu ứng bánh xe quay tiến và quay lùi trên màn ảnh](public/kvant/1971-02/figures/scan-0033.jpg)
+![Hình 5: Chuỗi khung hình minh họa hiệu ứng bánh xe quay tiến và quay lùi trên màn ảnh](/public/kvant/1971-02/figures/scan-0033.jpg)
 
 Điều này có nghĩa là trục bánh xe, cùng với chiếc ô tô, chuyển động với vận tốc $$v = 16\left(n + \frac{1}{4}\right)\pi R\text{ m/s}$$ (khi đó hình ảnh bánh xe quay «tiến») hoặc $$u = 16\left(n + \frac{3}{4}\right)\pi R\text{ m/s}$$ (trong trường hợp này hình ảnh bánh xe quay «lùi»). Lần lượt thay $$n = 1, 2, 3, \ldots$$ vào các công thức này *(cũng lưu ý $$n = 0$$ ứng với $$v_0 \approx 6{,}3\text{ m/s} \approx 22{,}6\text{ km/h}$$ và $$u_0 \approx 68\text{ km/h}$$)*, ta thu được các đáp số:
 
@@ -1121,7 +1121,7 @@ Lời giải đúng đã được *Nikolai Ilyin* (thị trấn Zakhal, huyện 
 
 Giả sử con tàu được định hướng sao cho các tia sáng Mặt Trời chiếu vào cả phần tráng gương lẫn phần màu đen trên bề mặt nó (hình 6). Áp suất ánh sáng gắn liền với việc các photon đập vào bề mặt làm thay đổi động lượng của chúng. Nếu ánh sáng chiếu vào bề mặt gương, nó phản xạ theo định luật phản xạ: góc tới bằng góc phản xạ. Không khó nhận ra rằng trong trường hợp này độ biến thiên động lượng của photon là một vectơ vuông góc với phần bề mặt con tàu, tức là hướng dọc theo bán kính. Theo định luật II và III Newton (xem bài toán trước), con tàu chịu tác dụng một lực bằng độ biến thiên động lượng của chùm photon trong một đơn vị thời gian. Lực này hướng dọc theo bán kính hình cầu nên không tạo ra mô-men làm quay con tàu quanh tâm.
 
-![Hình 6: Lực áp suất ánh sáng tác dụng lên nửa tráng gương và nửa đen của con tàu vũ trụ hình cầu](public/kvant/1971-02/figures/scan-0034.jpg)
+![Hình 6: Lực áp suất ánh sáng tác dụng lên nửa tráng gương và nửa đen của con tàu vũ trụ hình cầu](/public/kvant/1971-02/figures/scan-0034.jpg)
 
 Khác hẳn với áp suất ánh sáng lên bề mặt đen của con tàu. Vì bề mặt này hấp thụ ánh sáng Mặt Trời, lực tác dụng lên con tàu khi photon đập vào hướng dọc theo chùm tia. Lực này tạo ra mô-men làm quay con tàu sao cho bề mặt tráng gương hướng về phía Mặt Trời.
 
@@ -1133,7 +1133,7 @@ Hiển nhiên vị trí khi bề mặt đen hướng về phía Mặt Trời cũ
 
 Một hệ để tự do luôn chiếm vị trí có trọng tâm thấp nhất. Vì khối lượng riêng của khối gỗ bằng một nửa khối lượng riêng của nước, nên trong cả hai trường hợp đều có một nửa khối gỗ chìm trong nước và trọng tâm của khối gỗ nằm ở cùng một độ cao.
 
-![Hình 7: Hai tư thế cân bằng I và II của khối gỗ tiết diện vuông nổi trên mặt nước](public/kvant/1971-02/figures/scan-0035.jpg)
+![Hình 7: Hai tư thế cân bằng I và II của khối gỗ tiết diện vuông nổi trên mặt nước](/public/kvant/1971-02/figures/scan-0035.jpg)
 
 Điều khác biệt nằm ở trọng tâm của nước. Khi nhấn chìm khối gỗ, ta đẩy lên mặt thoáng phần nước mà vị trí của nó bị phần chìm của khối gỗ chiếm chỗ. Trong trường hợp thứ nhất, trọng tâm của thể tích nước bị chiếm chỗ nằm ở độ sâu $$0{,}25 a$$ dưới mặt thoáng; còn trong trường hợp thứ hai, nó nằm ở độ sâu bằng
 
@@ -1169,7 +1169,7 @@ Khi rơi vào quả cầu, các giọt nước truyền điện tích cho nó v�
 
 Vận tốc của giọt ở sát mặt cầu có thể tìm được bằng định luật bảo toàn năng lượng. Năng lượng $$E$$ của giọt gồm động năng, thế năng trong trọng trường và thế năng tĩnh điện trong điện trường của quả cầu.
 
-![Hình 8: Máy tĩnh điện nhỏ giọt (máy phát Kelvin)](public/kvant/1971-02/figures/scan-0036.jpg)
+![Hình 8: Máy tĩnh điện nhỏ giọt (máy phát Kelvin)](/public/kvant/1971-02/figures/scan-0036.jpg)
 
 Ta biết rằng điện trường ngoài một mặt cầu tích điện đều giống hệt điện trường của một điện tích điểm có cùng độ lớn đặt tại tâm mặt cầu. Do đó thế năng của điện tích điểm $$q$$ trong trường của mặt cầu tích điện đều mang điện tích $$Q$$ bằng $$\frac{q Q}{d}$$, trong đó $$d$$ là khoảng cách từ điện tích tới tâm mặt cầu.
 
@@ -1454,7 +1454,7 @@ a) $$1 > 1$$; b) $$1 \ge 1$$; c) $$1 \le 1$$; d) $$2 > 1$$; e) $$2 \ge 1$$; f) $
 
 Học sinh trả lời: «Nếu điểm nằm phía trên đường thẳng hoặc trên đường thẳng và ta kẻ đường vuông góc đi xuống thì ta hạ đường vuông góc, còn nếu điểm nằm dưới đường thẳng hoặc ta kẻ đường vuông góc đi lên thì ta dựng đường vuông góc.»
 
-![Hình minh họa: Điểm nằm bên cạnh đường thẳng đứng và điểm nằm ngay trên đường thẳng đứng](public/kvant/1971-02/figures/scan-0043.jpg)
+![Hình minh họa: Điểm nằm bên cạnh đường thẳng đứng và điểm nằm ngay trên đường thẳng đứng](/public/kvant/1971-02/figures/scan-0043.jpg)
 
 Ngay lập tức có câu hỏi tiếp: «Thế nếu điểm nằm bên cạnh đường thẳng hoặc đường thẳng nằm thẳng đứng thì sao?»
 
@@ -1470,15 +1470,15 @@ Hãy giúp học sinh trả lời câu hỏi: trên những hình vẽ này ta d
 
 Giả sử khi chuyển động có hai vật tiếp xúc nhau và không có sự trượt giữa chúng. Khi đó vận tốc của cả hai vật tại điểm tiếp xúc hoàn toàn trùng nhau (hình 1). Nếu giữa hai vật có sự trượt, thì chỉ có hình chiếu của các vận tốc lên phương vuông góc với tiếp tuyến tại điểm tiếp xúc là bằng nhau. Trong đó chỉ cần tồn tại tiếp tuyến đối với ít nhất một trong hai mặt trượt là đủ (hình 2).
 
-![Hình 1: Hai vật tiếp xúc tại A không trượt, vận tốc vA1 = vA2](public/kvant/1971-02/figures/scan-0044.jpg)
+![Hình 1: Hai vật tiếp xúc tại A không trượt, vận tốc vA1 = vA2](/public/kvant/1971-02/figures/scan-0044.jpg)
 
-![Hình 2: Hai vật tiếp xúc tại A có trượt, hình chiếu pháp tuyến v'A1 = v'A2](public/kvant/1971-02/figures/scan-0044.jpg)
+![Hình 2: Hai vật tiếp xúc tại A có trượt, hình chiếu pháp tuyến v'A1 = v'A2](/public/kvant/1971-02/figures/scan-0044.jpg)
 
 Ta xét một vài ví dụ.
 
 **1.** Thanh $$OA$$ quay theo chiều kim đồng hồ với vận tốc góc $$\omega$$, đẩy viên gạch $$ABCD$$ có cạnh bên $$a$$ chuyển động (hình 3). Tìm sự phụ thuộc của vận tốc $$v$$ của viên gạch theo góc $$\alpha$$.
 
-![Hình 3: Thanh OA quay với vận tốc góc omega đẩy viên gạch ABCD cạnh bên a](public/kvant/1971-02/figures/scan-0045.jpg)
+![Hình 3: Thanh OA quay với vận tốc góc omega đẩy viên gạch ABCD cạnh bên a](/public/kvant/1971-02/figures/scan-0045.jpg)
 
 *Lời giải.* Thanh và viên gạch tiếp xúc nhau tại điểm $$A$$. Do đó vận tốc của viên gạch và của thanh tại điểm này theo phương $$MN$$ ($$MN \perp OA$$) bằng nhau. Như vậy,
 
@@ -1490,7 +1490,7 @@ $$v = \frac{\omega}{\sin \alpha} \cdot \frac{a}{\operatorname{tg} \alpha} = \fra
 
 **2.** Nguồn sáng điểm $$S$$ nằm cách màn $$MN$$ một khoảng $$l$$ (hình 4). Tại thời điểm ban đầu, một vật phẳng cao $$h$$ bắt đầu chuyển động đều với vận tốc $$v$$ từ nguồn sáng về phía màn. Tìm sự phụ thuộc của vận tốc dịch chuyển mép bóng trên màn theo thời gian.
 
-![Hình 4: Nguồn sáng S, vật phẳng chiều cao h chuyển động đều và bóng trên màn MN](public/kvant/1971-02/figures/scan-0045.jpg)
+![Hình 4: Nguồn sáng S, vật phẳng chiều cao h chuyển động đều và bóng trên màn MN](/public/kvant/1971-02/figures/scan-0045.jpg)
 
 *Lời giải.* Trong bài toán này, tia sáng $$SB$$ đóng vai trò như một thanh. Tại điểm $$A$$ tia sáng «tiếp xúc» với vật, còn tại điểm $$B$$ — với màn, tạo thành biên của bóng. Ta viết hai phương trình liên hệ hình chiếu vận tốc tại các điểm $$A$$ và $$B$$:
 
@@ -1504,13 +1504,13 @@ $$u = \frac{l h}{v t^2}.$$
 
 Bây giờ giả sử thanh cứng $$AB$$ có độ dài $$l$$ không đổi chuyển động tùy ý (hình 5). Vận tốc $$\vec{v}_A$$ và $$\vec{v}_B$$ của hai đầu thanh có thể khác nhau, nhưng vì độ dài thanh không đổi nên hình chiếu của chúng lên phương của thanh phải bằng nhau: $$v''_A = v''_B$$. Các thành phần vuông góc $$v'_A$$ và $$v'_B$$ xác định chuyển động quay của thanh với vận tốc góc $$\frac{v'_B - v'_A}{l}$$ (bạn đọc hãy tự kiểm tra điều này).
 
-![Hình 5: Vận tốc hai đầu thanh cứng AB và các hình chiếu dọc theo thanh](public/kvant/1971-02/figures/scan-0045.jpg)
+![Hình 5: Vận tốc hai đầu thanh cứng AB và các hình chiếu dọc theo thanh](/public/kvant/1971-02/figures/scan-0045.jpg)
 
 Ta giải thêm hai bài toán.
 
 **3.** Thanh $$AB$$ tựa hai đầu lên hai cạnh của góc tù $$\beta$$ (hình 6). Đầu trên của thanh được kéo dọc theo cạnh $$AO$$ với vận tốc $$v$$. Tìm sự phụ thuộc của vận tốc $$u$$ của điểm $$B$$ theo góc $$\alpha$$.
 
-![Hình 6: Thanh AB tựa hai đầu lên hai cạnh của góc tù beta](public/kvant/1971-02/figures/scan-0045.jpg)
+![Hình 6: Thanh AB tựa hai đầu lên hai cạnh của góc tù beta](/public/kvant/1971-02/figures/scan-0045.jpg)
 
 *Lời giải.* Vì chiều dài thanh $$AB$$ không đổi nên hình chiếu vận tốc của hai đầu thanh lên phương của thanh bằng nhau:
 
@@ -1528,7 +1528,7 @@ trong đó $$u$$ là tốc độ thay đổi chiều dài thanh. (Cần dấu gi
 
 **4.** Một chiếc thuyền được kéo vào bờ dốc bằng sợi dây với vận tốc không đổi $$v$$. Tìm sự phụ thuộc của vận tốc thuyền $$u$$ theo góc $$\alpha$$.
 
-![Hình 7: Kéo thuyền bằng dây từ trên bờ dốc với vận tốc v](public/kvant/1971-02/figures/scan-0046.jpg)
+![Hình 7: Kéo thuyền bằng dây từ trên bờ dốc với vận tốc v](/public/kvant/1971-02/figures/scan-0046.jpg)
 
 *Lời giải.* Trong trường hợp này ta quan tâm tới phần dây $$AB$$. Tốc độ thu ngắn của nó bằng $$v$$. Các vectơ vận tốc hai đầu dây $$A$$ và $$B$$ được chỉ trên hình 7. Theo khẳng định nêu trên, ta có
 
@@ -1542,11 +1542,11 @@ Hãy thử tự giải các bài toán tương tự sau đây.
 
 **1.** Thanh $$OA$$ quay theo chiều kim đồng hồ với vận tốc góc $$\omega$$, đẩy hình trụ bán kính $$r$$ chuyển động (hình 8). Giữa hình trụ và mặt phẳng không có sự trượt. Tìm sự phụ thuộc của vận tốc hình trụ $$v$$ theo góc $$\alpha$$.
 
-![Hình 8: Thanh OA quay với vận tốc góc omega đẩy hình trụ bán kính r lăn không trượt](public/kvant/1971-02/figures/scan-0046.jpg)
+![Hình 8: Thanh OA quay với vận tốc góc omega đẩy hình trụ bán kính r lăn không trượt](/public/kvant/1971-02/figures/scan-0046.jpg)
 
 **2.** Tay quay $$AO$$ dài $$r$$ (hình 9) quay với vận tốc góc $$\omega$$, chiều dài thanh truyền $$AB$$ bằng $$l$$. Tìm vận tốc $$v$$ của điểm $$B$$ trên thanh truyền khi $$\angle ABO = \alpha$$.
 
-![Hình 9: Cơ cấu tay quay AO và thanh truyền AB](public/kvant/1971-02/figures/scan-0046.jpg)
+![Hình 9: Cơ cấu tay quay AO và thanh truyền AB](/public/kvant/1971-02/figures/scan-0046.jpg)
 
 **3.** Một quả cầu nhỏ sau khi được quay quanh trục được đặt nhẹ lên mặt phẳng nằm ngang. Hệ số ma sát giữa quả cầu và mặt phẳng khác không. Dưới tác dụng của lực ma sát, quả cầu thay đổi chuyển động quay ban đầu và bắt đầu chuyển động trên mặt phẳng. Hãy mô tả chuyển động này sẽ diễn ra như thế nào.
 
@@ -1592,7 +1592,7 @@ $$(x - y)(x + y + 1) = 0$$
 
 và thấy rằng quỹ tích cần tìm gồm hai đường thẳng: $$x - y = 0$$ và $$x + y + 1 = 0$$, như hình 1. Nếu muốn viết đáp số dưới dạng đại số, ta ghi phương trình hai đường thẳng là $$y = x$$ và $$y = -x - 1$$. Khi đó các giá trị $$z$$ cần tìm được cho bởi hai công thức: $$z = (1 + i)x$$ hoặc $$z = x - (x + 1)i$$.
 
-![Hình 1: Quỹ tích các điểm phức gồm hai đường thẳng y = x và x + y + 1 = 0](public/kvant/1971-02/figures/scan-0048.jpg)
+![Hình 1: Quỹ tích các điểm phức gồm hai đường thẳng y = x và x + y + 1 = 0](/public/kvant/1971-02/figures/scan-0048.jpg)
 
 Thay vì lời giải hợp lý và hầu như không tốn tính toán này, nhiều thí sinh — trong số những người dám thử làm bài này — đã chọn con đường sau: đặt $$z^2 + (1 + i)z = bi$$ với $$bi$$ là số thuần ảo, rồi giải phương trình bậc hai:
 
@@ -1620,7 +1620,7 @@ Nhiều thí sinh đã giải được bài này. Tuy nhiên một số khác l�
 
 Dưới đây là một trong các lời giải khả dĩ. Trên hình 2, gọi $$\alpha$$ là góc nhị diện tại cạnh đáy, $$\beta$$ là góc nhị diện tại cạnh bên hình chóp, sao cho $$BK$$ và $$DK$$ là các đường cao của hai mặt bên hạ từ các đỉnh đáy. Theo giả thiết $$\beta = 3\alpha$$. Để tiện, ta ký hiệu $$\gamma$$ là góc phẳng ở đáy mặt bên, $$a$$ là cạnh đáy, và $$h$$ là chiều cao mặt bên (trung đoạn) của hình chóp.
 
-![Hình 2: Hình chóp tứ giác đều SABCD với các góc nhị diện alpha, beta và góc phẳng gamma](public/kvant/1971-02/figures/scan-0049.jpg)
+![Hình 2: Hình chóp tứ giác đều SABCD với các góc nhị diện alpha, beta và góc phẳng gamma](/public/kvant/1971-02/figures/scan-0049.jpg)
 
 Ta dễ dàng tìm được liên hệ giữa $$\alpha$$ và $$\gamma$$: từ tam giác $$SOL$$ có $$\frac{a}{2h} = \cos \alpha$$; cùng tỷ số đó trong tam giác $$SLB$$ bằng $$\operatorname{ctg} \gamma$$. Như vậy $$\operatorname{ctg} \gamma = \cos \alpha$$. Khi xét tam giác $$ABK$$ ta cần $$\sin \gamma$$, do đó biểu diễn qua $$\alpha$$:
 
@@ -1760,7 +1760,7 @@ Cuốn sách được viết bằng văn phong đẹp. Trong khuôn khổ dung l
 
 Xét một chiếc bình có dạng lăng trụ đứng mà đáy là tam giác vuông $$ABC$$ (xem hình vẽ). Ta bơm khí vào bình và cho phép nó quay tự do quanh trục thẳng đứng $$OO'$$ (mặt phẳng $$ABC$$ nằm ngang). Không gian là đồng nhất, và dù chiếc bình ở vị trí nào thì nó vẫn nằm trong cùng những điều kiện như nhau. Do đó có thể coi bình đứng yên.
 
-![Hình minh họa: Bình lăng trụ đứng đáy tam giác vuông ABC chứa khí có thể quay quanh trục thẳng đứng OO'](public/kvant/1971-02/figures/scan-0053.jpg)
+![Hình minh họa: Bình lăng trụ đứng đáy tam giác vuông ABC chứa khí có thể quay quanh trục thẳng đứng OO'](/public/kvant/1971-02/figures/scan-0053.jpg)
 
 Hệ quả là các lực áp suất khí tác dụng lên các mặt bên của bình phải tự cân bằng lẫn nhau. Nhưng các lực $$F_1$$ và $$F_2$$ có xu hướng làm quay bình theo cùng một chiều, còn lực $$F_3$$ theo chiều ngược lại. Vì vậy tổng mô-men quay của các lực $$F_1$$ và $$F_2$$ phải bằng mô-men quay của lực $$F_3$$:
 
@@ -1790,7 +1790,7 @@ Ngày 18 tháng 7, Ban Giám khảo tổng kết kỳ thi và bàn về địa �
 
 Ngày 19 tháng 7 các đội trở về Budapest, nơi ngày 21 tháng 7 diễn ra lễ trao giải và bế mạc kỳ Olympic.
 
-![Ảnh: Các thành viên đội tuyển Liên Xô tại Olympic Toán học Quốc tế lần thứ XII (từ trái sang phải): Alexander Linetsky, Andrei Khodulev, Alexander Korlyukov, Pavel Kopylov, I. S. Petrakov (phó đoàn), Sergei Semenkov, M. I. Serov (trưởng đoàn), Alexei Alexandrov, Vello Altleis, Arkady Klimov](public/kvant/1971-02/figures/scan-0054.jpg)
+![Ảnh: Các thành viên đội tuyển Liên Xô tại Olympic Toán học Quốc tế lần thứ XII (từ trái sang phải): Alexander Linetsky, Andrei Khodulev, Alexander Korlyukov, Pavel Kopylov, I. S. Petrakov (phó đoàn), Sergei Semenkov, M. I. Serov (trưởng đoàn), Alexei Alexandrov, Vello Altleis, Arkady Klimov](/public/kvant/1971-02/figures/scan-0054.jpg)
 
 Kết quả toàn kỳ thi đã trao 7 bằng khen hạng nhất, 11 hạng nhì và 40 hạng ba.
 
@@ -1860,7 +1860,7 @@ Với những tứ diện nào thì dấu bằng xảy ra?
 
 Từ ngày 5 đến ngày 15 tháng 7 [năm 1970], tại Moskva đã diễn ra Olympic Vật lý Quốc tế lần thứ IV. Kỳ thi này mới được tổ chức lần thứ tư. Các nhà toán học có truyền thống dày dặn hơn — kỳ Olympic quốc tế đầu tiên của họ diễn ra từ năm 1959 và được tổ chức hàng năm. Dẫu vậy Olympic Vật lý Quốc tế vẫn lâu đời gấp bốn lần kỳ Olympic Hóa học tương tự — kỳ Olympic Hóa học Quốc tế đầu tiên mới diễn ra năm 1970.
 
-![Ảnh: Viện sĩ Viện Hàn lâm Khoa học Sư phạm Liên Xô V. A. Fabrikant khai mạc Olympic Vật lý Quốc tế lần thứ IV. Ảnh của M. V. Alpert (APN)](public/kvant/1971-02/figures/scan-0056.jpg)
+![Ảnh: Viện sĩ Viện Hàn lâm Khoa học Sư phạm Liên Xô V. A. Fabrikant khai mạc Olympic Vật lý Quốc tế lần thứ IV. Ảnh của M. V. Alpert (APN)](/public/kvant/1971-02/figures/scan-0056.jpg)
 
 Tham dự kỳ Olympic lần này là các học sinh cuối cấp và học sinh vừa tốt nghiệp (năm 1970) đến từ Cộng hòa Nhân dân Bulgaria, Cộng hòa Nhân dân Hungary, Cộng hòa Dân chủ Đức, Cộng hòa Nhân dân Ba Lan, Cộng hòa Xã hội chủ nghĩa Romania, Liên Xô, Cộng hòa Xã hội chủ nghĩa Tiệp Khắc và Cộng hòa Liên bang Xã hội chủ nghĩa Nam Tư.
 
@@ -1868,7 +1868,7 @@ Cơ quan tối cao của Olympic là Ủy ban Quốc tế gồm các trưởng �
 
 Đội tuyển Liên Xô gồm các bạn đã thi đấu xuất sắc tại Olympic Vật lý Toàn Liên bang năm trước ở Sverdlovsk: Igor Bulyzhenkov (Ufa), Mikhail Voloshin (Moskva), Sergei Gorbachevsky (Lomonosov, tỉnh Leningrad), Vladimir Kravtsov (Gorky), Igor Lyuksyutov (Kiev) và Boris Petrov (Pskov). Trưởng đoàn khoa học của đội Liên Xô là Giáo sư Đại học Quốc gia Moskva V. I. Iveronova.
 
-![Ảnh: Đội tuyển Liên Xô tại Olympic Vật lý Quốc tế lần thứ IV. Từ trái sang phải: I. Bulyzhenkov, I. Lyuksyutov, S. Gorbachevsky, V. Kravtsov, B. Petrov, M. Voloshin. Ảnh của M. V. Alpert (APN)](public/kvant/1971-02/figures/scan-0057.jpg)
+![Ảnh: Đội tuyển Liên Xô tại Olympic Vật lý Quốc tế lần thứ IV. Từ trái sang phải: I. Bulyzhenkov, I. Lyuksyutov, S. Gorbachevsky, V. Kravtsov, B. Petrov, M. Voloshin. Ảnh của M. V. Alpert (APN)](/public/kvant/1971-02/figures/scan-0057.jpg)
 
 Đã thành thông lệ, Olympic Vật lý được tổ chức thành hai vòng. Vòng thứ nhất thí sinh giải bốn bài toán lý thuyết, vòng thứ hai chỉ giải một bài nhưng là bài thực nghiệm. Ủy ban Quốc tế ấn định điểm tối đa mỗi bài lý thuyết là 10 điểm, và bài thực nghiệm là 20 điểm. Hai vòng lý thuyết và thực nghiệm diễn ra vào hai ngày khác nhau.
 
@@ -1897,7 +1897,7 @@ Chiến thắng ở Olympic bao giờ cũng đáng vui, nhất là ở cấp Qu�
 
 ### Các bài toán của Olympic Vật lý Quốc tế lần thứ IV
 
-![Hình 1–3 đề Olympic Vật lý Quốc tế lần thứ IV: Hình 1 — Thanh dài và xe kéo; Hình 2 — Ô mạng tinh thể muối ăn NaCl; Hình 3 — Quả cầu kim loại nối đất đặt đồng tâm trong vỏ cầu](public/kvant/1971-02/figures/scan-0058.jpg)
+![Hình 1–3 đề Olympic Vật lý Quốc tế lần thứ IV: Hình 1 — Thanh dài và xe kéo; Hình 2 — Ô mạng tinh thể muối ăn NaCl; Hình 3 — Quả cầu kim loại nối đất đặt đồng tâm trong vỏ cầu](/public/kvant/1971-02/figures/scan-0058.jpg)
 
 **Bài toán 1.** Một thanh dài khối lượng $$M = 1\text{ kg}$$ đặt trên mặt phẳng nằm ngang nhẵn và có thể trượt không ma sát trên đó. Trên mặt ngang phía trên của thanh có một chiếc xe nhỏ gắn động cơ có thể trượt. Tổng khối lượng xe và động cơ là $$m = 100\text{ g}$$, hệ số ma sát trượt $$k = 0{,}02$$. Động cơ quấn sợi dây vào trục với vận tốc không đổi $$v_0 = 10\text{ cm/s}$$; đầu kia của dây trong trường hợp thứ nhất buộc vào một chiếc cọc đủ xa gắn trên giá đỡ cố định, còn trong trường hợp thứ hai buộc vào một chiếc cọc gắn trên chính thanh dài (hình 1). Giữ chặt thanh đứng yên để xe bắt đầu chuyển động với vận tốc $$v_0$$, sau đó thả tự do cho thanh. Tại thời điểm thả thanh, mép trước của xe cách mép trước của thanh một đoạn $$L = 50\text{ cm}$$. Trong cả hai trường hợp, hãy xác định tính chất và vận tốc chuyển động của thanh và xe sau khi thanh bắt đầu chuyển động, cũng như thời gian để xe tới mép trước của thanh.
 
@@ -1905,7 +1905,7 @@ Chiến thắng ở Olympic bao giờ cũng đáng vui, nhất là ở cấp Qu�
 
 **Bài toán 3.** Bên trong một vỏ cầu kim loại mỏng bán kính $$R = 20\text{ cm}$$, người ta đặt đồng tâm một quả cầu kim loại bán kính $$r = 10\text{ cm}$$. Quả cầu được nối đất qua một lỗ nhỏ trên vỏ cầu bằng một sợi dây rất dài (hình 3). Người ta truyền cho vỏ cầu ngoài một điện tích $$Q = 10^{-8}\text{ C}$$. Hãy xác định điện thế của vỏ cầu đó, điện dung của hệ vật dẫn thu được và vẽ sơ đồ mạch điện tương đương.
 
-![Hình 4–5 đề Olympic Vật lý Quốc tế lần thứ IV: Hình 4 — Gương cầu của kính thiên văn và đĩa thu bức xạ tại tiêu điểm F; Hình 5 — Bộ dụng cụ bài thực nghiệm quang học](public/kvant/1971-02/figures/scan-0059.jpg)
+![Hình 4–5 đề Olympic Vật lý Quốc tế lần thứ IV: Hình 4 — Gương cầu của kính thiên văn và đĩa thu bức xạ tại tiêu điểm F; Hình 5 — Bộ dụng cụ bài thực nghiệm quang học](/public/kvant/1971-02/figures/scan-0059.jpg)
 
 **Bài toán 4.** Trong một kính thiên văn người ta dùng gương cầu có bán kính cong $$R = 2\text{ m}$$. Tại tiêu điểm chính của gương đặt một bộ thu bức xạ dạng đĩa tròn vuông góc với trục quang học của kính (hình 4). Bộ thu phải có kích thước bao nhiêu để hứng toàn bộ chùm sáng phản xạ từ gương? Biết đường kính gương bằng $$50\text{ cm}$$.
 
@@ -1975,7 +1975,7 @@ Còn cần thêm điều kiện $$(C_1 S)^2 \le (AS)^2$$, tức là $$\left(x - 
 
 **5.** Qua $$S$$ kẻ đường thẳng $$g$$ song song $$AB$$, cắt $$AA_1, BB_1, A_1 B_1$$ lần lượt tại $$U, V, W$$. Ta có $$\frac{SU}{SW} = \frac{AB}{OB}$$, $$\frac{SW}{SV} = \frac{OA}{AB}$$, $$\frac{SV}{SU} = \frac{CB}{AC}$$. Nhân vế theo vế: $$OA \cdot CB = OB \cdot AC$$, hay $$a(b - c) = b(c - a)$$, suy ra $$c = \frac{2ab}{a + b}$$.
 
-![Hình minh họa lời giải bài 6: Hệ tọa độ với các điểm O(0,0), A(1,0), B(1,1), C(0,1) và cát tuyến y = kx](public/kvant/1971-02/figures/scan-0061.jpg)
+![Hình minh họa lời giải bài 6: Hệ tọa độ với các điểm O(0,0), A(1,0), B(1,1), C(0,1) và cát tuyến y = kx](/public/kvant/1971-02/figures/scan-0061.jpg)
 
 **6.** Chọn hệ tọa độ sao cho $$O(0,0), A(1,0), B(1,1), C(0,1)$$ (xem hình). Phương trình các đường thẳng $$BC, CA, AB, MN$$ lần lượt là $$y - 1 = 0$$, $$x + y = 1$$, $$x = 1$$, $$x + y = \frac{3}{2}$$. Phương trình cát tuyến là $$y = kx$$. Khi đó hoành độ các giao điểm là $$a_0 = \frac{1}{k}$$, $$b_0 = \frac{1}{k + 1}$$, $$c_0 = 1$$, $$d_0 = \frac{3}{2(k + 1)}$$. Do đó
 
@@ -2068,7 +2068,7 @@ Có thể xem hệ như hai tụ điện mắc song song: một tụ cầu tạo
 
 **4.** Khi phản xạ từ gương cầu kích thước hữu hạn, chùm tia song song không hội tụ tại một điểm duy nhất.
 
-![Hình minh họa lời giải bài 4 Olympic Vật lý Quốc tế lần thứ IV: Sự tạo ảnh của tia biên A'A phản xạ qua gương cầu](public/kvant/1971-02/figures/scan-0064.jpg)
+![Hình minh họa lời giải bài 4 Olympic Vật lý Quốc tế lần thứ IV: Sự tạo ảnh của tia biên A'A phản xạ qua gương cầu](/public/kvant/1971-02/figures/scan-0064.jpg)
 
 Giả sử $$A'A$$ là tia ngoài cùng của chùm tia tới ($$OA = R = 2\text{ m}$$), $$AE$$ là tia phản xạ, và kích thước bộ thu đặt tại tiêu điểm sao cho tia $$AE$$ vừa chạm mép đĩa. Từ tam giác $$CDO$$ ($$CD \perp OA$$) suy ra $$OC = \frac{R}{2\cos i}$$. Vì $$OF = \frac{R}{2}$$ nên các đoạn $$FC$$ và $$CP$$ lần lượt bằng:
 
@@ -2100,7 +2100,7 @@ $$x = \frac{a^3}{2R^2\left(1 - \frac{a^2}{R^2}\right)} \approx \frac{a^3}{2R^2} 
 
 ### Cho mục «Kvant dành cho học sinh nhỏ tuổi» (*Kvant* № 1, bìa 3)
 
-![Hình 1–2 bìa 3: Hình 1 — Các ô chiến thắng đánh dấu chấm than trên bàn cờ; Hình 2 — Đường cong khép kín đi qua tất cả các đoạn](public/kvant/1971-02/figures/scan-0064_a.jpg)
+![Hình 1–2 bìa 3: Hình 1 — Các ô chiến thắng đánh dấu chấm than trên bàn cờ; Hình 2 — Đường cong khép kín đi qua tất cả các đoạn](/public/kvant/1971-02/figures/scan-0064_a.jpg)
 
 **1.** Phép nhân: $$124 \times 97$$; các tích riêng $$868$$ và $$1116$$; kết quả $$12028$$.
 
@@ -2116,7 +2116,7 @@ $$x = \frac{a^3}{2R^2\left(1 - \frac{a^2}{R^2}\right)} \approx \frac{a^3}{2R^2} 
 
 *Kvant 1971 № 2 · bìa 4 · Giá 30 kopek · Chỉ số 70465*
 
-![Lưới ô chữ Kvant 1971 № 2 trên bìa 4](public/kvant/1971-02/figures/scan-0064_b.jpg)
+![Lưới ô chữ Kvant 1971 № 2 trên bìa 4](/public/kvant/1971-02/figures/scan-0064_b.jpg)
 
 ### Hàng ngang
 

@@ -236,14 +236,14 @@ $$a^k \equiv (-1)^\nu \pmod{p}. \qquad (6)$$
 
 *Chứng minh giả thuyết Euler.* Chú ý rằng trong lập luận dưới đây, tính nguyên tố của $$p$$ không còn được sử dụng nữa — nó đã được khai thác triệt để trong bổ đề Gauss. Ta đánh dấu trên trục số các điểm (hình 1, a, b): $$m \frac{p}{2}$$ nếu $$a > 0$$, và $$-m \frac{p}{2}$$ nếu $$a < 0$$; $$m = 0, 1, 2, \ldots, \lvert a \rvert$$ — các điểm màu xanh lam ($$m$$ là số thứ tự của chúng). Ta đánh số các khoảng có đầu mút tại những điểm này bằng số thứ tự của đầu mút bên trái (trên hình, số thứ tự của khoảng màu đỏ). Bây giờ ta đánh dấu $$a, 2a, \ldots, ka$$ — các điểm màu xanh lục; vì $$a$$ là số nguyên không chia hết cho $$p$$, nên các điểm màu xanh lam không thể trùng với các điểm màu xanh lục, đồng thời mọi điểm màu xanh lục đều rơi vào một trong các khoảng đã dựng ($$\lvert a \rvert \frac{p}{2} > \lvert a \rvert k$$). Dễ nhận thấy rằng số $$\nu$$ xuất hiện trong bổ đề chính là số điểm màu xanh lục rơi vào các khoảng mang số thứ tự lẻ (hãy chứng minh!).
 
-![Hình 1: Minh họa bổ đề Gauss trên trục số với phần a cho p = 11, k = 5, a = 7, nu = 3 và phần b cho p = 7, k = 3, a = -5, nu = 2](public/kvant/1973-01/figures/scan-0007.jpg)
+![Hình 1: Minh họa bổ đề Gauss trên trục số với phần a cho p = 11, k = 5, a = 7, nu = 3 và phần b cho p = 7, k = 3, a = -5, nu = 2](/public/kvant/1973-01/figures/scan-0007.jpg)
 
 *Hình 1, a. Trên hình: $$p = 11$$ ($$k = 5$$), $$a = 7$$, $$\nu = 3$$.*
 *Hình 1, b. Trên hình: $$p = 7$$ ($$k = 3$$), $$a = -5$$, $$\nu = 2$$.*
 
 Bây giờ ta thực hiện phép vị tự bức tranh của mình với hệ số $$\frac{1}{a}$$ (hình 1 sẽ biến thành hình 2). Khi đó các điểm màu xanh lam sẽ biến thành các điểm chia đoạn $$\left[0, \frac{p}{2}\right]$$ thành $$\lvert a \rvert$$ phần bằng nhau, còn các điểm màu xanh lục biến thành các điểm nguyên $$1, 2, \ldots, k$$.
 
-![Hình 2: Hình ảnh thu được sau phép vị tự hệ số 1/a từ hình 1a và hình 1b](public/kvant/1973-01/figures/scan-0008.jpg)
+![Hình 2: Hình ảnh thu được sau phép vị tự hệ số 1/a từ hình 1a và hình 1b](/public/kvant/1973-01/figures/scan-0008.jpg)
 
 Việc đánh số các khoảng bây giờ sẽ phụ thuộc vào dấu của $$a$$: khi $$a > 0$$ chúng được đánh số theo đầu mút trái, khi $$a < 0$$ — theo đầu mút phải; $$\nu$$ là số điểm nguyên nằm trong các khoảng có số thứ tự lẻ. Nếu ta tăng $$p$$ thêm $$4al$$, thì vào mỗi khoảng sẽ được thêm vào đúng $$2l$$ điểm nguyên. Điều đó suy ra từ việc khi tịnh tiến một khoảng đi một số nguyên thì số điểm nguyên trong nó không đổi, còn trên bất kỳ đoạn nào có độ dài nguyên $$n$$ hoặc khoảng độ dài $$n$$ với các đầu mút không nguyên đều có đúng $$n$$ điểm nguyên (hãy chứng minh!). Như vậy, khi thay $$p$$ bằng $$p + 4al$$, đại lượng $$\nu$$ thay đổi đi một số chẵn, còn $$(-1)^\nu$$ không đổi. Nghĩa là, đối với tất cả các $$p$$ trong cấp số cộng $$p = 4aq + r$$, giá trị $$(-1)^\nu$$ là như nhau, và giả thuyết Euler đã được chứng minh.
 
@@ -255,7 +255,7 @@ $$p = 8q + 1, \quad p = 8q + 7,$$
 
 tức là $$p = 8q \pm 1$$.
 
-![Hình 3: Các trường hợp tính số nu cho a = 2 với r = 1, 3, 5, 7](public/kvant/1973-01/figures/scan-0008.jpg)
+![Hình 3: Các trường hợp tính số nu cho a = 2 với r = 1, 3, 5, 7](/public/kvant/1973-01/figures/scan-0008.jpg)
 
 *Hình 3. $$r = 1, a = 2, \nu = 0$$; $$r = 3, a = 2, \nu = 1$$; $$r = 5, a = 2, \nu = 1$$; $$r = 7, a = 2, \nu = 2$$.*
 
@@ -278,7 +278,7 @@ Bây giờ ta hãy phát biểu:
 
 *Chứng minh.* Thực hiện các phép dựng đã chỉ ra trong chứng minh giả thuyết Euler đối với hai khoảng $$\left(0, \frac{p}{2}\right)$$ và $$\left(0, \frac{q}{2}\right)$$, với $$a = \frac{p + q}{4}$$. Để thuận tiện, ta đặt hai khoảng sao cho chúng có chung điểm $$0$$ và nằm ở hai phía của nó, trong đó ta lật ngược khoảng $$\left(0, \frac{q}{2}\right)$$ (hình 4). Gọi $$\nu(p), \nu(q)$$ là số điểm nguyên trong các khoảng có số thứ tự lẻ tương ứng cho $$p$$ và $$q$$. Ta chỉ cần chứng minh $$\nu(p) + \nu(q)$$ chẵn. Gọi $$\nu_j(p), \nu_j(q)$$ là số điểm nguyên trong các khoảng tương ứng có số thứ tự $$j$$. Dễ thấy rằng $$\nu_j(p) + \nu_j(q) = 2$$ với $$j > 0$$, từ đó sẽ suy ra kết quả cần tìm.
 
-![Hình 4: Minh họa chứng minh phần bổ sung giả thuyết Euler với p = 11, q = 5, a = 4](public/kvant/1973-01/figures/scan-0009.jpg)
+![Hình 4: Minh họa chứng minh phần bổ sung giả thuyết Euler với p = 11, q = 5, a = 4](/public/kvant/1973-01/figures/scan-0009.jpg)
 
 *Hình 4. $$p = 11, q = 5, a = \frac{p + q}{4} = 4, \nu(p) = 2, \nu(q) = 2$$.*
 
@@ -403,7 +403,7 @@ Phần lớn năng lượng bức xạ (khoảng $$4 \cdot 10^{16} \text{ W}$$) 
 
 Nước đóng vai trò quan trọng không chỉ trong việc hấp thụ năng lượng Mặt Trời mà còn trong việc hấp thụ bức xạ của Trái Đất. Các phân tử nước hấp thụ hiệu quả các photon do bề mặt Trái Đất phát ra. Kết quả là bức xạ nhiệt bị giữ lại. Điều này giải thích hai kiểu khí hậu — khí hậu biển và khí hậu lục địa. Trong trường hợp khí hậu biển, sự hiện diện của độ ẩm trong khí quyển cản trở bức xạ thoát khỏi bề mặt Trái Đất, và ban đêm khi vùng bề mặt này không nhận được bức xạ Mặt Trời, bề mặt không kịp nguội đi nhiều. Do đó ở khí hậu biển, nhiệt độ ngày và đêm không chênh lệch lớn. Còn ở khí hậu lục địa, khi trong khí quyển có ít độ ẩm, năng lượng bức xạ Mặt Trời nhanh chóng chuyển hóa thành bức xạ của Trái Đất. Vì vậy bề mặt đất nguội đi nhiều hơn về đêm và độ chênh lệch nhiệt độ ngày – đêm lớn hơn so với khí hậu biển.
 
-![Hình 5: Sơ đồ chuyển hóa năng lượng chiếu xuống bề mặt Trái Đất gồm bức xạ Mặt Trời, phản xạ trực tiếp, chuyển thành nhiệt, bay hơi nước, gió, thủy điện, quang hợp và năng lượng bên trong Trái Đất](public/kvant/1973-01/figures/scan-0013.jpg)
+![Hình 5: Sơ đồ chuyển hóa năng lượng chiếu xuống bề mặt Trái Đất gồm bức xạ Mặt Trời, phản xạ trực tiếp, chuyển thành nhiệt, bay hơi nước, gió, thủy điện, quang hợp và năng lượng bên trong Trái Đất](/public/kvant/1973-01/figures/scan-0013.jpg)
 
 *Hình: Sơ đồ chuyển hóa năng lượng chiếu xuống bề mặt Trái Đất.*
 
@@ -439,7 +439,7 @@ Trong đời sống thực tế, chúng ta thường cố gắng làm tăng kho�
 4. Trên hình vẽ có hai khối hình học. Liệu diện tích xung quanh của khối thứ nhất có thể lớn hơn diện tích xung quanh của khối thứ hai hay không?
    *(A. V. Ivanov)*
 
-![Hình 6: Hai khối hình học ở bài 4 mục Các bài toán khác nhau trang 13, gồm hình trụ bán kính R chiều cao h và khối nón đôi đối xứng bán kính đáy R tổng chiều cao h](public/kvant/1973-01/figures/scan-0014.jpg)
+![Hình 6: Hai khối hình học ở bài 4 mục Các bài toán khác nhau trang 13, gồm hình trụ bán kính R chiều cao h và khối nón đôi đối xứng bán kính đáy R tổng chiều cao h](/public/kvant/1973-01/figures/scan-0014.jpg)
 
 ## Về một cách phân hoạch hình chữ nhật {#bai-4}
 
@@ -468,13 +468,13 @@ Lời giải đầy đủ của bài toán M144 được cho bởi định lý s
 
 *Điều kiện đủ.* Nếu $$a = n\alpha$$, $$b = m\beta$$ ($$m$$ và $$n$$ là các số tự nhiên) thì bằng cách chia một cạnh của hình chữ nhật $$R$$ thành $$m$$ phần bằng nhau, cạnh kề nó thành $$n$$ phần bằng nhau, rồi kẻ qua các điểm chia các đường thẳng song song với các cạnh của $$R$$, ta sẽ phân hoạch nó thành các hình chữ nhật bằng $$\rho$$ (hình 1).
 
-![Hình 7: Phân hoạch hình chữ nhật a x b thành các hình chữ nhật nhỏ alpha x beta xếp cùng chiều](public/kvant/1973-01/figures/scan-0015.jpg)
+![Hình 7: Phân hoạch hình chữ nhật a x b thành các hình chữ nhật nhỏ alpha x beta xếp cùng chiều](/public/kvant/1973-01/figures/scan-0015.jpg)
 
 *Hình 1.*
 
 Còn nếu $$a = n\alpha = m\beta$$, thì theo điều kiện thứ hai, $$b$$ biểu diễn được dưới dạng $$b = k\alpha + l\beta$$, trong đó $$k$$ và $$l$$ có thể coi là các số nguyên dương. Khi đó, chia hình chữ nhật $$R$$ thành hai hình chữ nhật $$P$$ và $$Q$$ có kích thước tương ứng $$a \times k\alpha$$ và $$a \times l\beta$$, ta đưa trường hợp này về trường hợp đã xét (hình 2).
 
-![Hình 8: Chia hình chữ nhật R thành hai hình chữ nhật P kích thước a x k alpha và Q kích thước a x l beta](public/kvant/1973-01/figures/scan-0015.jpg)
+![Hình 8: Chia hình chữ nhật R thành hai hình chữ nhật P kích thước a x k alpha và Q kích thước a x l beta](/public/kvant/1973-01/figures/scan-0015.jpg)
 
 *Hình 2.*
 
@@ -482,13 +482,13 @@ Còn nếu $$a = n\alpha = m\beta$$, thì theo điều kiện thứ hai, $$b$$ b
 
 **1. Hai số $$\alpha$$ và $$\beta$$ hữu tỷ với nhau (tức có ước chung).** Khi đó, không mất tính tổng quát ta có thể coi $$\alpha, \beta, a$$ và $$b$$ là các số nguyên, vì luôn có thể đạt được điều này bằng cách chọn đơn vị tỷ lệ thích hợp. Giả sử ngược lại khẳng định của ta không đúng, và để cho cụ thể giả sử cả $$a$$ lẫn $$b$$ đều không chia hết cho $$\alpha$$. Chia hình chữ nhật $$R$$ thành các hình vuông đơn vị rồi thực hiện phép **tô màu đúng** lưới ô vuông thu được bằng $$\alpha$$ màu khác nhau (một cách tô màu gọi là *đúng* nếu bất kỳ $$\alpha$$ ô vuông liên tiếp nào theo chiều dọc hoặc chiều ngang đều đủ cả $$\alpha$$ màu). Cụ thể, ta tô cùng một màu cho các ô nằm trên các đường chéo đi từ trên xuống dưới và từ trái sang phải, sao cho hai đường chéo bất kỳ như thế mà ở giữa chúng có $$\alpha - 1$$ đường chéo khác đều được tô cùng màu. Dễ thấy rằng nếu ta thực hiện được cách phân hoạch hình chữ nhật $$R$$ theo yêu cầu thì mỗi màu trong $$\alpha$$ màu đã cho sẽ có cùng số lượng ô vuông đơn vị trong bất kỳ hình chữ nhật nhỏ nào thu được, do đó số ô vuông trong toàn hình chữ nhật $$R$$ được tô bởi mỗi màu không phụ thuộc vào việc chọn màu đó. (Hình 3 minh họa một cách tô màu đúng bằng 4 màu.)
 
-![Hình 9: Minh họa cách tô màu đúng bằng 4 màu trên lưới ô vuông của hình chữ nhật R](public/kvant/1973-01/figures/scan-0016.jpg)
+![Hình 9: Minh họa cách tô màu đúng bằng 4 màu trên lưới ô vuông của hình chữ nhật R](/public/kvant/1973-01/figures/scan-0016.jpg)
 
 *Hình 3.*
 
 Gọi $$r_a$$ và $$r_b$$ là các số dư khi chia $$a$$ và $$b$$ cho $$\alpha$$. Ta chia hình chữ nhật $$R$$ thành ba hình chữ nhật $$A, B$$ và $$C$$ có kích thước tương ứng $$r_a \times r_b$$, $$(a - r_a) \times r_b$$ và $$a \times (b - r_b)$$ sao cho $$A$$ chiếm góc trên bên trái của hình chữ nhật $$R$$ ban đầu, $$B$$ kề phía dưới $$A$$, còn $$C$$ nằm bên phải $$A$$ và $$B$$ (hình 4).
 
-![Hình 10: Chia hình chữ nhật R thành ba hình chữ nhật A, B, C theo số dư r_a và r_b](public/kvant/1973-01/figures/scan-0016.jpg)
+![Hình 10: Chia hình chữ nhật R thành ba hình chữ nhật A, B, C theo số dư r_a và r_b](/public/kvant/1973-01/figures/scan-0016.jpg)
 
 *Hình 4.*
 
@@ -496,11 +496,11 @@ Trong hình chữ nhật $$B$$, mỗi màu xuất hiện cùng số lượng ô 
 
 Ta hãy xét kỹ hơn hình chữ nhật $$A$$. Ta quan tâm tới ba đường chéo nằm trong nó, một đường xuất phát từ góc trên bên trái của $$A$$ và được tô màu thứ $$i_1$$, còn hai đường kia kề sát hai bên nó và được tô màu thứ $$i_2$$ và $$i_\alpha$$. Hiển nhiên rằng mỗi màu trong ba màu nói trên chỉ có thể gặp trong hình chữ nhật $$A$$ trên các đường chéo đó. Thế nhưng, nếu $$r_a \le r_b$$ thì số ô màu $$i_\alpha$$ ít hơn số ô màu $$i_1$$ đúng một ô (hình 5), còn nếu $$r_a > r_b$$ thì số ô màu $$i_2$$ ít hơn số ô màu $$i_1$$ đúng một ô (hình 6). Trong cả hai trường hợp ta đều đi tới mâu thuẫn.
 
-![Hình 11: Minh họa ba đường chéo màu i_alpha, i_1, i_2 trong hình chữ nhật A khi r_a nhỏ hơn hoặc bằng r_b](public/kvant/1973-01/figures/scan-0016.jpg)
+![Hình 11: Minh họa ba đường chéo màu i_alpha, i_1, i_2 trong hình chữ nhật A khi r_a nhỏ hơn hoặc bằng r_b](/public/kvant/1973-01/figures/scan-0016.jpg)
 
 *Hình 5.*
 
-![Hình 12: Minh họa ba đường chéo màu i_alpha, i_1, i_2 trong hình chữ nhật A khi r_a lớn hơn r_b](public/kvant/1973-01/figures/scan-0017.jpg)
+![Hình 12: Minh họa ba đường chéo màu i_alpha, i_1, i_2 trong hình chữ nhật A khi r_a lớn hơn r_b](/public/kvant/1973-01/figures/scan-0017.jpg)
 
 *Hình 6.*
 
@@ -512,13 +512,13 @@ Ta hãy chứng tỏ trường hợp các hình chữ nhật $$\rho$$ có địn
 
 Vì hai khối kề nhau bất kỳ có chiều cao khác nhau, nên các hình chữ nhật của mọi khối «thấp» đều nằm ở đáy một «giếng» (hình 7), mà hai thành của nó tạo bởi các cạnh bên của hai khối kề cạnh (tuy nhiên, một trong hai thành có thể là cạnh bên của hình chữ nhật $$R$$).
 
-![Hình 13: Các khối hình chữ nhật thấp nằm ở đáy giếng giữa các khối cao hơn](public/kvant/1973-01/figures/scan-0017.jpg)
+![Hình 13: Các khối hình chữ nhật thấp nằm ở đáy giếng giữa các khối cao hơn](/public/kvant/1973-01/figures/scan-0017.jpg)
 
 *Hình 7.*
 
 Do tính vô ước của $$\alpha$$ và $$\beta$$, mỗi «giếng» như vậy phải được lấp đầy bằng các hình chữ nhật có cùng định hướng với các hình chữ nhật của khối nằm ở đáy nó. Ngay khi việc lấp đầy đó hoàn tất, lập tức mỗi khối «cao» lại tự thấy mình nằm ở đáy một «giếng» mà hai thành tạo bởi cạnh bên của các cụm kề bên gồm các hình chữ nhật khác định hướng vừa lấp đầy các «giếng» trước đó. Sau khi lấp đầy các «giếng» mới tạo thành, ta lại lập tức phát sinh các «giếng» mới (hình 8) và cứ thế mãi.
 
-![Hình 14: Sau khi lấp đầy các giếng ban đầu lại phát sinh các giếng mới phía trên các khối cao](public/kvant/1973-01/figures/scan-0017.jpg)
+![Hình 14: Sau khi lấp đầy các giếng ban đầu lại phát sinh các giếng mới phía trên các khối cao](/public/kvant/1973-01/figures/scan-0017.jpg)
 
 *Hình 8.*
 
@@ -580,7 +580,7 @@ Hơn 330 năm trước, nhà toán học nổi tiếng người Pháp Blaise Pas
 
 Giả sử (hình 1) lục giác lồi $$A_1 A_2 A_3 A_4 A_5 A_6$$ nội tiếp đường tròn. Ký hiệu các cung $$A_1 A_2, A_2 A_3, \ldots, A_6 A_1$$ lần lượt là $$2x_1, 2x_2, \ldots, 2x_6$$. Khi đó theo tính chất góc nội tiếp, $$\angle A_1 = x_2 + x_3 + x_4 + x_5$$, $$\angle A_3 = x_1 + x_4 + x_5 + x_6$$, $$\angle A_5 = x_1 + x_2 + x_3 + x_6$$.
 
-![Hình 15: Lục giác lồi A1A2A3A4A5A6 nội tiếp đường tròn với các cung 2x1 đến 2x6](public/kvant/1973-01/figures/scan-0019.jpg)
+![Hình 15: Lục giác lồi A1A2A3A4A5A6 nội tiếp đường tròn với các cung 2x1 đến 2x6](/public/kvant/1973-01/figures/scan-0019.jpg)
 
 *Hình 1.*
 
@@ -602,7 +602,7 @@ Giả sử (hình 2) các đường chéo $$A_1 A_4, A_2 A_5$$ và $$A_3 A_6$$ c
 
 $$\frac{A_1 A_2}{A_4 A_5} = \frac{A_2 M}{A_4 M}.$$
 
-![Hình 16: Lục giác nội tiếp có ba đường chéo lớn đồng quy tại điểm M](public/kvant/1973-01/figures/scan-0020.jpg)
+![Hình 16: Lục giác nội tiếp có ba đường chéo lớn đồng quy tại điểm M](/public/kvant/1973-01/figures/scan-0020.jpg)
 
 *Hình 2.*
 
@@ -624,7 +624,7 @@ $$A_1 A_2 \cdot A_3 A_4 \cdot A_5 A_6 = A_2 A_3 \cdot A_4 A_5 \cdot A_6 A_1,$$
 
 Ta chứng minh bằng phản chứng. Ký hiệu các đỉnh của lục giác lồi nội tiếp là $$A_1, A_2, \ldots, A_6$$ sao cho cung $$\smile A_1 A_6 A_5$$ nhỏ hơn $$180^\circ$$ (rõ ràng luôn làm được như vậy).
 
-![Hình 17: Minh họa chứng minh phản chứng định lý đảo về sự đồng quy của ba đường chéo lớn với điểm phụ B](public/kvant/1973-01/figures/scan-0020.jpg)
+![Hình 17: Minh họa chứng minh phản chứng định lý đảo về sự đồng quy của ba đường chéo lớn với điểm phụ B](/public/kvant/1973-01/figures/scan-0020.jpg)
 
 *Hình 3.*
 
@@ -650,7 +650,7 @@ Như vậy, sự bằng nhau của các tích ba cạnh lấy xen kẽ nhau củ
 
 *Tích ba đường chéo lớn của một lục giác lồi nội tiếp bằng tổng của hai tích các cạnh lấy xen kẽ nhau và ba tích của các cặp cạnh đối diện với đường chéo lớn ngăn cách chúng* (trên hình 4: $$xyz = abc + a_1 b_1 c_1 + aa_1 x + bb_1 y + cc_1 z$$).
 
-![Hình 18: Lục giác nội tiếp với ký hiệu các cạnh a, b, c, a1, b1, c1, các đường chéo lớn x, y, z và đường chéo nhỏ d, e, f, g](public/kvant/1973-01/figures/scan-0021.jpg)
+![Hình 18: Lục giác nội tiếp với ký hiệu các cạnh a, b, c, a1, b1, c1, các đường chéo lớn x, y, z và đường chéo nhỏ d, e, f, g](/public/kvant/1973-01/figures/scan-0021.jpg)
 
 *Hình 4.*
 
@@ -680,7 +680,7 @@ Chúng ta sẽ cần một tính chất của tam giác — **định lý Menela
 
 $$\frac{AC_1}{BC_1} \cdot \frac{BA_1}{CA_1} \cdot \frac{CB_1}{AB_1} = 1.$$
 
-![Hình 19: Minh họa định lý Menelaus với đường thẳng cắt cạnh AB, BC tại C1, A1 và kéo dài cạnh AC tại B1](public/kvant/1973-01/figures/scan-0022.jpg)
+![Hình 19: Minh họa định lý Menelaus với đường thẳng cắt cạnh AB, BC tại C1, A1 và kéo dài cạnh AC tại B1](/public/kvant/1973-01/figures/scan-0022.jpg)
 
 *Hình 5.*
 
@@ -702,7 +702,7 @@ Cũng dễ dàng chứng minh tính đúng đắn của định lý Menelaus tro
 
 *Giả sử một lục giác lồi nội tiếp đường tròn và phần kéo dài của các cặp cạnh đối diện cắt nhau lần lượt tại các điểm $$K, L$$ và $$M$$ (hình 6). Khi đó ba điểm $$K, L$$ và $$M$$ thẳng hàng.*
 
-![Hình 20: Minh họa định lý Pascal cho lục giác nội tiếp với giao điểm các cặp cạnh đối diện K, L, M thẳng hàng](public/kvant/1973-01/figures/scan-0022.jpg)
+![Hình 20: Minh họa định lý Pascal cho lục giác nội tiếp với giao điểm các cặp cạnh đối diện K, L, M thẳng hàng](/public/kvant/1973-01/figures/scan-0022.jpg)
 
 *Hình 6.*
 
@@ -724,7 +724,7 @@ $$\frac{BL}{LD} \cdot \frac{DK}{KC} \cdot \frac{CM}{MB} = -1.$$
 
 *Các giao điểm của các cặp đường chéo $$A_1 A_3$$ và $$A_2 A_4$$, $$A_2 A_5$$ và $$A_3 A_6$$, $$A_1 A_5$$ và $$A_4 A_6$$ (hình 7) cũng nằm trên một đường thẳng.*
 
-![Hình 21: Lục giác nội tiếp với ba giao điểm B, C, D của các cặp đường chéo thẳng hàng](public/kvant/1973-01/figures/scan-0023.jpg)
+![Hình 21: Lục giác nội tiếp với ba giao điểm B, C, D của các cặp đường chéo thẳng hàng](/public/kvant/1973-01/figures/scan-0023.jpg)
 
 *Hình 7.*
 
@@ -833,7 +833,7 @@ $$\frac{C_n^0}{x} - \frac{C_n^1}{x + 1} + \cdots + (-1)^n \frac{C_n^n}{x + n} = 
 
 **F193.** Có hai hệ thấu kính có cùng tiêu cự. Trục chính của các thấu kính trùng nhau (hình 1). Hệ thứ nhất chỉ gồm các thấu kính hội tụ, còn trong hệ thứ hai các thấu kính hội tụ xếp xen kẽ với các thấu kính phân kỳ. Tìm quỹ đạo của các tia sáng trong mỗi hệ, nếu khoảng cách giữa các thấu kính nhỏ hơn rất nhiều so với tiêu cự.
 
-![Hình 22: Hai hệ thấu kính đồng trục ở bài F193 gồm hệ chỉ toàn thấu kính hội tụ và hệ gồm thấu kính hội tụ xen kẽ phân kỳ](public/kvant/1973-01/figures/scan-0026.jpg)
+![Hình 22: Hai hệ thấu kính đồng trục ở bài F193 gồm hệ chỉ toàn thấu kính hội tụ và hệ gồm thấu kính hội tụ xen kẽ phân kỳ](/public/kvant/1973-01/figures/scan-0026.jpg)
 
 *Hình 1 (bài F193).*
 
@@ -841,7 +841,7 @@ $$\frac{C_n^0}{x} - \frac{C_n^1}{x + 1} + \cdots + (-1)^n \frac{C_n^n}{x + n} = 
 
 **F195.** Giữa hai khối lập phương có khối lượng $$m_1$$ và $$m_2$$ có một lò xo độ cứng $$k$$ đang bị nén. Hai khối được buộc bằng một sợi dây, khoảng cách giữa chúng là $$l$$ (hình 2). Khối tâm của hệ sẽ nâng lên độ cao bao nhiêu nếu cắt đứt sợi dây? Coi lò xo không có khối lượng. Chiều dài tự nhiên của lò xo bằng $$l_0$$.
 
-![Hình 23: Hai khối lập phương khối lượng m1 và m2 kẹp lò xo nén bị buộc dây ở bài F195](public/kvant/1973-01/figures/scan-0026.jpg)
+![Hình 23: Hai khối lập phương khối lượng m1 và m2 kẹp lò xo nén bị buộc dây ở bài F195](/public/kvant/1973-01/figures/scan-0026.jpg)
 
 *Hình 2 (bài F195).*
 
@@ -856,7 +856,7 @@ $$\frac{C_n^0}{x} - \frac{C_n^1}{x + 1} + \cdots + (-1)^n \frac{C_n^n}{x + n} = 
 
 **M141.** *Trên đường cao $$BH$$ của tam giác $$ABC$$ chọn điểm $$P$$ tùy ý (hình 1). Gọi $$K$$ là giao điểm của các đường thẳng $$AP$$ và $$BC$$, $$L$$ là giao điểm của các đường thẳng $$CP$$ và $$AB$$. Chứng minh rằng các đoạn thẳng $$KH$$ và $$LH$$ tạo với đường cao $$BH$$ những góc bằng nhau.*
 
-![Hình 24: Tam giác ABC với đường cao BH, điểm P trên BH, các giao điểm K và L ở bài M141](public/kvant/1973-01/figures/scan-0027.jpg)
+![Hình 24: Tam giác ABC với đường cao BH, điểm P trên BH, các giao điểm K và L ở bài M141](/public/kvant/1973-01/figures/scan-0027.jpg)
 
 *Hình 1.*
 
@@ -866,7 +866,7 @@ Khẳng định này không khó chứng minh bằng phương pháp tọa độ.
 
 $$\frac{x}{x_0} + \frac{y}{y_0} = 1. \qquad (1)$$
 
-![Hình 25: Hệ tọa độ gắn với tam giác ABC có H là gốc tọa độ ở bài M141](public/kvant/1973-01/figures/scan-0027.jpg)
+![Hình 25: Hệ tọa độ gắn với tam giác ABC có H là gốc tọa độ ở bài M141](/public/kvant/1973-01/figures/scan-0027.jpg)
 
 *Hình 2.*
 
@@ -910,7 +910,7 @@ $$BM_1 = \frac{AH \cdot BM}{AM},$$
 
 vậy đẳng thức cần chứng minh suy ra từ khẳng định sau.
 
-![Hình 26: Đường thẳng l qua B song song với AC cắt HK và HM tại K1 và M1 ở bài M141](public/kvant/1973-01/figures/scan-0028.jpg)
+![Hình 26: Đường thẳng l qua B song song với AC cắt HK và HM tại K1 và M1 ở bài M141](/public/kvant/1973-01/figures/scan-0028.jpg)
 
 *Hình 3.*
 
@@ -918,7 +918,7 @@ vậy đẳng thức cần chứng minh suy ra từ khẳng định sau.
 
 $$AH \cdot BM \cdot CK = CH \cdot AM \cdot BK.$$
 
-![Hình 27: Minh họa định lý Ceva với điểm P nằm ngoài tam giác ABC ở bài M141](public/kvant/1973-01/figures/scan-0028.jpg)
+![Hình 27: Minh họa định lý Ceva với điểm P nằm ngoài tam giác ABC ở bài M141](/public/kvant/1973-01/figures/scan-0028.jpg)
 
 *Hình 4.*
 
@@ -951,7 +951,7 @@ Rất nhiều độc giả, sau khi thấy với các giá trị $$c$$ này số
 
 Để biện luận cho câu trả lời, cần chỉ ra một ví dụ. Đa số bạn đọc đã gửi ví dụ cách xếp đúng cho $$c = 7$$ (hình 5). Trong ví dụ này, mỗi cặp số đối xứng qua $$7$$ (tức $$k, 14 - k$$) nằm trên hai cạnh đối xứng nhau qua tâm hình lập phương.
 
-![Hình 28: Cách đánh số 12 cạnh hình lập phương bằng các số từ 1 đến 13 trừ số 7 ở bài M142](public/kvant/1973-01/figures/scan-0029.jpg)
+![Hình 28: Cách đánh số 12 cạnh hình lập phương bằng các số từ 1 đến 13 trừ số 7 ở bài M142](/public/kvant/1973-01/figures/scan-0029.jpg)
 
 *Hình 5.*
 
@@ -993,7 +993,7 @@ Ký hiệu $$a_1 + a_2 + \ldots + a_n$$ là $$s_n$$. Vì $$n\sqrt{2}$$ vô tỷ 
 
 $$\lvert s_n - n\sqrt{2} \rvert < \frac{1}{2}. \qquad (9)$$
 
-![Hình 29: Vị trí các số nguyên s_n và s_{n+1} gần n căn 2 và (n+1) căn 2 trên trục số ở bài M145](public/kvant/1973-01/figures/scan-0029.jpg)
+![Hình 29: Vị trí các số nguyên s_n và s_{n+1} gần n căn 2 và (n+1) căn 2 trên trục số ở bài M145](/public/kvant/1973-01/figures/scan-0029.jpg)
 
 *Hình 6.*
 
@@ -1054,7 +1054,7 @@ $$q_2 = q_1 \frac{\alpha_2}{\alpha_1}.$$
 
 **F160.** *Một đĩa bán kính $$R$$ được quay quanh trục thẳng đứng nhờ một sợi dây dài $$l$$ kéo bởi lực không đổi $$F$$ (hình 7). Sau đó đĩa tuột khỏi trục và rơi xuống mặt phẳng ngang. Đĩa sẽ quay được bao nhiêu vòng trên mặt phẳng cho đến khi dừng hẳn, nếu khối lượng của nó là $$M$$ và hệ số ma sát giữa đĩa và mặt phẳng là $$k$$?*
 
-![Hình 30: Đĩa bán kính R quay quanh trục thẳng đứng nhờ sợi dây kéo lực không đổi F ở bài F160](public/kvant/1973-01/figures/scan-0030.jpg)
+![Hình 30: Đĩa bán kính R quay quanh trục thẳng đứng nhờ sợi dây kéo lực không đổi F ở bài F160](/public/kvant/1973-01/figures/scan-0030.jpg)
 
 *Hình 7.*
 
@@ -1066,7 +1066,7 @@ $$W_\text{đ} = Fl. \qquad (1)$$
 
 Ta hãy tìm công của lực ma sát. Độ dịch chuyển của các điểm khác nhau trên đĩa là khác nhau.
 
-![Hình 31: Chia đĩa thành các hình trụ rỗng mỏng bán kính r bề dày Delta r ở bài F160](public/kvant/1973-01/figures/scan-0031.jpg)
+![Hình 31: Chia đĩa thành các hình trụ rỗng mỏng bán kính r bề dày Delta r ở bài F160](/public/kvant/1973-01/figures/scan-0031.jpg)
 
 *Hình 8.*
 
@@ -1098,7 +1098,7 @@ Tổng $$\sum r^2 \Delta r$$ có thể tính như sau. Xét đồ thị hàm s�
 
 $$\sum r^2 \Delta r = \frac{1}{3} R^3.$$
 
-![Hình 32: Đồ thị y = r bình phương và hình chữ nhật diện tích r bình phương Delta r ở bài F160](public/kvant/1973-01/figures/scan-0031.jpg)
+![Hình 32: Đồ thị y = r bình phương và hình chữ nhật diện tích r bình phương Delta r ở bài F160](/public/kvant/1973-01/figures/scan-0031.jpg)
 
 *Hình 9.*
 
@@ -1123,15 +1123,15 @@ $$n = \frac{\varphi}{2\pi} = \frac{3}{4} \frac{Fl}{\pi Mg k R}.$$
 
 **F161.** *Đặc tuyến vôn-ampe của các phần tử C và B được cho trên hình 10, a và b (đó là các đặc tuyến vôn-ampe lý tưởng hóa của điốt ổn áp và ống ổn dòng — baretter). Hỏi cường độ dòng điện chạy qua phần tử C trong các mạch ở hình 11 bằng bao nhiêu? Hiệu điện thế rơi trên phần tử B trong các sơ đồ trên hình 12 là bao nhiêu?*
 
-![Hình 33: Đặc tuyến vôn-ampe lý tưởng hóa của phần tử ổn áp C và phần tử ổn dòng B ở bài F161](public/kvant/1973-01/figures/scan-0032.jpg)
+![Hình 33: Đặc tuyến vôn-ampe lý tưởng hóa của phần tử ổn áp C và phần tử ổn dòng B ở bài F161](/public/kvant/1973-01/figures/scan-0032.jpg)
 
 *Hình 10.*
 
-![Hình 34: Hai sơ đồ mạch điện a và b chứa phần tử C ở bài F161](public/kvant/1973-01/figures/scan-0032.jpg)
+![Hình 34: Hai sơ đồ mạch điện a và b chứa phần tử C ở bài F161](/public/kvant/1973-01/figures/scan-0032.jpg)
 
 *Hình 11.*
 
-![Hình 35: Hai sơ đồ mạch điện a và b chứa phần tử B ở bài F161](public/kvant/1973-01/figures/scan-0032.jpg)
+![Hình 35: Hai sơ đồ mạch điện a và b chứa phần tử B ở bài F161](/public/kvant/1973-01/figures/scan-0032.jpg)
 
 *Hình 12.*
 
@@ -1143,7 +1143,7 @@ $$I_C = \frac{E - U_0}{R}.$$
 
 Đồ thị phụ thuộc của $$I_C$$ vào $$E$$ được cho trên hình 13.
 
-![Hình 36: Đồ thị phụ thuộc dòng điện I_C vào suất điện động E ở bài F161](public/kvant/1973-01/figures/scan-0032.jpg)
+![Hình 36: Đồ thị phụ thuộc dòng điện I_C vào suất điện động E ở bài F161](/public/kvant/1973-01/figures/scan-0032.jpg)
 
 *Hình 13.*
 
@@ -1151,7 +1151,7 @@ $$I_C = \frac{E - U_0}{R}.$$
 
 $$I = \frac{E}{R}.$$
 
-![Hình 37: Đồ thị phụ thuộc điện áp U_B vào suất điện động E ở bài F161](public/kvant/1973-01/figures/scan-0032.jpg)
+![Hình 37: Đồ thị phụ thuộc điện áp U_B vào suất điện động E ở bài F161](/public/kvant/1973-01/figures/scan-0032.jpg)
 
 *Hình 14.*
 
@@ -1181,7 +1181,7 @@ $$I_C = I_R - I_B = \frac{E - U_0}{R} - I_0.$$
 
 Các đồ thị phụ thuộc của dòng điện qua điện trở $$R$$, hiệu điện thế trên phần tử C và dòng điện $$I_C$$ vào $$E$$ được cho trên hình 15.
 
-![Hình 38: Các đồ thị I_R, U_C, I_C theo suất điện động E cho sơ đồ hình 11b ở bài F161](public/kvant/1973-01/figures/scan-0033.jpg)
+![Hình 38: Các đồ thị I_R, U_C, I_C theo suất điện động E cho sơ đồ hình 11b ở bài F161](/public/kvant/1973-01/figures/scan-0033.jpg)
 
 *Hình 15.*
 
@@ -1189,7 +1189,7 @@ Các đồ thị phụ thuộc của dòng điện qua điện trở $$R$$, hi�
 
 Các đồ thị phụ thuộc của dòng điện trong mạch và hiệu điện thế $$U_B$$ vào $$E$$ được cho trên hình 16.
 
-![Hình 39: Các đồ thị I_B và U_B theo suất điện động E cho sơ đồ hình 12b ở bài F161](public/kvant/1973-01/figures/scan-0033.jpg)
+![Hình 39: Các đồ thị I_B và U_B theo suất điện động E cho sơ đồ hình 12b ở bài F161](/public/kvant/1973-01/figures/scan-0033.jpg)
 
 *Hình 16.*
 
@@ -1502,7 +1502,7 @@ $$a \sin 2x + b \cos 2x + \sqrt{a^2 + b^2} \cdot \sin 6x = 0.$$
 
 2. Cảm ứng điện từ. Sự xuất hiện suất điện động cảm ứng. Định luật Lenz.
 
-![Hình 1: Hai vật nặng m1 và m2 treo bằng các sợi dây không dãn](public/kvant/1973-01/figures/scan-0042.jpg)
+![Hình 1: Hai vật nặng m1 và m2 treo bằng các sợi dây không dãn](/public/kvant/1973-01/figures/scan-0042.jpg)
 
 3. Vào vật nặng có khối lượng $$m_1 = 10$$ g, được treo bằng hai sợi dây trong đó một dây nằm ngang còn dây kia hợp với phương thẳng đứng góc $$\alpha = 60^\circ$$, người ta buộc thêm bằng một sợi dây một vật nặng khác có khối lượng $$m_2 = 20$$ g (hình 1). Xác định gia tốc $$a_2$$ của vật $$m_2$$ ngay sau khi đốt đứt sợi dây nằm ngang. Coi các sợi dây là không dãn.
 
@@ -1528,7 +1528,7 @@ $$a \sin 2x + b \cos 2x + \sqrt{a^2 + b^2} \cdot \sin 6x = 0.$$
 
 2. Điện trường của điện tích. Cường độ điện trường và cách tính cường độ điện trường của điện tích điểm. Đường sức điện trường. Biểu diễn điện trường bằng đồ thị. Điện trường đều.
 
-![Hình 2: Khung dây chữ nhật đi qua vùng từ trường đều B](public/kvant/1973-01/figures/scan-0043.jpg)
+![Hình 2: Khung dây chữ nhật đi qua vùng từ trường đều B](/public/kvant/1973-01/figures/scan-0043.jpg)
 
 3. Một khung dây dẫn hình chữ nhật có điện trở $$R = 1\text{ }\Omega$$ chuyển động tịnh tiến với vận tốc không đổi $$v$$ đi qua một vùng từ trường đều có cảm ứng từ $$B = 0{,}5\text{ T}$$. Véctơ $$\mathbf{B}$$ vuông góc với mặt phẳng khung. Các cạnh khung là $$l_1 = 10\text{ cm}$$, $$l_2 = 5\text{ cm}$$. Độ rộng của vùng từ trường là $$l_3 > l_2$$ (hình 2). Xác định vận tốc $$v$$ để nhiệt lượng tỏa ra trong khung là $$Q = 10^{-3}\text{ J}$$.
 
@@ -1538,7 +1538,7 @@ $$a \sin 2x + b \cos 2x + \sqrt{a^2 + b^2} \cdot \sin 6x = 0.$$
 
 2. Công cơ học. Công thức tính công. Công suất. Năng lượng.
 
-![Hình 3: Thanh nhẵn quay quanh trục thẳng đứng OB với ống trượt nối lò xo](public/kvant/1973-01/figures/scan-0043.jpg)
+![Hình 3: Thanh nhẵn quay quanh trục thẳng đứng OB với ống trượt nối lò xo](/public/kvant/1973-01/figures/scan-0043.jpg)
 
 3. Ở độ cao $$h = 10\text{ cm}$$ phía trên mặt phẳng nằm ngang, một thanh nhẵn quay với vận tốc góc không đổi quanh trục thẳng đứng $$OB$$ vuông góc với thanh và đi qua đầu $$B$$ của thanh (hình 3). Một ống trượt lồng vào thanh được nối với thanh tại điểm $$B$$ bằng một lò xo nhẹ không dãn có chiều dài tự nhiên $$l_0 = 20\text{ cm}$$ và độ cứng $$k = 2 \cdot 10^3\text{ dyn/cm}$$. Trên ống trượt có một nguồn sáng điểm không trọng lượng cường độ $$I = \sqrt{10}\text{ cd}$$ tạo ra độ rọi $$E = 10\text{ lx}$$ tại điểm $$O$$ trên mặt phẳng ngang. Xác định động năng của ống trượt.
 
@@ -1554,7 +1554,7 @@ trong đó $$m$$ là khối lượng chất khí, $$\mu$$ là khối lượng mo
 
 **Bài toán 1.** *Thể tích của một khối lượng khí nhất định thay đổi như thế nào khi chuyển từ trạng thái 1 sang trạng thái 2 (hình 4)?*
 
-![Hình 4: Đồ thị P-T của quá trình chuyển từ trạng thái 1 sang trạng thái 2 với hai đường đẳng tích](public/kvant/1973-01/figures/scan-0044.jpg)
+![Hình 4: Đồ thị P-T của quá trình chuyển từ trạng thái 1 sang trạng thái 2 với hai đường đẳng tích](/public/kvant/1973-01/figures/scan-0044.jpg)
 
 *Lời giải.* Từ phương trình trạng thái khí suy ra rằng khi thể tích khí không đổi thì áp suất của nó tỉ lệ thuận với nhiệt độ:
 
@@ -1666,7 +1666,7 @@ Do đó
 
 $$P = \left(2\frac{m_2}{\mu_2} + \frac{m_1}{\mu_1}\right)\frac{RT}{V} \approx 123\text{ atm}.$$
 
-![Hình 5: Đồ thị P-V minh họa công khí thực hiện qua dải hình chữ nhật diện tích P delta V](public/kvant/1973-01/figures/scan-0046.jpg)
+![Hình 5: Đồ thị P-V minh họa công khí thực hiện qua dải hình chữ nhật diện tích P delta V](/public/kvant/1973-01/figures/scan-0046.jpg)
 
 Bây giờ ta dừng lại ở một vấn đề quan trọng khác — công do chất khí thực hiện. Nếu chất khí giãn nở ở áp suất không đổi thì nó thực hiện công
 
@@ -1690,7 +1690,7 @@ Làm điều đó như thế nào? Ta hãy giải một bài toán.
 
 **Bài toán 6.** *Một mol khí lý tưởng thực hiện chu trình (quá trình khép kín) biểu diễn trên hình 6. Hỏi công toàn phần mà chất khí thực hiện trong quá trình này là bao nhiêu?*
 
-![Hình 6: Đồ thị P-T của chu trình khép kín 1-2-3-1](public/kvant/1973-01/figures/scan-0047.jpg)
+![Hình 6: Đồ thị P-T của chu trình khép kín 1-2-3-1](/public/kvant/1973-01/figures/scan-0047.jpg)
 
 *Lời giải.* Ta vẽ đồ thị sự phụ thuộc của $$P$$ vào $$V$$ (hình 7). Trên đoạn 1–2, áp suất biến đổi theo quy luật $$P = \alpha \cdot T^{1/2}$$, trong đó $$\alpha$$ là một hằng số nào đó. Biểu diễn nhiệt độ khí qua áp suất $$T = \frac{P^2}{\alpha^2}$$ rồi thay vào phương trình Clapeyron – Mendeleev:
 
@@ -1708,7 +1708,7 @@ Vì $$V_2 = \frac{1}{P_2}RT_2$$ và $$V_1 = \frac{1}{P_1}RT_1$$, nên
 
 $$A = \frac{P_2 - P_1}{2}\left(\frac{T_2}{P_2} - \frac{T_1}{P_1}\right)R.$$
 
-![Hình 7: Đồ thị P-V của chu trình 1-2-3-1 tương ứng hình tam giác tô màu](public/kvant/1973-01/figures/scan-0047.jpg)
+![Hình 7: Đồ thị P-V của chu trình 1-2-3-1 tương ứng hình tam giác tô màu](/public/kvant/1973-01/figures/scan-0047.jpg)
 
 Nhiệt dung của khí lý tưởng (khác với chất lỏng và chất rắn) phụ thuộc vào quá trình xảy ra với khí. Xin nhắc lại rằng nhiệt dung là nhiệt lượng cần truyền cho khí để tăng nhiệt độ của nó lên $$1^\circ$$. Khi khối lượng khí bằng đơn vị khối lượng, nhiệt dung được gọi là nhiệt dung riêng, còn khi quá trình xét cho một mol khí thì gọi là nhiệt dung mol.
 
@@ -1732,7 +1732,7 @@ $$cm\Delta T = c_V m\Delta T + A.$$
 
 Điều này có nghĩa là để tìm nhiệt dung của khí trong mỗi quá trình cho trước, ta cần tìm biểu thức công do khí thực hiện. Mà cách làm điều đó thì ta đã biết rồi.
 
-![Hình 8: Xi lanh kín có pít-tông đặt ở hai vị trí thẳng đứng a và lộn ngược b](public/kvant/1973-01/figures/scan-0048.jpg)
+![Hình 8: Xi lanh kín có pít-tông đặt ở hai vị trí thẳng đứng a và lộn ngược b](/public/kvant/1973-01/figures/scan-0048.jpg)
 
 Ta giải bài toán sau đây.
 
@@ -1762,7 +1762,7 @@ Suy ra
 
 $$c_P = c_V + \frac{R}{\mu}.$$
 
-![Hình 9: Đồ thị P-V của các quá trình ABC và ADC](public/kvant/1973-01/figures/scan-0048.jpg)
+![Hình 9: Đồ thị P-V của các quá trình ABC và ADC](/public/kvant/1973-01/figures/scan-0048.jpg)
 
 ### Bài tập
 
@@ -1936,7 +1936,7 @@ Dưới đây là đề thi tuyển sinh môn vật lý và toán học.
 
 Bài 1–4 dành cho học sinh lớp bảy, bài 3–8 cho lớp tám, bài 6–11 cho lớp chín, và bài 12 cho tất cả.
 
-![Hình 10: Tàu phóng ngư lôi ở điểm A bắn hai quả ngư lôi về phía tàu đi qua điểm B](public/kvant/1973-01/figures/scan-0053.jpg)
+![Hình 10: Tàu phóng ngư lôi ở điểm A bắn hai quả ngư lôi về phía tàu đi qua điểm B](/public/kvant/1973-01/figures/scan-0053.jpg)
 
 1. Một tàu phóng ngư lôi ở điểm $$A$$ (hình 10) bắn hai quả ngư lôi về phía một con tàu đang đi qua điểm $$B$$ tại thời điểm bắn. Vận tốc của các ngư lôi và con tàu đối với mặt nước là không đổi (hướng và độ lớn vận tốc được cho trên hình vẽ). Dùng compa và thước kẻ, hãy xác định xem các quả ngư lôi có trúng tàu hay không. Coi tàu và ngư lôi là các chất điểm.
 
@@ -1944,23 +1944,23 @@ Bài 1–4 dành cho học sinh lớp bảy, bài 3–8 cho lớp tám, bài 6�
 
 3. Vào một bình trụ có bán kính đáy $$R = 8\text{ cm}$$, người ta đổ nước tới độ cao $$\frac{3}{4} R$$. Cần thả vào bình bao nhiêu nước đá để áp lực lên mặt bên bằng áp lực lên đáy bình?
 
-![Hình 11: Ba vòng dây đồng vuông góc từng đôi một hàn với nhau tại A và B](public/kvant/1973-01/figures/scan-0053.jpg)
+![Hình 11: Ba vòng dây đồng vuông góc từng đôi một hàn với nhau tại A và B](/public/kvant/1973-01/figures/scan-0053.jpg)
 
 4. Ba thanh đồng giống hệt nhau có chiều dài $$h$$ và tiết diện $$S$$ được uốn thành ba vòng tròn và hàn lại với nhau như trên hình 11. Hỏi điện trở giữa hai điểm $$A$$ và $$B$$ bằng bao nhiêu? Điện trở suất của đồng là $$\rho$$. Mặt phẳng của các vòng dây vuông góc nhau từng đôi một.
 
 5. Một viên bi chì ở nhiệt độ $$t = 20^\circ\text{C}$$ rơi không vận tốc đầu từ độ cao $$H = 10\text{ km}$$ xuống mặt phẳng nằm ngang. Phần khối lượng nào của viên bi sẽ nóng chảy nếu va chạm là hoàn toàn không đàn hồi và nhiệt dung của mặt phẳng ngang rất nhỏ bỏ qua được? Nhiệt dung riêng của chì $$c = 130\text{ J/(kg}\cdot\text{độ)}$$, nhiệt nóng chảy riêng $$\lambda = 2{,}5 \cdot 10^4\text{ J/kg}$$. Bỏ qua sức cản không khí.
 
-![Hình 12: Mạch điện trở vô hạn dạng bậc thang giữa hai điểm A và B](public/kvant/1973-01/figures/scan-0053.jpg)
+![Hình 12: Mạch điện trở vô hạn dạng bậc thang giữa hai điểm A và B](/public/kvant/1973-01/figures/scan-0053.jpg)
 
 6. Mỗi phần tử trong mạch điện vẽ ở hình 12 có điện trở $$R$$. Tìm điện trở giữa hai điểm $$A$$ và $$B$$.
 
-![Hình 13: Vành mỏng lăn không trượt trên mặt phẳng nghiêng độ cao H1 và rơi xuống độ cao H2](public/kvant/1973-01/figures/scan-0053.jpg)
+![Hình 13: Vành mỏng lăn không trượt trên mặt phẳng nghiêng độ cao H1 và rơi xuống độ cao H2](/public/kvant/1973-01/figures/scan-0053.jpg)
 
 7. Một vành mỏng bán kính nhỏ lăn không trượt từ mặt phẳng nghiêng xuống rồi rơi vào mặt phẳng nằm ngang (xem hình 13). Tìm vận tốc tâm vành tại thời điểm chạm vào mặt phẳng ngang. Cho $$H_1 = 10\text{ m}$$, $$H_2 = 5\text{ m}$$.
 
 8. Trong hai bình người ta rót chất lỏng tới mức $$H_1 = 1\text{ m}$$ và $$H_2 = 2\text{ m}$$ ở nhiệt độ tương ứng $$t_1 = 40^\circ\text{C}$$ và $$t_2 = 60^\circ\text{C}$$. Ở phần đáy hai bình có hai lỗ giống hệt nhau để chất lỏng chảy vào bình thứ ba đặt ngay bên dưới. Tìm nhiệt độ ổn định trong bình thứ ba, nếu mực nước và nhiệt độ trong hai bình đầu luôn được giữ không đổi.
 
-![Hình 14: Bình trụ có vách ngăn di động chia hai thể tích V1, V2 và pít-tông bên phải](public/kvant/1973-01/figures/scan-0054.jpg)
+![Hình 14: Bình trụ có vách ngăn di động chia hai thể tích V1, V2 và pít-tông bên phải](/public/kvant/1973-01/figures/scan-0054.jpg)
 
 9. Chất khí trong một bình trụ được đậy kín bằng pít-tông và chia bởi một vách ngăn di động thành hai phần thể tích $$V_1 = 10\text{ lít}$$ và $$V_2 = 15\text{ lít}$$ (xem hình 14). Vách ngăn sẽ dịch chuyển một đoạn bao nhiêu nếu dịch chuyển pít-tông một cách đẳng nhiệt một đoạn $$\Delta x = 1\text{ cm}$$?
 
@@ -1968,7 +1968,7 @@ Bài 1–4 dành cho học sinh lớp bảy, bài 3–8 cho lớp tám, bài 6�
 
 11. Có một công tắc (khóa K), một bộ các điện trở khác nhau và các bóng đèn sợi đốt. Hãy vẽ một mạch điện gồm khóa K, hai bóng đèn và (nếu cần) một số điện trở sao cho khi đóng khóa K thì chỉ có một đèn sáng, còn khi mở khóa K thì chỉ có đèn thứ hai sáng.
 
-![Hình 15: Cuộn chỉ bán kính r và R trên mặt nhám, kéo sợi dây hợp với phương ngang góc alpha](public/kvant/1973-01/figures/scan-0054.jpg)
+![Hình 15: Cuộn chỉ bán kính r và R trên mặt nhám, kéo sợi dây hợp với phương ngang góc alpha](/public/kvant/1973-01/figures/scan-0054.jpg)
 
 12. Hãy nghiên cứu bằng thực nghiệm tính chất chuyển động của một cuộn chỉ trên mặt nhám khi tháo sợi chỉ khỏi cuộn (hình 15). Để tiến hành nghiên cứu, hãy chế tạo một cuộn chỉ có thể thay đổi bán kính lớn $$R$$. Chẳng hạn, có thể làm từ một cái chai và các vòng bìa cứng hoặc gỗ dán tháo rời được.
 
@@ -2038,7 +2038,7 @@ Chúng tôi mời bạn đọc thử sức với các đề mẫu của buổi k
 
 1. Một viên đạn bắn ra từ khẩu súng trường đặt nằm ngang trúng đúng tâm bia đặt cách súng $$L = 200\text{ m}$$. Người ta dời bia ra xa thêm $$l = 20\text{ m}$$ và hạ thấp xuống $$h = 25\text{ cm}$$. Xác định viên đạn sẽ trúng bia cách tâm bao nhiêu, cao hơn hay thấp hơn tâm? Vận tốc ban đầu của viên đạn khi rời nòng súng là $$v = 600\text{ m/s}$$. Bỏ qua sức cản không khí.
 
-![Hình 16: Hệ ròng rọc với ba vật nặng giống nhau A, B và C](public/kvant/1973-01/figures/scan-0056.jpg)
+![Hình 16: Hệ ròng rọc với ba vật nặng giống nhau A, B và C](/public/kvant/1973-01/figures/scan-0056.jpg)
 
 2. Trên sợi dây không dãn vắt qua ròng rọc có gắn ba vật nặng giống nhau $$A, B, C$$, trong đó vật $$C$$ được giữ chặt (xem hình 16). Vẽ và giải thích đồ thị phụ thuộc vận tốc của vật $$C$$ theo thời gian sau khi thả vật. Dây và ròng rọc không trọng lượng. Bỏ qua lực cản và bề dày các vật.
 
@@ -2048,7 +2048,7 @@ Chúng tôi mời bạn đọc thử sức với các đề mẫu của buổi k
 
 1. Từ một ngọn tháp cao $$h = 30\text{ m}$$, người ta ném một vật lên trên hợp với phương ngang góc $$\alpha = 30^\circ$$. Xác định vận tốc ban đầu của vật và tầm xa theo phương ngang, biết rằng đoạn đường $$30\text{ m}$$ cuối cùng theo phương thẳng đứng (bằng chiều cao tháp) vật đi hết trong $$t = 0{,}8\text{ s}$$.
 
-![Hình 17: Con lắc m thả từ vị trí ngang va chạm vào vật M trên mặt phẳng ngang](public/kvant/1973-01/figures/scan-0056.jpg)
+![Hình 17: Con lắc m thả từ vị trí ngang va chạm vào vật M trên mặt phẳng ngang](/public/kvant/1973-01/figures/scan-0056.jpg)
 
 2. Một quả cầu nhỏ khối lượng $$m = 10\text{ g}$$ treo trên sợi dây dài $$l = 1{,}0\text{ m}$$ được kéo sang bên đến vị trí nằm ngang rồi thả ra. Khi đi qua vị trí thấp nhất của quỹ đạo, quả cầu đập vào vật khối lượng $$M = 0{,}2\text{ kg}$$ và bật ngược trở lại đến góc lệch $$\alpha = 45^\circ$$ so với phương thẳng đứng (xem hình 17). Hệ số ma sát khi vật $$M$$ trượt trên mặt phẳng ngang bằng bao nhiêu, nếu đến khi dừng hẳn nó đi được quãng đường $$S = 2{,}0\text{ m}$$?
 
@@ -2186,7 +2186,7 @@ có nghiệm nguyên duy nhất là $$y = 2$$.
 
 Vậy chỉ có duy nhất một số có hai chữ số thỏa mãn đề bài là 52. Bên cạnh phương pháp này, nhiều thí sinh đã đề xuất các cách khác nhưng chậm hơn nhiều.
 
-![Hình 18: Tam giác KLM với các đường phân giác KN, LP cắt nhau tại Q](public/kvant/1973-01/figures/scan-0058.jpg)
+![Hình 18: Tam giác KLM với các đường phân giác KN, LP cắt nhau tại Q](/public/kvant/1973-01/figures/scan-0058.jpg)
 
 2. Gọi $$KN$$ và $$LP$$ là các đường phân giác (hình 18), $$Q$$ là giao điểm của chúng. Theo đề bài, đỉnh $$M$$ nằm trên đường tròn đi qua các điểm $$P, Q, N$$. Nối $$M$$ và $$Q$$ bằng đoạn thẳng. Khi đó $$QM$$ là phân giác góc $$KML$$ vì ba đường phân giác trong tam giác đồng quy. Do đó $$\angle QMP = \angle QMN$$. Từ đẳng thức các góc suy ra đẳng thức các cung $$\smile QN = \smile QP$$ và các dây cung căng hai cung đó $$NQ = QP$$.
 
@@ -2351,11 +2351,11 @@ Từ các đẳng thức (1)–(3) ta tìm được:
 
 $$a_2 = g\sin^2\alpha \frac{\frac{m_1}{m_2} + 1}{\frac{m_1}{m_2} + \sin^2\alpha} \approx 9\text{ m/s}^2.$$
 
-![Hình 19: Các lực tác dụng lên hai vật m1 và m2 ngay sau khi đốt dây ngang](public/kvant/1973-01/figures/scan-0061.jpg)
+![Hình 19: Các lực tác dụng lên hai vật m1 và m2 ngay sau khi đốt dây ngang](/public/kvant/1973-01/figures/scan-0061.jpg)
 
 **Phiếu số 2**
 
-![Hình 20: Ống chứa pít-tông ở vị trí nằm ngang a và trượt trên mặt phẳng nghiêng b](public/kvant/1973-01/figures/scan-0061.jpg)
+![Hình 20: Ống chứa pít-tông ở vị trí nằm ngang a và trượt trên mặt phẳng nghiêng b](/public/kvant/1973-01/figures/scan-0061.jpg)
 
 Từ phương trình chuyển động của hệ ống – pít-tông dọc theo mặt phẳng nghiêng, ta xác định gia tốc $$a$$ của chúng:
 
@@ -2382,7 +2382,7 @@ $$\eta = \frac{kmg\cos\alpha}{pS} \approx 0{,}2.$$
 
 **Phiếu số 3**
 
-![Hình 21: Phân tích các lực tác dụng lên quả cầu tích điện q0 bị lệch góc alpha](public/kvant/1973-01/figures/scan-0062.jpg)
+![Hình 21: Phân tích các lực tác dụng lên quả cầu tích điện q0 bị lệch góc alpha](/public/kvant/1973-01/figures/scan-0062.jpg)
 
 Khi đưa chậm quả cầu tích điện $$q$$ từ vô cùng đến điểm $$O$$ (hình 21), ngoại lực thực hiện công $$A' = mgh$$ để nâng quả cầu và công $$A''$$ thắng lực đẩy tĩnh điện:
 
@@ -2429,7 +2429,7 @@ $$v = \frac{QR}{2l_2 (Bl_1)^2} = 4\text{ m/s}.$$
 
 **Phiếu số 5**
 
-![Hình 22: Các lực N, mg và lực đàn hồi lò xo tác dụng lên ống trượt quay](public/kvant/1973-01/figures/scan-0062.jpg)
+![Hình 22: Các lực N, mg và lực đàn hồi lò xo tác dụng lên ống trượt quay](/public/kvant/1973-01/figures/scan-0062.jpg)
 
 Hình 22 chỉ ra các lực tác dụng lên ống trượt đang quay. Tác dụng của trọng lực $$mg$$ được cân bằng bởi phản lực $$N$$ từ thanh. Lực đàn hồi của lò xo gây ra gia tốc hướng tâm cho ống trượt:
 
@@ -2487,7 +2487,7 @@ Còn hữu ích hơn nữa nếu ngay từ đầu ta liệt kê tất cả các 
 
 Mỗi cách tiếp cận hoặc sự kết hợp cả hai cho phép tổ chức việc duyệt trường hợp một cách hợp lý, tìm ra mọi cách xếp nêu trong đáp số và chứng minh không còn cách nào khác.
 
-![Hình 23: Hai cách điền số lên các cạnh hình lập phương cho bài toán M142](public/kvant/1973-01/figures/scan-0063.jpg)
+![Hình 23: Hai cách điền số lên các cạnh hình lập phương cho bài toán M142](/public/kvant/1973-01/figures/scan-0063.jpg)
 
 ### Cho các bài toán *(xem tr. 13)*
 
@@ -2513,23 +2513,23 @@ $$h > \frac{2(R^2 - r^2)}{\sqrt{3R^2 - 2rR - r^2}}.$$
 
 Trước mắt bạn là năm bàn cờ vua khác thường. Ở mỗi thế cờ cần thực hiện yêu cầu nêu bên dưới liên quan đến việc hoán vị các quân cờ, trong đó bạn chỉ cần biết cách đi của từng quân. Những bài toán như thế gọi là bài toán hoán vị trên bàn cờ vua (từ "permutation" đồng nghĩa với hoán vị). Nhiều nhà soạn cờ vua nổi tiếng đã sáng tác các bài toán hoán vị. Có những bài cực kỳ khó với lời giải dài hơn một trăm nước đi. Ở các thế cờ dưới đây, kích thước "bàn cờ" khá nhỏ nên bài toán hoàn toàn vừa sức bạn. Tất nhiên, ở mỗi thế cờ phải thực hiện yêu cầu với số nước đi tối thiểu.
 
-![Hình 24: Bàn cờ 4x4 với các quân mã trắng và đen cần đổi chỗ](public/kvant/1973-01/figures/scan-0064.jpg)
+![Hình 24: Bàn cờ 4x4 với các quân mã trắng và đen cần đổi chỗ](/public/kvant/1973-01/figures/scan-0064.jpg)
 
 *Hình 24.* Đổi chỗ các quân mã trắng và đen. Thứ tự đi tùy ý (một quân mã cùng màu có thể đi nhiều nước liên tiếp), nhưng các quân mã khác màu không được đứng ở vị trí tấn công lẫn nhau.
 
-![Hình 25: Bàn cờ 3x4 với ba mã đen ở hàng 4 và ba mã trắng ở hàng 1](public/kvant/1973-01/figures/scan-0064.jpg)
+![Hình 25: Bàn cờ 3x4 với ba mã đen ở hàng 4 và ba mã trắng ở hàng 1](/public/kvant/1973-01/figures/scan-0064.jpg)
 
 *Hình 25.* Yêu cầu giống như thế cờ thứ nhất (các quân mã khác màu không được tấn công nhau), nhưng ở đây quân mã trắng và đen đi luân phiên từng nước.
 
-![Hình 26: Bàn cờ 3x3 với vua, tượng, xe, hậu](public/kvant/1973-01/figures/scan-0064.jpg)
+![Hình 26: Bàn cờ 3x3 với vua, tượng, xe, hậu](/public/kvant/1973-01/figures/scan-0064.jpg)
 
 *Hình 26.* Đưa vua trắng về ô $$a1$$ mà không đi vào ô $$b2$$.
 
-![Hình 27: Bàn cờ 4x4 với vua trắng và mã đen bất động](public/kvant/1973-01/figures/scan-0064.jpg)
+![Hình 27: Bàn cờ 4x4 với vua trắng và mã đen bất động](/public/kvant/1973-01/figures/scan-0064.jpg)
 
 *Hình 27.* Dùng vua trắng ăn quân mã đen với điều kiện quân mã đứng yên, còn vua không được đi vào ô bị chiếu (ô $$c2$$).
 
-![Hình 28: Bàn cờ 4x5 với bốn tượng đen ở hàng 5 và bốn tượng trắng ở hàng 1](public/kvant/1973-01/figures/scan-0064.jpg)
+![Hình 28: Bàn cờ 4x5 với bốn tượng đen ở hàng 5 và bốn tượng trắng ở hàng 1](/public/kvant/1973-01/figures/scan-0064.jpg)
 
 *Hình 28.* Đổi chỗ các quân tượng trắng và đen sao cho ở bất kỳ nước đi nào các quân tượng khác màu cũng không đe dọa nhau (tượng trắng và đen đi luân phiên).
 
@@ -2539,7 +2539,7 @@ Trước mắt bạn là năm bàn cờ vua khác thường. Ở mỗi thế c�
 
 Chúng tôi vừa mở một vườn thú! Chúng tôi vội chia sẻ tin vui này với các bạn. Cư dân đầu tiên xuất hiện là hai chú ngỗng vui vẻ, tiếp theo là một chú lạc đà hai bướu. Làm thế nào chúng xuất hiện? Để trả lời câu hỏi này, hãy cắt từ bìa cứng 12 mảnh ghép vẽ ở hình 1 trong bức tranh (hình 29), rồi thử xếp chúng thành hai chú ngỗng (hình 2 — đồng thời cả ngỗng trắng lẫn ngỗng xám — hai chú ngỗng vui vẻ), sau đó xếp thành chú lạc đà (hình 3).
 
-![Hình 29: Lưới tam giác gồm 12 mảnh hexamino tam giác, hai chú ngỗng, lạc đà hai bướu và nước đi xe tam giác](public/kvant/1973-01/figures/scan-0065.jpg)
+![Hình 29: Lưới tam giác gồm 12 mảnh hexamino tam giác, hai chú ngỗng, lạc đà hai bướu và nước đi xe tam giác](/public/kvant/1973-01/figures/scan-0065.jpg)
 
 Chắc hẳn các bạn đã nhận thấy mỗi mảnh ghép dùng để tạo ra cư dân của vườn thú chúng ta đều gồm sáu tam giác đều giống nhau, sao cho cả sáu tam giác đều có thể đi qua bằng "quân xe tam giác" di chuyển như minh họa trên hình 4. Chúng ta gọi những mảnh ghép như vậy là *hexamino tam giác*. Có đúng 12 hexamino tam giác khác nhau (chú thích: hai hình trùng nhau khi lật ngược coi là cùng một hình), và cả 12 mảnh đều được vẽ ở hình 1 (hãy tự kiểm tra nhé!).
 
@@ -2551,7 +2551,7 @@ Nếu trò chơi này làm bạn thích thú, bạn có thể đọc thêm về 
 
 *Ban biên tập · Bìa 3 · Trang bìa 3*
 
-![Hình 30: Hình minh họa vui cho các bài toán 1 đến 5 trên bìa 3](public/kvant/1973-01/figures/scan-0066.jpg)
+![Hình 30: Hình minh họa vui cho các bài toán 1 đến 5 trên bìa 3](/public/kvant/1973-01/figures/scan-0066.jpg)
 
 1. Hai người bạn lâu năm không gặp nhau. Tình cờ gặp lại, họ trò chuyện và một người khoe mình đã có ba đứa con. "Chúng bao nhiêu tuổi rồi?" — người kia hỏi. "Tích số tuổi của chúng bằng 36, còn tổng bằng số hiệu chuyến xe điện đang chạy qua kia." Nhìn số xe điện, người bạn thứ hai bảo rằng dữ kiện đó vẫn chưa đủ. "À, đứa con trai cả của tớ tóc hung đỏ." "Vậy thì tớ biết tuổi chúng rồi!" — anh bạn reo lên và nói đúng tuổi từng đứa trẻ. Hỏi mỗi đứa trẻ bao nhiêu tuổi?
 
@@ -2579,6 +2579,6 @@ $$bb + bb = abc.$$
 
 Để giải bài toán, chỉ cần chỉ ra rằng hai hình bất kỳ là *đồng cấu* (равносоставлены), tức là đều được ghép từ những mảnh phẳng giống nhau.
 
-![Hình 31: Sơ đồ cắt ghép và sáu hình đồng cấu vịt, ấm samovar, tôm một mắt, thuyền buồm, chó và ngỗng](public/kvant/1973-01/figures/scan-0067.jpg)
+![Hình 31: Sơ đồ cắt ghép và sáu hình đồng cấu vịt, ấm samovar, tôm một mắt, thuyền buồm, chó và ngỗng](/public/kvant/1973-01/figures/scan-0067.jpg)
 
 *Đính chính:* Ở một phần bản in, tại trang 31 các hình 13, 14 bị in ngược.

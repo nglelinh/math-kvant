@@ -373,7 +373,7 @@ Một đặc tính khó chịu của bộ nhân là kim nam châm dao động t�
 
 Trên hình 1 trình bày bản vẽ lấy từ bài báo của Lenz, mô tả thiết bị xác định nhiệt lượng tỏa ra bởi dây dẫn. $$KL$$ là nhiệt kế; thay vì nước, bình $$GH$$ được đổ đầy cồn. Độ dẫn điện của cồn thấp hơn nước, điều này loại bỏ nguy cơ xuất hiện dòng điện giữa các vòng dây.
 
-![Hình 1: Bản vẽ thiết bị của Lenz dùng để xác định nhiệt lượng do dây dẫn tỏa ra](public/kvant/1972-10/figures/scan-0012.jpg)
+![Hình 1: Bản vẽ thiết bị của Lenz dùng để xác định nhiệt lượng do dây dẫn tỏa ra](/public/kvant/1972-10/figures/scan-0012.jpg)
 
 Để bù lại sự mất mát nhiệt ra môi trường ngoài, Lenz áp dụng một mẹo rất thông minh. Thiết bị được đổ đầy cồn có nhiệt độ thấp hơn nhiệt độ không khí xung quanh. Sau khi đóng dòng điện, người ta đun nóng đến nhiệt độ vượt quá nhiệt độ không khí đúng bằng số độ mà ban đầu nó thấp hơn. Khi đó trước lúc nhiệt độ thiết bị và không khí cân bằng, nhiệt truyền từ không khí vào thiết bị, còn sau khi cân bằng — từ thiết bị ra không khí. Lenz đã chỉ ra rằng bằng cách đó sự mất nhiệt được bù lại khá chính xác.
 
@@ -467,7 +467,7 @@ Vì $$M \gg m$$, ở mẫu số có thể bỏ qua $$m$$ so với $$M$$. Khi đ�
 
 $$\frac{MV_1^2}{2} = \frac{4m}{M}\frac{mv^2}{2}. \qquad (9)$$
 
-![Hình 2: Sơ đồ va chạm đàn hồi trước và sau va chạm giữa electron và nguyên tử theo trường hợp a xuyên tâm, b lệch tâm và c tiếp tuyến](public/kvant/1972-10/figures/scan-0014.jpg)
+![Hình 2: Sơ đồ va chạm đàn hồi trước và sau va chạm giữa electron và nguyên tử theo trường hợp a xuyên tâm, b lệch tâm và c tiếp tuyến](/public/kvant/1972-10/figures/scan-0014.jpg)
 
 Trong các va chạm lệch tâm (hình 2, b), nguyên tử sẽ nhận được phần nhỏ hơn của năng lượng ban đầu của electron. Khi electron bay tiếp xúc với «bề mặt» nguyên tử (hình 2, c), năng lượng truyền được bằng không. Phần năng lượng trung bình được xác định như nửa tổng của phần cực đại và không, nói cách khác, bằng một nửa phần cực đại. Như vậy, năng lượng trung bình mà các nguyên tử nhận được từ electron trong mỗi lần va chạm bằng:
 
@@ -543,7 +543,7 @@ Rõ ràng sự nhỏ bé của tỉ số $$m/M$$ tạo thuận lợi cho việc 
 
 Trong điều kiện phóng điện khí áp suất thấp, định luật Ôm bị vi phạm vì $$\tau$$ và $$N$$ phụ thuộc vào $$E$$. Do năng lượng lớn của electron, không chỉ xảy ra các va chạm đàn hồi mà cả các va chạm không đàn hồi giữa electron và nguyên tử. Trong va chạm không đàn hồi, động năng của electron chuyển hóa thành nội năng của nguyên tử.
 
-![Hình 3: Sơ đồ minh họa hai nhiệt kế đo nhiệt độ khác nhau trong plasma nơi nhiệt độ ion cao hơn nhiệt độ electron](public/kvant/1972-10/figures/scan-0017.jpg)
+![Hình 3: Sơ đồ minh họa hai nhiệt kế đo nhiệt độ khác nhau trong plasma nơi nhiệt độ ion cao hơn nhiệt độ electron](/public/kvant/1972-10/figures/scan-0017.jpg)
 
 Các nguyên tử bị kích thích và bắt đầu phát sáng, điều đó giải thích sự phát sáng của đèn phóng điện khí. Thậm chí có thể xảy ra sự đánh bật các electron trong nguyên tử (ion hóa nguyên tử), làm tăng $$N$$. Trong mỗi va chạm không đàn hồi, electron mất năng lượng lớn hơn nhiều so với va chạm đàn hồi. Nhiệt lượng Joule lúc này chỉ chiếm một phần công suất toàn phần của dòng điện. Đôi khi nhiệt lượng Joule thậm chí trở nên nhỏ không đáng kể so với $$jE$$.
 
@@ -583,11 +583,11 @@ Giả sử trên đoạn $$[A, B]$$ của trục số cho một hàm số $$f$$ 
 
 Nhiều hình hình học là hình dưới đồ thị hoặc có thể được ghép từ chúng. Chẳng hạn, hình chữ nhật chiều cao $$h$$ xác định bởi các bất đẳng thức $$0 \le y \le h$$, $$A \le x \le B$$, có thể coi là hình dưới đồ thị của hàm hằng $$x \mapsto h$$ (hình 2). Hình tròn không phải là hình dưới đồ thị, nhưng nửa hình tròn có thể coi là hình dưới đồ thị của hàm số $$x \mapsto \sqrt{R^2 - x^2}$$ xác định trên đoạn $$[-R, R]$$ (hình 3).
 
-![Hình 4: Hình dưới đồ thị của hàm số y = f(x) trên đoạn từ A đến B](public/kvant/1972-10/figures/scan-0018.jpg)
+![Hình 4: Hình dưới đồ thị của hàm số y = f(x) trên đoạn từ A đến B](/public/kvant/1972-10/figures/scan-0018.jpg)
 
-![Hình 5: Hình chữ nhật chiều cao h như hình dưới đồ thị của hàm hằng](public/kvant/1972-10/figures/scan-0018.jpg)
+![Hình 5: Hình chữ nhật chiều cao h như hình dưới đồ thị của hàm hằng](/public/kvant/1972-10/figures/scan-0018.jpg)
 
-![Hình 6: Nửa hình tròn bán kính R như hình dưới đồ thị hàm số căn bậc hai của R bình trừ x bình](public/kvant/1972-10/figures/scan-0018.jpg)
+![Hình 6: Nửa hình tròn bán kính R như hình dưới đồ thị hàm số căn bậc hai của R bình trừ x bình](/public/kvant/1972-10/figures/scan-0018.jpg)
 
 Như vậy, giả sử trên đoạn $$[A, B]$$ xác định một hàm số không âm $$f$$. Với mỗi đoạn $$[a, b]$$ nằm trong đoạn $$[A, B]$$, ký hiệu $$S[a, b]$$ là diện tích phần hình dưới đồ thị của hàm $$f$$ kẹp giữa hai đường thẳng $$x = a$$ và $$x = b$$. Hàm khoảng thu được có tính cộng tính (hình 4):
 
@@ -597,9 +597,9 @@ Phần hình dưới đồ thị kẹp giữa hai đường thẳng $$x = a$$ v�
 
 $$(b - a)\min_{[a, b]} f \le S[a, b] \le (b - a)\max_{[a, b]} f.$$
 
-![Hình 7: Minh họa tính cộng tính của diện tích hình dưới đồ thị trên đoạn từ a đến c](public/kvant/1972-10/figures/scan-0019.jpg)
+![Hình 7: Minh họa tính cộng tính của diện tích hình dưới đồ thị trên đoạn từ a đến c](/public/kvant/1972-10/figures/scan-0019.jpg)
 
-![Hình 8: Ước lượng diện tích hình dưới đồ thị giữa hình chữ nhật nhỏ nhất và lớn nhất](public/kvant/1972-10/figures/scan-0019.jpg)
+![Hình 8: Ước lượng diện tích hình dưới đồ thị giữa hình chữ nhật nhỏ nhất và lớn nhất](/public/kvant/1972-10/figures/scan-0019.jpg)
 
 Trực tiếp từ định nghĩa tích phân suy ra rằng hàm khoảng $$S$$ là tích phân của hàm số $$f$$. Đặc biệt, diện tích toàn bộ hình dưới đồ thị của hàm $$f$$ bằng $$\int_A^B f(x)\,dx$$. Công thức diện tích hình dưới đồ thị vừa suy ra cho thấy ý nghĩa hình học của tích phân: tích phân của hàm không âm là diện tích hình dưới đồ thị của hàm số đó. Việc dùng tích phân để tính diện tích dựa trên điều này.
 
@@ -613,14 +613,14 @@ $$S = \int_0^2 (2x + 1)\,dx - \int_0^2 (x^2 + 1)\,dx = \int_0^2 (2x - x^2)\,dx =
 
 Nói chung, nếu đồ thị hai hàm số $$f$$ và $$g$$ cắt nhau tại các điểm có hoành độ $$A$$ và $$B$$, và với mọi số $$x$$ thuộc đoạn $$[A, B]$$ thỏa mãn bất đẳng thức $$f(x) \ge g(x)$$, thì diện tích hình phẳng kẹp giữa hai đồ thị đó (hình 7) bằng $$\int_A^B (f(x) - g(x))\,dx$$.
 
-![Hình 9: Hình phẳng giới hạn bởi parabol y = x bình cộng 1 và đường thẳng y = 2x cộng 1](public/kvant/1972-10/figures/scan-0019.jpg)
+![Hình 9: Hình phẳng giới hạn bởi parabol y = x bình cộng 1 và đường thẳng y = 2x cộng 1](/public/kvant/1972-10/figures/scan-0019.jpg)
 
-![Hình 10: Hình phẳng kẹp giữa đồ thị của hai hàm số y = f(x) và y = g(x)](public/kvant/1972-10/figures/scan-0019.jpg)
+![Hình 10: Hình phẳng kẹp giữa đồ thị của hai hàm số y = f(x) và y = g(x)](/public/kvant/1972-10/figures/scan-0019.jpg)
 
 **Bài tập 1.** *a)* Tính diện tích hình dưới đồ thị của hàm $$x \mapsto x^2$$ trên đoạn $$[0, 1]$$.
 *b)* Tính diện tích giới hạn bởi một cung đường sin và trục hoành (hình 8).
 
-![Hình 11: Diện tích giới hạn bởi một cung đường sin y = sin x và trục hoành](public/kvant/1972-10/figures/scan-0019.jpg)
+![Hình 11: Diện tích giới hạn bởi một cung đường sin y = sin x và trục hoành](/public/kvant/1972-10/figures/scan-0019.jpg)
 
 #### 2. Thể tích khối tròn xoay
 
@@ -646,9 +646,9 @@ Hình cầu bán kính $$R$$ thu được bằng cách quay nửa hình tròn c�
 
 $$\int_{-R}^R \pi(R^2 - x^2)\,dx = \pi R^2 \int_{-R}^R dx - \pi \int_{-R}^R x^2\,dx = \frac{4}{3}\pi R^3.$$
 
-![Hình 12: Khối tròn xoay và sự kẹp thể tích lớp cắt giữa hai hình trụ](public/kvant/1972-10/figures/scan-0020.jpg)
+![Hình 12: Khối tròn xoay và sự kẹp thể tích lớp cắt giữa hai hình trụ](/public/kvant/1972-10/figures/scan-0020.jpg)
 
-![Hình 13: Hình nón tròn xoay tạo ra khi quay đoạn thẳng y = kx quanh trục hoành](public/kvant/1972-10/figures/scan-0020.jpg)
+![Hình 13: Hình nón tròn xoay tạo ra khi quay đoạn thẳng y = kx quanh trục hoành](/public/kvant/1972-10/figures/scan-0020.jpg)
 
 **Bài tập 2.** Tìm diện tích hình dưới đồ thị của hàm số $$x \mapsto \cos^2 x$$ trên đoạn $$\left[0, \frac{\pi}{2}\right]$$.
 
@@ -724,7 +724,7 @@ Vậy tại sao núi không thể cao lên tùy ý? Nếu một ngọn núi tr�
 
 Giả sử ban đầu chiều cao ngọn núi là $$h$$, và núi lún xuống một đoạn $$x$$ (xem hình 1; đường liền nét và nét đứt thể hiện vị trí ban đầu và vị trí cuối của núi). Ta gọi khối lượng ngọn núi là $$M$$.
 
-![Hình 14: Hình vẽ ngọn núi ban đầu cao h lún xuống một đoạn x dưới tác dụng của trọng lực Mg](public/kvant/1972-10/figures/scan-0024.jpg)
+![Hình 14: Hình vẽ ngọn núi ban đầu cao h lún xuống một đoạn x dưới tác dụng của trọng lực Mg](/public/kvant/1972-10/figures/scan-0024.jpg)
 
 Như đã nói, độ giảm thế năng của ngọn núi trong trường trọng lực Trái Đất bằng năng lượng «hóa lỏng» của khối lượng đá nằm trong thể tích có chiều cao $$x$$, tức là:
 
@@ -802,7 +802,7 @@ Trong biểu thức này, hằng số không phổ quát là số nucleon $$N_{\
 
 Chứng minh rằng tổng khoảng cách (trên hình vẽ là $$CE + CF$$) từ một đỉnh bất kỳ ($$C$$) của tam giác đến các tiếp điểm của các đường tròn bàng tiếp với hai cạnh đi qua đỉnh đó bằng cạnh thứ ba ($$AB = c$$).
 
-![Hình 15: Tam giác ABC với hai đường tròn bàng tiếp tiếp xúc với hai cạnh đi qua đỉnh C tại các điểm E và F](public/kvant/1972-10/figures/scan-0025.jpg)
+![Hình 15: Tam giác ABC với hai đường tròn bàng tiếp tiếp xúc với hai cạnh đi qua đỉnh C tại các điểm E và F](/public/kvant/1972-10/figures/scan-0025.jpg)
 
 ### Hỗn hợp: Về điện học
 
@@ -836,17 +836,17 @@ Bây giờ hãy xem có thể cắt một hình chữ nhật thành các tam gi�
 
 Một câu hỏi tự nhiên nảy sinh: liệu có thể cắt một hình chữ nhật thành một số *lẻ* các tam giác bằng nhau không? Câu trả lời cho câu hỏi này sẽ suy ra từ các kết quả tổng quát hơn, mà để thu được chúng ta sẽ chứng minh một định lý về phép cắt các miền vô hạn thành các tam giác bằng nhau.
 
-![Hình 16: Ví dụ lát hình chữ nhật bằng các viên gạch hình chữ nhật bằng nhau](public/kvant/1972-10/figures/scan-0027.jpg)
+![Hình 16: Ví dụ lát hình chữ nhật bằng các viên gạch hình chữ nhật bằng nhau](/public/kvant/1972-10/figures/scan-0027.jpg)
 
-![Hình 17: Ví dụ một phép chia hình chữ nhật không phải là phép cắt xuyên qua](public/kvant/1972-10/figures/scan-0027.jpg)
+![Hình 17: Ví dụ một phép chia hình chữ nhật không phải là phép cắt xuyên qua](/public/kvant/1972-10/figures/scan-0027.jpg)
 
-![Hình 18: Ví dụ một phép cắt hình chữ nhật bằng các đường thẳng xuyên qua](public/kvant/1972-10/figures/scan-0027.jpg)
+![Hình 18: Ví dụ một phép cắt hình chữ nhật bằng các đường thẳng xuyên qua](/public/kvant/1972-10/figures/scan-0027.jpg)
 
 Để phát biểu định lý đó, ta cần một khái niệm quan trọng.
 
 Giả sử có một họ các đường thẳng trên mặt phẳng. Ta nói họ này có một *hệ đường dẫn* nếu trên mặt phẳng có thể chọn ra một số hữu hạn các đường thẳng sao cho mỗi đường thẳng của họ đã cho đều song song với một trong các đường đó. Chẳng hạn, các hướng tô màu đỏ trên hình 4 là các đường dẫn cho tập hợp đường thẳng vẽ trên hình đó.
 
-![Hình 19: Hệ các hướng đường dẫn của một họ các đường thẳng cắt trên mặt phẳng](public/kvant/1972-10/figures/scan-0027.jpg)
+![Hình 19: Hệ các hướng đường dẫn của một họ các đường thẳng cắt trên mặt phẳng](/public/kvant/1972-10/figures/scan-0027.jpg)
 
 **Định lý Cơ bản.** *Giả sử mặt phẳng được cắt thành các tam giác bằng nhau; khi đó có thể xảy ra các trường hợp sau:*
 
@@ -858,11 +858,11 @@ Hãy lưu ý một tính chất của phép cắt sẽ đóng vai trò quan tr�
 
 Giả sử có một tam giác bất kỳ nằm trong phép cắt ($$\triangle ABC$$ trên hình 5). Khi đó mỗi cạnh của tam giác này xác định một đường thẳng cắt. Ở phía bên kia mỗi đường thẳng đó cũng có đặt các tam giác khác. Ta xét chẳng hạn cạnh $$AC$$ của tam giác $$ABC$$ trên hình 5 và đường thẳng $$l$$ tương ứng (chứa nó). Xét tam giác trong số các tam giác đặt sát vào $$AC$$ có điểm chung với $$AC$$ khác hai điểm $$A$$ và $$C$$ (rõ ràng tam giác đó tồn tại). Khi đó tam giác này — ký hiệu là $$A'B'C'$$ — chỉ có thể nằm ở hai vị trí đối với $$\triangle ABC$$ (hình 5, a và b). Chứng minh sự kiện này (dựa trên sự bằng nhau của hai tam giác $$ABC$$ và $$A'B'C'$$ và việc phép chia của ta là phép cắt) chúng tôi dành lại cho bạn đọc như một bài tập nhẹ để khởi động trước các bài toán khó hơn sắp tới.
 
-![Hình 20: Vị trí tương đối kiểu a của tam giác A phẩy B phẩy C phẩy đặt sát cạnh AC của tam giác ABC](public/kvant/1972-10/figures/scan-0027.jpg)
+![Hình 20: Vị trí tương đối kiểu a của tam giác A phẩy B phẩy C phẩy đặt sát cạnh AC của tam giác ABC](/public/kvant/1972-10/figures/scan-0027.jpg)
 
-![Hình 21: Vị trí tương đối kiểu b của tam giác A phẩy B phẩy C phẩy đặt sát cạnh AC của tam giác ABC](public/kvant/1972-10/figures/scan-0027.jpg)
+![Hình 21: Vị trí tương đối kiểu b của tam giác A phẩy B phẩy C phẩy đặt sát cạnh AC của tam giác ABC](/public/kvant/1972-10/figures/scan-0027.jpg)
 
-![Hình 22: Tam giác ABC với góc lớn nhất tại đỉnh A trong chứng minh Định lý Cơ bản](public/kvant/1972-10/figures/scan-0027.jpg)
+![Hình 22: Tam giác ABC với góc lớn nhất tại đỉnh A trong chứng minh Định lý Cơ bản](/public/kvant/1972-10/figures/scan-0027.jpg)
 
 Bây giờ có thể chuyển trực tiếp sang chứng minh định lý. Trước hết xét trường hợp 3. Giả sử $$ABC$$ là một tam giác bất kỳ của phép lát của ta (hình 6). Để xác định, giả sử góc $$A$$ là góc lớn nhất của nó (trong trường hợp tam giác cân hoặc đều, như sẽ rõ về sau, có thể lấy bất kỳ góc tương ứng nào). Ta chứng minh rằng tam giác thứ hai đặt sát vào cạnh chứa đỉnh $$A$$ chỉ có thể tạo nên cấu hình trình bày trên hình 5, b (về sau ta sẽ viết tắt là «đặt theo kiểu b»). Thật vậy, vì góc $$A$$ lớn nhất nên $$\angle A \ge 60^\circ$$. Do đó nếu tam giác $$A'B'C'$$ đặt theo kiểu «a» thì không thể đặt thêm tam giác nào vào cạnh kia chứa đỉnh $$A$$ nữa. Chứng minh sự kiện không phức tạp này xin dành cho bạn đọc. Hãy xét riêng trường hợp $$\angle A = 60^\circ$$.
 
@@ -872,13 +872,13 @@ Chuyển sang trường hợp 2. Rõ ràng ở đây có thể ghép được ph
 
 Trong trường hợp 1, tất nhiên có thể thực hiện cả hai phép lát của trường hợp 2 và thêm một phép lát nữa (lại là bài toán!), trình bày trên hình 9.
 
-![Hình 23: Phép lát mặt phẳng bằng tam giác bất kỳ với 3 hướng đường dẫn](public/kvant/1972-10/figures/scan-0028.jpg)
+![Hình 23: Phép lát mặt phẳng bằng tam giác bất kỳ với 3 hướng đường dẫn](/public/kvant/1972-10/figures/scan-0028.jpg)
 
-![Hình 24: Phép lát mặt phẳng bằng tam giác vuông với 4 hướng đường dẫn](public/kvant/1972-10/figures/scan-0028.jpg)
+![Hình 24: Phép lát mặt phẳng bằng tam giác vuông với 4 hướng đường dẫn](/public/kvant/1972-10/figures/scan-0028.jpg)
 
-![Hình 25: Phép lát mặt phẳng bằng tam giác vuông góc 30 độ với 6 hướng đường dẫn](public/kvant/1972-10/figures/scan-0028.jpg)
+![Hình 25: Phép lát mặt phẳng bằng tam giác vuông góc 30 độ với 6 hướng đường dẫn](/public/kvant/1972-10/figures/scan-0028.jpg)
 
-![Hình 26: Các phép lát hữu hạn dạng đa giác đều và tam giác đều bằng các tam giác bằng nhau](public/kvant/1972-10/figures/scan-0028.jpg)
+![Hình 26: Các phép lát hữu hạn dạng đa giác đều và tam giác đều bằng các tam giác bằng nhau](/public/kvant/1972-10/figures/scan-0028.jpg)
 
 Bây giờ, đã có trong tay định lý về các phép lát vô hạn, ta có thể xét phép cắt các hình hữu hạn.
 
@@ -908,11 +908,11 @@ Ta xét bài toán cắt hình thang. Trên hình 11 trình bày một ví dụ 
 
 > (*) Về sau đoạn thẳng và độ dài của nó được ký hiệu giống nhau.
 
-![Hình 27: Ví dụ một hình thang có thể cắt thành các tam giác bằng nhau](public/kvant/1972-10/figures/scan-0029.jpg)
+![Hình 27: Ví dụ một hình thang có thể cắt thành các tam giác bằng nhau](/public/kvant/1972-10/figures/scan-0029.jpg)
 
-![Hình 28: Hình thang có bốn cạnh l, m, n, p không thông ước lẫn nhau](public/kvant/1972-10/figures/scan-0029.jpg)
+![Hình 28: Hình thang có bốn cạnh l, m, n, p không thông ước lẫn nhau](/public/kvant/1972-10/figures/scan-0029.jpg)
 
-![Hình 29: Tam giác ABC có các cạnh a, b, c dùng trong phép chia hình thang](public/kvant/1972-10/figures/scan-0029.jpg)
+![Hình 29: Tam giác ABC có các cạnh a, b, c dùng trong phép chia hình thang](/public/kvant/1972-10/figures/scan-0029.jpg)
 
 Ta lấy một hình thang có các cạnh $$l, m, n, p$$ (hình 12), trong đó các đoạn $$l, m, n, p$$ không thông ước lẫn nhau. Giả sử có thể chia nó thành các tam giác bằng nhau. Xét cạnh $$l$$. Phép chia của ta sẽ chia nó thành các phần, mỗi phần là một trong các cạnh của tam giác chia (hình 13). Vì vậy $$l = k_1 a + k_2 b + k_3 c$$, trong đó $$k_1, k_2, k_3$$ là các số nguyên không âm. Lập luận tương tự đối với các cạnh còn lại của hình thang cho hệ phương trình:
 
@@ -944,17 +944,17 @@ Thay các giá trị $$a, b$$ và $$c$$ vào phương trình thứ tư, ta thu �
 
 Bây giờ ta lấy một hình chữ nhật và dán nó thành một hình trụ (hình 14). Nếu ta cắt hình trụ thu được theo một góc bất kỳ so với đáy, ta sẽ nhận được một hình bình hành (hình 15). Nhờ đó bài toán cắt hình trụ bằng các đường thẳng tương đương với bài toán cắt hình bình hành. Nhưng ở đây tình hình phần lớn tương tự như hình chữ nhật: cắt nó thành số chẵn thì dễ, không thể cắt hình bình hành thành số lẻ các tam giác bằng nhau, nhưng có thể *chia* nó thành số lẻ tam giác hay không thì chưa biết. Ta đã thấy rằng với hình thang, khả năng chia gắn liền với tính giải được của một hệ phương trình xác định. Đối với hình bình hành ta chỉ có ba phương trình độc lập, ứng với ba đại lượng xác định hình bình hành, tức hai cạnh và góc kề đáy. Vì vậy bài toán trở nên phức tạp hơn. Quan trọng cần lưu ý rằng góc $$\alpha$$ ở đáy hoàn toàn phụ thuộc vào chúng ta, và ta có thể chọn nó tùy ý.
 
-![Hình 30: Dán một hình chữ nhật thành hình trụ](public/kvant/1972-10/figures/scan-0030.jpg)
+![Hình 30: Dán một hình chữ nhật thành hình trụ](/public/kvant/1972-10/figures/scan-0030.jpg)
 
-![Hình 31: Cắt hình trụ theo một góc nhọn so với đáy để thu được hình bình hành](public/kvant/1972-10/figures/scan-0030.jpg)
+![Hình 31: Cắt hình trụ theo một góc nhọn so với đáy để thu được hình bình hành](/public/kvant/1972-10/figures/scan-0030.jpg)
 
 Một hình khác cũng có thể dán từ hình chữ nhật và có những tính chất thú vị đối với phép cắt là *dải Möbius*. Dải Möbius thu được khi ta dán hình chữ nhật $$ABCD$$ (hình 16) như sau: dán cạnh $$AB$$ vào $$CD$$ sao cho $$A$$ dính với $$C$$, còn $$B$$ dính với $$D$$, tức là $$AB$$ bị «lật ngược». Dải Möbius có một loạt tính chất kỳ diệu. (Xem chẳng hạn «Bách khoa toàn thư toán học sơ cấp», M., 1966, t. 5, tr. 500.)
 
-![Hình 32: Cách dán hình chữ nhật ABCD sau khi xoắn nửa vòng để tạo thành dải Möbius](public/kvant/1972-10/figures/scan-0030.jpg)
+![Hình 32: Cách dán hình chữ nhật ABCD sau khi xoắn nửa vòng để tạo thành dải Möbius](/public/kvant/1972-10/figures/scan-0030.jpg)
 
 Nếu ta cắt dải Möbius dưới một góc nhọn so với mép mặt, ta sẽ nhận được một hình thang cân (hình 17). Trong đó góc $$\alpha$$ tùy ý và $$a + b = AD + BC$$. Không khó để chọn $$\alpha$$ sao cho $$3b = 4a$$; khi đó thực hiện sáu nhát cắt, ta sẽ thu được 7 tam giác bằng nhau.
 
-![Hình 33: Cắt dải Möbius theo góc nhọn α thu được hình thang cân chia thành 7 tam giác bằng nhau](public/kvant/1972-10/figures/scan-0031.jpg)
+![Hình 33: Cắt dải Möbius theo góc nhọn α thu được hình thang cân chia thành 7 tam giác bằng nhau](/public/kvant/1972-10/figures/scan-0031.jpg)
 
 **Bài toán 9.** *Chứng minh rằng dải Möbius có thể cắt thành bất kỳ số nào các tam giác bằng nhau.*
 
@@ -997,11 +997,11 @@ Cuối cùng, xin nhắc đến một số bài toán mở chưa có lời giả
 1. Tổng của $$n$$ số tự nhiên đầu tiên bằng một số có ba chữ số giống nhau. Tìm $$n$$. — *K. Tazhiev (К. Тажиев)*
 2. Cho tam giác $$ABC$$ (xem hình 1), $$AB = BC$$, $$MNKL$$ là hình vuông. Tại mỗi điểm đặt một quả cân: $$A$$ — 1 kg, $$B$$ — 1 kg, $$C$$ — 1 kg, $$N$$ — 2 kg, $$K$$ — 2 kg, $$M$$ — 1 kg, $$L$$ — 1 kg. Chỉ dùng một chiếc thước thẳng, hãy tìm trọng tâm của hệ này.
 
-![Hình 34: Tam giác cân ABC với hình vuông MNKL và các quả cân đặt tại các đỉnh](public/kvant/1972-10/figures/scan-0031.jpg)
+![Hình 34: Tam giác cân ABC với hình vuông MNKL và các quả cân đặt tại các đỉnh](/public/kvant/1972-10/figures/scan-0031.jpg)
 
 3. Cho một đường tròn (xem hình 2) và một đường thẳng $$l$$ cắt đường tròn tại các điểm $$M$$ và $$N$$; $$K$$ là trung điểm $$MN$$. Cho thêm góc $$\alpha$$. Hãy dựng một đường tròn tiếp xúc trong với đường tròn đã cho và đi qua điểm $$K$$ sao cho $$\angle KAB = \alpha$$.
 
-![Hình 35: Đường tròn và đường thẳng l cắt tại M, N với trung điểm K và góc α](public/kvant/1972-10/figures/scan-0031.jpg)
+![Hình 35: Đường tròn và đường thẳng l cắt tại M, N với trung điểm K và góc α](/public/kvant/1972-10/figures/scan-0031.jpg)
 
 ## Bumerang {#bai-7}
 
@@ -1021,15 +1021,15 @@ Nhìn bề ngoài không dễ kết luận một chiếc bumerang có quay về 
 
 Hình dáng cong đặc trưng kiểu quả chuối của đa số bumerang hầu như không ảnh hưởng đến khả năng quay về của nó. Các bumerang hình chữ $$X, V, S, T, H, Y$$ (rõ ràng có thể có các hình dạng khác nữa) đều có thể chế tạo sao cho chúng quay trở về. Điều quan trọng là hai cánh bumerang phải có một mặt lồi hơn mặt kia (hình 2). Cả hai cánh bumerang phải nằm gần như trong cùng một mặt phẳng. Tốt nhất là làm bumerang từ một khúc gỗ uốn cong theo thớ gỗ. Nhưng cũng có thể dùng vật liệu khác, chẳng hạn ván ép, nhựa hoặc bìa cứng.
 
-![Hình 36: Các loại hình dạng khác nhau của bumerang như cong chữ V, chữ thập và nhiều cánh](public/kvant/1972-10/figures/scan-0033.jpg)
+![Hình 36: Các loại hình dạng khác nhau của bumerang như cong chữ V, chữ thập và nhiều cánh](/public/kvant/1972-10/figures/scan-0033.jpg)
 
-![Hình 37: Bumerang và các mặt cắt ngang cánh với một mặt lồi hơn mặt kia](public/kvant/1972-10/figures/scan-0033.jpg)
+![Hình 37: Bumerang và các mặt cắt ngang cánh với một mặt lồi hơn mặt kia](/public/kvant/1972-10/figures/scan-0033.jpg)
 
 Ném bumerang quay về như thế nào? Thông thường người ta cầm tay phải vào một đầu bumerang và giữ thẳng đứng, hơi quay mặt lồi sang trái. Khi đó hai đầu bumerang hướng về phía trước (người Australia ném kiểu này) hoặc về phía sau. Bạn có thể chọn bất kỳ cách nào. Sau đó vung tay phải ném bumerang về phía trước theo phương ngang hoặc hơi chếch lên trên. Để thành công, trước hết mặt phẳng bumerang lúc ném phải gần thẳng đứng hoặc hơi nghiêng sang phải, nhưng tuyệt đối không được nằm ngang. Thứ hai, phải làm bumerang quay thật nhanh. Có thể đạt được điều này nếu đúng lúc ném ta đột ngột hãm chuyển động đưa tay phải về phía trước. Theo quán tính, bumerang lập tức bắt đầu quay quanh điểm mà người ném vừa cầm, và do đó nhận đồng thời cả vận tốc tịnh tiến lẫn vận tốc quay.
 
 Ban đầu có vẻ như bumerang bay đi xa, nhưng chẳng bao lâu quỹ đạo của nó lệch sang trái, thường là đồng thời bay lên cao. Sau đó nó vạch một vòng tròn rộng gần tròn rồi rơi xuống đâu đó dưới chân người ném, tuy nhiên đôi khi trước đó còn vạch thêm một vòng nhỏ nữa. Vòng thứ hai cong theo chiều ngược lại, nên toàn bộ quỹ đạo trong trường hợp này có hình số tám (hình 3). Thật là một cảnh tượng tuyệt đẹp khi bumerang, sau khi vạch hết vòng và giảm dần tốc độ, lơ lửng một lúc trên đầu bạn rồi từ từ hạ xuống.
 
-![Hình 38: Ảnh chụp quỹ đạo bay của bumerang trên nền trời cho thấy chuyển động có vòng xoắn](public/kvant/1972-10/figures/scan-0034.jpg)
+![Hình 38: Ảnh chụp quỹ đạo bay của bumerang trên nền trời cho thấy chuyển động có vòng xoắn](/public/kvant/1972-10/figures/scan-0034.jpg)
 
 Mỗi chiếc bumerang được đặc trưng bởi sự dễ ném, dạng quỹ đạo và khả năng lướt. Hơn nữa, bất kỳ bumerang nào cũng có thể vạch ra các quỹ đạo khác nhau tùy theo cách ném. Độ chính xác khi quay về phụ thuộc nhiều vào tay nghề người ném. Tầm bay có thể là 40 mét, cũng có thể bằng một nửa, độ cao bay — khoảng 15 mét, dù cũng có thể chỉ 1,5 mét. Bumerang Australia hiện đại bay được khoảng cách hơn 100 mét mà vẫn quay về khá tốt. Đáng tiếc bản thân tôi chưa làm được chiếc bumerang nào bay xa hơn 50 mét.
 
@@ -1039,11 +1039,11 @@ Chỉ có thể giải thích các hiện tượng xảy ra với bumerang khi x
 
 Nếu ném bumerang nằm ngang và làm nó quay trong mặt phẳng thẳng đứng, thì mỗi cánh của nó sẽ xẻ qua không khí. Do mặt cắt khác thường của cánh, xuất hiện lực $$\mathbf{F}$$ do không khí đẩy lên cánh bumerang theo hướng từ phần phẳng hơn sang phần lồi hơn (hình 4). Lực này tương tự lực nâng tác dụng lên cánh máy bay. Ngoài ra, không khí còn tác dụng lên cánh bumerang một lực cản $$\mathbf{Q}$$. Khi ném bằng tay phải, lực $$\mathbf{F}$$ hướng từ phải sang trái. Nhưng chỉ riêng lực này không đủ để buộc bumerang rẽ sang trái.
 
-![Hình 39: Lực nâng F và lực cản Q tác dụng lên mặt cắt cánh bumerang chuyển động với vận tốc v](public/kvant/1972-10/figures/scan-0034.jpg)
+![Hình 39: Lực nâng F và lực cản Q tác dụng lên mặt cắt cánh bumerang chuyển động với vận tốc v](/public/kvant/1972-10/figures/scan-0034.jpg)
 
 Vận tốc của cánh bumerang đối với không khí không cố định. Khi cánh ở nửa trên của vòng tròn quay, vận tốc tịnh tiến $$v$$ của bumerang cộng thêm vào vận tốc quay $$u$$, còn khi ở nửa dưới thì hai vận tốc ngược chiều nhau, nên vận tốc tổng giảm xuống hoặc thậm chí triệt tiêu tại một điểm nào đó (hình 5). Như vậy bumerang không chỉ chịu tác dụng của lực hướng từ phải sang trái, mà còn chịu một mômen của cặp lực $$\mathbf{F}_1$$ và $$\mathbf{F}_2$$ quay nó quanh trục nằm ngang và có xu hướng đẩy phần trên bumerang sang trái. Nhưng sự dịch chuyển này thực tế hầu như không xảy ra vì bumerang quay nhanh đến mức cư xử như một con quay hồi chuyển(*).
 
-![Hình 40: Cộng vận tốc tịnh tiến và vận tốc quay ở nửa trên và nửa dưới tạo ra cặp lực F1 và F2](public/kvant/1972-10/figures/scan-0035.jpg)
+![Hình 40: Cộng vận tốc tịnh tiến và vận tốc quay ở nửa trên và nửa dưới tạo ra cặp lực F1 và F2](/public/kvant/1972-10/figures/scan-0035.jpg)
 
 > (*) Xem «Kvant» № 12, 1970, «Tại sao xe đạp ổn định» và «Kvant» № 10, 1971, «Cơ học con quay đang quay».
 
@@ -1057,15 +1057,15 @@ Ta coi mỗi cánh bumerang như một cánh máy bay. Cánh đó tiến về ph
 
 Trước hết xét trường hợp đơn giản hơn: cánh chuyển động thẳng với vận tốc không đổi $$\mathbf{V}$$ đối với không khí (hình 6). Phân tích lực khí động thành hai thành phần — lực nâng $$\mathbf{F}$$ (vuông góc với $$\mathbf{V}$$) và lực cản $$\mathbf{Q}$$ (ngược hướng $$\mathbf{V}$$). Cả hai lực này hóa ra đều tỉ lệ thuận với $$V^2$$. Nếu cánh không vuông góc với hướng vận tốc, thì $$\mathbf{V}$$ xuất hiện một thành phần song song với cánh vốn không ảnh hưởng gì tới chuyển động. Vì vậy có thể thay vận tốc $$\mathbf{V}$$ bằng thành phần vuông góc với cánh, tức *vận tốc hiệu dụng* $$\mathbf{V}_{\text{hd}}$$. Trong trường hợp này các lực tỉ lệ với $$(V_{\text{hd}})^2$$.
 
-![Hình 41: Phân tích lực nâng F và lực cản Q trên cánh bumerang theo vận tốc hiệu dụng V hiệu dụng](public/kvant/1972-10/figures/scan-0036.jpg)
+![Hình 41: Phân tích lực nâng F và lực cản Q trên cánh bumerang theo vận tốc hiệu dụng V hiệu dụng](/public/kvant/1972-10/figures/scan-0036.jpg)
 
 Mỗi điểm của cánh bumerang đều tham gia vào chuyển động tịnh tiến. Còn vận tốc đối với không khí thay đổi từ điểm này sang điểm khác vì bumerang quay. Với vận tốc góc $$\omega$$ và khoảng cách tới trục quay $$r$$ (trục đi qua khối tâm bumerang), vận tốc dài là $$u = \omega r$$. Với mỗi điểm của cánh có thể cộng $$\mathbf{v}$$ và $$\mathbf{u}$$ để tìm vận tốc tổng $$\mathbf{V}$$. Thành phần vuông góc với cánh bumerang của nó là $$\mathbf{V}_{\text{hd}}$$ (hình 7). Tất nhiên độ lớn $$V_{\text{hd}}$$ của mỗi điểm cánh thay đổi liên tục trong quá trình quay. Rõ ràng đóng góp của mỗi điểm cánh bumerang vào lực nâng và lực cản tại mỗi thời điểm quay tỉ lệ với $$(V_{\text{hd}})^2$$.
 
-![Hình 42: Hình vẽ tổng hợp vận tốc tịnh tiến v và vận tốc quay u cho thấy thành phần vuông góc V hiệu dụng](public/kvant/1972-10/figures/scan-0036.jpg)
+![Hình 42: Hình vẽ tổng hợp vận tốc tịnh tiến v và vận tốc quay u cho thấy thành phần vuông góc V hiệu dụng](/public/kvant/1972-10/figures/scan-0036.jpg)
 
 Như vậy, tác dụng lên mỗi cánh bumerang có một lực nâng trung bình $$\mathbf{F}$$ (các lực $$\mathbf{F}_1$$ và $$\mathbf{F}_2$$ lần lượt trên mỗi cánh), mômen trung bình $$\mathbf{M}_1$$ của lực này đối với trục nằm ngang song song với vận tốc bumerang làm bumerang lệch sang trái, và mômen $$\mathbf{M}_2$$ đối với trục vuông góc với vận tốc $$\mathbf{V}$$ làm bumerang «nằm xuống» (hình 8). Ngoài ra, bumerang còn chịu lực cản trung bình $$\mathbf{Q}$$ làm giảm vận tốc tịnh tiến của bumerang, và mômen trung bình $$\mathbf{M}_Q$$ của lực này làm chậm tốc độ quay $$\omega$$. Hóa ra không đại lượng nào trong số đó, ngoại trừ $$\mathbf{M}_2$$, phụ thuộc vào độ lệch tâm, còn $$\mathbf{M}_2$$ tỉ lệ nghiêm ngặt với độ lớn của độ lệch tâm.
 
-![Hình 43: Hai lực nâng trung bình F1, F2 và hai mômen lực M1, M2 tác dụng lên hai cánh bumerang](public/kvant/1972-10/figures/scan-0036.jpg)
+![Hình 43: Hai lực nâng trung bình F1, F2 và hai mômen lực M1, M2 tác dụng lên hai cánh bumerang](/public/kvant/1972-10/figures/scan-0036.jpg)
 
 Các lực và mômen tác dụng lên bumerang nói chung thu được bằng cách cộng các đại lượng của từng cánh. Các đóng góp vào $$\mathbf{M}_2$$ từ các cánh khác nhau của bumerang có thể triệt tiêu nhau một phần hoặc hoàn toàn.
 
@@ -1077,7 +1077,7 @@ $$\Omega = M / I\omega.$$
 
 > (*) Xem «Kvant» № 1, 1971, «Chuyển động quay của vật rắn».
 
-![Hình 44: Sơ đồ con quay hồi chuyển quay với vận tốc góc ω chịu mômen M sinh ra tuế sai Ω](public/kvant/1972-10/figures/scan-0037.jpg)
+![Hình 44: Sơ đồ con quay hồi chuyển quay với vận tốc góc ω chịu mômen M sinh ra tuế sai Ω](/public/kvant/1972-10/figures/scan-0037.jpg)
 
 Đối với bumerang, mômen $$M$$ tỉ lệ với $$\omega V$$, nên tốc độ tuế sai $$\Omega$$ phải tỉ lệ với:
 
@@ -1097,11 +1097,11 @@ Về nguyên tắc, chúng ta đã có đủ mọi thứ để lập phương tr
 
 Làm thế nào để so sánh đường bay tính toán với quỹ đạo thực tế của bumerang? Để khách quan, cần ghi lại vị trí của bumerang trong suốt chuyến bay. Có thể làm điều đó nhờ hai máy ảnh. Để cố định các dữ liệu ban đầu cần một máy ném chuyên dụng. Dĩ nhiên tôi không có điều kiện thực hiện các thí nghiệm như vậy, nhưng tôi đã xoay xở chụp lại được bằng máy ảnh một hình chiếu của quỹ đạo bay bumerang. Ở đầu cánh chiếc bumerang thực nghiệm của tôi có gắn một bóng đèn điện tí hon được cấp điện từ hai viên pin nhỏ 1,5 V đặt trong lỗ khoét ở phần giữa bumerang (xem ảnh trên hình 10). Nhờ vậy trong khi bay bumerang mang theo nguồn sáng đủ mạnh để có thể chụp vào ban đêm. Một trong các quỹ đạo thu được như vậy trình bày trên hình 11. Để so sánh, trên hình 12 là quỹ đạo tính toán theo lý thuyết.
 
-![Hình 45: Ảnh chụp chiếc bumerang thực nghiệm có gắn bóng đèn điện nhỏ ở đầu cánh và hai pin ở giữa](public/kvant/1972-10/figures/scan-0037.jpg)
+![Hình 45: Ảnh chụp chiếc bumerang thực nghiệm có gắn bóng đèn điện nhỏ ở đầu cánh và hai pin ở giữa](/public/kvant/1972-10/figures/scan-0037.jpg)
 
-![Hình 46: Ảnh chụp ban đêm quỹ đạo bay thực tế của chiếc bumerang thực nghiệm](public/kvant/1972-10/figures/scan-0038.jpg)
+![Hình 46: Ảnh chụp ban đêm quỹ đạo bay thực tế của chiếc bumerang thực nghiệm](/public/kvant/1972-10/figures/scan-0038.jpg)
 
-![Hình 47: Quỹ đạo bay tính toán theo lý thuyết để đối chiếu với ảnh thực nghiệm](public/kvant/1972-10/figures/scan-0038.jpg)
+![Hình 47: Quỹ đạo bay tính toán theo lý thuyết để đối chiếu với ảnh thực nghiệm](/public/kvant/1972-10/figures/scan-0038.jpg)
 
 Vì máy ảnh đặt không xa, phần quỹ đạo mà bumerang bay rất gần ống kính trông trên ảnh phóng to hơn. Khi tính quỹ đạo lý thuyết tương ứng đã tính đến hiệu ứng phối cảnh. Bạn đọc có thể tự đánh giá xem sự phù hợp giữa lý thuyết và thực nghiệm có thỏa đáng hay không. Dù sao đi nữa, hình dạng tổng quát và các đặc điểm chính của quỹ đạo bumerang đã được lý thuyết này tái hiện khá tốt.
 
@@ -1146,7 +1146,7 @@ lập từ các số tự nhiên, đều tìm được vô hạn số hạng mà
 
 *G. Noten*
 
-![Hình 1: Hình chóp cụt đều với điểm K là trung điểm cạnh AB ở đáy trên và điểm L là trung điểm cạnh CD ở đáy dưới](public/kvant/1972-10/figures/scan-0039.jpg)
+![Hình 1: Hình chóp cụt đều với điểm K là trung điểm cạnh AB ở đáy trên và điểm L là trung điểm cạnh CD ở đáy dưới](/public/kvant/1972-10/figures/scan-0039.jpg)
 
 **M169.** Cho $$k < n$$ là các số tự nhiên. Hãy sắp xếp các số $$1, 2, 3, \dots, n^2$$ vào bảng $$n \times n$$ sao cho trong mỗi hàng các số xếp theo thứ tự tăng dần, đồng thời tổng các số ở cột thứ $$k$$ là: a) nhỏ nhất; b) lớn nhất.
 
@@ -1156,7 +1156,7 @@ lập từ các số tự nhiên, đều tìm được vô hạn số hạng mà
 
 b) Hãy chứng minh mệnh đề tổng quát hơn: nếu điểm $$O$$ nằm bên trong tam giác $$ABC$$ sao cho $$\angle BOC - \angle BAO = 90^\circ$$, $$M$$ và $$N$$ là chân các đường vuông góc hạ từ điểm $$O$$ xuống các cạnh $$AB$$ và $$AC$$, $$P$$ là giao điểm của các đường thẳng $$BO$$ và $$MN$$, thì $$\angle BPC = 90^\circ$$ (hình 2).
 
-![Hình 2: Tam giác ABC với điểm O bên trong, chân đường vuông góc M trên AB và N trên AC, giao điểm P của BO và MN](public/kvant/1972-10/figures/scan-0040.jpg)
+![Hình 2: Tam giác ABC với điểm O bên trong, chân đường vuông góc M trên AB và N trên AC, giao điểm P của BO và MN](/public/kvant/1972-10/figures/scan-0040.jpg)
 
 **F180.** Trong một bình hình lập phương kín có cạnh $$1\text{ cm}$$ chứa $$n$$ phân tử khí. Thành bình có tính chất sao cho mỗi phân tử khí khi chạm vào thành sẽ lưu lại trên đó $$10^{-2}\text{ s}$$. Hãy ước lượng có bao nhiêu phân tử khí đang nằm trên các thành bình. Bình đặt ở nhiệt độ phòng.
 
@@ -1168,7 +1168,7 @@ b) Hãy chứng minh mệnh đề tổng quát hơn: nếu điểm $$O$$ nằm b
 
 *Yu. A. Dreyzin*
 
-![Hình 3: Quả cầu kim loại đặt trong điện trường đều E hướng thẳng đứng lên trên, với cực A và điểm B tạo góc alpha so với phương điện trường](public/kvant/1972-10/figures/scan-0040.jpg)
+![Hình 3: Quả cầu kim loại đặt trong điện trường đều E hướng thẳng đứng lên trên, với cực A và điểm B tạo góc alpha so với phương điện trường](/public/kvant/1972-10/figures/scan-0040.jpg)
 
 **F183.** Một vệ tinh chuyển động quanh Trái Đất theo quỹ đạo gần tròn với vận tốc $$v$$. Sự thay đổi quỹ đạo của nó liên quan đến việc có lực ma sát $$F = A \cdot v^\alpha$$ từ phía các vi hạt tác dụng lên vệ tinh, trong đó $$A$$ và $$\alpha$$ là các hằng số. Hãy tìm $$\alpha$$ nếu biết rằng bán kính quỹ đạo của vệ tinh thay đổi rất chậm.
 
@@ -1190,7 +1190,7 @@ Gọi $$S$$ là diện tích của đa giác đã cho, $$p$$ là nửa chu vi c�
 $$r_1 + r_2 + \dots + r_n = \frac{S_1}{p_1} + \frac{S_2}{p_2} + \dots + \frac{S_n}{p_n} > \frac{S_1}{p} + \frac{S_2}{p} + \dots + \frac{S_n}{p} = \frac{S}{p} = r.$$
 Đẳng thức cuối cùng được minh họa bằng hình 1.
 
-![Hình 4: Đa giác ngoại tiếp đường tròn bán kính r được chia thành các tam giác nối từ tâm đường tròn tới các đỉnh](public/kvant/1972-10/figures/scan-0041.jpg)
+![Hình 4: Đa giác ngoại tiếp đường tròn bán kính r được chia thành các tam giác nối từ tâm đường tròn tới các đỉnh](/public/kvant/1972-10/figures/scan-0041.jpg)
 
 ### M127
 
@@ -1230,7 +1230,7 @@ Như vậy thu được rằng số $$m_{k-1}$$ không đặc biệt. Mâu thu�
 
 Giả sử trung tuyến $$BK$$ của tam giác $$ABC$$ bị đường tròn nội tiếp chia thành các đoạn bằng nhau $$BM = MN = NK = x$$, $$AB = c$$, $$BC = a$$, $$CA = b$$ và $$T$$ là tiếp điểm của đường tròn nội tiếp với cạnh $$BC$$ (hình 2).
 
-![Hình 5: Tam giác ABC với trung tuyến BK bị đường tròn nội tiếp cắt tại M, N và tiếp xúc với cạnh BC tại T](public/kvant/1972-10/figures/scan-0042.jpg)
+![Hình 5: Tam giác ABC với trung tuyến BK bị đường tròn nội tiếp cắt tại M, N và tiếp xúc với cạnh BC tại T](/public/kvant/1972-10/figures/scan-0042.jpg)
 
 Ta cần hai hệ thức sau đây, đúng với mọi tam giác $$ABC$$:
 $$a + c - b = 2BT,$$
@@ -1263,7 +1263,7 @@ Gọi vận tốc của quả cầu tại thời điểm va chạm vào tấm th
 
 Ta phân tích vận tốc quả cầu thành hai thành phần — dọc theo dây và vuông góc với dây. Thành phần thứ nhất gây biến dạng sợi dây và không ảnh hưởng đến độ cao cực đại mà quả cầu lên tới. Do đó để tính độ cao cực đại của quả cầu, có thể coi rằng sau khi va chạm vào tấm thép, nó chuyển động với vận tốc $$v_1 = v \cos 2\alpha$$ vuông góc với sợi dây. Năng lượng của quả cầu ngay sau va chạm bằng $$\frac{mv_1^2}{2}$$, khi lên đến độ cao $$h$$ nó trở thành $$mgh$$. (Một phần động năng toàn phần của quả cầu $$W = \frac{mv^2}{2} = \frac{mv_1^2}{2} + \frac{mv_2^2}{2}$$ sau va chạm sẽ chuyển thành năng lượng dao động của quả cầu dọc theo dây hoặc cuối cùng chuyển thành nhiệt. Độ lớn của phần hao hụt này bằng $$\frac{mv_2^2}{2}$$.)
 
-![Hình 6: Quả cầu treo trên dây dài l rơi từ vị trí nằm ngang và va chạm đàn hồi vào tấm thép khi dây hợp góc alpha với phương thẳng đứng](public/kvant/1972-10/figures/scan-0043.jpg)
+![Hình 6: Quả cầu treo trên dây dài l rơi từ vị trí nằm ngang và va chạm đàn hồi vào tấm thép khi dây hợp góc alpha với phương thẳng đứng](/public/kvant/1972-10/figures/scan-0043.jpg)
 
 Theo định luật bảo toàn năng lượng:
 $$\frac{mv_1^2}{2} = mgh \quad \text{hay} \quad \frac{v^2 \cos^2 2\alpha}{2} = gh.$$
@@ -1293,7 +1293,7 @@ $$\frac{kL^2}{2} = \frac{Mv^2}{2}. \quad \text{Suy ra} \quad k = \frac{Mv^2}{L^2
 Thay biểu thức của $$k$$ vào công thức (1), ta thu được:
 $$T_{\max} = m \frac{v^2}{L} = mg \frac{v^2}{Lg} \approx 1{,}5\, mg.$$
 
-![Hình 7: Đồ thị lực hãm F = kx theo độ giãn x từ 0 đến L và diện tích tam giác dưới đồ thị](public/kvant/1972-10/figures/scan-0044.jpg)
+![Hình 7: Đồ thị lực hãm F = kx theo độ giãn x từ 0 đến L và diện tích tam giác dưới đồ thị](/public/kvant/1972-10/figures/scan-0044.jpg)
 
 Từ phía ghế và dây đai tác dụng lên phi công hai lực vuông góc với nhau: phản lực pháp tuyến $$N$$ của ghế và lực căng $$T$$ của dây đai. Hợp lực của hai lực này có độ lớn bằng trọng lượng $$P$$ của phi công (trọng lượng là lực mà phi công tác dụng lên ghế và dây đai):
 $$R = \sqrt{T_{\max}^2 + (mg)^2} \approx 1{,}8\, mg.$$
@@ -1303,7 +1303,7 @@ $$R = \sqrt{T_{\max}^2 + (mg)^2} \approx 1{,}8\, mg.$$
 
 *Hệ số ma sát giữa thanh và sàn phải bằng bao nhiêu để thanh có thể đứng như trong hình 5? Chiều dài sợi dây giữ thanh bằng chiều dài thanh.*
 
-![Hình 8: Thanh tựa lên sàn tại điểm C và được giữ bởi sợi dây dài l hợp góc alpha = 60 độ với phương thẳng đứng cùng các lực tác dụng](public/kvant/1972-10/figures/scan-0044.jpg)
+![Hình 8: Thanh tựa lên sàn tại điểm C và được giữ bởi sợi dây dài l hợp góc alpha = 60 độ với phương thẳng đứng cùng các lực tác dụng](/public/kvant/1972-10/figures/scan-0044.jpg)
 
 Vì thanh ở trạng thái cân bằng, tổng hình chiếu của tất cả các lực tác dụng lên nó theo phương thẳng đứng và phương nằm ngang phải bằng không. Các lực tác dụng lên thanh được chỉ ra trên hình 5. Nghĩa là,
 $$F_{\text{ms}} - T \sin \alpha = 0,$$
@@ -1335,7 +1335,7 @@ Nhưng nội năng của khí tỉ lệ với nhiệt độ tuyệt đối của
 
 Rõ ràng đáp số của chúng ta chỉ đúng trong trường hợp $$V_{1 \to 2} = \text{const}$$.
 
-![Hình 9: Đồ thị hai quá trình 1-2 và 2-3 trên mặt phẳng tọa độ VT với T1 = T3](public/kvant/1972-10/figures/scan-0045.jpg)
+![Hình 9: Đồ thị hai quá trình 1-2 và 2-3 trên mặt phẳng tọa độ VT với T1 = T3](/public/kvant/1972-10/figures/scan-0045.jpg)
 
 ### F146
 
@@ -1344,13 +1344,13 @@ Rõ ràng đáp số của chúng ta chỉ đúng trong trường hợp $$V_{1 \
 Một trong những sơ đồ đơn giản nhất là mắc nối tiếp điện trở tải $$R$$, điện trở $$R_1$$ và nguồn điện (hình 7). Trong trường hợp này, nếu điện trở tải bằng $$50\ \Omega$$, thì để điện áp trên tải bằng $$20\text{ V}$$ (tức là bằng $$1/5$$ suất điện động nguồn $$E$$), tổng điện trở trong của nguồn và điện trở $$R_1$$ phải bằng $$200\ \Omega$$. Nhưng trong trường hợp đó khi điện trở tải là $$100\ \Omega$$ thì điện áp trên nó sẽ bằng
 $$U = E \frac{R}{R_1 + R + r} = \frac{100}{3}\text{ V} \approx 33{,}3\text{ V}.$$
 
-![Hình 10: Sơ đồ mạch điện đơn giản gồm nguồn E có điện trở trong r mắc nối tiếp với R1 và tải R](public/kvant/1972-10/figures/scan-0045.jpg)
+![Hình 10: Sơ đồ mạch điện đơn giản gồm nguồn E có điện trở trong r mắc nối tiếp với R1 và tải R](/public/kvant/1972-10/figures/scan-0045.jpg)
 
 Do đó, với cách mắc tải vào nguồn như vậy, độ biến thiên điện áp trên tải lớn hơn rất nhiều so với $$2\%$$.
 
 Một sơ đồ khác là sơ đồ «bộ chia điện áp» (hình 8). Rõ ràng khi điện trở $$R_2$$ nhỏ so với điện trở tải thì điện trở tương đương của đoạn mạch đóng khung trên hình thay đổi rất ít khi điện trở tải thay đổi. Điện áp trên tải cũng thay đổi ít theo.
 
-![Hình 11: Sơ đồ bộ chia điện áp gồm nguồn E, điện trở trong r, điện trở R1 và đoạn mạch song song gồm R2 và tải R](public/kvant/1972-10/figures/scan-0046.jpg)
+![Hình 11: Sơ đồ bộ chia điện áp gồm nguồn E, điện trở trong r, điện trở R1 và đoạn mạch song song gồm R2 và tải R](/public/kvant/1972-10/figures/scan-0046.jpg)
 
 Ta tính các thông số của «bộ chia». Điện áp trên tải bằng
 $$U = I R_2',$$
@@ -1367,7 +1367,7 @@ $$R_2 = 5{,}5\ \Omega.$$
 Bây giờ thay giá trị $$R_2$$ này vào một phương trình bất kỳ của hệ, ta tìm được
 $$R_1 \approx 17{,}8\ \Omega.$$
 
-![Hình 12: Đồ thị sự phụ thuộc của điện trở tương đương R2R trên R2 cộng R theo điện trở tải R](public/kvant/1972-10/figures/scan-0046.jpg)
+![Hình 12: Đồ thị sự phụ thuộc của điện trở tương đương R2R trên R2 cộng R theo điện trở tải R](/public/kvant/1972-10/figures/scan-0046.jpg)
 
 ### F147
 
@@ -1436,7 +1436,7 @@ và
 $$\frac{\frac{1}{2} + \frac{1}{3}}{1 - \frac{1}{2} \cdot \frac{1}{3}} = 1.$$
 Học sinh thường kết thúc lời giải bài toán ở đây, và đó là một sai lầm nghiêm trọng.
 
-![Hình 13: Tam giác vuông ABC có cạnh AC chia thành ba phần bằng nhau bởi các điểm M và K, với các góc alpha, beta, gamma tại đỉnh B](public/kvant/1972-10/figures/scan-0049.jpg)
+![Hình 13: Tam giác vuông ABC có cạnh AC chia thành ba phần bằng nhau bởi các điểm M và K, với các góc alpha, beta, gamma tại đỉnh B](/public/kvant/1972-10/figures/scan-0049.jpg)
 
 Bắt đầu đảo ngược các phép biến đổi, ta nhận thấy rằng từ tính đúng đắn của đẳng thức (2) không suy ra đẳng thức (1a), mà suy ra hệ thức
 $$\beta + \gamma = 45^\circ + 180^\circ \cdot n,$$
@@ -1476,7 +1476,7 @@ $$BC = 2R \cdot \sin \beta;$$
 $$AB = 2R \cdot \sin \varphi;$$
 $$CM = 2R \cdot \sin[\pi - (\alpha + \beta + \varphi)] = 2R \cdot \sin(\alpha + \beta + \varphi).$$
 
-![Hình 14: Tứ giác ABCM nội tiếp đường tròn với hai đường chéo AC, BM và các góc phi, beta, alpha](public/kvant/1972-10/figures/scan-0050.jpg)
+![Hình 14: Tứ giác ABCM nội tiếp đường tròn với hai đường chéo AC, BM và các góc phi, beta, alpha](/public/kvant/1972-10/figures/scan-0050.jpg)
 
 Thay các biểu thức này vào đẳng thức (5) và rút gọn cho $$4R^2 \ne 0$$, ta có:
 $$\sin(\varphi + \beta) \cdot \sin(\alpha + \varphi) = \sin \alpha \cdot \sin \beta + \sin \varphi \cdot \sin(\alpha + \beta + \varphi).$$
@@ -1568,7 +1568,7 @@ giải ra ta thu được $$x = \frac{R(\sqrt{19} - 2)}{10}$$.
 
 **Đáp số:** $$\frac{R(\sqrt{19} - 2)}{5}$$.
 
-![Hình 15: Hình vuông ABCK nội tiếp trong hình viên phân có cung EF bằng 120 độ, tâm O và đường vuông góc OP với EF](public/kvant/1972-10/figures/scan-0052.jpg)
+![Hình 15: Hình vuông ABCK nội tiếp trong hình viên phân có cung EF bằng 120 độ, tâm O và đường vuông góc OP với EF](/public/kvant/1972-10/figures/scan-0052.jpg)
 
 Nhiều học sinh mắc sai lầm không chỉ khi giải bài tập mà còn khi trình bày các vấn đề lý thuyết. Ví dụ, đây là cách các em chứng minh đẳng thức quen thuộc:
 $$\log_a\left(\frac{x}{y}\right) = \log_a x - \log_a y$$
@@ -1618,7 +1618,7 @@ Ta xét kỹ công thức rất quen thuộc này. Nếu góc $$\alpha < \frac{\
 
 Lấy trường hợp đơn giản khi lực $$\mathbf{F}$$ song song với vectơ độ dời của vật. Trong trường hợp này vật chuyển động với gia tốc $$\mathbf{a} = \frac{\mathbf{F}}{m}$$, có hướng trùng với hướng của vectơ lực. Nếu hướng của vectơ lực trùng với hướng độ dời của vật, thì vận tốc của vật tăng lên, còn lực $$\mathbf{F}$$ thực hiện công dương. Nếu vectơ lực hướng ngược lại vectơ độ dời của vật, thì gia tốc của vật hướng ngược với vectơ vận tốc và độ lớn vận tốc của vật giảm đi. Nhưng công của lực trong trường hợp này, như suy ra từ công thức (1), là âm ($$\alpha > \frac{\pi}{2}$$ và $$\cos \alpha < 0$$). Do đó, công âm là công của lực cản trở chuyển động của vật, làm giảm vận tốc của nó.
 
-![Hình 16: Vật dịch chuyển với vectơ độ dời s dưới tác dụng của lực không đổi F hợp góc alpha](public/kvant/1972-10/figures/scan-0053.jpg)
+![Hình 16: Vật dịch chuyển với vectơ độ dời s dưới tác dụng của lực không đổi F hợp góc alpha](/public/kvant/1972-10/figures/scan-0053.jpg)
 
 Tích $$F \cdot \cos \alpha$$ là độ lớn hình chiếu của vectơ lực lên trục song song với vectơ độ dời của vật (hình 1). Vì thế có thể nói rằng công của lực $$\mathbf{F}$$ bằng tích độ lớn vectơ độ dời của vật với hình chiếu của vectơ lực $$\mathbf{F}$$ lên trục song song với vectơ độ dời.
 
@@ -1643,11 +1643,11 @@ $$A = F \cdot \text{hc}\,\mathbf{s}_1 + F \cdot \text{hc}\,\mathbf{s}_2 + \dots$
 Nhưng tổng hình chiếu của các vectơ $$\mathbf{s}_1, \mathbf{s}_2, \dots$$ lên bất kỳ trục nào cũng bằng hình chiếu lên trục đó của vectơ $$\mathbf{s}$$. Do đó,
 $$A = F \cdot \text{hc}\,\mathbf{s}.$$
 
-![Hình 17: Hình chiếu của vectơ độ dời s lên phương của vectơ lực F hợp góc alpha](public/kvant/1972-10/figures/scan-0054.jpg)
+![Hình 17: Hình chiếu của vectơ độ dời s lên phương của vectơ lực F hợp góc alpha](/public/kvant/1972-10/figures/scan-0054.jpg)
 
 Bây giờ ta có thể rút ra kết luận: nếu vật chuyển động sao cho độ dời toàn phần của nó bằng không (vật quay trở về đúng điểm xuất phát) và trong suốt thời gian chuyển động có lực không đổi $$\mathbf{F}$$ tác dụng lên vật, thì công của lực bằng không.
 
-![Hình 18: Vật chuyển động từ điểm A đến điểm B theo quỹ đạo cong dưới tác dụng của lực không đổi F](public/kvant/1972-10/figures/scan-0054.jpg)
+![Hình 18: Vật chuyển động từ điểm A đến điểm B theo quỹ đạo cong dưới tác dụng của lực không đổi F](/public/kvant/1972-10/figures/scan-0054.jpg)
 
 **Bài toán 1.** *Chứng minh rằng công của một lực không đổi không phụ thuộc vào quỹ đạo chuyển động của vật.*
 
@@ -1663,7 +1663,7 @@ Trong thực tế có một trường hợp quan trọng là khi vật chuyển 
 $$A_i \approx F_i \cdot \Delta x_i,$$
 tức là bằng diện tích hình chữ nhật có các cạnh $$F_i$$ và $$\Delta x_i$$. Công trên toàn bộ quãng đường hiển nhiên bằng tổng diện tích các hình chữ nhật như vậy. Vì khi giảm nhỏ các đoạn $$\Delta x_i$$, tổng diện tích tất cả các hình chữ nhật được gạch chéo sẽ tiến tới diện tích hình giới hạn bởi đồ thị lực và trục hoành, nên rõ ràng công của lực trong trường hợp này bằng diện tích hình dưới đồ thị sự phụ thuộc của lực vào tọa độ. Nếu đồ thị này nằm dưới trục $$X$$, lực $$\mathbf{F}$$ âm. Điều đó có nghĩa là vectơ lực hướng ngược lại vectơ độ dời của vật. Công của lực này cũng âm. Nghĩa là khi tính công, diện tích hình «ở phía trên đồ thị lực» giờ đây cần lấy dấu trừ. Tương tự, cũng phải coi công là âm nếu đồ thị lực nằm trên trục $$X$$, nhưng độ biến thiên tọa độ của vật lại âm.
 
-![Hình 19: Đồ thị lực biến thiên F theo tọa độ x được chia thành các dải hẹp chiều rộng Delta x i](public/kvant/1972-10/figures/scan-0055.jpg)
+![Hình 19: Đồ thị lực biến thiên F theo tọa độ x được chia thành các dải hẹp chiều rộng Delta x i](/public/kvant/1972-10/figures/scan-0055.jpg)
 
 Như vậy, chúng ta đã biết cách tìm công của lực biến thiên. Hãy tìm theo cách đó công của lực đàn hồi của lò xo.
 
@@ -1674,9 +1674,9 @@ Như vậy, chúng ta đã biết cách tìm công của lực biến thiên. H�
 Ta vẽ đồ thị sự phụ thuộc của lực đàn hồi của lò xo vào vị trí của vật (tọa độ $$x$$ của nó) trong hệ tọa độ có gốc trùng với vị trí của vật lúc lò xo không biến dạng, còn chiều trục $$OX$$ trùng với chiều chuyển động của vật sau khi đốt sợi chỉ (hình 6). Lực đàn hồi của lò xo tỉ lệ với độ biến dạng của lò xo:
 $$F = -kx.$$
 
-![Hình 20: Lò xo bị nén đặt giữa vật và giá đỡ trên mặt phẳng nhẵn](public/kvant/1972-10/figures/scan-0055.jpg)
+![Hình 20: Lò xo bị nén đặt giữa vật và giá đỡ trên mặt phẳng nhẵn](/public/kvant/1972-10/figures/scan-0055.jpg)
 
-![Hình 21: Đồ thị lực đàn hồi F = -kx theo tọa độ x từ âm Delta l đến Delta l 1](public/kvant/1972-10/figures/scan-0055.jpg)
+![Hình 21: Đồ thị lực đàn hồi F = -kx theo tọa độ x từ âm Delta l đến Delta l 1](/public/kvant/1972-10/figures/scan-0055.jpg)
 
 Khi tọa độ vật âm thì lực dương và ngược lại.
 
@@ -1717,7 +1717,7 @@ Bây giờ ta xét một trường hợp khác. Giả sử ta có hai vật $$M_
 $$A = F \cdot s$$
 (để đơn giản, ta coi lực $$F$$ là không đổi).
 
-![Hình 22: Hai vật M1 và M2 hút nhau, trong đó M2 cố định và M1 dịch chuyển từ B đến A dưới tác dụng của lực F](public/kvant/1972-10/figures/scan-0057.jpg)
+![Hình 22: Hai vật M1 và M2 hút nhau, trong đó M2 cố định và M1 dịch chuyển từ B đến A dưới tác dụng của lực F](/public/kvant/1972-10/figures/scan-0057.jpg)
 
 Nhưng vật $$M_1$$ ban đầu không có dự trữ động năng mà vẫn thực hiện được công nhờ tương tác với vật $$M_2$$. Vì vậy người ta nói rằng vật $$M_1$$ sở hữu năng lượng được xác định bởi vị trí tương đối của hai vật $$M_1$$ và $$M_2$$. Năng lượng đó gọi là thế năng. Nếu động năng thuộc về một vật cụ thể, thì thế năng không thể gắn cho một vật riêng lẻ được nữa. Thế năng thuộc về hệ vật. Tuy nhiên, trong thực tế, khi độ dịch chuyển và độ biến thiên động năng của một trong hai vật rất nhỏ so với sự thay đổi chuyển động của vật kia, người ta vẫn nói thế năng thuộc về một vật — vật có độ dịch chuyển lớn hơn. Ví dụ, người ta nói về thế năng của một vật tương tác với Trái Đất, thay vì nói về thế năng của hệ vật — Trái Đất.
 
@@ -1746,7 +1746,7 @@ $$mg\frac{l}{4} = \frac{mv^2}{2}.$$
 Từ đó
 $$v = \sqrt{\frac{gl}{2}}.$$
 
-![Hình 23: Sợi dây dài l vắt qua ròng rọc có khối tâm ban đầu ở cách ròng rọc l/4 và khi rời ròng rọc ở cách l/2](public/kvant/1972-10/figures/scan-0058.jpg)
+![Hình 23: Sợi dây dài l vắt qua ròng rọc có khối tâm ban đầu ở cách ròng rọc l/4 và khi rời ròng rọc ở cách l/2](/public/kvant/1972-10/figures/scan-0058.jpg)
 
 **Bài toán 5.** *Lực $$F$$ nâng một vật khối lượng $$m$$ lên độ cao $$H$$. Lực đó thực hiện công bằng bao nhiêu? Thế năng của vật thay đổi như thế nào?*
 
@@ -1801,11 +1801,11 @@ $$r = R \frac{1}{1 + \frac{mv^2 R}{4q^2}}.$$
 3. Hai lưới song song được nối với bộ pin có suất điện động $$E = 10\text{ V}$$, như trên hình 2. Từ bên trái, dưới góc $$45^\circ$$ so với các lưới, một chùm electron song song có năng lượng ban đầu $$U_0 = 10\text{ eV}$$ bay tới. Chùm tia sẽ bị lệch một góc $$\alpha$$ bằng bao nhiêu sau khi đi qua các lưới?
 4. Hai thấu kính hội tụ có cùng tiêu cự $$F$$ được đặt cách nhau một khoảng $$F/2$$ (hình 3). Nhờ hệ này thu được hai ảnh của Mặt Trời — một ảnh tạo bởi các tia sau khi khúc xạ qua thấu kính thứ nhất không đi qua thấu kính thứ hai, còn ảnh kia tạo bởi các tia đi qua liên tiếp cả hai thấu kính. Với tỉ số đường kính hai thấu kính bằng bao nhiêu thì độ rọi của hai ảnh sẽ bằng nhau?
 
-![Hình 24: Giản đồ VT biểu diễn chu trình kín 1-2-3 của khí nitơ với T1 = 300 K, T2 = 400 K, V1 = 10 lít, V2 = 20 lít](public/kvant/1972-10/figures/scan-0060.jpg)
+![Hình 24: Giản đồ VT biểu diễn chu trình kín 1-2-3 của khí nitơ với T1 = 300 K, T2 = 400 K, V1 = 10 lít, V2 = 20 lít](/public/kvant/1972-10/figures/scan-0060.jpg)
 
-![Hình 25: Hai lưới song song nối với nguồn điện E và chùm electron tới dưới góc 45 độ rồi lệch góc alpha](public/kvant/1972-10/figures/scan-0060.jpg)
+![Hình 25: Hai lưới song song nối với nguồn điện E và chùm electron tới dưới góc 45 độ rồi lệch góc alpha](/public/kvant/1972-10/figures/scan-0060.jpg)
 
-![Hình 26: Hệ hai thấu kính hội tụ cùng tiêu cự F đặt cách nhau khoảng F/2](public/kvant/1972-10/figures/scan-0060.jpg)
+![Hình 26: Hệ hai thấu kính hội tụ cùng tiêu cự F đặt cách nhau khoảng F/2](/public/kvant/1972-10/figures/scan-0060.jpg)
 
 ### Đề 2
 
@@ -1817,11 +1817,11 @@ $$r = R \frac{1}{1 + \frac{mv^2 R}{4q^2}}.$$
 3. Trong sơ đồ mạch vẽ trên hình 5, vị trí con chạy «A» được chọn sao cho dòng điện $$I_2 = 0$$. Khi đó dòng điện $$I_1$$ bằng bao nhiêu?
 4. Trong một màn khói gồm các hạt không trong suốt bán kính $$r_1 = 5\ \mu\text{m}$$ với hàm lượng chất $$\gamma = 0{,}04\text{ g}$$ trong một mét khối không khí, tầm nhìn xa bằng $$l_1 = 50\text{ m}$$. Một nguồn tạo màn khói khác tạo ra các hạt bán kính $$r_2 = 10\ \mu\text{m}$$ đã phun bao nhiêu gam chất vào một mét khối không khí nếu tầm nhìn xa giảm xuống còn $$l_2 = 20\text{ m}$$?
 
-![Hình 27: Thanh khối lượng m tựa vào góc tường và sàn, đầu trên buộc dây luồn qua lỗ trên tường và qua ròng rọc treo vật nặng](public/kvant/1972-10/figures/scan-0061.jpg)
+![Hình 27: Thanh khối lượng m tựa vào góc tường và sàn, đầu trên buộc dây luồn qua lỗ trên tường và qua ròng rọc treo vật nặng](/public/kvant/1972-10/figures/scan-0061.jpg)
 
-![Hình 28: Sơ đồ mạch điện gồm các nguồn E1, E2, biến trở con chạy A, các điện trở r2, r3 và hai ampe kế I1, I2](public/kvant/1972-10/figures/scan-0061.jpg)
+![Hình 28: Sơ đồ mạch điện gồm các nguồn E1, E2, biến trở con chạy A, các điện trở r2, r3 và hai ampe kế I1, I2](/public/kvant/1972-10/figures/scan-0061.jpg)
 
-![Hình 29: Ống chữ U kín một đầu chứa thủy ngân dùng làm nhiệt kế ghi nhiệt độ cực đại với các mức H và h](public/kvant/1972-10/figures/scan-0061.jpg)
+![Hình 29: Ống chữ U kín một đầu chứa thủy ngân dùng làm nhiệt kế ghi nhiệt độ cực đại với các mức H và h](/public/kvant/1972-10/figures/scan-0061.jpg)
 
 ### Đề 3
 
@@ -1840,11 +1840,11 @@ $$r = R \frac{1}{1 + \frac{mv^2 R}{4q^2}}.$$
 3. Nguồn điện trong hệ thống thiết bị điện của ô tô hiện đại là một máy phát điện một chiều và một ắc quy mắc song song với nó (hình 8). Suất điện động của ắc quy là $$E_1 = 12\text{ V}$$, suất điện động của máy phát là $$E_2 = 14\text{ V}$$, còn điện trở trong của nó là $$r_2 = 0{,}05\ \Omega$$. Khi dòng điện $$I$$ mà tải tiêu thụ bằng bao nhiêu thì ắc quy bắt đầu phóng điện?
 4. Ở khoảng cách $$l$$ tính từ một màn nhỏ (hình 9) có một nguồn sáng điểm $$S$$. Giữa nguồn sáng và màn người ta đặt một thấu kính hội tụ $$L$$ sao cho nguồn nằm tại tiêu điểm của thấu kính. Hóa ra độ rọi của màn không thay đổi. Có bao nhiêu phần năng lượng ánh sáng bị mất khi đi qua thấu kính? Tiêu cự của thấu kính là $$F = \frac{2}{3} l$$.
 
-![Hình 30: Thanh khối lượng m dài l gắn bản lề dưới sàn, đầu trên buộc dây qua ròng rọc ở độ cao H treo vật nặng p](public/kvant/1972-10/figures/scan-0061.jpg)
+![Hình 30: Thanh khối lượng m dài l gắn bản lề dưới sàn, đầu trên buộc dây qua ròng rọc ở độ cao H treo vật nặng p](/public/kvant/1972-10/figures/scan-0061.jpg)
 
-![Hình 31: Sơ đồ gồm ắc quy E1 có điện trở trong r1 mắc song song với máy phát điện E2 có điện trở trong r2 cấp dòng I cho tải](public/kvant/1972-10/figures/scan-0061.jpg)
+![Hình 31: Sơ đồ gồm ắc quy E1 có điện trở trong r1 mắc song song với máy phát điện E2 có điện trở trong r2 cấp dòng I cho tải](/public/kvant/1972-10/figures/scan-0061.jpg)
 
-![Hình 32: Nguồn sáng điểm S đặt tại tiêu điểm của thấu kính hội tụ L trước màn ảnh nhỏ E](public/kvant/1972-10/figures/scan-0061.jpg)
+![Hình 32: Nguồn sáng điểm S đặt tại tiêu điểm của thấu kính hội tụ L trước màn ảnh nhỏ E](/public/kvant/1972-10/figures/scan-0061.jpg)
 
 ## Đề thi tuyển sinh môn Toán năm 1972 {#bai-13}
 
@@ -2014,7 +2014,7 @@ Hãy phân tích những bài toán chưa đưa vào «Hộp bài tập Kvant».
 
 **Bài toán 3.** Giả sử $$x \ge 27$$. Khi đó, vì $$4^{27}$$ là số chính phương, ta cần tìm $$x_1$$ lớn nhất sao cho đẳng thức $$1 + 4^{973} + 4^{x_1} = n^2$$ thỏa mãn. Có thể viết nó như sau: $$1 + 4^{973} = (n + 2^{x_1})(n - 2^{x_1})$$. Từ đó, vì $$n + 2^{x_1} \le 1 + 4^{973}$$ và $$n - 2^{x_1} \ge 1$$, suy ra $$2 \cdot 2^{x_1} \le 4^{973}$$ và $$x_1 \le 1945$$. Như dễ thấy, giá trị $$x_1$$ này thỏa mãn: $$1 + 4^{973} + 4^{1945} = (1 + 2^{1945})^2$$. Cuối cùng, $$x = x_1 + 27 = 1972$$. (Điều này cũng không có gì lạ, bởi kỳ thi diễn ra đúng vào năm 1972).
 
-![Hình 33: Hình bảy cạnh A1A2A3A4A5A6A7 nội tiếp đường tròn tâm O nằm bên trong đa giác](public/kvant/1972-10/figures/scan-0066.jpg)
+![Hình 33: Hình bảy cạnh A1A2A3A4A5A6A7 nội tiếp đường tròn tâm O nằm bên trong đa giác](/public/kvant/1972-10/figures/scan-0066.jpg)
 
 **Bài toán 5.** Ta cần chứng minh rằng $$\angle A_1 + \angle A_3 + \angle A_5 < 450^\circ$$. Với các góc nội tiếp $$A_1, A_3$$ và $$A_5$$ ta có các đẳng thức sau (*):
 $$\angle A_1 = 180^\circ - \frac{\smile A_2 A_7}{2},$$
@@ -2039,19 +2039,19 @@ từ đó $$x_0 = \sqrt{2}$$, $$y_0 = \frac{\sqrt{2}}{2}$$, $$s_0 = \sqrt{2}$$. 
 $$\frac{1}{x_1} + y_1 < \frac{1}{\sqrt{2}} + \frac{1}{\sqrt{2}} = \sqrt{2},$$
 tức là $$s$$ đối với cặp này nhỏ hơn $$\sqrt{2}$$. Mâu thuẫn thu được chứng tỏ giá trị lớn nhất của $$s$$ bằng $$\sqrt{2}$$ và nó chỉ đạt được khi $$x = \sqrt{2}$$, $$y = \frac{\sqrt{2}}{2}$$.
 
-![Hình 34: Tam giác ABC với điểm O nằm bên trong tạo ra các góc alpha, beta, gamma](public/kvant/1972-10/figures/scan-0066.jpg)
+![Hình 34: Tam giác ABC với điểm O nằm bên trong tạo ra các góc alpha, beta, gamma](/public/kvant/1972-10/figures/scan-0066.jpg)
 
 **Bài toán 6.** Ta tiến hành quy nạp theo số đỉnh. Đối với tam giác (xem hình 2), việc chứng minh khẳng định của bài toán rất đơn giản. Thật vậy, tổng các góc $$\alpha, \beta$$ và $$\gamma$$ bằng $$360^\circ$$, do đó ít nhất hai trong ba góc này là góc tù. Nhưng góc tù không thể là góc kề đáy trong tam giác cân. Vì vậy $$OA = OB = OC$$. Nhiều học sinh sau khi giải bài toán theo cách đó đã lập luận như sau: bây giờ kẻ đường chéo $$A_{n-1} A_1$$ (xem hình 3, *a*) và dùng giả thiết quy nạp ta coi rằng các đoạn $$OA_1, OA_2, \dots, OA_{n-1}$$ bằng nhau. Các em đã bỏ sót trường hợp vẽ ở hình 3, *b*. Có thể hoàn tất chứng minh như sau. Đối với tứ giác khẳng định của bài toán đúng (xem hình 4, *a, b*). Giả sử đa giác có nhiều hơn bốn cạnh. Tìm một tam giác $$A_k A_{k+1} A_{k+2}$$ sao cho điểm $$O$$ không thuộc nó (hình 5). Sau đó kẻ một đường chéo qua đỉnh $$A_{k+1}$$ sao cho điểm $$O$$ không nằm trên đường chéo đó (*). Khi đó từ giả thiết quy nạp suy ra khoảng cách từ điểm $$O$$ đến mọi đỉnh đều bằng độ dài đoạn $$OA_{k+2}$$.
 
 (*) Dĩ nhiên, nếu loại bỏ ngay các tam giác cân suy biến (tam giác có góc $$180^\circ$$), tức là hiểu đề bài theo nghĩa điểm $$O$$ không nằm trên bất kỳ đường chéo nào, thì lập luận có thể đơn giản hơn. Ban giám khảo không coi cách hiểu đề như vậy là sai.
 
-![Hình 35: Hai trường hợp a và b của đường chéo A n-1 A 1 đối với điểm O bên trong đa giác lồi](public/kvant/1972-10/figures/scan-0067.jpg)
+![Hình 35: Hai trường hợp a và b của đường chéo A n-1 A 1 đối với điểm O bên trong đa giác lồi](/public/kvant/1972-10/figures/scan-0067.jpg)
 
-![Hình 36: Hai trường hợp a và b chứng minh cho tứ giác lồi có điểm O nằm bên trong](public/kvant/1972-10/figures/scan-0067.jpg)
+![Hình 36: Hai trường hợp a và b chứng minh cho tứ giác lồi có điểm O nằm bên trong](/public/kvant/1972-10/figures/scan-0067.jpg)
 
-![Hình 37: Đa giác lồi với tam giác A k A k+1 A k+2 không chứa điểm O](public/kvant/1972-10/figures/scan-0068.jpg)
+![Hình 37: Đa giác lồi với tam giác A k A k+1 A k+2 không chứa điểm O](/public/kvant/1972-10/figures/scan-0068.jpg)
 
-![Hình 38: Phân chia mặt phẳng quanh điểm O thành các miền màu hồng, xanh lam và vàng để chứng minh OA1 = OA2](public/kvant/1972-10/figures/scan-0068.jpg)
+![Hình 38: Phân chia mặt phẳng quanh điểm O thành các miền màu hồng, xanh lam và vàng để chứng minh OA1 = OA2](/public/kvant/1972-10/figures/scan-0068.jpg)
 
 Dưới đây là phác thảo một lời giải khác (xem hình 6). Ta chứng minh các đoạn $$OA_1$$ và $$OA_2$$ bằng nhau. (Nếu góc $$A_1 O A_2$$ là góc tù, thì các đoạn $$OA_1$$ và $$OA_2$$ bằng nhau. Do đó ta sẽ coi góc này là góc nhọn.) Nếu trong vùng màu vàng có một đỉnh, thì vì các góc $$A_1 O A_l$$ và $$A_2 O A_l$$ đều là góc tù, nên các đoạn $$OA_1$$ và $$OA_2$$ bằng $$OA_l$$, suy ra $$OA_1 = OA_2$$. Còn nếu trong vùng vàng không có đỉnh nào, thì trong vùng xanh và vùng hồng mỗi vùng đều có đỉnh. Từ đó suy ra các đẳng thức $$OA_1 = OA_m$$, $$OA_2 = OA_k$$ và $$OA_k = OA_m$$ (vì góc $$A_1 O A_2$$ nhọn, góc $$A_k O A_m$$ tù).
 
@@ -2059,7 +2059,7 @@ Dưới đây là phác thảo một lời giải khác (xem hình 6). Ta chứn
 
 **Bài toán 3.** Xét tứ giác có các đỉnh là trọng tâm của các tam giác $$AOB, BOC, COD$$ và $$DOA$$. Rõ ràng nó đồng dạng với tứ giác có các đỉnh là trung điểm các cạnh của tứ giác $$ABCD$$ (xem hình 7, *a*). Bây giờ hạ các đường vuông góc từ các đỉnh $$A, B, C$$ và $$D$$ xuống hai đường chéo (hình 7, *b*). Ta cần chứng minh $$K_1 M_1 \perp K' M'$$ (xem hình 7, *c*). Vì $$KM \parallel K_1 M_1$$, ta sẽ chứng minh $$KM \perp K' M'$$. Hai tứ giác $$KLMN$$ và $$K' L' M' N'$$ là các hình bình hành có các cạnh đôi một vuông góc. Vì vậy chỉ cần chứng minh chúng đồng dạng — từ đó sẽ suy ra các đường chéo của chúng cũng vuông góc, vì khi ấy hình này thu được từ hình kia bằng một phép quay $$90^\circ$$ và một phép vị tự. Hiển nhiên các góc đánh dấu bằng cung đỏ đều bằng nhau. Ký hiệu độ lớn của chúng là $$\alpha$$, còn độ dài hai đường chéo là $$l$$ và $$m$$. Khi đó, dễ thấy $$KL = \frac{l}{2}$$, $$LM = \frac{m}{2}$$, $$K' L' = l \tan \alpha$$, $$L' M' = m \tan \alpha$$, điều này chứng minh sự đồng dạng của hai tứ giác $$KLMN$$ và $$K' L' M' N'$$.
 
-![Hình 39: Ba sơ đồ a, b, c minh họa tứ giác ABCD, trọng tâm các tam giác con và các đường cao kẻ từ các đỉnh](public/kvant/1972-10/figures/scan-0068.jpg)
+![Hình 39: Ba sơ đồ a, b, c minh họa tứ giác ABCD, trọng tâm các tam giác con và các đường cao kẻ từ các đỉnh](/public/kvant/1972-10/figures/scan-0068.jpg)
 
 Ngày 14 tháng 4, lúc $$14^{\text{h}}30$$, các bài làm được nộp xong. Ngày 15 tháng 4, trong khi ban giám khảo chấm bài, các học sinh được nghỉ ngơi tự do. Chỉ có một ngày, nhưng với 560 con người, đó là những bài giảng, là đại lộ Hữu nghị do các em trồng, là buổi tham quan thành phố cùng bao cuộc gặp gỡ và trò chuyện thú vị.
 
@@ -2071,9 +2071,9 @@ Từ 11 đến 14 giờ đã diễn ra trận đấu toán học giữa hai đ�
 
 Vào 16 giờ tại Nhà hát Opera diễn ra lễ bế mạc kỳ thi. Chủ tịch ban giám khảo V. M. Alekseev trao bằng khen và giải thưởng cho những người chiến thắng. Tổng cộng có 238 thí sinh hoàn thành xuất sắc kỳ thi olympic.
 
-![Hình 40: Ảnh hai thành viên ban giám khảo đang chấm bài với chú thích Học sinh ngủ, còn ban giám khảo làm việc](public/kvant/1972-10/figures/scan-0069.jpg)
+![Hình 40: Ảnh hai thành viên ban giám khảo đang chấm bài với chú thích Học sinh ngủ, còn ban giám khảo làm việc](/public/kvant/1972-10/figures/scan-0069.jpg)
 
-![Hình 41: Ảnh phiên họp cuối cùng của ban giám khảo trước bảng đen](public/kvant/1972-10/figures/scan-0069.jpg)
+![Hình 41: Ảnh phiên họp cuối cùng của ban giám khảo trước bảng đen](/public/kvant/1972-10/figures/scan-0069.jpg)
 
 ### Giải nhất
 
@@ -2143,7 +2143,7 @@ Ban tổ chức kỳ thi, ban giám khảo, các nhà khoa học của Đại h�
 
 *V. P. Fedotov · Thông tin · Trang 71–74*
 
-![Hình 42: Tranh minh họa tiêu đề Trận đấu toán học với hai hiệp sĩ đang giao chiến](public/kvant/1972-10/figures/scan-0072.jpg)
+![Hình 42: Tranh minh họa tiêu đề Trận đấu toán học với hai hiệp sĩ đang giao chiến](/public/kvant/1972-10/figures/scan-0072.jpg)
 
 Trong tạp chí «Квант» № 5, ở bản tin về đại hội học sinh các trường chuyên vật lý–toán, chúng tôi đã nhắc tới trận đấu toán học — một hình thức thi đấu đã trở nên phổ biến ở các trường chuyên lý–toán. Trong số này chúng tôi đăng thể lệ của trận đấu toán học và đề bài của trận đấu đã diễn ra tại Kỳ thi Olympic Toán học toàn Liên Xô lần thứ 6 ở Chelyabinsk.
 
@@ -2155,15 +2155,15 @@ Trong 2–5 giờ đầu, các đội ngồi ở những phòng riêng biệt v�
 
 Ở giai đoạn này mỗi đội hoạt động như một thể thống nhất: tất cả các thành viên cùng giải bài, và nếu một bài đã được ai đó giải xong thì những người khác không cần giải nó nữa. Việc phân công giải bài do đội trưởng điều phối. Tuy nhiên về sau đối với mỗi bài toán sẽ chỉ có một người đại diện đội lên trình bày, nên đội trưởng cần phân chia các bài đã giải cho các thành viên trong đội (một người có thể lên trình bày nhiều bài). Ngoài ra, cũng cần có các «chuyên gia» cho những bài chưa giải được, những người nắm rõ mọi khó khăn và điểm tinh tế của bài toán để có thể bác bỏ lời giải sai của đối thủ.
 
-![Hình 43: Tranh minh họa các thí sinh đang leo bậc thang đi giải toán](public/kvant/1972-10/figures/scan-0072.jpg)
+![Hình 43: Tranh minh họa các thí sinh đang leo bậc thang đi giải toán](/public/kvant/1972-10/figures/scan-0072.jpg)
 
-![Hình 44: Tranh minh họa ban giám khảo ngồi quan sát phía trên khán giả cổ vũ](public/kvant/1972-10/figures/scan-0072.jpg)
+![Hình 44: Tranh minh họa ban giám khảo ngồi quan sát phía trên khán giả cổ vũ](/public/kvant/1972-10/figures/scan-0072.jpg)
 
 ### Trận đấu
 
-![Hình 45: Tranh minh họa hai đội đối mặt nhau dưới vòng cung mũi tên](public/kvant/1972-10/figures/scan-0073.jpg)
+![Hình 45: Tranh minh họa hai đội đối mặt nhau dưới vòng cung mũi tên](/public/kvant/1972-10/figures/scan-0073.jpg)
 
-![Hình 46: Tranh minh họa hai đấu sĩ toán học đang giao đấu](public/kvant/1972-10/figures/scan-0073.jpg)
+![Hình 46: Tranh minh họa hai đấu sĩ toán học đang giao đấu](/public/kvant/1972-10/figures/scan-0073.jpg)
 
 Khi hết giờ chuẩn bị, các đội tập hợp chung trong hội trường và bắt đầu trận đấu gồm các lượt (mỗi lượt ứng với một bài toán). Trước hết ban giám khảo dùng một số câu hỏi phụ nhẹ nhàng, phần thi đội trưởng hoặc bốc thăm để phân số thứ tự $$A, B, C$$ cho các đội (về sau vai trò các đội thay đổi theo lịch đã lập sẵn nếu không có đội nào từ chối thách đấu).
 
@@ -2187,11 +2187,11 @@ Tiếp theo có thể xảy ra 9 phương án được tổng hợp trong bảng
 | từ chối | từ chối | — | chấp nhận | — | C | B | A | — |
 | từ chối | từ chối | — | từ chối | — | — | — | — | — |
 
-![Hình 47: Tranh minh họa thí sinh bốc bài toán trước ban giám khảo](public/kvant/1972-10/figures/scan-0074.jpg)
+![Hình 47: Tranh minh họa thí sinh bốc bài toán trước ban giám khảo](/public/kvant/1972-10/figures/scan-0074.jpg)
 
-![Hình 48: Tranh minh họa hai hiệp sĩ đấu kiếm trên sân đấu](public/kvant/1972-10/figures/scan-0074.jpg)
+![Hình 48: Tranh minh họa hai hiệp sĩ đấu kiếm trên sân đấu](/public/kvant/1972-10/figures/scan-0074.jpg)
 
-![Hình 49: Tranh minh họa ban giám khảo giáng búa PHẠT xuống thí sinh](public/kvant/1972-10/figures/scan-0074.jpg)
+![Hình 49: Tranh minh họa ban giám khảo giáng búa PHẠT xuống thí sinh](/public/kvant/1972-10/figures/scan-0074.jpg)
 
 Khi trả lời, ban giám khảo trao lời cho người trả lời và cho phép người phản biện ngắt lời bất cứ lúc nào để đặt câu hỏi hoặc yêu cầu nhắc lại chỗ chưa rõ. Cả người bình luận, ban giám khảo, các thành viên còn lại của các đội (càng không phải là cổ động viên) đều không có quyền can thiệp vào cuộc đối thoại giữa người trả lời và người phản biện. Chỉ trong trường hợp cuộc tranh luận giữa người trả lời và người phản biện kéo dài và đi chệch hướng, ban giám khảo mới có quyền cắt ngang và trao lời cho người bình luận. Người bình luận thường không đặt câu hỏi cho người trả lời và người phản biện, mà chỉ nhận xét tiến trình lời giải và phần phản biện. Chỉ sau khi phần phát biểu của người bình luận kết thúc, các thành viên ban giám khảo mới có quyền đặt câu hỏi cho người trả lời.
 
@@ -2205,9 +2205,9 @@ Nếu chỉ có hai đội tham gia trận đấu, thì thể lệ đơn giản 
 
 Lịch phân vai các đội cần được lập sao cho mỗi đội đều có thể thách đấu từng đội còn lại. Nếu trận đấu diễn ra với 6 (hoặc 12) bài toán, thì trong 6 lượt sẽ có đủ tất cả các hoán vị của 3 đội ($$3! = 6$$): $$ABC, BCA, CAB, ACB, CBA, BAC$$.
 
-![Hình 50: Tranh minh họa thí sinh trình bày lời giải trên bảng trước đồng đội](public/kvant/1972-10/figures/scan-0075.jpg)
+![Hình 50: Tranh minh họa thí sinh trình bày lời giải trên bảng trước đồng đội](/public/kvant/1972-10/figures/scan-0075.jpg)
 
-![Hình 51: Tranh minh họa hai thí sinh tranh luận trước bảng thi đấu](public/kvant/1972-10/figures/scan-0075.jpg)
+![Hình 51: Tranh minh họa hai thí sinh tranh luận trước bảng thi đấu](/public/kvant/1972-10/figures/scan-0075.jpg)
 
 ### Đề bài trận đấu toán học ở Chelyabinsk tại Kỳ thi Olympic Toán học toàn Liên Xô (*)
 
@@ -2238,7 +2238,7 @@ $$a^n - a \ne \sum_d \frac{a^n - 1}{a^d - 1},$$
 
 *V. A. Leshkovtsev · Khoa học · Trang 75–76*
 
-![Hình 52: Ảnh huy chương Giải thưởng Lenin](public/kvant/1972-10/figures/scan-0076.jpg)
+![Hình 52: Ảnh huy chương Giải thưởng Lenin](/public/kvant/1972-10/figures/scan-0076.jpg)
 
 Trong số mười bốn Giải thưởng Lenin về khoa học và kỹ thuật được trao năm 1972, có ba giải thuộc lĩnh vực vật lý và một giải thuộc lĩnh vực toán học. Điều đó là minh chứng không thể chối cãi cho sự phát triển thành công của khoa học vật lý–toán học ở nước ta. Điều thú vị là hai Giải thưởng Lenin được trao cho các công trình nghiên cứu thực hiện tại cùng một trung tâm khoa học — Viện Vật lý–Kỹ thuật Leningrad mang tên A. F. Ioffe.
 
@@ -2286,9 +2286,9 @@ Phương pháp do I. M. Vinogradov phát triển đã cho phép rút ra nhiều 
 
 *A. V. Altykis · Góc người sưu tập · Trang 77*
 
-![Hình 53: Con tem Liên Xô năm 1951 in chân dung P. N. Yablochkov cùng ngọn nến điện](public/kvant/1972-10/figures/scan-0078.jpg)
+![Hình 53: Con tem Liên Xô năm 1951 in chân dung P. N. Yablochkov cùng ngọn nến điện](/public/kvant/1972-10/figures/scan-0078.jpg)
 
-![Hình 54: Con tem Liên Xô năm 1951 in chân dung A. N. Lodygin cùng bóng đèn sợi đốt](public/kvant/1972-10/figures/scan-0078.jpg)
+![Hình 54: Con tem Liên Xô năm 1951 in chân dung A. N. Lodygin cùng bóng đèn sợi đốt](/public/kvant/1972-10/figures/scan-0078.jpg)
 
 Năm nay tròn 125 năm ngày sinh của hai nhà phát minh kỹ thuật điện lỗi lạc người Nga: P. N. Yablochkov (1847–1894) và A. N. Lodygin (1847–1923).
 
@@ -2435,7 +2435,7 @@ $$\int_{0}^{1} \sqrt{1 - x^2}\,dx = \frac{\pi}{4}.$$
 
 Khi chứng minh, ta chỉ sử dụng tính chất quen thuộc sau đây: hai tiếp tuyến kẻ từ một điểm ngoài đến một đường tròn thì bằng nhau.
 
-![Hình 55: Tam giác ABC với đường tròn nội tiếp tiếp xúc các cạnh tại c, b, a và đường tròn bàng tiếp tiếp xúc tại E, K, M](public/kvant/1972-10/figures/scan-0081.jpg)
+![Hình 55: Tam giác ABC với đường tròn nội tiếp tiếp xúc các cạnh tại c, b, a và đường tròn bàng tiếp tiếp xúc tại E, K, M](/public/kvant/1972-10/figures/scan-0081.jpg)
 
 Từ đó $$AM = AK$$, $$BM = BE$$, $$CE = CK$$, $$AB + BM = AC + CK$$, $$AB + BE = AC + CE$$, nhưng $$(AB + BE) + (AC + CE) = 2p$$, $$AB + BE = AC + CE = p$$. Chỉ còn đánh dấu các đoạn thẳng bằng nhau trên hình vẽ.
 
@@ -2455,23 +2455,23 @@ Từ đó $$AM = AK$$, $$BM = BE$$, $$CE = CK$$, $$AB + BM = AC + CK$$, $$AB + B
 
 *Ban biên tập Kvant · Bìa 3 · Trang bìa 3*
 
-![Hình 56: Tranh minh họa người lữ hành và hai người dân đảo](public/kvant/1972-10/figures/scan-0082.jpg)
+![Hình 56: Tranh minh họa người lữ hành và hai người dân đảo](/public/kvant/1972-10/figures/scan-0082.jpg)
 
 1. Trên một hòn đảo có hai bộ lạc sinh sống: người bản địa và người ngoài đảo. Người bản địa luôn nói thật, còn người ngoài đảo luôn nói dối. Một người lữ hành thuê một người dân đảo làm người dẫn đường. Họ đi và nhìn thấy một người dân đảo khác. Người lữ hành sai người dẫn đường đến hỏi xem người dân đảo đó thuộc bộ lạc nào. Người dẫn đường quay lại và nói rằng người kia bảo anh ta là người bản địa.
 Người dẫn đường là người ngoài đảo hay người bản địa?
 
-![Hình 57: Tranh minh họa nhân vật Kvant cầm quân mã đứng bên bàn cờ vua](public/kvant/1972-10/figures/scan-0082.jpg)
+![Hình 57: Tranh minh họa nhân vật Kvant cầm quân mã đứng bên bàn cờ vua](/public/kvant/1972-10/figures/scan-0082.jpg)
 
 2. Có thể đi bằng nước đi quân mã từ ô góc dưới bên trái của bàn cờ vua tới ô góc trên bên phải sao cho đi qua mỗi ô đúng một lần hay không?
 
-![Hình 58: Tranh minh họa hai người bạn trò chuyện về tuổi con trai](public/kvant/1972-10/figures/scan-0082.jpg)
+![Hình 58: Tranh minh họa hai người bạn trò chuyện về tuổi con trai](/public/kvant/1972-10/figures/scan-0082.jpg)
 
 3. Chiến tranh Vệ quốc Vĩ đại đã kết thúc. Một lần hai người bạn cũ gặp nhau trò chuyện.
 — Đã lâu không gặp cậu. Con trai cậu nay bao nhiêu tuổi rồi? — một người hỏi.
 — Cậu biết đấy, một trò chơi con số thú vị, — người kia đáp. — Con trai tôi sinh vào đúng năm mà là bình phương của tuổi tôi vào năm nó chào đời. Còn hiện nay tuổi nó bằng tổng các chữ số của năm sinh tôi.
 Hỏi người cha nhà toán học bao nhiêu tuổi?
 
-![Hình 59: Tranh minh họa nhóm người nắm tay nhau biểu diễn bài toán cái bắt tay](public/kvant/1972-10/figures/scan-0082.jpg)
+![Hình 59: Tranh minh họa nhóm người nắm tay nhau biểu diễn bài toán cái bắt tay](/public/kvant/1972-10/figures/scan-0082.jpg)
 
 4. Hãy chứng minh rằng trong tất cả những người từng sống trên thế giới và đang sống hiện nay, số người đã bắt tay một số lẻ lần trong suốt cuộc đời mình là một số chẵn.
 
@@ -2484,7 +2484,7 @@ Số bị chia, số chia và thương đều là các số chính phương. Hã
 
 **Giá 30 kopek. Chỉ số đặt báo 70465.**
 
-![Hình 60: Trang bìa sau của Kvant 1972 số 10 với các hình minh họa khoa học, biểu tượng Kvant và công thức chu kỳ con lắc đơn](public/kvant/1972-10/figures/scan-0083.jpg)
+![Hình 60: Trang bìa sau của Kvant 1972 số 10 với các hình minh họa khoa học, biểu tượng Kvant và công thức chu kỳ con lắc đơn](/public/kvant/1972-10/figures/scan-0083.jpg)
 
 Đợt đặt mua tạp chí khoa học phổ thông vật lý–toán học «Квант» cho năm 1973 vẫn đang tiếp tục.
 

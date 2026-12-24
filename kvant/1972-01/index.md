@@ -94,7 +94,7 @@ Nhà xuất bản «Nauka» · Ban biên tập chính về văn học Vật lý 
 ## Màn ra mắt của Gauss {#bai-2}
 *S. G. Gindikin · Chuyên đề toán học · Trang 2–11*
 
-![Hình 1: Chân dung Carl Friedrich Gauss năm 1803](public/kvant/1972-01/figures/scan-0002.jpg)
+![Hình 1: Chân dung Carl Friedrich Gauss năm 1803](/public/kvant/1972-01/figures/scan-0002.jpg)
 
 *Carl Friedrich Gauss (năm 1803)*
 
@@ -130,7 +130,7 @@ Giả sử cho trước một đoạn thẳng có độ dài đơn vị. Khi đ�
 
 Bằng cách thực hiện liên tiếp các phép toán này, ta có thể dựng bằng thước kẻ và compa mọi đoạn thẳng có độ dài biểu diễn được qua đơn vị nhờ một số hữu hạn các phép cộng, trừ, nhân, chia và khai căn bậc hai. Những số như vậy gọi là **số vô tỷ bậc hai** (hay số dựng được). Người ta có thể chứng minh rằng không thể dựng được bất kỳ đoạn thẳng nào khác bằng thước kẻ và compa — nhưng đó là chủ đề của một cuộc trò chuyện riêng.
 
-![Hình 2: Hình 1a đến 1e minh họa các phép dựng đoạn thẳng bằng thước kẻ và compa gồm cộng a cộng b, trừ a trừ b, nhân ab, chia a trên b và khai căn bậc hai của a](public/kvant/1972-01/figures/scan-0003.jpg)
+![Hình 2: Hình 1a đến 1e minh họa các phép dựng đoạn thẳng bằng thước kẻ và compa gồm cộng a cộng b, trừ a trừ b, nhân ab, chia a trên b và khai căn bậc hai của a](/public/kvant/1972-01/figures/scan-0003.jpg)
 
 *Hình 1. a) $$a + b$$; b) $$a - b$$; c) $$ab$$; d) $$\frac{a}{b}$$; e) $$\sqrt{a}$$.*
 
@@ -138,7 +138,7 @@ Bằng cách thực hiện liên tiếp các phép toán này, ta có thể dự
 
 Bài toán dựng đa giác đều $$n$$ cạnh, như dễ thấy, tương đương với bài toán chia đường tròn bán kính $$1$$ thành $$n$$ phần bằng nhau. Các dây cung căng các cung chia đường tròn chính là các cạnh của đa giác đều $$n$$ cạnh và độ dài mỗi cạnh bằng $$2 \sin \frac{\pi}{n}$$ (hình 2).
 
-![Hình 3: Hình 2 minh họa đường tròn đơn vị chia thành n phần bằng nhau với cạnh đa giác đều dài 2 sin pi trên n](public/kvant/1972-01/figures/scan-0004.jpg)
+![Hình 3: Hình 2 minh họa đường tròn đơn vị chia thành n phần bằng nhau với cạnh đa giác đều dài 2 sin pi trên n](/public/kvant/1972-01/figures/scan-0004.jpg)
 
 *Hình 2.*
 
@@ -146,7 +146,7 @@ Do đó, với những giá trị $$n$$ mà $$\sin \frac{\pi}{n}$$ là một s�
 
 Hãy chứng minh rằng $$\sin \frac{\pi}{10}$$ là một số vô tỷ bậc hai. Xét tam giác cân $$ABC$$ (hình 3) có góc ở đỉnh bằng $$\frac{\pi}{5} = 36^\circ$$, độ dài $$AB = 1$$; gọi $$AD$$ là đường phân giác của góc $$A$$. Khi đó $$x = AC = AD = BD = 2 \sin \frac{\pi}{10}$$.
 
-![Hình 4: Hình 3 tam giác cân ABC có góc B bằng 36 độ, góc C bằng 72 độ, đường phân giác AD chia góc A thành hai góc 36 độ](public/kvant/1972-01/figures/scan-0004.jpg)
+![Hình 4: Hình 3 tam giác cân ABC có góc B bằng 36 độ, góc C bằng 72 độ, đường phân giác AD chia góc A thành hai góc 36 độ](/public/kvant/1972-01/figures/scan-0004.jpg)
 
 *Hình 3.*
 
@@ -166,7 +166,7 @@ Tiếp theo, từ khả năng chia đường tròn thành $$p_1 p_2$$ phần b�
 
 Chúng ta chỉ cần biết rất ít về số phức: các phép toán trên chúng và ý nghĩa hình học; tất cả đều có trong sách giáo khoa phổ thông (chẳng hạn của hai tác giả Kochetkov). Xin nhắc lại rằng mỗi số phức $$z = a + ib$$ được tương ứng với một điểm có tọa độ $$(a, b)$$ (hình 4) và một vectơ có điểm cuối tại điểm này, điểm đầu tại $$(0, 0)$$. Độ dài của vectơ $$r = \sqrt{a^2 + b^2}$$ gọi là **môđun** của số phức đó. Số phức $$z$$ có thể viết dưới dạng lượng giác: $$z = a + bi = r(\cos \varphi + i \sin \varphi)$$; góc $$\varphi$$ gọi là **acgumen** của số $$z$$.
 
-![Hình 5: Hình 4 biểu diễn hình học số phức z bằng a cộng bi với góc phi trên mặt phẳng tọa độ Oxy](public/kvant/1972-01/figures/scan-0004.jpg)
+![Hình 5: Hình 4 biểu diễn hình học số phức z bằng a cộng bi với góc phi trên mặt phẳng tọa độ Oxy](/public/kvant/1972-01/figures/scan-0004.jpg)
 
 *Hình 4.*
 
@@ -190,7 +190,7 @@ Phương trình (2) có các nghiệm là $$\varepsilon_k$$ với $$1 \le k \le 
 
 Khi $$n = 3$$ ta nhận được phương trình $$z^2 + z + 1 = 0$$. Các nghiệm của nó là $$\varepsilon_1 = -\frac{1}{2} + i\frac{\sqrt{3}}{2}$$ và $$\varepsilon_2 = -\frac{1}{2} - i\frac{\sqrt{3}}{2}$$ (hình 5).
 
-![Hình 6: Hình 5 ba căn bậc 3 của đơn vị là epsilon 0, epsilon 1, epsilon 2 tạo thành tam giác đều nội tiếp đường tròn đơn vị](public/kvant/1972-01/figures/scan-0005.jpg)
+![Hình 6: Hình 5 ba căn bậc 3 của đơn vị là epsilon 0, epsilon 1, epsilon 2 tạo thành tam giác đều nội tiếp đường tròn đơn vị](/public/kvant/1972-01/figures/scan-0005.jpg)
 
 *Hình 5.*
 
@@ -222,7 +222,7 @@ $$\varepsilon_1 + \varepsilon_4 = \varepsilon_1 + \frac{1}{\varepsilon_1} = w_1 
 
 Từ việc $$w_1$$ là số vô tỷ bậc hai suy ra $$\varepsilon_1$$ và $$\varepsilon_4$$ là các số vô tỷ bậc hai. Với $$\varepsilon_2$$ và $$\varepsilon_3$$ ta lập luận hoàn toàn tương tự.
 
-![Hình 7: Hình 6 năm căn bậc 5 của đơn vị tạo thành ngũ giác đều nội tiếp đường tròn đơn vị](public/kvant/1972-01/figures/scan-0005.jpg)
+![Hình 7: Hình 6 năm căn bậc 5 của đơn vị tạo thành ngũ giác đều nội tiếp đường tròn đơn vị](/public/kvant/1972-01/figures/scan-0005.jpg)
 
 *Hình 6.*
 
@@ -248,13 +248,13 @@ Hãy lưu ý rằng ở hàng dưới chứa đầy đủ mọi số từ $$1$$ 
 
 Quy luật mà Gauss nhận thấy là trường hợp riêng của định lý sau: *với mọi số nguyên tố $$p$$ tồn tại một số $$l$$ gọi là **căn nguyên thủy**, sao cho trong các số dư khi chia $$l^k$$ cho $$p$$ có mặt đầy đủ mọi số $$1, 2, \dots, p - 1$$.* Sự thật này lần đầu được Euler (1707–1783) ghi nhận, nhưng chỉ có Legendre (1752–1833) chứng minh được; một chứng minh khác do Gauss tìm ra, nhưng có lẽ vào năm 1796 ông chưa có định lý tổng quát mà phát hiện quy luật nêu trên bằng thực nghiệm khi tính toán với các số cụ thể. Đây là hoàn cảnh rất quan trọng; nếu không tính đến nó sẽ khó hiểu đúng bản chất các công trình thời trẻ của Gauss.
 
-![Hình 8: Hình 7 đường tròn chứa các căn bậc 17 của đơn vị với số thứ tự cũ màu đen bên ngoài và số thứ tự mới màu đỏ bên trong](public/kvant/1972-01/figures/scan-0006.jpg)
+![Hình 8: Hình 7 đường tròn chứa các căn bậc 17 của đơn vị với số thứ tự cũ màu đen bên ngoài và số thứ tự mới màu đỏ bên trong](/public/kvant/1972-01/figures/scan-0006.jpg)
 
 *Hình 7. Số thứ tự cũ của các căn được ghi màu đen, số thứ tự mới màu đỏ.*
 
 Ta gán cho căn $$\varepsilon_k$$ (với $$k \equiv 3^l \pmod{17}$$) một số thứ tự mới, chính là $$l$$, mà ta sẽ viết trong ngoặc vuông: $$\varepsilon_k = \varepsilon_{[l]}$$. Nói cách khác, thay cho $$\varepsilon_k$$ ta viết $$\varepsilon_{[l]}$$, trong đó $$l$$ là số đứng ở trên $$k$$ trong bảng. Khi chuyển từ cách đánh số này sang cách kia, rất tiện dùng hình 7, trong đó phía ngoài đường tròn ghi số thứ tự cũ, còn phía trong ghi số thứ tự mới. Trong ký hiệu mới, ta dễ dàng nâng căn lên lũy thừa: $$(\varepsilon_{[l]})^{3^k} = \varepsilon_{[k+l]}$$, nhưng lại khó nhân hai căn với nhau hơn. Hóa ra chính trong cách đánh số mới, ta dễ dàng viết ra các nhóm căn cần thiết. Các nhóm này được chỉ ra ở hình 8 bên trái (theo cách đánh số mới). Bên cạnh là chính các nhóm đó theo cách đánh số cũ.
 
-![Hình 9: Hình 8 các hình chữ nhật lồng nhau biểu diễn cách nhóm các căn bậc 17 của đơn vị theo thứ tự mới và cũ qua từng bước giải phương trình bậc hai](public/kvant/1972-01/figures/scan-0007.jpg)
+![Hình 9: Hình 8 các hình chữ nhật lồng nhau biểu diễn cách nhóm các căn bậc 17 của đơn vị theo thứ tự mới và cũ qua từng bước giải phương trình bậc hai](/public/kvant/1972-01/figures/scan-0007.jpg)
 
 *Hình 8. Tổng các căn bậc 17 của đơn vị có số thứ tự nằm trong các hình chữ nhật này được tìm liên tiếp khi giải các phương trình bậc hai (từ hình chữ nhật lớn đến nhỏ; số ở đỉnh hình chữ nhật là số thứ tự bước).*
 
@@ -292,7 +292,7 @@ Chúng ta đã kể về phát hiện vĩ đại đầu tiên của Gauss, thự
 
 Gauss đã làm được nhiều đến kinh ngạc trong đời mình. Người đương thời gọi ông là Vua của toán học. Nhưng mỗi khi nhắc tới ông, trước mắt ta trước tiên vẫn hiện lên hình bóng chàng sinh viên toán học đến từ Göttingen đã dựng được đa giác đều 17 cạnh bằng thước kẻ và compa.
 
-![Hình 10: Tượng đài K. F. Gauss tại Braunschweig đặt trên bệ đá có tiết diện hình 17-giác đều](public/kvant/1972-01/figures/scan-0009.jpg)
+![Hình 10: Tượng đài K. F. Gauss tại Braunschweig đặt trên bệ đá có tiết diện hình 17-giác đều](/public/kvant/1972-01/figures/scan-0009.jpg)
 
 *Tượng đài K. F. Gauss ở Braunschweig.*
 
@@ -433,7 +433,7 @@ $$\sigma_{8,0} \cdot \sigma_{8,4} = T_{[0]}\varepsilon_{[9]} + T_{[4]}\varepsilo
 
 Điều này cho phép tìm ra $$\sigma_{8,0} = 2 \cos \frac{2\pi}{17}$$ và hoàn tất lời giải.
 
-![Hình 11: Hình bóng chân dung minh họa cuối bài Màn ra mắt của Gauss](public/kvant/1972-01/figures/scan-0011.jpg)
+![Hình 11: Hình bóng chân dung minh họa cuối bài Màn ra mắt của Gauss](/public/kvant/1972-01/figures/scan-0011.jpg)
 
 
 ## Người ta tạo ra nhiệt độ thấp bằng cách nào {#bai-3}
@@ -525,7 +525,7 @@ Có thể cho khí giãn nở theo nhiều cách khác nhau. «Phổ biến» v�
 
 **Cách thứ nhất.** Tốt nhất là cho giãn nở khí nén. Do đó ở mọi phương pháp giãn nở, người ta đều bắt đầu bằng việc nén khí nhờ một máy chuyên dụng — **máy nén** — lên áp suất hàng chục, đôi khi hàng trăm atm. Khi đó khí nóng lên vì cùng lý do mà nó lạnh đi khi giãn nở. Để tránh làm nóng khí (làm nóng thứ cần làm lạnh thì có nghĩa lý gì?), sau khi nén người ta làm nguội khí bằng nước chảy, truyền nhiệt lượng tỏa ra khi nén sang nước. Như thế đảm bảo nhiệt độ không đổi khi nén. Trên hình 1 trình bày sơ đồ thiết bị làm lạnh theo cách thứ nhất. Máy nén ký hiệu chữ $$K$$, chữ $$T$$ ký hiệu bộ trao đổi nhiệt trong đó khí nén đi qua ống xoắn có nước chảy qua làm mát. Tại đây khí lấy lại nhiệt độ ban đầu. Sau đó nó đi vào **máy giãn nở (detander)** $$D$$, vốn là một động cơ pít-tông đơn giản. Ở đây khí đẩy pít-tông giãn nở đoạn nhiệt và thực hiện công cơ học. Nó lạnh đi chính vì đã thực hiện công. Bởi lẽ trong quá trình giãn nở đoạn nhiệt không có nhiệt từ ngoài cấp vào, công chỉ có thể được thực hiện nhờ làm giảm động năng các phân tử khí.
 
-![Hình 12: Hình 1 sơ đồ thiết bị làm lạnh dùng máy nén K, bộ trao đổi nhiệt T có nước làm mát, máy giãn nở D và buồng lạnh X](public/kvant/1972-01/figures/scan-0016.jpg)
+![Hình 12: Hình 1 sơ đồ thiết bị làm lạnh dùng máy nén K, bộ trao đổi nhiệt T có nước làm mát, máy giãn nở D và buồng lạnh X](/public/kvant/1972-01/figures/scan-0016.jpg)
 
 *Hình 1.*
 
@@ -539,7 +539,7 @@ Phương pháp dùng máy giãn nở có hiệu quả làm lạnh cao nhưng cũ
 
 Khác với cách thứ nhất, ở đây khí sau khi rời máy nén $$K$$ và bộ trao đổi nhiệt $$T$$ (hình 2) đi thẳng tới buồng lạnh, nhưng vào buồng qua một van đặc biệt gọi là **van tiết lưu (drossel)**. Van tiết lưu được cấu tạo sao cho làm tiêu tán vận tốc dòng khí (từ «drossel» chính là chỉ đặc điểm này) và khí đi qua đó chậm đến mức áp suất cả trước lẫn sau van tiết lưu luôn không đổi: trước van áp suất bằng áp suất do máy nén tạo ra, còn sau van bằng chẳng hạn 1 atm.
 
-![Hình 13: Hình 2 sơ đồ thiết bị làm lạnh và hóa lỏng khí bằng tiết lưu qua ống đồng trục, van xả B và bình Dewar](public/kvant/1972-01/figures/scan-0017.jpg)
+![Hình 13: Hình 2 sơ đồ thiết bị làm lạnh và hóa lỏng khí bằng tiết lưu qua ống đồng trục, van xả B và bình Dewar](/public/kvant/1972-01/figures/scan-0017.jpg)
 
 *Hình 2.*
 
@@ -573,7 +573,7 @@ Chất thuận từ là chất chứa các hạt (nguyên tử, ion, phân tử)
 
 Để thu được nhiệt độ thấp, người ta làm như sau. Muối thuận từ đặt trong ống thủy tinh $$A$$ chứa đầy khí heli và nhúng trong bình heli lỏng có nhiệt độ khoảng $$1^\circ\text{K}$$, được đặt vào từ trường giữa hai cực nam châm điện (hình 3a). Khí heli trong ống đảm bảo tiếp xúc nhiệt với heli lỏng sao cho nhiệt độ của muối bị từ hóa trùng với nhiệt độ heli lỏng bao quanh. Sau đó người ta hút hết khí heli ra khỏi ống, cách ly nhiệt hoàn toàn cho muối khỏi môi trường xung quanh (hình 3b). Tiếp theo tắt từ trường, tức tiến hành **khử từ đoạn nhiệt** muối (hình 3c). Khi đó xảy ra sự mất định hướng của các nam châm — ion, đáng lẽ phải làm tăng entropi. Nhưng vì quá trình khử từ là đoạn nhiệt, entropi toàn phần không thể thay đổi, nên muối lạnh đi.
 
-![Hình 14: Hình 3 gồm ba sơ đồ a, b, c minh họa quá trình khử từ đoạn nhiệt muối thuận từ đặt giữa hai cực N và S của nam châm điện](public/kvant/1972-01/figures/scan-0019.jpg)
+![Hình 14: Hình 3 gồm ba sơ đồ a, b, c minh họa quá trình khử từ đoạn nhiệt muối thuận từ đặt giữa hai cực N và S của nam châm điện](/public/kvant/1972-01/figures/scan-0019.jpg)
 
 *Hình 3. a) Khí heli và heli lỏng; b) Chân không (đã hút khí heli); c) Tắt từ trường, các ion mất định hướng.*
 
@@ -630,19 +630,19 @@ Khi thảo luận về khẳng định của Brahmagupta, ta đã thấy vai tr�
 
 [^4]: Hình chữ nhật gọi là ngoại tiếp tam giác nếu trên mỗi cạnh của hình chữ nhật (có thể ở đầu mút của cạnh) có ít nhất một đỉnh của tam giác.
 
-![Hình 15: Hình 1 tứ giác tổng quát có các cạnh a, b, c, d](public/kvant/1972-01/figures/scan-0021.jpg)
+![Hình 15: Hình 1 tứ giác tổng quát có các cạnh a, b, c, d](/public/kvant/1972-01/figures/scan-0021.jpg)
 
 *Hình 1.*
 
-![Hình 16: Hình 2 hình chữ nhật ngoại tiếp tam giác đều trong trường hợp tổng quát](public/kvant/1972-01/figures/scan-0021.jpg)
+![Hình 16: Hình 2 hình chữ nhật ngoại tiếp tam giác đều trong trường hợp tổng quát](/public/kvant/1972-01/figures/scan-0021.jpg)
 
 *Hình 2.*
 
-![Hình 17: Hình 3 hình chữ nhật ngoại tiếp tam giác đều khi một cạnh tam giác nằm trọn trên cạnh hình chữ nhật](public/kvant/1972-01/figures/scan-0021.jpg)
+![Hình 17: Hình 3 hình chữ nhật ngoại tiếp tam giác đều khi một cạnh tam giác nằm trọn trên cạnh hình chữ nhật](/public/kvant/1972-01/figures/scan-0021.jpg)
 
 *Hình 3.*
 
-![Hình 18: Hình 4 phản ví dụ với đường chéo hình chữ nhật ONCK nằm trên đường phân giác góc của tam giác đều ABC](public/kvant/1972-01/figures/scan-0021.jpg)
+![Hình 18: Hình 4 phản ví dụ với đường chéo hình chữ nhật ONCK nằm trên đường phân giác góc của tam giác đều ABC](/public/kvant/1972-01/figures/scan-0021.jpg)
 
 *Hình 4.*
 
@@ -662,11 +662,11 @@ Như vậy ta đã tìm được một phản ví dụ bác bỏ giả thuyết 
 
 **Ví dụ 2.** Học sinh Đakov tin chắc rằng đường thẳng đi qua trọng tâm của bất kỳ tứ giác nào đều chia tứ giác đó thành hai phần có diện tích bằng nhau (hình 5). Kiểm tra cho thấy khẳng định này đúng với hình vuông, hình chữ nhật, hình thoi, hình bình hành. Cần chứng minh hoặc bác bỏ giả thuyết của Đakov.
 
-![Hình 19: Hình 5 đường thẳng đi qua trọng tâm O của tứ giác](public/kvant/1972-01/figures/scan-0022.jpg)
+![Hình 19: Hình 5 đường thẳng đi qua trọng tâm O của tứ giác](/public/kvant/1972-01/figures/scan-0022.jpg)
 
 *Hình 5.*
 
-![Hình 20: Hình 6 hình thang ABCD ghép từ hình vuông ABCE cạnh a và tam giác vuông CED có ED bằng 2a](public/kvant/1972-01/figures/scan-0022.jpg)
+![Hình 20: Hình 6 hình thang ABCD ghép từ hình vuông ABCE cạnh a và tam giác vuông CED có ED bằng 2a](/public/kvant/1972-01/figures/scan-0022.jpg)
 
 *Hình 6.*
 
@@ -685,11 +685,11 @@ Giả sử đề bài nói về các đại lượng $$a, b, c, \dots$$ Nếu đ
 
 Cũng có thể gặp trường hợp phức tạp hơn, khi điều kiện bài toán không đổi qua phép hoán vị «vòng quanh» (**hoán vị vòng**) một số đại lượng (hình 7). Khi đó đáp số của bài toán cũng không được thay đổi khi thực hiện cùng phép hoán vị vòng ấy cho các chữ cái.
 
-![Hình 21: Hình 7 sơ đồ hoán vị vòng quanh giữa ba đại lượng a, b, c](public/kvant/1972-01/figures/scan-0022.jpg)
+![Hình 21: Hình 7 sơ đồ hoán vị vòng quanh giữa ba đại lượng a, b, c](/public/kvant/1972-01/figures/scan-0022.jpg)
 
 *Hình 7.*
 
-![Hình 22: Hình 8 tứ diện có các cặp cạnh đối bằng nhau a, b, c](public/kvant/1972-01/figures/scan-0022.jpg)
+![Hình 22: Hình 8 tứ diện có các cặp cạnh đối bằng nhau a, b, c](/public/kvant/1972-01/figures/scan-0022.jpg)
 
 *Hình 8.*
 
@@ -734,11 +734,11 @@ Malfatti cho rằng bài toán II trên lại quy về bài toán sau đây:
 
 **Bài toán III.** Trong một tam giác cho trước, xếp ba hình tròn sao cho mỗi hình tròn tiếp xúc với hai hình tròn kia và tiếp xúc với hai cạnh của tam giác (hình 10).
 
-![Hình 23: Hình 9 ba hình trụ tròn xoay cắt ra từ một lăng trụ tam giác đứng](public/kvant/1972-01/figures/scan-0024.jpg)
+![Hình 23: Hình 9 ba hình trụ tròn xoay cắt ra từ một lăng trụ tam giác đứng](/public/kvant/1972-01/figures/scan-0024.jpg)
 
 *Hình 9.*
 
-![Hình 24: Hình 10 ba đường tròn Malfatti trong tam giác](public/kvant/1972-01/figures/scan-0024.jpg)
+![Hình 24: Hình 10 ba đường tròn Malfatti trong tam giác](/public/kvant/1972-01/figures/scan-0024.jpg)
 
 *Hình 10.*
 
@@ -750,11 +750,11 @@ Xét tam giác cân $$ABC$$ có đường cao $$CD$$ lớn hơn rất nhiều so
 
 $$\frac{\pi}{4} AB^2 + 2 \cdot \frac{\pi}{4}\left(\frac{1}{2} AB\right)^2 = \frac{3}{8} \pi AB^2.$$
 
-![Hình 25: Hình 11 ba hình tròn xếp nối tiếp nhau dọc theo đường cao CD trong tam giác cân rất hẹp](public/kvant/1972-01/figures/scan-0024.jpg)
+![Hình 25: Hình 11 ba hình tròn xếp nối tiếp nhau dọc theo đường cao CD trong tam giác cân rất hẹp](/public/kvant/1972-01/figures/scan-0024.jpg)
 
 *Hình 11.*
 
-![Hình 26: Hình 12 ba đường tròn Malfatti trong tam giác cân rất hẹp](public/kvant/1972-01/figures/scan-0024.jpg)
+![Hình 26: Hình 12 ba đường tròn Malfatti trong tam giác cân rất hẹp](/public/kvant/1972-01/figures/scan-0024.jpg)
 
 *Hình 12.*
 
@@ -764,11 +764,11 @@ Như vậy giả thuyết Malfatti là sai.
 
 Nhân tiện, ta cũng có thể áp dụng một cách kiểm tra tính khả tín khác cho giả thuyết Malfatti — thử trên một trường hợp riêng nào đó, chẳng hạn tam giác đều. Để làm điều đó có thể so sánh tổng diện tích các đường tròn Malfatti (hình 13) với chẳng hạn tổng diện tích ba hình tròn chỉ trên hình 14. Nhưng phép tính khi đó cồng kềnh hơn và độ chênh lệch không gây ấn tượng mạnh bằng: tổng diện tích ba hình tròn này chỉ lớn hơn tổng diện tích các đường tròn Malfatti trong cùng tam giác đều khoảng $$1{,}3\%$$.
 
-![Hình 27: Hình 13 ba đường tròn Malfatti trong tam giác đều](public/kvant/1972-01/figures/scan-0025.jpg)
+![Hình 27: Hình 13 ba đường tròn Malfatti trong tam giác đều](/public/kvant/1972-01/figures/scan-0025.jpg)
 
 *Hình 13.*
 
-![Hình 28: Hình 14 ba hình tròn trong tam giác đều có tổng diện tích lớn hơn các đường tròn Malfatti khoảng 1,3 phần trăm](public/kvant/1972-01/figures/scan-0025.jpg)
+![Hình 28: Hình 14 ba hình tròn trong tam giác đều có tổng diện tích lớn hơn các đường tròn Malfatti khoảng 1,3 phần trăm](/public/kvant/1972-01/figures/scan-0025.jpg)
 
 *Hình 14.*
 
@@ -832,11 +832,11 @@ Khó tìm thấy thiết bị vật lý nào lại đơn giản về cấu tạo
 
 Hãy làm một con lắc có dây treo chẽ đôi như chỉ trên hình 1. Chiều dài sợi dây $$l$$ của con lắc phải lớn hơn nhiều so với chiều dài các sợi dây của phần chẽ đôi phía trên.
 
-![Hình 29: Hình 1 con lắc có dây treo chẽ đôi chiều dài l](public/kvant/1972-01/figures/scan-0026.jpg)
+![Hình 29: Hình 1 con lắc có dây treo chẽ đôi chiều dài l](/public/kvant/1972-01/figures/scan-0026.jpg)
 
 *Hình 1.*
 
-![Hình 30: Hình 2 hai con lắc giống nhau treo trên sợi dây căng ngang AB tại các điểm C và D](public/kvant/1972-01/figures/scan-0026.jpg)
+![Hình 30: Hình 2 hai con lắc giống nhau treo trên sợi dây căng ngang AB tại các điểm C và D](/public/kvant/1972-01/figures/scan-0026.jpg)
 
 *Hình 2.*
 
@@ -848,11 +848,11 @@ Hành vi như vậy của con lắc liên quan đến điều gì?
 
 a) Treo hai con lắc giống nhau (chẳng hạn hai đai ốc buộc dây) lên một sợi dây $$AB$$ căng không quá chặt (hình 2). Kéo lệch một trong hai con lắc rồi buông ra.
 
-![Hình 31: Hình 3 hai con lắc treo vào khung cứng và nối với nhau bằng một sợi dây ở độ cao nhất định](public/kvant/1972-01/figures/scan-0027.jpg)
+![Hình 31: Hình 3 hai con lắc treo vào khung cứng và nối với nhau bằng một sợi dây ở độ cao nhất định](/public/kvant/1972-01/figures/scan-0027.jpg)
 
 *Hình 3.*
 
-![Hình 32: Hình 4 con lắc kép gồm vật nặng phía trên lớn hơn nhiều vật phía dưới, hai dây treo bằng nhau](public/kvant/1972-01/figures/scan-0027.jpg)
+![Hình 32: Hình 4 con lắc kép gồm vật nặng phía trên lớn hơn nhiều vật phía dưới, hai dây treo bằng nhau](/public/kvant/1972-01/figures/scan-0027.jpg)
 
 *Hình 4.*
 
@@ -872,15 +872,15 @@ Hành vi khá phức tạp mà bạn quan sát được có thể giải thích 
 
 $$T_1 = 2\pi \sqrt{\frac{l}{g}} \quad \text{và} \quad T_2 = 2\pi \sqrt{\frac{L}{g}}.$$
 
-![Hình 33: Hình 5 hệ trục tọa độ xyz biểu diễn hai chiều dài l và L của con lắc có dây treo chẽ đôi](public/kvant/1972-01/figures/scan-0027.jpg)
+![Hình 33: Hình 5 hệ trục tọa độ xyz biểu diễn hai chiều dài l và L của con lắc có dây treo chẽ đôi](/public/kvant/1972-01/figures/scan-0027.jpg)
 
 *Hình 5.*
 
-![Hình 34: Hình 6a điểm A chuyển động tròn đều ngược chiều kim đồng hồ và hai hình chiếu B, C lên trục x, y](public/kvant/1972-01/figures/scan-0027.jpg)
+![Hình 34: Hình 6a điểm A chuyển động tròn đều ngược chiều kim đồng hồ và hai hình chiếu B, C lên trục x, y](/public/kvant/1972-01/figures/scan-0027.jpg)
 
 *Hình 6a.*
 
-![Hình 35: Hình 6b điểm A chuyển động tròn đều cùng chiều kim đồng hồ và hai hình chiếu B, C lên trục x, y](public/kvant/1972-01/figures/scan-0027.jpg)
+![Hình 35: Hình 6b điểm A chuyển động tròn đều cùng chiều kim đồng hồ và hai hình chiếu B, C lên trục x, y](/public/kvant/1972-01/figures/scan-0027.jpg)
 
 *Hình 6b.*
 
@@ -906,11 +906,11 @@ $$\begin{cases} x = a \cos(-\omega t) = a \cos \omega t, \\ y = a \sin(-\omega t
 
 Từ các công thức (1) và (2) thấy rõ các tọa độ $$x$$ và $$y$$ biến thiên tuần hoàn theo thời gian $$t$$. Điều đó nghĩa là hai điểm $$B$$ và $$C$$ thực hiện chuyển động dao động.
 
-![Hình 36: Hình 7 điểm A dao động điều hòa dọc theo đường thẳng EOD làm hai hình chiếu B, C dao động cùng pha](public/kvant/1972-01/figures/scan-0028.jpg)
+![Hình 36: Hình 7 điểm A dao động điều hòa dọc theo đường thẳng EOD làm hai hình chiếu B, C dao động cùng pha](/public/kvant/1972-01/figures/scan-0028.jpg)
 
 *Hình 7.*
 
-![Hình 37: Hình 8 điểm A dao động điều hòa dọc theo đường thẳng E'D' làm hai hình chiếu B, C dao động ngược pha](public/kvant/1972-01/figures/scan-0028.jpg)
+![Hình 37: Hình 8 điểm A dao động điều hòa dọc theo đường thẳng E'D' làm hai hình chiếu B, C dao động ngược pha](/public/kvant/1972-01/figures/scan-0028.jpg)
 
 *Hình 8.*
 
@@ -944,7 +944,7 @@ $$\begin{cases} x = a \cos \omega_1 t, \\ y = a \cos(\omega_1 t - \varphi), \end
 
 trong đó $$\varphi = (\omega_1 - \omega_2) t$$. Trong hai ba chu kỳ $$\varphi$$ hầu như không đổi, nhưng qua nhiều chu kỳ nó tăng đều đặn. Khi $$\varphi = 0, \frac{\pi}{2}, \pi, \frac{3\pi}{2}$$, hệ công thức (6) lần lượt trùng với các công thức (3), (1), (4), (2). Khi $$\varphi = 2\pi$$ vật nặng quay trở lại chuyển động dọc theo đường thẳng $$ED$$.
 
-![Hình 38: Hình 9 quỹ đạo phức tạp của con lắc chẽ đôi lấp đầy dần hình vuông](public/kvant/1972-01/figures/scan-0029.jpg)
+![Hình 38: Hình 9 quỹ đạo phức tạp của con lắc chẽ đôi lấp đầy dần hình vuông](/public/kvant/1972-01/figures/scan-0029.jpg)
 
 *Hình 9.*
 
@@ -964,11 +964,11 @@ Việc chuyển động của con lắc được tổng hợp từ các dao đ�
 
 **2.** Chuyển sang giải thích chuyển động của hai con lắc liên kết (hình 2 và 3). Nếu kéo lệch rồi buông một trong hai con lắc, ta sẽ thấy dần dần con lắc kia bắt đầu chuyển động.
 
-![Hình 39: Hình 10 dao động chuẩn thứ nhất khi hai con lắc liên kết lệch cùng phía](public/kvant/1972-01/figures/scan-0030.jpg)
+![Hình 39: Hình 10 dao động chuẩn thứ nhất khi hai con lắc liên kết lệch cùng phía](/public/kvant/1972-01/figures/scan-0030.jpg)
 
 *Hình 10.*
 
-![Hình 40: Hình 11 dao động chuẩn thứ hai khi hai con lắc liên kết lệch ngược phía](public/kvant/1972-01/figures/scan-0030.jpg)
+![Hình 40: Hình 11 dao động chuẩn thứ hai khi hai con lắc liên kết lệch ngược phía](/public/kvant/1972-01/figures/scan-0030.jpg)
 
 *Hình 11.*
 
@@ -1002,7 +1002,7 @@ $$x_1 = A \cos \Omega t, \qquad \Omega = \frac{\omega_1 + \omega_2}{2}, \qquad A
 
 Vì $$\omega_1$$ khác rất ít so với $$\omega_2$$, biểu thức $$\cos\left(\frac{\omega_1 - \omega_2}{2} t\right)$$ thay đổi chậm (khi $$\omega_1 = \omega_2$$ thì nó bằng 1). Do đó thừa số $$2a \cos\left(\frac{\omega_1 - \omega_2}{2} t\right)$$ trong biểu thức của $$x_1$$ có thể coi là biên độ biến thiên chậm (đường nét đứt màu đỏ trên hình 12a). Tương tự với $$x_2$$. Đồ thị dao động của các vật nặng ứng với các công thức này được trình bày trên hình 12a, b.
 
-![Hình 41: Hình 12a và 12b đồ thị dao động phách có đường bao biên độ biến thiên chậm theo thời gian t](public/kvant/1972-01/figures/scan-0030.jpg)
+![Hình 41: Hình 12a và 12b đồ thị dao động phách có đường bao biên độ biến thiên chậm theo thời gian t](/public/kvant/1972-01/figures/scan-0030.jpg)
 
 *Hình 12.*
 
@@ -1014,7 +1014,7 @@ trong đó $$T_1$$ và $$T_2$$ là chu kỳ của các dao động chuẩn. Tầ
 
 Dĩ nhiên, khi chu kỳ phách quá lớn, bức tranh chuyển động sẽ bị nhòe đi do dao động tắt dần.
 
-![Hình 42: Hình 13 hai dao động chuẩn của con lắc kép](public/kvant/1972-01/figures/scan-0031.jpg)
+![Hình 42: Hình 13 hai dao động chuẩn của con lắc kép](/public/kvant/1972-01/figures/scan-0031.jpg)
 
 *Hình 13.*
 
@@ -1033,7 +1033,7 @@ Có nhiều loại văn học dân gian sinh viên: bài hát, chuyện cười,
 
 Để giải được một ô chữ như thế, trước hết cần có khiếu hài hước và trí tưởng tượng. Bách khoa toàn thư hay sổ tay tra cứu chẳng giúp được gì đâu. Trong giới giảng viên MFTI, đoán đúng một nửa số từ của ô chữ đã được xem là thành tích xuất sắc; còn ở sinh viên tỷ lệ có cao hơn đôi chút. Nếu ô chữ dưới đây làm khó bạn, hãy xem trang 38 — nơi gợi ý thêm cho các từ hàng ngang — rồi điền vào và sau đó tự mình thử đoán các từ hàng dọc. Đáp án được đăng ở trang 65.
 
-![Hình 43: Lưới ô chữ MFTI đánh số từ 1 đến 22](public/kvant/1972-01/figures/scan-0031.jpg)
+![Hình 43: Lưới ô chữ MFTI đánh số từ 1 đến 22](/public/kvant/1972-01/figures/scan-0031.jpg)
 
 **Hàng ngang:**
 
@@ -1067,7 +1067,7 @@ Có nhiều loại văn học dân gian sinh viên: bài hát, chuyện cười,
 ## Đường tim (Cardioid) {#bai-8}
 *M. L. Smolyansky · Hỗn hợp · Trang 32*
 
-![Hình 44: Minh họa người lắc vòng hula hoop quanh eo](public/kvant/1972-01/figures/scan-0032.jpg)
+![Hình 44: Minh họa người lắc vòng hula hoop quanh eo](/public/kvant/1972-01/figures/scan-0032.jpg)
 
 Hình vẽ ở trang bìa đầu tiên của số báo là một trong những đường cong kỳ diệu — **đường tim (cardioid)**. Từ «cardioid» dịch từ tiếng Hy Lạp có nghĩa là «hình trái tim».
 
@@ -1083,19 +1083,19 @@ Còn nếu đường tròn di động lăn ở *bên ngoài* đường tròn c�
 
 **Cardioid** là đường epicycloid có đường tròn di động và đường tròn cố định cùng bán kính (xem hình 4).
 
-![Hình 45: Hình 1 đường cycloid được tạo thành khi đường tròn lăn không trượt trên đường thẳng](public/kvant/1972-01/figures/scan-0032.jpg)
+![Hình 45: Hình 1 đường cycloid được tạo thành khi đường tròn lăn không trượt trên đường thẳng](/public/kvant/1972-01/figures/scan-0032.jpg)
 
 *Hình 1.*
 
-![Hình 46: Hình 2 đường hypocycloid được tạo thành khi đường tròn nhỏ lăn bên trong đường tròn cố định](public/kvant/1972-01/figures/scan-0032.jpg)
+![Hình 46: Hình 2 đường hypocycloid được tạo thành khi đường tròn nhỏ lăn bên trong đường tròn cố định](/public/kvant/1972-01/figures/scan-0032.jpg)
 
 *Hình 2.*
 
-![Hình 47: Hình 3 đường epicycloid được tạo thành khi đường tròn nhỏ lăn bên ngoài đường tròn cố định](public/kvant/1972-01/figures/scan-0032.jpg)
+![Hình 47: Hình 3 đường epicycloid được tạo thành khi đường tròn nhỏ lăn bên ngoài đường tròn cố định](/public/kvant/1972-01/figures/scan-0032.jpg)
 
 *Hình 3.*
 
-![Hình 48: Hình 4 đường cardioid khi hai đường tròn có bán kính bằng nhau](public/kvant/1972-01/figures/scan-0032.jpg)
+![Hình 48: Hình 4 đường cardioid khi hai đường tròn có bán kính bằng nhau](/public/kvant/1972-01/figures/scan-0032.jpg)
 
 *Hình 4.*
 
@@ -1103,7 +1103,7 @@ Về đặc điểm của tất cả các loại cycloid này, bao gồm cả ca
 
 Trên hình 5 trình bày một trong các cách dựng đường cardioid. Chia đường tròn cố định thành các cung bằng những điểm. Lấy mỗi điểm đó làm tâm, vẽ đường tròn đi qua một điểm cố định cho trước trên chính đường tròn ban đầu. Hãy thử chứng minh rằng với cách dựng như vậy bạn quả thật thu được đường cardioid (ngoại tiếp toàn bộ họ đường tròn đó).
 
-![Hình 49: Hình 5 cách dựng đường cardioid như hình bao của họ đường tròn có tâm nằm trên đường tròn cố định](public/kvant/1972-01/figures/scan-0032.jpg)
+![Hình 49: Hình 5 cách dựng đường cardioid như hình bao của họ đường tròn có tâm nằm trên đường tròn cố định](/public/kvant/1972-01/figures/scan-0032.jpg)
 
 *Hình 5.*
 
@@ -1144,7 +1144,7 @@ $$y = a \sin x + b \cos x \le \sqrt{a^2 + b^2} \cdot \sqrt{\sin^2 x + \cos^2 x} 
 
 Giá trị lớn nhất đạt được khi $$\frac{a}{b} = \frac{\sin x}{\cos x}$$, tức là khi $$\tan x = \frac{a}{b}$$.
 
-![Hình 50: Lõi sắt hình chữ thập của máy biến áp xoay chiều đặt trong khoang tròn bán kính R của cuộn dây](public/kvant/1972-01/figures/scan-0034.jpg)
+![Hình 50: Lõi sắt hình chữ thập của máy biến áp xoay chiều đặt trong khoang tròn bán kính R của cuộn dây](/public/kvant/1972-01/figures/scan-0034.jpg)
 
 **2.** Cần thiết kế lõi sắt hình chữ thập của một máy biến áp xoay chiều sao cho nó lấp đầy phần lớn nhất có thể khoảng trống bên trong cuộn dây tròn. Kích thước tiết diện của lõi sắt vẽ trên hình phải bằng bao nhiêu nếu bán kính cuộn dây bằng $$R$$?
 
@@ -1277,7 +1277,7 @@ Dưới đây là một ví dụ về một tập hợp như vậy gồm bốn s
 
 **Ф133\*.** Một sợi dây xích kim loại khép kín được nối bằng một sợi chỉ với trục của máy ly tâm và quay với vận tốc góc $$\omega$$ (Hình 1). Khi đó sợi chỉ hợp với phương thẳng đứng một góc $$\alpha$$. Hãy tìm khoảng cách từ trọng tâm của sợi xích đến trục quay.
 
-![Hình 1: Sợi xích kim loại khép kín nối bằng dây với trục máy ly tâm đang quay với vận tốc góc omega, sợi chỉ hợp góc alpha với phương thẳng đứng](public/kvant/1972-01/figures/scan-0037.jpg)
+![Hình 1: Sợi xích kim loại khép kín nối bằng dây với trục máy ly tâm đang quay với vận tốc góc omega, sợi chỉ hợp góc alpha với phương thẳng đứng](/public/kvant/1972-01/figures/scan-0037.jpg)
 
 **Ф134.** Một tấm ván nặng chuyển động với vận tốc $$v$$ theo phương vuông góc với mặt phẳng của nó. Một quả cầu nhẹ chuyển động với vận tốc $$u$$ theo hướng hợp góc $$\alpha$$ với hướng chuyển động của tấm ván. Hãy xác định độ lớn và hướng của vectơ vận tốc quả cầu sau va chạm đàn hồi với tấm ván.
 
@@ -1315,7 +1315,7 @@ là $$\tan\alpha$$ và $$-\cot\alpha$$.
 
 *(H. S. M. Coxeter, Nhập môn Hình học, Moskva, «Nauka», 1966, tr. 49.)*
 
-![Hình 2: Sơ đồ dựng đa giác đều 17 cạnh theo phương pháp Richmond trên nửa đường tròn](public/kvant/1972-01/figures/scan-0038.jpg)
+![Hình 2: Sơ đồ dựng đa giác đều 17 cạnh theo phương pháp Richmond trên nửa đường tròn](/public/kvant/1972-01/figures/scan-0038.jpg)
 
 ## Lời giải các bài toán M77–M83 và Ф89–Ф91 {#bai-12}
 
@@ -1343,11 +1343,11 @@ $$l = \frac{2ab}{a + b}\cos\alpha = \frac{2 \cdot 10 \cdot 15}{25}\cos\alpha = 1
 *(Nhiều bạn cũng dùng các công thức khác cho đường phân giác:*
 $$l^2 = ab - mn = ab - \frac{abc^2}{(a + b)^2} = \frac{4abp(p - c)}{(a + b)^2}.\text{)}$$
 
-![Hình 3: Cách I giải bài M77 với tam giác ABC, phân giác CD và DE song song BC](public/kvant/1972-01/figures/scan-0039.jpg)
+![Hình 3: Cách I giải bài M77 với tam giác ABC, phân giác CD và DE song song BC](/public/kvant/1972-01/figures/scan-0039.jpg)
 
-![Hình 4: Cách II giải bài M77 với tam giác ABC, phân giác CD, BK và DL vuông góc CD](public/kvant/1972-01/figures/scan-0039.jpg)
+![Hình 4: Cách II giải bài M77 với tam giác ABC, phân giác CD, BK và DL vuông góc CD](/public/kvant/1972-01/figures/scan-0039.jpg)
 
-![Hình 5: Cách III giải bài M77 với tam giác ABC có các cạnh a, b, phân giác l, các đoạn m và n](public/kvant/1972-01/figures/scan-0039.jpg)
+![Hình 5: Cách III giải bài M77 với tam giác ABC có các cạnh a, b, phân giác l, các đoạn m và n](/public/kvant/1972-01/figures/scan-0039.jpg)
 
 Bằng bất kỳ cách nào trong các cách trên đều chứng minh được rằng đường phân giác $$l$$ nằm giữa hai cạnh $$a$$ và $$b$$ của tam giác không vượt quá $$\frac{2ab}{a + b}$$ («trung bình điều hòa» của hai số $$a$$ và $$b$$). Đánh giá này không thể cải thiện được: với mọi $$l < \frac{2ab}{a + b}$$ đều có thể dựng được một tam giác có hai cạnh $$a$$, $$b$$ và đường phân giác giữa chúng bằng $$l$$ (bạn hãy tự kiểm chứng!).
 
@@ -1378,11 +1378,11 @@ $$\left(\frac{s^2 + s}{2} + s + 1\right) = \frac{(s + 1)^2 + (s + 1)}{2}.$$
 
 Do đó các đoạn như vậy sẽ phủ kín toàn bộ tập hợp các số nguyên không âm $$n$$, đồng thời mỗi $$n$$ chỉ rơi vào đúng một đoạn, tức là chỉ tương ứng với đúng một cặp giá trị $$s$$ và $$x$$ (Hình 6).
 
-![Hình 6: Bảng tương ứng giữa n với các giá trị s, x, y trong bài M78](public/kvant/1972-01/figures/scan-0040.jpg)
+![Hình 6: Bảng tương ứng giữa n với các giá trị s, x, y trong bài M78](/public/kvant/1972-01/figures/scan-0040.jpg)
 
 Bài toán đã được giải xong. Ta đã chứng minh rằng công thức (1) cho phép «đánh số» tất cả các điểm $$(x, y)$$ có tọa độ nguyên không âm bằng các số $$n = 0, 1, 2, \ldots$$. Trên Hình 7 chỉ ra thứ tự phân bố các số đó.
 
-![Hình 7: Thứ tự đánh số các điểm nguyên không âm trong mặt phẳng tọa độ của bài M78](public/kvant/1972-01/figures/scan-0040.jpg)
+![Hình 7: Thứ tự đánh số các điểm nguyên không âm trong mặt phẳng tọa độ của bài M78](/public/kvant/1972-01/figures/scan-0040.jpg)
 
 Lời giải đúng đã được gửi bởi A. Abdulaev, M. Bukhanov, A. Grigoryan, A. Zaslavsky, M. Illarionov, N. Kornienko, L. Knizhnerman, V. Loginov, V. Krivitsky, G. Makarov, A. Martynov, M. Preger, M. Perelmuter, M. Rozov, V. Servakh, A. Slinkin, E. Turkevich, A. Udaltsov, V. Faitelevich, G. Filkovsky, A. Chernyak, K. Shilov, I. Shparlinsky. Một số bạn chứng minh khẳng định bằng quy nạp đã quên mất rằng không phải lúc nào cũng chuyển được từ điểm $$(x, y)$$ sang $$(x + 1, y - 1)$$: nếu $$y = 0$$ thì điểm kế tiếp sau $$(x, 0)$$ phải là $$(0, x + 1)$$.
 
@@ -1402,7 +1402,7 @@ Hãy thử tổng quát hóa bài toán theo một hướng khác: tìm công th
 
 Gọi $$O$$ là giao điểm của hai đường thẳng đã cho; $$P_0$$ và $$Q_0$$ là vị trí của hai điểm tại thời điểm $$t_0$$ khi chúng cách đều điểm $$O$$ ($$t_0$$ nằm chính giữa hai thời điểm mà điểm này và điểm kia đi qua $$O$$); $$A$$ là giao điểm của hai đường thẳng vuông góc với hai đường thẳng đã cho dựng tại $$P_0$$ và $$Q_0$$ tương ứng.
 
-![Hình 8: Hai đường thẳng cắt nhau tại O, các vị trí P0, Q0, P, Q và điểm cố định A trong bài M79](public/kvant/1972-01/figures/scan-0041.jpg)
+![Hình 8: Hai đường thẳng cắt nhau tại O, các vị trí P0, Q0, P, Q và điểm cố định A trong bài M79](/public/kvant/1972-01/figures/scan-0041.jpg)
 
 Ta chứng minh điểm $$A$$ chính là điểm cố định cần tìm.
 
@@ -1426,7 +1426,7 @@ Lời giải đúng đã được gửi bởi: V. Kopylov, E. Rodionov, I. Ignat
 
 Ta quay hình vuông (Hình 9) quanh tâm của nó một góc $$90^\circ$$ sao cho đỉnh $$A_2$$ chuyển thành $$A_1$$, $$A_3$$ thành $$A_2$$, $$A_4$$ thành $$A_3$$ và $$A_1$$ thành $$A_4$$. Khi đó mỗi đường thẳng $$A_2P$$, $$A_3P$$, $$A_4P$$, $$A_1P$$ sẽ biến thành đường vuông góc tương ứng (vì nó quay đi một góc $$90^\circ$$!), do đó cả bốn đường vuông góc đều đi qua cùng một điểm $$P'$$ là ảnh của điểm $$P$$ qua phép quay đó.
 
-![Hình 9: Hình vuông A1A2A3A4 với điểm P và ảnh P phẩy qua phép quay 90 độ trong bài M81](public/kvant/1972-01/figures/scan-0042.jpg)
+![Hình 9: Hình vuông A1A2A3A4 với điểm P và ảnh P phẩy qua phép quay 90 độ trong bài M81](/public/kvant/1972-01/figures/scan-0042.jpg)
 
 #### M82
 
@@ -1486,7 +1486,7 @@ $$A = \frac{m}{\mu}RT\left(\frac{n - 1}{n}\right).$$
 
 Bài toán này tỏ ra khá dễ và hơn 70 độc giả của tạp chí đã gửi về lời giải đúng.
 
-![Hình 10: Giản đồ p–V của quá trình biến đổi khí trong bài Ф90](public/kvant/1972-01/figures/scan-0043.jpg)
+![Hình 10: Giản đồ p–V của quá trình biến đổi khí trong bài Ф90](/public/kvant/1972-01/figures/scan-0043.jpg)
 
 #### Ф91
 
@@ -1496,7 +1496,7 @@ Biến trở $$R_1$$ ảnh hưởng yếu đến điện áp trên dụng cụ. 
 
 Thật vậy, nếu chiều dài của biến trở là $$l$$, còn sai số vị trí con trượt là $$\Delta l$$, thì sai số điện trở của biến trở $$R_2$$ bằng $$\Delta l \frac{R_2}{l} = \frac{\Delta l}{l} R_2$$, trong khi sai số điện trở của biến trở $$R_1$$ bằng $$\frac{\Delta l}{l} R_1 = \frac{1}{10}\frac{\Delta l}{l} R_2$$, tức là nhỏ hơn $$10$$ lần so với sai số của biến trở $$R_2$$. Vì vậy, với cách làm vừa nêu, ta có thể chọn điện trở của các biến trở chính xác hơn $$10$$ lần so với khi chỉ dùng riêng biến trở $$R_2$$. Độ chính xác khi đặt độ giảm thế trên các biến trở và độ giảm thế trên dụng cụ cũng tăng lên từng ấy lần.
 
-![Hình 11: Mạch điện mắc hai biến trở R1 và R2 = 10R1 để tinh chỉnh điện áp trên dụng cụ trong bài Ф91](public/kvant/1972-01/figures/scan-0044.jpg)
+![Hình 11: Mạch điện mắc hai biến trở R1 và R2 = 10R1 để tinh chỉnh điện áp trên dụng cụ trong bài Ф91](/public/kvant/1972-01/figures/scan-0044.jpg)
 
 Vì trước khi điều chỉnh không biết sẽ lệch về phía nào khi đặt $$R_2$$, tức là sẽ phải tăng hay giảm điện trở bằng $$R_1$$, nên trước khi đặt $$R_2$$ cần để con trượt của $$R_1$$ ở chính giữa.
 
@@ -1504,7 +1504,7 @@ Nếu cần đặt chính xác nhất không phải điện áp trên dụng c�
 
 Biến trở thứ hai có điện trở lớn hơn cần mắc song song với biến trở thứ nhất (Hình 12), và điều chỉnh dòng điện như sau: đầu tiên đặt con trượt của biến trở $$R_2$$ ở chính giữa, sau đó chỉnh dòng điện bằng biến trở $$R_1$$ rồi tinh chỉnh bằng biến trở $$R_2$$.
 
-![Hình 12: Mạch điện mắc hai biến trở song song làm sơn để tinh chỉnh dòng điện qua dụng cụ trong bài Ф91](public/kvant/1972-01/figures/scan-0044.jpg)
+![Hình 12: Mạch điện mắc hai biến trở song song làm sơn để tinh chỉnh dòng điện qua dụng cụ trong bài Ф91](/public/kvant/1972-01/figures/scan-0044.jpg)
 
 Vì dòng điện đi qua biến trở là $$I = \frac{U}{R}$$, nên với sai số đặt điện trở $$\Delta R$$, sai số của dòng điện sẽ bằng
 $$\Delta I = \frac{U}{R} - \frac{U}{R + \Delta R} = \frac{U}{R(R + \Delta R)}\Delta R \approx \frac{U}{R^2}\Delta R.$$
@@ -1922,7 +1922,7 @@ Khi suy nghĩ về bài toán này, tôi thấy khá khó hình dung rõ trong �
 
 Vẽ một sơ đồ như thế không đơn giản như thoạt nhìn. Cần hết sức chú ý để không tạo ra một mạng lưới đường nối quá rối rắm. Nguyên tắc chính tôi tuân thủ là giữ tính đối xứng. Ô $$13$$ cần đặt ở chính giữa, còn các ô khác xếp xung quanh nó sao cho bảo toàn tính đối xứng của bàn cờ.
 
-![Hình 13: Sơ đồ đối xứng biểu diễn các nước đi hợp lệ của quân mã trên bàn cờ 5 nhân 5 xuất phát từ ô 13 ở trung tâm](public/kvant/1972-01/figures/scan-0057.jpg)
+![Hình 13: Sơ đồ đối xứng biểu diễn các nước đi hợp lệ của quân mã trên bàn cờ 5 nhân 5 xuất phát từ ô 13 ở trung tâm](/public/kvant/1972-01/figures/scan-0057.jpg)
 
 Bây giờ việc chọn lộ trình cho quân mã trở nên rất dễ dàng. Chẳng hạn nó có thể đi từ $$13$$ tới $$10$$, sau đó đi theo «vòng trong» ($$19, 22, 11, 2, 9, 20, 23, 16, 7, 4, 15, 24, 17, 6, 3$$) rồi chuyển sang «vòng ngoài» ($$12, 21, 18, 25, 14, 5, 6, 1$$). *(Lưu ý: ở số 6 cuối cùng của bản gốc có lỗi in ấn cho ô số 8).*
 
@@ -1932,7 +1932,7 @@ Ta không cần đi sâu vào lý thuyết nước đi của quân mã. Ví dụ
 
 *Yu. M. Chernyshev · Điểm sách, thư mục · Trang 58–59*
 
-![Hình 14: Bìa sách Trên đường tới không độ tuyệt đối của Kurt Mendelssohn](public/kvant/1972-01/figures/scan-0058.jpg)
+![Hình 14: Bìa sách Trên đường tới không độ tuyệt đối của Kurt Mendelssohn](/public/kvant/1972-01/figures/scan-0058.jpg)
 
 Người ta thường bắt đầu câu chuyện về vật lý nhiệt độ thấp từ năm 1911, khi nhà khoa học Hà Lan Kamerlingh Onnes phát hiện ra một hiện tượng hoàn toàn mới — sự biến mất điện trở của thủy ngân ở nhiệt độ rất thấp. Để làm được điều đó, trước tiên cần phải tạo ra những nhiệt độ thấp này, hay như ngày nay người ta hay gọi là «nhiệt độ heli». Cuốn sách mà chúng tôi sắp nói tới bắt đầu bằng câu chuyện về những sự kiện đã diễn ra trước đó ba thế kỷ. Sách có tên là «Trên đường tới không độ tuyệt đối»\*, tác giả là Giáo sư Kurt Mendelssohn — một nhà vật lý thực nghiệm hàng đầu người Anh, thành viên Hội Hoàng gia London. Cuốn sách hướng tới đông đảo bạn đọc và bao quát một phạm vi rất rộng các vấn đề của vật lý nhiệt độ thấp.
 
@@ -1970,7 +1970,7 @@ Bạn đọc sẽ nhận được niềm thích thú lớn khi đọc cuốn sá
 
 *I. E. Evgenyev · Điểm sách, thư mục · Trang 60*
 
-![Hình 15: Bìa sách Quan sát bầu trời sao của M. M. Dagaev](public/kvant/1972-01/figures/scan-0060.jpg)
+![Hình 15: Bìa sách Quan sát bầu trời sao của M. M. Dagaev](/public/kvant/1972-01/figures/scan-0060.jpg)
 
 Vào đầu năm 1972 sẽ xuất bản lần thứ hai có bổ sung cuốn sách của nhà giáo dục và nhà phổ biến thiên văn học giàu kinh nghiệm M. M. Dagaev «Quan sát bầu trời sao». Cuốn sách hướng tới đông đảo bạn đọc, trước hết là học sinh. Những người yêu thích khoa học tự nhiên có thể qua sách làm quen với các kiến thức thiên văn cơ bản, còn những người thích quan sát sẽ nhận được các hướng dẫn hữu ích, lời khuyên và dữ liệu tra cứu cần thiết.
 
@@ -2040,15 +2040,15 @@ Học sinh cư trú tại các tỉnh Amur, Kamchatka, Irkutsk, Chita, Sakhalin,
 
 **1.** Một thiết bị dùng để nghiên cứu định luật chuyển động thẳng biến đổi đều gồm hai quả nặng khối lượng $$M = 100\text{ g}$$, nối với nhau bằng sợi dây không khối lượng, không dãn vắt qua một ròng rọc cố định (xem Hình 16). Người ta đặt lên quả nặng bên phải một quả nặng phụ khối lượng $$m = 10\text{ g}$$ và hệ bắt đầu chuyển động. Khi quả nặng bên phải đi được quãng đường $$1\text{ m}$$, quả nặng phụ bị một cái giá chặn giữ lại, còn hai quả nặng chính tiếp tục chuyển động với vận tốc không đổi $$v = 0{,}99\text{ m/s}$$. Hãy tìm gia tốc trọng trường $$g$$.
 
-![Hình 16: Thiết bị Atwood gồm hai quả nặng M nối qua ròng rọc cố định và quả nặng phụ m phía trên quả nặng phải](public/kvant/1972-01/figures/scan-0063.jpg)
+![Hình 16: Thiết bị Atwood gồm hai quả nặng M nối qua ròng rọc cố định và quả nặng phụ m phía trên quả nặng phải](/public/kvant/1972-01/figures/scan-0063.jpg)
 
 **2.** Một thiết bị nâng được vẽ trên Hình 17 gồm một thanh đồng chất chiều dài $$L$$ và khối lượng $$m$$. Đầu dưới của thanh nối bản lề với tường (có thể quay tự do). Thanh hợp với phương thẳng đứng một góc không đổi nhờ một sợi dây cáp căng ngang nối với thanh ở khoảng cách $$l$$ tính từ bản lề. Chiều dài sợi dây cáp là $$a$$. Một vật khối lượng $$M$$ được treo vào đầu trên của thanh. Hãy tìm lực căng $$T$$ của sợi dây cáp.
 
-![Hình 17: Thanh đồng chất chiều dài L gắn bản lề vào tường, giữ bởi dây cáp ngang độ dài a cách bản lề đoạn l và treo vật M ở đỉnh](public/kvant/1972-01/figures/scan-0063.jpg)
+![Hình 17: Thanh đồng chất chiều dài L gắn bản lề vào tường, giữ bởi dây cáp ngang độ dài a cách bản lề đoạn l và treo vật M ở đỉnh](/public/kvant/1972-01/figures/scan-0063.jpg)
 
 **3.** Hình 18 vẽ hai mạch điện gồm các điện trở đã biết $$R$$ và $$2R$$ cùng một điện trở chưa biết $$r$$. Với giá trị nào của $$r$$ thì điện trở của cả hai mạch đo giữa hai điểm $$A$$ và $$B$$ bằng nhau, và khi đó điện trở tổng cộng của hai mạch bằng bao nhiêu?
 
-![Hình 18: Hai mạch điện gồm các điện trở R, 2R và điện trở ẩn r đo giữa hai cực A và B](public/kvant/1972-01/figures/scan-0063.jpg)
+![Hình 18: Hai mạch điện gồm các điện trở R, 2R và điện trở ẩn r đo giữa hai cực A và B](/public/kvant/1972-01/figures/scan-0063.jpg)
 
 **4.** Một chiếc xô đựng nước rơi tự do với đáy hướng xuống dưới. Trên thành bên và đáy xô có các lỗ thủng. Hỏi nước có chảy ra ngoài qua các lỗ đó khi xô đang rơi không? Bỏ qua sức cản không khí.
 
@@ -2058,7 +2058,7 @@ Học sinh cư trú tại các tỉnh Amur, Kamchatka, Irkutsk, Chita, Sakhalin,
 
 **7.** Hai thanh được gắn vuông góc với nhau (xem Hình 19). Trên thanh ngang có một quả cầu $$A$$ khối lượng $$50\text{ g}$$ có thể trượt, trên thanh đứng có một quả nặng $$B$$ khối lượng $$200\text{ g}$$ có thể trượt. Trục quay của thiết bị là thanh đứng, quả cầu $$A$$ nằm cách trục này một khoảng $$5\text{ cm}$$. Thiết bị phải quay bao nhiêu vòng trong một phút để quả nặng $$B$$ bắt đầu được nâng lên? Bỏ qua ma sát.
 
-![Hình 19: Hệ hai thanh gắn vuông góc quay quanh trục đứng với quả cầu trượt A cách trục 5 cm nối dây qua ròng rọc C tới vật nặng B](public/kvant/1972-01/figures/scan-0064.jpg)
+![Hình 19: Hệ hai thanh gắn vuông góc quay quanh trục đứng với quả cầu trượt A cách trục 5 cm nối dây qua ròng rọc C tới vật nặng B](/public/kvant/1972-01/figures/scan-0064.jpg)
 
 **8.** Trong một bình có hỗn hợp khí nitơ và hiđrô. Ở nhiệt độ $$T$$, khi nitơ đã phân ly hoàn toàn thành nguyên tử còn hiđrô vẫn ở trạng thái phân tử, áp suất trong bình bằng $$P$$. Ở nhiệt độ $$2T$$, khi cả hai khí đều đã phân ly hoàn toàn thành nguyên tử, áp suất trong bình bằng $$3P$$. Tìm tỉ số số gam-nguyên tử nitơ và hiđrô trong hỗn hợp.
 
@@ -2226,14 +2226,14 @@ Các giảng viên FMSh cũng tham gia tổ chức các kỳ thi Olympic truyề
 
 *Chú thích:* Tyani–Tolkai sẽ giận nếu một đầu được ăn nhiều chuối hơn đầu kia từ $$100\text{ g}$$ trở lên; ngược lại nó sẽ không giận.
 
-![Hình 20: Minh họa hai em bé cho sinh vật hai đầu Tyani–Tolkai ăn chuối trong bài 7 Olympic MIIT](public/kvant/1972-01/figures/scan-0069.jpg)
+![Hình 20: Minh họa hai em bé cho sinh vật hai đầu Tyani–Tolkai ăn chuối trong bài 7 Olympic MIIT](/public/kvant/1972-01/figures/scan-0069.jpg)
 
 **8.** Đồ thị hàm số $$y = x^n + a_1 x^{n-1} + \ldots + a_n$$ ($$n > 1$$) cắt đường thẳng $$y = a$$ tại các điểm $$A_1, \ldots, A_n$$ và cắt đường thẳng $$y = b$$ tại các điểm $$B_1, \ldots, B_n$$. Các đường thẳng $$A_i B_i$$ hợp với trục hoành các góc $$\alpha_i$$. Chứng minh rằng
 $$\sum_{i=1}^n \cot\alpha_i = 0.$$
 
 **9.** Trong một $$n$$-giác lồi người ta kẻ tất cả các đường chéo. Hãy đặt mũi tên trên mỗi cạnh và mỗi đường chéo sao cho không tạo thành chu trình nào. Chu trình là một đường gấp khúc khép kín mà trên mỗi cạnh đều có mũi tên sao cho đầu mũi tên này nối với đuôi mũi tên trước (ví dụ một chu trình được vẽ trên Hình 21).
 
-![Hình 21: Ví dụ về một chu trình có hướng tạo bởi các mũi tên trên cạnh và đường chéo của đa giác lồi trong bài 9 Olympic MIIT](public/kvant/1972-01/figures/scan-0069.jpg)
+![Hình 21: Ví dụ về một chu trình có hướng tạo bởi các mũi tên trên cạnh và đường chéo của đa giác lồi trong bài 9 Olympic MIIT](/public/kvant/1972-01/figures/scan-0069.jpg)
 
 **10.** Từ một điểm bên ngoài đường tròn, hãy kẻ một cát tuyến sao cho nó bị đường tròn chia đôi.
 
@@ -2440,13 +2440,13 @@ Các nút được vặn bằng cách nhấn êm tay lên cờ lê chứ không 
 
 **6.** Vì sao vào mùa đông, khi trời đột ngột ấm lên, trên tường các ngôi nhà gạch lại xuất hiện sương giá đóng băng? Vì sao sương giá ít xuất hiện trên tường các ngôi nhà gỗ?
 
-![Hình 22: Tranh minh họa cho các bài toán vui của học sinh nhỏ tuổi gồm cờ lê vặn nút bộ tản nhiệt, vịt và gà đang bước đi, và người vẽ sương giá trên tường gạch](public/kvant/1972-01/figures/scan-0072_a.jpg)
+![Hình 22: Tranh minh họa cho các bài toán vui của học sinh nhỏ tuổi gồm cờ lê vặn nút bộ tản nhiệt, vịt và gà đang bước đi, và người vẽ sương giá trên tường gạch](/public/kvant/1972-01/figures/scan-0072_a.jpg)
 
 ## Đôi điều về hàm số mũ {#bai-24}
 
 *Ban biên tập · Bìa 4*
 
-![Hình 23: Đồ thị hàm số mũ y bằng e mũ x kèm các tiếp tuyến minh họa tính chất độ dốc tiếp tuyến tại mỗi điểm bằng chính giá trị hàm số](public/kvant/1972-01/figures/scan-0072_b.jpg)
+![Hình 23: Đồ thị hàm số mũ y bằng e mũ x kèm các tiếp tuyến minh họa tính chất độ dốc tiếp tuyến tại mỗi điểm bằng chính giá trị hàm số](/public/kvant/1972-01/figures/scan-0072_b.jpg)
 
 *Giá 30 kopek · Chỉ số bưu điện 70465 · Kvant 1*
 

@@ -85,7 +85,7 @@ trong đó $$q_1$$ và $$q_2$$ là điện tích của hai hạt nhân nguyên t
 
 $$r = 1,5 \cdot 10^{-13} \sqrt[3]{A}\ \text{(cm)}. \qquad (2)$$
 
-![Hình 1: Sơ đồ nguyên tử và hạt nhân nguyên tử gồm Z proton, N nơtron với Z + N = A, bán kính hạt nhân khoảng 10 mũ trừ 4 angstrom và bán kính nguyên tử khoảng 1 angstrom](public/kvant/1972-05/figures/scan-0002.jpg)
+![Hình 1: Sơ đồ nguyên tử và hạt nhân nguyên tử gồm Z proton, N nơtron với Z + N = A, bán kính hạt nhân khoảng 10 mũ trừ 4 angstrom và bán kính nguyên tử khoảng 1 angstrom](/public/kvant/1972-05/figures/scan-0002.jpg)
 
 Công thức này thu được nếu giả sử rằng mật độ vật chất hạt nhân trong nguyên tử của tất cả các nguyên tố là không đổi. Khi đó thể tích hạt nhân $$V$$ sẽ tỉ lệ thuận với số nuclôn $$A$$ tạo thành nó (người ta gọi chung các proton và nơtron cấu tạo nên hạt nhân nguyên tử là nuclôn), cũng giống như thể tích một bức tường gạch đặc tỉ lệ thuận với số viên gạch chứa trong đó: $$V = kA$$ hay $$V = \frac{4}{3}\pi r^3 = kA$$, trong đó $$k$$ là một hằng số nào đó. Từ đó suy ra $$r = \sqrt[3]{\frac{3k}{4\pi} A}$$. Đại lượng $$\sqrt[3]{\frac{3k}{4\pi}}$$ được xác định bằng thực nghiệm và bằng khoảng $$1,5 \cdot 10^{-13}\ \text{cm}$$ đối với mọi hạt nhân. Như vậy, thực nghiệm khẳng định rằng mật độ vật chất hạt nhân ở nguyên tử của tất cả các nguyên tố xấp xỉ như nhau. Nó bằng một giá trị khổng lồ: $$10^{14}\ \text{g/cm}^3$$. Nói cách khác, khối lượng của $$1\ \text{cm}^3$$ vật chất hạt nhân bằng một trăm triệu tấn.
 
@@ -97,9 +97,9 @@ $$\frac{m v_1^2}{2} + \frac{M v_2^2}{2}$$
 
 ($$v_1$$ là vận tốc của hạt nhân đạn).
 
-![Hình 2: Hai hạt nhân hình cầu bán kính r1 và r2 cách nhau một khoảng r đang chuyển động với vận tốc v1 và v2 dọc theo đường nối tâm](public/kvant/1972-05/figures/scan-0003.jpg)
+![Hình 2: Hai hạt nhân hình cầu bán kính r1 và r2 cách nhau một khoảng r đang chuyển động với vận tốc v1 và v2 dọc theo đường nối tâm](/public/kvant/1972-05/figures/scan-0003.jpg)
 
-![Hình 3: Hai hạt nhân hình cầu tiếp xúc nhau khi khoảng cách giữa tâm bằng r1 + r2 và cùng chuyển động với vận tốc v](public/kvant/1972-05/figures/scan-0003.jpg)
+![Hình 3: Hai hạt nhân hình cầu tiếp xúc nhau khi khoảng cách giữa tâm bằng r1 + r2 và cùng chuyển động với vận tốc v](/public/kvant/1972-05/figures/scan-0003.jpg)
 
 Tại thời điểm ban đầu, khi hạt nhân $$A_1$$ ở «vô cực», năng lượng của hệ bằng động năng của hạt nhân $$A_1$$, tức là $$\frac{m v_0^2}{2}$$. Do đó, khi hai hạt nhân tiến lại gần nhau:
 
@@ -137,7 +137,7 @@ Nếu khối lượng hạt nhân bia lớn hơn rất nhiều so với khối l
 
 Nhà vật lý thực nghiệm bắt đầu lập kế hoạch thí nghiệm tổng hợp một hạt nhân nguyên tử mới bằng việc tính các đại lượng $$B$$ và $$E$$. Để làm việc đó, ông sử dụng các công thức (8) và (6). Khi biết năng lượng $$E$$, có thể đánh giá xem thí nghiệm này hay thí nghiệm kia có thể thực hiện được trên thiết bị gia tốc hạt nhân nguyên tử nào. Chẳng hạn, để tổng hợp hạt nhân neon ($$A = 22, Z = 10$$) và urani ($$A = 238, Z = 92$$), cần có động năng của hạt nhân neon lớn hơn $$106\ \text{MeV}$$. Hiện nay chỉ có hai máy gia tốc trên thế giới có thể gia tốc hạt nhân neon tới mức năng lượng đó: máy xiclotron đặt tại Phòng thí nghiệm phản ứng hạt nhân thuộc Viện Liên hiệp Nghiên cứu Hạt nhân ở thành phố Dubna gần Mátxcơva (hình 4), và máy gia tốc thẳng cho các hạt nhân nguyên tử tại thành phố Berkeley ở Hoa Kỳ.
 
-![Hình 4: Ảnh chụp máy xiclotron tại Phòng thí nghiệm phản ứng hạt nhân thuộc Viện Liên hiệp Nghiên cứu Hạt nhân ở Dubna](public/kvant/1972-05/figures/scan-0005.jpg)
+![Hình 4: Ảnh chụp máy xiclotron tại Phòng thí nghiệm phản ứng hạt nhân thuộc Viện Liên hiệp Nghiên cứu Hạt nhân ở Dubna](/public/kvant/1972-05/figures/scan-0005.jpg)
 
 Như vậy, nhà vật lý đã xác định đặc trưng của các hạt nhân cần gia tốc, chọn được máy gia tốc thích hợp cho mục đích này và đặt tấm bia «nặng» chắn đường đi của các hạt nhân được gia tốc. Điều gì sẽ xảy ra khi các «viên đạn» bắt đầu đập vào bia?
 
@@ -588,19 +588,19 @@ Trên hai giá đỡ *10* người ta gắn một thanh ngang bằng gỗ *11*. 
 
 Ở giữa thanh gỗ (hình 2), dùng kẹp phơi đồ *4* gắn một viên pin $$1,5\ \text{V}$$ cho động cơ đồ chơi. Dùng một sợi dây cứng uốn vuông góc gắn vài hạt tròn *5* bằng thủy tinh hoặc nhựa vào thanh gỗ; khoảng cách giữa chúng có thể thay đổi nếu khoan sẵn các lỗ trên thanh gỗ cách nhau mỗi $$5\ \text{cm}$$. Gắn một con vít dài $$2\text{--}3\ \text{cm}$$ lên trục động cơ để đóng vai trò vật nặng lệch tâm. Trục *1* đi qua một lỗ khoan gần đầu vít và được cố định chặt bằng đai ốc; đai ốc thứ hai *3* nằm ở đầu ren vít. Tốc độ động cơ có thể điều chỉnh bằng một biến trở đơn giản gồm một lò xo thép mảnh và kẹp cá sấu. Một đầu lò xo nối với pin, còn kẹp nối với một đầu dây của động cơ. Tốc độ cần thiết được chọn bằng cách kẹp đầu dây động cơ vào các vị trí khác nhau trên lò xo.
 
-![Hình 1: Bể sóng để mô phỏng sóng với các bộ phận đánh số từ 1 đến 11 gồm giá đỡ nguồn sáng, hộp bảo vệ, lỗ sáng, động cơ rung 1,5V, bóng đèn mờ, khung đáy kính, gương phản xạ parafin, kẹp và lò xo thép, màn ảnh, giá đỡ và thanh ngang](public/kvant/1972-05/figures/scan-0021.jpg)
+![Hình 1: Bể sóng để mô phỏng sóng với các bộ phận đánh số từ 1 đến 11 gồm giá đỡ nguồn sáng, hộp bảo vệ, lỗ sáng, động cơ rung 1,5V, bóng đèn mờ, khung đáy kính, gương phản xạ parafin, kẹp và lò xo thép, màn ảnh, giá đỡ và thanh ngang](/public/kvant/1972-05/figures/scan-0021.jpg)
 
 **Hình 1. Bể sóng để mô phỏng sóng.**
 *1* — giá đỡ nguồn sáng; *2* — hộp bảo vệ; *3* — lỗ thoát sáng; *4* — động cơ rung ($$1,5\ \text{V}$$); *5* — bóng đèn mờ; *6* — khung có đáy kính; *7* — tấm phản xạ parafin; *8* — kẹp và lò xo thép để điều chỉnh tốc độ động cơ; *9* — màn ảnh; *10* — các giá đỡ; *11* — thanh ngang.
 
-![Hình 2: Các chi tiết của máy phát sóng gồm trục qua lỗ vít, dây cao su treo, vật nặng điều chỉnh biên độ, động cơ rung gắn kẹp và hạt tròn trên dây làm nguồn sóng điểm](public/kvant/1972-05/figures/scan-0021.jpg)
+![Hình 2: Các chi tiết của máy phát sóng gồm trục qua lỗ vít, dây cao su treo, vật nặng điều chỉnh biên độ, động cơ rung gắn kẹp và hạt tròn trên dây làm nguồn sóng điểm](/public/kvant/1972-05/figures/scan-0021.jpg)
 
 **Hình 2. Các chi tiết của máy phát sóng.**
 *1* — trục đi qua lỗ trên vít; *2* — dây treo bằng dải cao su; *3* — vật nặng để điều chỉnh biên độ dao động; *4* — động cơ rung cố định bằng kẹp phơi đồ; *5* — hạt tròn trên dây (có thể quay xuống dưới để tạo nguồn sóng điểm).
 
 Dọc theo mép trong của bể (hình 3), người ta lót một tấm lưới nhôm mềm *8*, uốn vuông góc theo suốt chiều dài và phủ một lớp gạc *9*. Sự kết hợp giữa gạc và lưới này hấp thụ năng lượng của các sóng tới. Nhờ đó ngăn được sự phản xạ từ thành bể, vốn có thể gây nhiễu.
 
-![Hình 3: Chi tiết giá đỡ bể sóng và bộ hấp thụ sóng gồm giá đèn, giá thanh động cơ, giá kim loại, nước, kính, mastic, chân nhôm, bộ hấp thụ sóng và băng gạc quấn trên lưới](public/kvant/1972-05/figures/scan-0022.jpg)
+![Hình 3: Chi tiết giá đỡ bể sóng và bộ hấp thụ sóng gồm giá đèn, giá thanh động cơ, giá kim loại, nước, kính, mastic, chân nhôm, bộ hấp thụ sóng và băng gạc quấn trên lưới](/public/kvant/1972-05/figures/scan-0022.jpg)
 
 **Hình 3. Chi tiết giá đỡ bể sóng và bộ hấp thụ sóng.**
 *1* — giá đỡ nguồn sáng; *2* — giá giữ thanh có động cơ nhỏ; *3* — giá đỡ kim loại; *4* — nước; *5* — kính; *6* — mastic; *7* — các chân nhôm; *8* — bộ hấp thụ sóng; *9* — băng gạc quấn trên lưới.
@@ -609,7 +609,7 @@ Ta cân bằng thiết bị, đổ nước vào bể sâu $$2\ \text{cm}$$, bậ
 
 Hãy chỉnh thiết bị sao cho nó tạo ra sóng phẳng với khoảng cách giữa các đỉnh khoảng $$5\ \text{cm}$$. Các sóng sẽ lan từ nguồn tới mép trước của bể và bị hấp thụ ở đó. Chỉnh bóng đèn sao cho độ tương phản đạt cực đại. Đặt một rào chắn parafin trong bể nghiêng góc $$45^\circ$$ và quan sát cách sóng phản xạ (hình 4). Đặc biệt, có thể thấy rõ rằng góc $$\theta_i$$ giữa phương truyền sóng và đường vuông góc với rào chắn bằng góc $$\theta_r$$ giữa phương truyền sóng phản xạ và chính đường vuông góc đó.
 
-![Hình 4: Ảnh chụp hiện tượng phản xạ sóng với nguồn sóng, tấm phản xạ, pháp tuyến, sóng tới và sóng phản xạ cùng các góc tới và phản xạ](public/kvant/1972-05/figures/scan-0022.jpg)
+![Hình 4: Ảnh chụp hiện tượng phản xạ sóng với nguồn sóng, tấm phản xạ, pháp tuyến, sóng tới và sóng phản xạ cùng các góc tới và phản xạ](/public/kvant/1972-05/figures/scan-0022.jpg)
 
 **Hình 4. Phản xạ sóng.**
 *1* — nguồn sóng; *2* — tấm phản xạ; *3* — đường vuông góc với tấm phản xạ; *4* — sóng tới; *5* — sóng phản xạ.
@@ -618,20 +618,20 @@ Hãy chỉnh thiết bị sao cho nó tạo ra sóng phẳng với khoảng các
 
 Hãy thay rào chắn parafin bằng một tấm kính rộng $$15\ \text{cm}$$ và dài $$30\ \text{cm}$$. Đặt nó sao cho mặt trên nằm cách đáy bể $$1\ \text{cm}$$. Đổ nước vào bể sao cho khoảng cách từ mặt kính đến mặt nước là $$2\text{--}3\ \text{mm}$$, rồi tạo ra một dãy sóng phẳng. Hãy quan sát sóng chậm lại như thế nào khi vượt qua mép kính và gặp vùng nước nông. Do vận tốc thay đổi, các sóng truyền theo một hướng mới phía trên tấm kính, giống hệt một hàng lính bước từ cây cầu khô xuống con đường lầy lội (hình 5). Trong thí nghiệm này, sóng bị lệch khỏi hướng ban đầu do *khúc xạ* — hiện tượng quan sát được ở mọi loại sóng khi chúng đi xiên góc từ môi trường này sang môi trường khác mà trong đó chúng truyền với vận tốc khác. Sóng trên mặt nước có đặc điểm là thay đổi vận tốc truyền khi độ sâu môi trường thay đổi. Có thể coi gần đúng rằng tỉ số vận tốc truyền sóng ở nước nông và nước sâu tỉ lệ với tỉ số độ sâu của nước. Tỉ số này thực chất không gì khác hơn là chiết suất tại ranh giới hai môi trường. Vận tốc truyền của sóng ánh sáng và sóng âm thay đổi phụ thuộc vào mật độ môi trường.
 
-![Hình 5: Ảnh chụp hiện tượng khúc xạ sóng qua ranh giới nước sâu và nước nông, thể hiện nguồn sóng, sóng tới, sóng khúc xạ và sóng phản xạ](public/kvant/1972-05/figures/scan-0023.jpg)
+![Hình 5: Ảnh chụp hiện tượng khúc xạ sóng qua ranh giới nước sâu và nước nông, thể hiện nguồn sóng, sóng tới, sóng khúc xạ và sóng phản xạ](/public/kvant/1972-05/figures/scan-0023.jpg)
 
 **Hình 5. Khúc xạ sóng.**
 *1* — nguồn sóng; *2* — nước sâu; *3* — nước nông; *4* — sóng tới; *5* — sóng khúc xạ; *6* — sóng phản xạ.
 
 Sự phản xạ tại chỗ chuyển từ nước sâu sang nước nông có thể được giảm bớt bằng cách vát nhọn mép kính (hình 6), nhưng không thể triệt tiêu hoàn toàn.
 
-![Hình 6: Sơ đồ mặt cắt mép tấm kính vuông góc và mép vát nghiêng nhằm giảm sự phản xạ sóng tại ranh giới nước sâu và nước nông](public/kvant/1972-05/figures/scan-0023.jpg)
+![Hình 6: Sơ đồ mặt cắt mép tấm kính vuông góc và mép vát nghiêng nhằm giảm sự phản xạ sóng tại ranh giới nước sâu và nước nông](/public/kvant/1972-05/figures/scan-0023.jpg)
 
 **Hình 6.**
 
 Năng lượng sóng có thể được hội tụ, phân tán hoặc phân bố theo cách nào đó bằng các rào chắn có hình dạng khác nhau. Điều đó được thực hiện nhờ gương phản xạ parabol trong kính thiên văn, đèn pha, rađa và cả các vỏ âm học cho dàn nhạc giao hưởng. Có thể tái tạo sự hội tụ sóng trong bể sóng. Hãy làm một rào chắn bằng parafin hoặc ống cao su có dạng parabol và chiếu các sóng phẳng vào nó. Từ mọi điểm trên rào chắn, sóng phản xạ sẽ cùng đi về một điểm — tiêu điểm của parabol. Ngược lại, một sóng tròn phát ra từ tiêu điểm khi phản xạ trên rào chắn parabol sẽ trở thành sóng phẳng (hình 7). (Trong thí nghiệm này, sóng được tạo ra bởi một giọt nước từ ống nhỏ giọt, có thể thấy đường viền của nó trên ảnh chụp.)
 
-![Hình 7: Ảnh chụp phản xạ từ rào cản parabol biến sóng tròn phát ra từ tiêu điểm thành sóng phẳng, ghi rõ rào cản, sóng tới, sóng phản xạ và pháp tuyến](public/kvant/1972-05/figures/scan-0023.jpg)
+![Hình 7: Ảnh chụp phản xạ từ rào cản parabol biến sóng tròn phát ra từ tiêu điểm thành sóng phẳng, ghi rõ rào cản, sóng tới, sóng phản xạ và pháp tuyến](/public/kvant/1972-05/figures/scan-0023.jpg)
 
 **Hình 7. Phản xạ từ rào cản parabol.**
 *1* — tấm phản xạ parabol; *2* — sóng tới; *3* — sóng phản xạ; *4* — pháp tuyến với tấm phản xạ parabol.
@@ -640,19 +640,19 @@ Sóng từ hai hay nhiều nguồn truyền trong môi trường đồng nhất 
 
 Có thể tái tạo sự giao thoa trong bể sóng bằng cách đặt hai hạt tròn sao cho chúng chạm vào mặt nước cách nhau $$5\ \text{cm}$$. Trên hình 8 trình bày bức ảnh giao thoa điển hình của sóng do hai hạt tạo ra. Cực đại biên độ xuất hiện ở nơi các đỉnh sóng gặp nhau, còn các nút — ở nơi đỉnh sóng gặp hõm sóng. Dễ dàng tính được các góc tại đó xuất hiện cực đại và nút. Sin của góc ứng với cực đại bằng $$n\lambda / d$$, trong đó $$n$$ là bậc cực đại (cực đại trung tâm vuông góc với đường nối hai nguồn có bậc «không», còn các cực đại hướng tâm nằm về hai phía cực đại trung tâm lần lượt có bậc «một», «hai», «ba» v.v.), $$\lambda$$ là bước sóng và $$d$$ là khoảng cách giữa hai nguồn. Tương tự, các nút nằm trên tia được xác định bởi phương trình $$\sin \theta = (m - 1/2)\lambda / d$$. Ở đây $$m$$ là số thứ tự của nút.
 
-![Hình 8: Ảnh chụp giao thoa sóng từ hai nguồn điểm với cực đại trung tâm, cực đại hướng tâm và các đường nút cùng các góc đo được](public/kvant/1972-05/figures/scan-0023.jpg)
+![Hình 8: Ảnh chụp giao thoa sóng từ hai nguồn điểm với cực đại trung tâm, cực đại hướng tâm và các đường nút cùng các góc đo được](/public/kvant/1972-05/figures/scan-0023.jpg)
 
 **Hình 8. Giao thoa sóng.**
 *1* — cực đại trung tâm; *2* — cực đại hướng tâm; *3* — nút.
 
 Các rào chắn không nhất thiết phải liên tục. Một cách tử gồm các chốt đặt đều nhau cũng phản xạ sóng (hình 9). Khi sóng phẳng lần lượt đập vào cách tử, từ mỗi chốt tỏa ra các sóng tròn, chúng giao thoa với nhau và lại tạo thành sóng phẳng. Hướng tương ứng với biên độ lớn nhất của các sóng này hợp với các hàng tạo nên cách tử một góc $$\theta$$ thỏa mãn $$\sin \theta = n\lambda / 2d$$. $$\sin \theta_{\max}$$ cho hướng có biên độ sóng lớn nhất, $$n$$ là số nguyên, $$\lambda$$ là bước sóng, $$d$$ là khoảng cách giữa hai hàng kề nhau của cách tử (chu kỳ cách tử) (hình 10). Hệ thức này được gọi là *công thức Bragg – Wulff*.
 
-![Hình 9: Mặt cắt ngang của cách tử gồm các chốt thẳng đứng gắn trên đế bằng nhựa](public/kvant/1972-05/figures/scan-0024.jpg)
+![Hình 9: Mặt cắt ngang của cách tử gồm các chốt thẳng đứng gắn trên đế bằng nhựa](/public/kvant/1972-05/figures/scan-0024.jpg)
 
 **Hình 9. Mặt cắt ngang cách tử gồm các chốt.**
 *1* — các chốt; *2* — đế cách tử bằng nhựa.
 
-![Hình 10: Ảnh chụp hiện tượng phản xạ sóng từ cách tử gồm các hàng chốt, ghi rõ mặt sóng tới, hướng truyền sóng tới, hướng truyền sóng phản xạ và mặt sóng phản xạ](public/kvant/1972-05/figures/scan-0024.jpg)
+![Hình 10: Ảnh chụp hiện tượng phản xạ sóng từ cách tử gồm các hàng chốt, ghi rõ mặt sóng tới, hướng truyền sóng tới, hướng truyền sóng phản xạ và mặt sóng phản xạ](/public/kvant/1972-05/figures/scan-0024.jpg)
 
 **Hình 10. Phản xạ từ cách tử.**
 *1* — các hàng chốt; *2* — mặt sóng tới; *3* — hướng truyền của sóng tới; *4* — hướng truyền của sóng phản xạ; *5* — mặt sóng phản xạ.
@@ -678,7 +678,7 @@ Dấu hoa thị đánh dấu những bài toán khó hơn.
 
 *E. V. Sallinen*
 
-![Hình 15: Tam giác ABC có đường cao BH, điểm P trên BH, giao điểm K của AP với BC, giao điểm L của CP với AB, và hai góc bằng nhau tạo bởi KH và LH với đường cao BH](public/kvant/1972-05/figures/scan-0025.jpg)
+![Hình 15: Tam giác ABC có đường cao BH, điểm P trên BH, giao điểm K của AP với BC, giao điểm L của CP với AB, và hai góc bằng nhau tạo bởi KH và LH với đường cao BH](/public/kvant/1972-05/figures/scan-0025.jpg)
 
 **M142.** a) Chứng minh rằng không thể đánh số các cạnh của một hình lập phương bằng các số $$1, 2, \dots, 12$$ sao cho đối với mỗi đỉnh, tổng các số trên ba cạnh xuất phát từ đỉnh đó đều bằng nhau.
 b)* Có thể gạch bỏ một trong các số $$1, 2, \dots, 12, 13$$ rồi dùng các số còn lại để đánh số các cạnh hình lập phương sao cho vẫn thỏa mãn điều kiện đó hay không?
@@ -710,9 +710,9 @@ Lực cản của không khí tác dụng lên một giọt nước bán kính $
 
 *P. L. Kapitsa*
 
-![Hình 16: Lưới dây dẫn điện vô hạn có mắt hình chữ nhật với hai nút kề nhau đánh dấu là A và B](public/kvant/1972-05/figures/scan-0026.jpg)
+![Hình 16: Lưới dây dẫn điện vô hạn có mắt hình chữ nhật với hai nút kề nhau đánh dấu là A và B](/public/kvant/1972-05/figures/scan-0026.jpg)
 
-![Hình 17: Một vòng tròn lăn không trượt trên mặt phẳng nằm ngang với bốn điểm A, B, C, D ở hai đầu đường kính vuông góc và vectơ gia tốc a hướng sang phải từ tâm](public/kvant/1972-05/figures/scan-0026.jpg)
+![Hình 17: Một vòng tròn lăn không trượt trên mặt phẳng nằm ngang với bốn điểm A, B, C, D ở hai đầu đường kính vuông góc và vectơ gia tốc a hướng sang phải từ tâm](/public/kvant/1972-05/figures/scan-0026.jpg)
 
 **Ф155.** Một mol khí được nén sao cho thể tích của nó trong quá trình nén tỉ lệ với áp suất: $$V = \alpha P$$. Áp suất của khí tăng từ $$P_1$$ lên $$P_2$$. Tìm hệ số $$\alpha$$, nếu nhiệt dung của khí này ở thể tích không đổi là $$c_V$$ và trong quá trình đó người ta truyền cho khí một nhiệt lượng $$Q$$.
 
@@ -782,7 +782,7 @@ Gọi $$A$$ và $$B$$ là hai điểm thuộc tập hợp $$\Gamma$$ có khoản
 
 Giả sử $$P$$ là một điểm khác thuộc tập hợp $$\Gamma$$. Vì khoảng cách giữa $$P$$ và $$A$$ không vượt quá $$d$$, nên điểm $$P$$ phải nằm trong hình tròn bán kính $$d$$ tâm $$A$$. Tương tự, nó phải nằm trong các hình tròn bán kính $$d$$ tâm $$B$$ và $$C$$. Như vậy, tập hợp $$\Gamma$$ không vượt ra ngoài phần chung của ba hình tròn này — tức là «tam giác» cong $$T$$ (hình 1).
 
-![Hình 1: Các hình 1–4 minh họa bài M102 với tam giác cong T và các miền TA, TB, TC màu xanh giới hạn bởi các cung tròn bán kính d = AB có tâm tại A, B hoặc C](public/kvant/1972-05/figures/scan-0028.jpg)
+![Hình 1: Các hình 1–4 minh họa bài M102 với tam giác cong T và các miền TA, TB, TC màu xanh giới hạn bởi các cung tròn bán kính d = AB có tâm tại A, B hoặc C](/public/kvant/1972-05/figures/scan-0028.jpg)
 
 Trên các hình 1–4, các miền tô màu xanh lam được giới hạn bởi các cung tròn bán kính $$d = AB$$ có tâm tại các điểm $$A$$, $$B$$ hoặc $$C$$. Hãy kiểm tra rằng các miền này chỉ giao nhau tại ba điểm $$A$$, $$B$$ và $$C$$.
 
@@ -826,9 +826,9 @@ trong đó nếu cả hai bất đẳng thức đều nghiêm ngặt («nhỏ h�
 
 Nhiều bạn đọc gửi lời giải bài toán này đều đưa ra (thường dưới dạng hơi khác) kết quả trên, cũng như các công thức tường minh cho nghiệm của hệ. Không khó để rút ra chúng từ các biến đổi của chúng tôi, nhưng chúng khá cồng kềnh nên chúng tôi không trình bày, hơn nữa đề bài cũng không yêu cầu. Thay vào đó, hãy chỉ ra ý nghĩa hình học của các phương trình trong hệ: phương trình thứ nhất xác định một đường elip, phương trình thứ hai xác định một đường hyperbol. Hyperbol màu đỏ trên các hình 5 và 6 ứng với những giá trị tham số $$a$$ và $$b$$ khi các đường cong cắt nhau (bốn nghiệm), các đường màu xanh lam ứng với khi hyperbol tiếp xúc elip (hai nghiệm).
 
-![Hình 2: Hình 5 bài M103 biểu diễn elip đen và các hyperbol đỏ, xanh trong hệ tọa độ xOy; xoay 45 độ thuận chiều kim đồng hồ cho hình 6](public/kvant/1972-05/figures/scan-0029.jpg)
+![Hình 2: Hình 5 bài M103 biểu diễn elip đen và các hyperbol đỏ, xanh trong hệ tọa độ xOy; xoay 45 độ thuận chiều kim đồng hồ cho hình 6](/public/kvant/1972-05/figures/scan-0029.jpg)
 
-![Hình 3: Hình 6 bài M103 biểu diễn đồ thị hyperbol uv = 1/2 màu đỏ, hyperbol uv = 2/căn 3 màu xanh lam và elip 3u bình + v bình = 4 màu đen](public/kvant/1972-05/figures/scan-0029.jpg)
+![Hình 3: Hình 6 bài M103 biểu diễn đồ thị hyperbol uv = 1/2 màu đỏ, hyperbol uv = 2/căn 3 màu xanh lam và elip 3u bình + v bình = 4 màu đen](/public/kvant/1972-05/figures/scan-0029.jpg)
 
 Một số bạn đọc còn khảo sát cả trường hợp hệ được giải trên tập tất cả các số phức. Trong trường hợp này, lập luận của chúng tôi cũng cho phép đưa ra ngay đáp số: trên tập số phức $$(x, y)$$, hệ có bốn, hai hoặc một nghiệm tương ứng nếu trong hai đẳng thức $$2a = b\sqrt{3}$$, $$2a = -b\sqrt{3}$$ có không, một hoặc hai đẳng thức đúng.
 
@@ -838,7 +838,7 @@ Bên trong tam giác $$ABC$$ có hai điểm $$P$$ và $$Q$$ sao cho các đoạ
 
 Chứng minh rằng các đoạn $$CP$$ và $$CQ$$ tạo với phân giác góc $$C$$ các góc bằng nhau (hình 7).
 
-![Hình 4: Hình 7 bài M104 minh họa tam giác ABC với hai điểm P, Q bên trong và các góc bằng nhau alpha, beta, gamma 1, gamma 2](public/kvant/1972-05/figures/scan-0029.jpg)
+![Hình 4: Hình 7 bài M104 minh họa tam giác ABC với hai điểm P, Q bên trong và các góc bằng nhau alpha, beta, gamma 1, gamma 2](/public/kvant/1972-05/figures/scan-0029.jpg)
 
 **Lời giải.** Gọi $$A$$, $$B$$ và $$C$$ là các góc tại các đỉnh tương ứng của tam giác $$ABC$$. Theo giả thiết, $$\angle PAC = \angle QAB = \alpha$$, $$\angle PBA = \angle QBC = \beta$$. Ta cần chứng minh $$\angle PCA = \gamma_1$$ và $$\angle QCB = \gamma_2$$ bằng nhau.
 
@@ -866,9 +866,9 @@ V. N. Berezin (Moskva) đã cung cấp một lời giải khác, thuần túy h�
 
 Gọi $$P_A$$, $$P_B$$ và $$P_C$$ là các điểm đối xứng với điểm $$P$$ lần lượt qua các cạnh $$BC$$, $$AC$$, $$AB$$ của tam giác $$ABC$$. Nhận xét rằng để đoạn $$AQ$$ tạo với các đoạn $$AB$$ và $$AC$$ các góc lần lượt bằng $$\angle PAC = \alpha$$ và $$\angle PAB = A - \alpha$$, điều kiện cần và đủ là nó nằm trên đường phân giác của góc $$P_B A P_C$$ (hình 8). Vì $$AP_B = AP_C$$, điều kiện này còn có thể phát biểu là: điểm $$Q$$ phải nằm trên đường trung trực của đoạn $$P_B P_C$$. Bây giờ chỉ còn chứng minh rằng nếu $$Q$$ nằm trên các đường trung trực của các đoạn $$P_B P_C$$ và $$P_C P_A$$ thì $$Q$$ cũng nằm trên đường trung trực của đoạn $$P_A P_B$$. Điều này hiển nhiên: các điểm $$P_A$$, $$P_B$$, $$P_C$$ không thẳng hàng, và $$Q$$ là tâm đường tròn ngoại tiếp tam giác $$P_A P_B P_C$$ (hình 9).
 
-![Hình 5: Hình 8 bài M104 biểu diễn các điểm đối xứng PA, PB, PC của P qua các cạnh tam giác ABC](public/kvant/1972-05/figures/scan-0030.jpg)
+![Hình 5: Hình 8 bài M104 biểu diễn các điểm đối xứng PA, PB, PC của P qua các cạnh tam giác ABC](/public/kvant/1972-05/figures/scan-0030.jpg)
 
-![Hình 6: Hình 9 bài M104 biểu diễn đường tròn ngoại tiếp tam giác PA PB PC có tâm tại điểm Q](public/kvant/1972-05/figures/scan-0030.jpg)
+![Hình 6: Hình 9 bài M104 biểu diễn đường tròn ngoại tiếp tam giác PA PB PC có tâm tại điểm Q](/public/kvant/1972-05/figures/scan-0030.jpg)
 
 Tất nhiên, hoàn toàn tương tự ta cũng chứng minh được rằng $$P$$ là tâm đường tròn ngoại tiếp tam giác $$Q_A Q_B Q_C$$, trong đó $$Q_A$$, $$Q_B$$, $$Q_C$$ là các điểm đối xứng với $$Q$$ qua các cạnh $$BC$$, $$CA$$, $$AB$$ của tam giác. Phép biến đổi $$P \to Q$$ trùng với phép biến đổi ngược của nó. Dưới phép biến đổi này, tâm đường tròn nội tiếp biến thành chính nó, còn tâm đường tròn ngoại tiếp và trực tâm biến đổi qua lại lẫn nhau (hãy tự kiểm tra điều này!).
 
@@ -947,7 +947,7 @@ $$\frac{T}{T_0} = (e^{-\alpha\tau})^n.$$
 
 Khi $$n = 1$$, $$\dfrac{T}{T_0} = \dfrac{1}{2}$$. Điều đó có nghĩa là $$e^{-\alpha\tau} = \dfrac{1}{2}$$ và $$\dfrac{T}{T_0} = \left(\dfrac{1}{2}\right)^n$$. Từ đây suy ra trong bình có piston cố định, cứ sau 30 giây nhiệt độ khí lại giảm đi một nửa.
 
-![Hình 7: Hình 10 bài Ф116 mô tả xilanh có piston đặt trong lớp băng, nước và vỏ cách nhiệt](public/kvant/1972-05/figures/scan-0031.jpg)
+![Hình 7: Hình 10 bài Ф116 mô tả xilanh có piston đặt trong lớp băng, nước và vỏ cách nhiệt](/public/kvant/1972-05/figures/scan-0031.jpg)
 
 Nếu piston thực hiện 50 hành trình trong 1 phút, thì một hành trình diễn ra trong 1,2 giây. Thời gian này nhỏ so với thời gian đặc trưng của quá trình truyền nhiệt — 30 giây. Do đó nhiệt lượng tỏa ra khi nén khí không kịp tản đi và thực tế sẽ được thu lại hoàn toàn khi giãn khí. Vì vậy, trong trường hợp này chuyển động của piston không làm thay đổi tốc độ tan của băng.
 
@@ -973,7 +973,7 @@ nhưng
 
 $$\sin\alpha = \frac{x}{l}.$$
 
-![Hình 8: Hình 11 bài Ф117 phân tích phản lực N, trọng lực mg, lực ma sát và góc nghiêng alpha của chân người bước rộng 2x](public/kvant/1972-05/figures/scan-0032.jpg)
+![Hình 8: Hình 11 bài Ф117 phân tích phản lực N, trọng lực mg, lực ma sát và góc nghiêng alpha của chân người bước rộng 2x](/public/kvant/1972-05/figures/scan-0032.jpg)
 
 Suy ra
 
@@ -1021,7 +1021,7 @@ Lời giải đúng được gửi bởi: V. Kuusk (Rzhev), P. Sergeev (Grozny),
 
 Vào một con lắc $$AB$$ mang quả cầu khối lượng $$M$$, người ta treo thêm một con lắc $$BC$$ mang quả cầu khối lượng $$m$$ (hình 12). Điểm $$A$$ dao động theo phương ngang với chu kỳ $$T$$. Tìm chiều dài dây $$BC$$, biết rằng dây $$AB$$ luôn giữ phương thẳng đứng.
 
-![Hình 9: Hình 12 bài Ф119 mô tả hệ con lắc kép AB và BC có điểm treo A dao động theo phương ngang](public/kvant/1972-05/figures/scan-0033.jpg)
+![Hình 9: Hình 12 bài Ф119 mô tả hệ con lắc kép AB và BC có điểm treo A dao động theo phương ngang](/public/kvant/1972-05/figures/scan-0033.jpg)
 
 **Lời giải.** Vì dây $$AB$$ luôn giữ phương thẳng đứng nên trong suốt quá trình chuyển động không có lực nào theo phương ngang tác dụng lên quả cầu khối lượng $$M$$. Điều đó có nghĩa là cũng không có lực nào theo phương ngang tác dụng lên hệ gồm hai quả cầu $$M$$ và $$m$$, và các quả cầu phải chuyển động sao cho khối tâm của chúng không dịch chuyển theo phương ngang. Do đó quả cầu khối lượng $$m$$ chuyển động giống như được gắn vào một sợi dây có chiều dài $$x$$, trong đó $$x$$ là khoảng cách từ quả cầu đến khối tâm của hệ. Chu kỳ dao động của con lắc như vậy bằng $$2\pi\sqrt{\dfrac{x}{g}}$$. Chu kỳ này hiển nhiên bằng chu kỳ dao động của điểm $$A$$, tức là $$T$$:
 
@@ -1049,7 +1049,7 @@ Lời giải đúng của bài toán được gửi bởi: L. Braginsky (Frunze)
 
 Vận động viên trượt băng trên đường băng cố gắng đi qua khúc cua sát mép trong nhất có thể. Còn vận động viên đua xe đạp trên lòng chảo lại đi qua khúc cua càng xa mép trong càng tốt. Làm thế nào giải thích sự khác biệt này trong chuyển động của vận động viên trượt băng và xe đạp tại khúc cua? Mặt cắt của đường đua xe đạp được vẽ trên hình 13.
 
-![Hình 10: Các hình 13–15 bài Ф120 gồm mặt cắt đường đua lòng chảo, phân tích lực tác dụng lên vận động viên trượt băng và lên vận động viên xe đạp trên đoạn nghiêng](public/kvant/1972-05/figures/scan-0034.jpg)
+![Hình 10: Các hình 13–15 bài Ф120 gồm mặt cắt đường đua lòng chảo, phân tích lực tác dụng lên vận động viên trượt băng và lên vận động viên xe đạp trên đoạn nghiêng](/public/kvant/1972-05/figures/scan-0034.jpg)
 
 **Lời giải.** Lực truyền gia tốc hướng tâm cho vận động viên trượt băng là lực ma sát với mặt băng $$F_{\text{тр}} = kN$$, trong đó $$N$$ là áp lực vuông góc của vận động viên lên mặt băng (hình 14). Vì vận động viên không dịch chuyển theo phương thẳng đứng, độ lớn của lực $$N$$ bằng trọng lực $$mg$$ tác dụng lên vận động viên. Do đó $$F_{\text{тр}} = kmg$$ và $$\dfrac{mv^2}{R} = kmg$$.
 
@@ -1113,7 +1113,7 @@ Khoảng 40 bạn đọc đã gửi lời giải đúng cho bài toán này.
 
 Ba vật có khối lượng $$m_1$$, $$m_2$$ và $$m_3$$ có thể trượt không ma sát trên một mặt phẳng nằm ngang (hình 16), trong đó $$m_1 \gg m_2$$ và $$m_3 \gg m_2$$. Xác định vận tốc cực đại mà hai vật ở hai bên có thể đạt được, nếu ban đầu chúng đứng yên còn vật ở giữa có vận tốc $$v$$. Coi các va chạm là hoàn toàn đàn hồi.
 
-![Hình 11: Hình 16 bài Ф122 biểu diễn ba vật khối lượng m1, m2, m3 trên mặt phẳng ngang, vật m2 chuyển động với vận tốc v](public/kvant/1972-05/figures/scan-0035.jpg)
+![Hình 11: Hình 16 bài Ф122 biểu diễn ba vật khối lượng m1, m2, m3 trên mặt phẳng ngang, vật m2 chuyển động với vận tốc v](/public/kvant/1972-05/figures/scan-0035.jpg)
 
 **Lời giải.** Các va chạm của vật khối lượng $$m_2$$ với các vật khối lượng $$m_1$$ và $$m_3$$ sẽ tiếp diễn cho tới khi vận tốc của nó trở nên nhỏ hơn vận tốc của một trong hai vật $$m_1$$ hoặc $$m_3$$. Nhưng khi đó động lượng và năng lượng của vật khối lượng $$m_2$$ sẽ rất nhỏ so với động lượng và năng lượng của hai vật kia (vì $$m_1 \gg m_2$$ và $$m_3 \gg m_2$$), nên khi viết định luật bảo toàn năng lượng và động lượng, ta có thể bỏ qua năng lượng và động lượng của vật khối lượng $$m_2$$ sau khi các va chạm chấm dứt. Ký hiệu $$u_1$$ và $$u_3$$ là vận tốc của các vật $$m_1$$ và $$m_3$$ sau khi hết va chạm, ta có thể viết:
 
@@ -1137,7 +1137,7 @@ Lời giải đúng được gửi bởi E. Dolgov (Moskva), A. Boyavsky (Gomel)
 
 Trên trang bìa thứ nhất có vẽ một chiếc đồng hồ Mặt Trời. Chiếc đồng hồ này do người Pháp Nicolas Rugan chế tạo bằng bạc, bạch kim và đồng vào năm 1620 tại Augsburg (Đức). Từ nửa sau thế kỷ XVIII, những chiếc đồng hồ Mặt Trời bỏ túi loại này (đường kính vòng đồng hồ Rugan là 100 mm) được sử dụng rộng rãi để xác định giờ Mặt Trời thực và kinh độ địa phương.
 
-![Hình 12: Sơ đồ quỹ đạo biểu kiến của Mặt Trời trên bầu trời vào ngày 22 tháng 6, 21 tháng 3, 23 tháng 9 và 22 tháng 12](public/kvant/1972-05/figures/scan-0035.jpg)
+![Hình 12: Sơ đồ quỹ đạo biểu kiến của Mặt Trời trên bầu trời vào ngày 22 tháng 6, 21 tháng 3, 23 tháng 9 và 22 tháng 12](/public/kvant/1972-05/figures/scan-0035.jpg)
 
 Cây kim — vật tạo bóng đổ xuống vòng chia giờ — được đặt ở tâm vòng tròn và vuông góc với mặt phẳng của vòng. Ở vị trí làm việc, cây kim chỉ về phía Sao Bắc Cực, tức là nằm dọc theo trục của vũ trụ. Vòng tròn có các vạch chia giờ, mỗi giờ cách nhau $$15^\circ$$. Khi căn chỉnh, tấm đế của đồng hồ — nhờ dây dọi và la bàn đi kèm — được đặt trong mặt phẳng nằm ngang sao cho kim la bàn và kim đồng hồ nằm trong cùng một mặt phẳng thẳng đứng (mặt phẳng kinh tuyến). Sau đó, dùng vành chia độ xoay mặt phẳng vòng chia giờ đến vị trí làm việc. Khi đó bóng kim sẽ di chuyển hầu như đều đặn trên thang chia của vòng, vì chuyển động nhật động biểu kiến của Mặt Trời diễn ra đều đặn trên đường tròn có mặt phẳng vuông góc với trục vũ trụ và nằm trong giới hạn như chỉ ra trên hình vẽ.
 
@@ -1161,7 +1161,7 @@ Giả sử ta cho trước một số thực $$t_0$$ bất kỳ. Đặt trên đ
 
 $$\cos t_0 = x_{t_0}; \qquad \sin t_0 = y_{t_0}.$$
 
-![Hình 13: Hình 1 bài Hàm số lượng giác minh họa đường tròn lượng giác đơn vị với điểm Pt0 và việc cuộn đoạn thẳng độ dài t0 lên cung tròn](public/kvant/1972-05/figures/scan-0036.jpg)
+![Hình 13: Hình 1 bài Hàm số lượng giác minh họa đường tròn lượng giác đơn vị với điểm Pt0 và việc cuộn đoạn thẳng độ dài t0 lên cung tròn](/public/kvant/1972-05/figures/scan-0036.jpg)
 
 Điểm tinh tế nhất trong định nghĩa của chúng ta là quá trình đặt một cung có độ dài cho trước lên đường tròn. Ta có thể hình dung trực quan điều này như việc cuộn (không giãn) một đoạn thẳng lên đường tròn.
 
@@ -1215,7 +1215,7 @@ vì $$\sqrt{(k + 1)\pi} + \sqrt{k\pi} > \sqrt{\pi}$$. Mâu thuẫn thu được 
 
 Không khó để thiết lập mối liên hệ đơn giản giữa định nghĩa hàm số lượng giác của góc (tổng quát) và của đối số là số. Đặt góc sao cho cạnh đầu nằm trên trục $$Ox$$ (hình 2). Khi đó sin của góc theo định nghĩa bằng tung độ của điểm mà cạnh cuối của góc cắt đường tròn đơn vị.
 
-![Hình 14: Hình 2 bài Hàm số lượng giác minh họa góc alpha tính bằng radian trên đường tròn đơn vị](public/kvant/1972-05/figures/scan-0038.jpg)
+![Hình 14: Hình 2 bài Hàm số lượng giác minh họa góc alpha tính bằng radian trên đường tròn đơn vị](/public/kvant/1972-05/figures/scan-0038.jpg)
 
 Nếu góc có số đo $$\alpha$$ radian, thì cạnh cuối của góc sẽ cắt đường tròn đơn vị tại điểm cuối của cung ứng với số $$\alpha$$ khi cuộn. Do đó (hãy so sánh hình 1 và hình 2):
 
@@ -1601,9 +1601,9 @@ Hãy xét một ví dụ điển hình về bài toán áp dụng định luật
 
 **Bài toán.** Ở chính giữa một ống nằm ngang hẹp, hàn kín hai đầu (hình 2) có một cột thủy ngân dài $$h = 25\text{ cm}$$. Thủy ngân chia ống thành hai cột không khí, mỗi cột dài $$l_0 = 1\text{ m}$$. Áp suất không khí là $$P_0 = 76\text{ cmHg}$$, nhiệt độ không đổi. Cột thủy ngân sẽ dịch chuyển một đoạn $$x$$ bằng bao nhiêu nếu dựng ống thẳng đứng?
 
-![Hình 15: Hình 1 bài Các định luật của khí lý tưởng mô tả đường đẳng nhiệt hình hyperbol trên giản đồ P–V](public/kvant/1972-05/figures/scan-0045.jpg)
+![Hình 15: Hình 1 bài Các định luật của khí lý tưởng mô tả đường đẳng nhiệt hình hyperbol trên giản đồ P–V](/public/kvant/1972-05/figures/scan-0045.jpg)
 
-![Hình 16: Hình 2 bài Các định luật của khí lý tưởng mô tả ống thủy tinh hàn kín hai đầu có cột thủy ngân dài h chia hai cột khí dài l0](public/kvant/1972-05/figures/scan-0046.jpg)
+![Hình 16: Hình 2 bài Các định luật của khí lý tưởng mô tả ống thủy tinh hàn kín hai đầu có cột thủy ngân dài h chia hai cột khí dài l0](/public/kvant/1972-05/figures/scan-0046.jpg)
 
 *Lời giải.* Xét riêng hai cột không khí trong ống dựng thẳng đứng và áp dụng định luật Boyle–Mariotte cho từng cột (diện tích tiết diện ống là $$S$$):
 
@@ -1671,9 +1671,9 @@ $$\frac{V}{T} = \text{const} \quad \text{khi } P = \text{const},$$
 
 nếu sử dụng nhiệt độ tuyệt đối $$T$$.
 
-![Hình 17: Hình 3 bài Các định luật của khí lý tưởng mô tả độ tăng thể tích đều đặn theo từng độ C trên đồ thị V–t](public/kvant/1972-05/figures/scan-0047.jpg)
+![Hình 17: Hình 3 bài Các định luật của khí lý tưởng mô tả độ tăng thể tích đều đặn theo từng độ C trên đồ thị V–t](/public/kvant/1972-05/figures/scan-0047.jpg)
 
-![Hình 18: Hình 4 bài Các định luật của khí lý tưởng mô tả các đường đẳng áp kéo dài cùng cắt nhau tại -273 độ C (0 K)](public/kvant/1972-05/figures/scan-0047.jpg)
+![Hình 18: Hình 4 bài Các định luật của khí lý tưởng mô tả các đường đẳng áp kéo dài cùng cắt nhau tại -273 độ C (0 K)](/public/kvant/1972-05/figures/scan-0047.jpg)
 
 Định luật Gay-Lussac cho phép xác định sự phân bố trên giản đồ $$P$$–$$V$$ của các đường đẳng nhiệt ứng với các nhiệt độ khác nhau.
 
@@ -1699,9 +1699,9 @@ Mối phụ thuộc này dễ dàng suy ra từ hai định luật Boyle–Mario
 
 Mọi chất khí thực đều tuân theo các định luật khí nói trên một cách gần đúng. Khi coi các định luật đó được thỏa mãn chính xác, ta gọi chất khí là *khí lý tưởng*. Trong bài này chỉ đề cập đến các chất khí như vậy.
 
-![Hình 19: Hình 5 bài Các định luật của khí lý tưởng mô tả hai đường đẳng nhiệt T1 và T2 > T1 trên giản đồ P–V](public/kvant/1972-05/figures/scan-0048.jpg)
+![Hình 19: Hình 5 bài Các định luật của khí lý tưởng mô tả hai đường đẳng nhiệt T1 và T2 > T1 trên giản đồ P–V](/public/kvant/1972-05/figures/scan-0048.jpg)
 
-![Hình 20: Hình 6 bài Các định luật của khí lý tưởng mô tả chu trình hình tròn trên giản đồ P–T được chia thành 6 cung đơn điệu bởi các tiếp tuyến đẳng nhiệt, đẳng áp và đẳng tích](public/kvant/1972-05/figures/scan-0048.jpg)
+![Hình 20: Hình 6 bài Các định luật của khí lý tưởng mô tả chu trình hình tròn trên giản đồ P–T được chia thành 6 cung đơn điệu bởi các tiếp tuyến đẳng nhiệt, đẳng áp và đẳng tích](/public/kvant/1972-05/figures/scan-0048.jpg)
 
 Hãy nêu một ví dụ bài toán về định luật Charles. Áp kế trên một bình chứa ôxi chỉ $$P_1 = 95\text{ at}$$ trong phòng có nhiệt độ $$t_1 = 17^\circ\text{C}$$. Người ta mang bình ra kho, ở nhiệt độ $$t_2 = -13^\circ\text{C}$$ số chỉ của áp kế là $$P_2 = 85\text{ at}$$. Có bị thất thoát ôxi trong khi vận chuyển không?
 
@@ -1739,7 +1739,7 @@ $$\frac{V_1'}{V_2'} = \frac{V_1}{V_2} \cdot \frac{T_1}{T_2} = \frac{2}{3} \cdot 
 
 Chỉ còn đúng một bước nữa để làm cho phương trình trạng thái của khí lý tưởng trở nên vạn năng. Cần phải tính đến khối lượng khí và «bản chất hóa học riêng» của nó. Bước đi này được nhà hóa học vĩ đại người Nga D. I. Mendeleev thực hiện. Ông sử dụng định luật được nhà khoa học Ý A. Avogadro phát hiện năm 1811: mọi chất khí bất kể bản chất hóa học, ở cùng áp suất và nhiệt độ, đều chiếm cùng một thể tích nếu được lấy với khối lượng tỉ lệ với khối lượng phân tử của chúng. Cụ thể, ở $$0^\circ\text{C}$$ ($$T_0 = 273\text{ K}$$) và áp suất $$P = 1\text{ atm}$$, thể tích của một mol khí là $$V_{0\mu} = 22{,}4\text{ m}^3/\text{kmol} = 22{,}4\text{ l/mol}$$. Biết điều đó, ta có thể tính hằng số $$B$$ trong phương trình (IV). Nó tỉ lệ với số mol khí, tìm được bằng cách chia khối lượng khí cho khối lượng mol: $$\nu = \dfrac{m}{\mu}$$.
 
-![Hình 21: Hình 7 bài Các định luật của khí lý tưởng biểu diễn các đường chuyển trạng thái từ 1 đến 2 qua 6 đường khác nhau trên giản đồ P–V](public/kvant/1972-05/figures/scan-0049.jpg)
+![Hình 21: Hình 7 bài Các định luật của khí lý tưởng biểu diễn các đường chuyển trạng thái từ 1 đến 2 qua 6 đường khác nhau trên giản đồ P–V](/public/kvant/1972-05/figures/scan-0049.jpg)
 
 Hệ số tỉ lệ $$R = \dfrac{P_0 V_{0\mu}}{T_0}$$ được gọi là *hằng số khí phổ biến*. Tính toán cho giá trị của $$R$$ là:
 
@@ -1777,11 +1777,11 @@ $$\Delta m = \frac{\mu P_0 V}{R T_2} - \frac{\mu P_0 V}{R T_1} = \frac{\mu P_0 V
 
 **2.** Áp suất của khí thay đổi như thế nào trong quá trình vẽ ở hình 8?
 
-![Hình 22: Hình 8 bài Các định luật của khí lý tưởng mô tả chu trình 1–2–3 trên đồ thị V–T](public/kvant/1972-05/figures/scan-0050.jpg)
+![Hình 22: Hình 8 bài Các định luật của khí lý tưởng mô tả chu trình 1–2–3 trên đồ thị V–T](/public/kvant/1972-05/figures/scan-0050.jpg)
 
 **3.** Người ta nhúng bình thông nhau vẽ ở hình 9 vào nước ấm. Hãy mô tả sự dịch chuyển của thủy ngân trong áp kế.
 
-![Hình 23: Hình 9 bài Các định luật của khí lý tưởng mô tả hai bình chứa hiđrô và nitơ nối bằng ống chữ U chứa thủy ngân nhúng trong nước ấm](public/kvant/1972-05/figures/scan-0050.jpg)
+![Hình 23: Hình 9 bài Các định luật của khí lý tưởng mô tả hai bình chứa hiđrô và nitơ nối bằng ống chữ U chứa thủy ngân nhúng trong nước ấm](/public/kvant/1972-05/figures/scan-0050.jpg)
 
 **4.** Một piston kín khí trượt tự do được giữ ở chính giữa một bình hút chân không bởi hai lò xo lý tưởng. Khi đưa khí ở nhiệt độ $$T_1 = 300\text{ K}$$ vào một trong hai nửa bình, chiều dài phần này là $$x_1 = 0{,}2\text{ m}$$, còn sau khi nung nóng khí đến $$T_2 = 750\text{ K}$$, chiều dài phần đó trở thành $$x_2 = 0{,}25\text{ m}$$. Chiều dài $$x_3$$ ở nhiệt độ $$T_3 = 1200\text{ K}$$ sẽ là bao nhiêu?
 
@@ -1793,7 +1793,7 @@ $$\Delta m = \frac{\mu P_0 V}{R T_2} - \frac{\mu P_0 V}{R T_1} = \frac{\mu P_0 V
 
 *V. N. Berezin, M. L. Smolyansky · Điểm sách, thư mục · Trang 51–54*
 
-![Hình 24: Bìa cuốn sách Những câu đố và trò vui toán học của Martin Gardner do NXB Mir xuất bản năm 1971](public/kvant/1972-05/figures/scan-0051.jpg)
+![Hình 24: Bìa cuốn sách Những câu đố và trò vui toán học của Martin Gardner do NXB Mir xuất bản năm 1971](/public/kvant/1972-05/figures/scan-0051.jpg)
 
 Với tên gọi như trên, năm 1971 cuốn sách của M. Gardner đã ra mắt (M. Gardner, *Matematicheskie golovolomki i razvlecheniya*, Moskva, NXB «Mir», 1971).
 
@@ -1821,11 +1821,11 @@ Theo ngôn ngữ của lý thuyết trò chơi, cờ ca-rô là một trò chơi
 
 Trong ba nước đi mở đầu có thể — vào góc, vào tâm hoặc vào ô biên — nước mạnh nhất là đi vào góc, vì để không rơi vào bẫy ngay từ đầu, đối thủ trong tám ô còn lại chỉ có thể chọn duy nhất ô trung tâm. Ngược lại, nếu nước đầu đi vào tâm thì chỉ có thể chặn bằng cách chiếm một ô góc. Ván cờ thú vị nhất chỉ diễn ra khi người đi trước mở đầu bằng một ô biên: khi đó cả hai bên đều có rất nhiều cơ hội giăng bẫy. Ba nước đi đầu tiên và cách đáp trả thận trọng của người đi sau được minh họa trên hình 1.
 
-![Hình 25: Hình 1 trích đoạn Gardner mô tả ba cách mở đầu cờ ca-rô 3x3 ở góc, tâm, biên và các ô đáp trả an toàn](public/kvant/1972-05/figures/scan-0052.jpg)
+![Hình 25: Hình 1 trích đoạn Gardner mô tả ba cách mở đầu cờ ca-rô 3x3 ở góc, tâm, biên và các ô đáp trả an toàn](/public/kvant/1972-05/figures/scan-0052.jpg)
 
 Từ nhiều thế kỷ trước Công nguyên đã tồn tại những biến thể cờ ca-rô thú vị hơn nhiều về mặt toán học so với cách chơi hiện đại. Trong tất cả các biến thể đó, cần dùng sáu quân cờ, mỗi người ba quân (chẳng hạn, một người ba đồng xu 3 kopek, người kia ba đồng 5 kopek) và bàn cờ vẽ trên hình 2.
 
-![Hình 26: Hình 2 trích đoạn Gardner mô tả bàn cờ 3x3 đánh số từ 1 đến 9 với ba đồng xu 5 kopek và ba đồng xu 3 kopek](public/kvant/1972-05/figures/scan-0052.jpg)
+![Hình 26: Hình 2 trích đoạn Gardner mô tả bàn cờ 3x3 đánh số từ 1 đến 9 với ba đồng xu 5 kopek và ba đồng xu 3 kopek](/public/kvant/1972-05/figures/scan-0052.jpg)
 
 Ở Trung Hoa, Hy Lạp và La Mã cổ đại phổ biến biến thể đơn giản nhất: hai người lần lượt đặt quân lên bàn cho đến khi hết sáu quân. Nếu chưa ai xếp được ba đồng xu thẳng hàng để thắng thì trò chơi tiếp tục: mỗi người lần lượt dịch chuyển một quân của mình sang ô kề cạnh. Chỉ được đi theo hàng dọc và hàng ngang.
 
@@ -1843,7 +1843,7 @@ Nếu đối thủ mở đầu $$\times 8$$ thì nước đáp trả $$\bigcirc 
 
 Người ta chơi Hex trên một bàn cờ hình thoi ghép từ các hình lục giác (hình 3). Số hình lục giác có thể khác nhau, nhưng thông thường người ta thích chơi trên bàn cờ có 11 hình lục giác dọc theo mỗi cạnh. Hai cạnh đối diện của hình thoi gọi là cạnh «đen», hai cạnh kia gọi là cạnh «trắng». Bốn hình lục giác ở bốn góc hình thoi thuộc về cả hai màu. Một người chơi quân đen, người kia chơi quân trắng. Hai người lần lượt đặt một quân cờ vào ô lục giác còn trống bất kỳ. Mục tiêu của bên «đen» là nối liền hai cạnh «đen» bằng một chuỗi quân đen liên tiếp; bên «trắng» cố gắng nối hai cạnh «trắng» bằng một chuỗi quân trắng.
 
-![Hình 27: Hình 3 trích đoạn Gardner mô tả bàn cờ Hex 11x11 với một chuỗi quân đen nối hai cạnh đen giành chiến thắng](public/kvant/1972-05/figures/scan-0053.jpg)
+![Hình 27: Hình 3 trích đoạn Gardner mô tả bàn cờ Hex 11x11 với một chuỗi quân đen nối hai cạnh đen giành chiến thắng](/public/kvant/1972-05/figures/scan-0053.jpg)
 
 Chuỗi quân có thể uốn lượn tùy ý. Người ta lần lượt đặt quân cho tới khi có người hoàn thành chuỗi của mình. Trên hình 3 chẳng hạn, bên «đen» đã thắng. Trò chơi không bao giờ hòa, vì một người chỉ có thể chặn hoàn toàn đối thủ bằng cách tự tạo ra chuỗi của chính mình. Dù luật chơi Hex rất đơn giản, nó lại là một trò chơi toán học tinh tế đến kinh ngạc.
 
@@ -1855,9 +1855,9 @@ Bạn đọc nào muốn thử chơi Hex nên chuẩn bị sẵn những tờ gi
 
 Để hiểu rõ mọi sự tinh tế của trò chơi Hex, tốt nhất nên thử trên bàn cờ nhỏ. Trên bàn $$2 \times 2$$ (bốn hình lục giác), người đi trước luôn thắng. Trên bàn $$3 \times 3$$ rất dễ thắng nếu nước đầu đi vào ô trung tâm (hình 4). Bên «đen» có hai cách nối thắng qua hai ô nằm hai bên tâm, do đó chắc chắn thắng ở nước thứ ba.
 
-![Hình 28: Hình 4 trích đoạn Gardner mô tả bàn cờ Hex 3x3](public/kvant/1972-05/figures/scan-0053.jpg)
+![Hình 28: Hình 4 trích đoạn Gardner mô tả bàn cờ Hex 3x3](/public/kvant/1972-05/figures/scan-0053.jpg)
 
-![Hình 29: Hình 5 trích đoạn Gardner mô tả bàn cờ Hex 4x4 với bốn ô giữa đánh số 1, 2, 3, 4](public/kvant/1972-05/figures/scan-0053.jpg)
+![Hình 29: Hình 5 trích đoạn Gardner mô tả bàn cờ Hex 4x4 với bốn ô giữa đánh số 1, 2, 3, 4](/public/kvant/1972-05/figures/scan-0053.jpg)
 
 Trên bàn $$4 \times 4$$ mọi thứ phức tạp hơn nhiều. Người đi trước chỉ chắc thắng nếu chiếm ngay một trong bốn ô được đánh số trên hình 5. Nếu đi nước đầu vào bất kỳ ô nào khác, chắc chắn sẽ thua. Nếu mở đầu ở ô 2 hoặc 3, người đi trước thắng ở nước thứ năm; nếu mở đầu ở ô 1 hoặc 4 thì thắng ở nước thứ sáu.
 
@@ -1886,7 +1886,7 @@ Phương pháp của anh ta là gì?
 
 Một trong những câu đố tôpô cổ xưa nhất mà hầu như học sinh nào cũng biết là vẽ một đường cong liên tục cắt đúng một lần qua tất cả 16 đoạn thẳng của mạng lưới kín vẽ ở hình 6. Đường cong đã vẽ trên hình này không thể là lời giải, vì còn bỏ sót một đoạn. Khi vẽ lời giải không được dùng mẹo như cho đường cong đi qua đỉnh mạng, chạy dọc theo cạnh, gấp giấy v.v.
 
-![Hình 30: Hình 6 trích đoạn Gardner mô tả bài toán tôpô vẽ đường cong liên tục cắt đúng một lần cả 16 cạnh mạng lưới](public/kvant/1972-05/figures/scan-0054.jpg)
+![Hình 30: Hình 6 trích đoạn Gardner mô tả bài toán tôpô vẽ đường cong liên tục cắt đúng một lần cả 16 cạnh mạng lưới](/public/kvant/1972-05/figures/scan-0054.jpg)
 
 Không khó chứng minh rằng trên mặt phẳng câu đố này vô nghiệm. Có hai câu hỏi đặt ra: có thể giải nó trên mặt cầu không? Có tồn tại lời giải trên mặt xuyến (hình phao) không?
 
@@ -1898,7 +1898,7 @@ Không khó chứng minh rằng trên mặt phẳng câu đố này vô nghiệm
 
 Do lỗi của biên tập viên, trong lời giải bài toán số 6 đã có sai sót. Khẳng định rằng các cặp điểm $$P_1$$ và $$P_1'$$, $$Q_1$$ và $$Q_1'$$ (xem hình 6b trong bài báo) có cùng điện thế là không đúng. Các điểm đẳng thế thực sự là $$M$$ và $$M'$$ (xem hình a). Nối hai điểm này lại, ta có thể biến đổi mạch điện như chỉ ra trên hình b. Điện trở của mạch đó bằng $$\dfrac{26}{7}r$$. Do đó, điện trở của toàn bộ mạch điện (xem hình 6a trong bài báo) bằng $$\dfrac{13}{7}r$$.
 
-![Hình 31: Sơ đồ mạch điện đính chính a và b cho bài toán số 6 của A. Khatset với hai điểm đẳng thế M và M phẩy](public/kvant/1972-05/figures/scan-0054.jpg)
+![Hình 31: Sơ đồ mạch điện đính chính a và b cho bài toán số 6 của A. Khatset với hai điểm đẳng thế M và M phẩy](/public/kvant/1972-05/figures/scan-0054.jpg)
 
 ## Hội trại học sinh các trường chuyên Lý – Toán {#bai-15}
 
@@ -1924,7 +1924,7 @@ Sáu bằng khen đặc biệt «Vì sự chuẩn bị nghiêm túc và bài tr�
 
 Ngoài ra còn có các bằng khen «Vì thông báo thú vị tại tiểu ban» hạng nhất, nhì, ba trao cho 19 học sinh khác. Tất cả các báo cáo viên còn lại nhận bằng khen «Vì sự tham gia tích cực tại các tiểu ban toán học».
 
-![Hình 32: Ảnh ghép các hoạt động và báo cáo trong Ngày Toán học của hội trại tại trường số 239 Leningrad](public/kvant/1972-05/figures/scan-0056.jpg)
+![Hình 32: Ảnh ghép các hoạt động và báo cáo trong Ngày Toán học của hội trại tại trường số 239 Leningrad](/public/kvant/1972-05/figures/scan-0056.jpg)
 
 Hai giải thưởng của tạp chí «Kvant» dành cho tư duy độc lập và thái độ nghiêm túc với toán học và vật lý được trao cho Igor Nerovnov (lớp 9, trường 1, Brest) và Andrei Belyaev (lớp 10, trường nội trú số 2, Cheboksary).
 
@@ -1944,7 +1944,7 @@ Sau giờ nghỉ ngắn, bảy tiểu ban vật lý bắt đầu làm việc v�
 
 Báo cáo rất thú vị của Vladimir Goncharov (lớp 10, trường 131, Kazan) giới thiệu thiết bị tự chế minh họa tính chất của sóng siêu âm và các ứng dụng kỹ thuật. Báo cáo «Về sự rơi tự do của tia chất lỏng» của Nikolai Makarov (lớp 10, trường 239, Leningrad) trình bày kết quả đo gia tốc rơi tự do do em tự làm thí nghiệm và xử lý số liệu rất tốt.
 
-![Hình 33: Ảnh ghép các buổi thuyết trình và ban giám khảo trong Ngày Vật lý tại Petergof](public/kvant/1972-05/figures/scan-0057.jpg)
+![Hình 33: Ảnh ghép các buổi thuyết trình và ban giám khảo trong Ngày Vật lý tại Petergof](/public/kvant/1972-05/figures/scan-0057.jpg)
 
 Sau khi thảo luận kỹ, ban giám khảo vật lý trao bằng khen đặc biệt cho: Vladimir Goncharov (lớp 10, trường 131, Kazan) — «Trình diễn thí nghiệm với sóng siêu âm»; Grigory Liberman (lớp 10, trường 116, Odessa) — «Về một phương pháp giải một loạt bài toán hấp dẫn»; Nikolai Makarov (lớp 10, trường 239, Leningrad) — «Về sự rơi tự do của tia chất lỏng»; Yury Kalafati (lớp 10, trường 444, Moskva) — «Kích thích tham số dao động»; Vladimir Gomoyunov (lớp 10, trường 239, Leningrad) — «Về một hiệu ứng quang học và vai trò của việc giới hạn chùm tia»; Arkady Akselrod (lớp 10, trường 239, Leningrad) — «Tính toán dao động chuẩn của phân tử»; Kirill Tyntarev (lớp 10, trường 239, Leningrad) — «Sự bay hơi của giọt nước trong dòng khí ấm dừng».
 
@@ -2010,7 +2010,7 @@ $$\frac{1}{1^1 \cdot 2^2 \cdot 3^3 \cdot \ldots \cdot 1972^{1972}}.$$
 
 *A. V. Altykis · Góc người sưu tập · Trang 59*
 
-![Hình 34: Bộ tem bưu chính tưởng nhớ Leonardo da Vinci phát hành tại Ý, Hungary, Ba Lan, Romania, CHDC Đức và Liên Xô](public/kvant/1972-05/figures/scan-0059.jpg)
+![Hình 34: Bộ tem bưu chính tưởng nhớ Leonardo da Vinci phát hành tại Ý, Hungary, Ba Lan, Romania, CHDC Đức và Liên Xô](/public/kvant/1972-05/figures/scan-0059.jpg)
 
 Leonardo da Vinci (1452–1519) là một trong những đại diện kiệt xuất nhất của thời kỳ Phục Hưng.
 
@@ -2158,7 +2158,7 @@ $$x = \pm\frac{1}{2}\arccos\frac{1 \pm \sqrt{17}}{8} + \pi k.$$
 
 **3.** Gọi $$Q, P, N$$ là các tiếp điểm của đường tròn nội tiếp với các cạnh của tam giác (hình 1).
 
-![Hình 35: Hình 1 lời giải MFTI Đề 1 bài 3 minh họa đường tròn nội tiếp tam giác ABC chia đường trung tuyến BM thành ba đoạn bằng nhau ME = EF = FB](public/kvant/1972-05/figures/scan-0062.jpg)
+![Hình 35: Hình 1 lời giải MFTI Đề 1 bài 3 minh họa đường tròn nội tiếp tam giác ABC chia đường trung tuyến BM thành ba đoạn bằng nhau ME = EF = FB](/public/kvant/1972-05/figures/scan-0062.jpg)
 
 Đặt $$AB = c$$, $$BC = a$$, $$AC = b$$, $$BM = x$$. Theo giả thiết, $$ME = EF = FB = \dfrac{x}{3}$$. Từ định lý tiếp tuyến và cát tuyến suy ra $$NB = MQ = \dfrac{x\sqrt{2}}{3}$$. Nhưng vì $$QC = CP$$ và $$NB = BP$$ nên
 
@@ -2208,7 +2208,7 @@ Nếu $$x = y$$ thì từ (7) suy ra $$z = x$$; khi đó từ phương trình th
 
 **5.** Qua điểm $$C$$ kẻ mặt phẳng $$\pi$$ vuông góc với cạnh $$SC$$, gọi $$E$$ và $$F$$ là giao điểm của mặt phẳng $$\pi$$ với phần kéo dài của các cạnh $$SA$$ và $$SB$$ (hình 2).
 
-![Hình 36: Hình 2 lời giải MFTI Đề 1 bài 5 minh họa hình chóp đều SABC và mặt phẳng pi vuông góc cạnh SC](public/kvant/1972-05/figures/scan-0062.jpg)
+![Hình 36: Hình 2 lời giải MFTI Đề 1 bài 5 minh họa hình chóp đều SABC và mặt phẳng pi vuông góc cạnh SC](/public/kvant/1972-05/figures/scan-0062.jpg)
 
 Vì $$\angle ESC = \angle FSC$$ (hình chóp $$SABC$$ đều), nên $$SE = SF$$ và do đó $$FE \parallel AB$$, tức là mặt phẳng mặt bên $$SAB$$ cắt mặt phẳng $$\pi$$ theo một đường thẳng song song với $$AB$$. $$SC$$ đồng thời là cạnh bên của lăng trụ tam giác đều có đáy là tam giác $$A_1 B_1 C$$ nằm trong mặt phẳng $$\pi$$, còn các đỉnh $$A_1$$ và $$B_1$$ nằm trong mặt phẳng mặt bên $$SAB$$. Như vậy, các đỉnh $$A_1$$ và $$B_1$$ nằm trên đường thẳng $$EF$$.
 
@@ -2232,7 +2232,7 @@ Tam giác $$ABC$$ đều, do đó $$\dfrac{AQ}{AC} = \sin 30^\circ = \dfrac{1}{2
 
 Bây giờ dễ dàng vẽ hình 3. Cạnh đáy $$AB$$ của hình chóp $$SABC$$ cắt các mặt bên $$A_1 A_2 SC$$ và $$B_1 B_2 SC$$ của lăng trụ tại $$M$$ và $$N$$.
 
-![Hình 37: Hình 3 lời giải MFTI Đề 1 bài 5 biểu diễn giao tuyến giữa hình chóp đều SABC và lăng trụ tam giác đều A1B1CA2B2S](public/kvant/1972-05/figures/scan-0063.jpg)
+![Hình 37: Hình 3 lời giải MFTI Đề 1 bài 5 biểu diễn giao tuyến giữa hình chóp đều SABC và lăng trụ tam giác đều A1B1CA2B2S](/public/kvant/1972-05/figures/scan-0063.jpg)
 
 Ký hiệu $$x = MN$$, $$a = AB$$, $$b = A_1 B_1$$, $$h$$ là chiều cao hình chóp. Tìm thể tích của hình chóp $$SABC$$ và phần của nó nằm trong lăng trụ:
 
@@ -2250,7 +2250,7 @@ Xét tam giác $$SPC$$ (hình 4). Kẻ đường thẳng $$QL \parallel PC$$. T�
 
 $$\frac{SQ}{SP} = \frac{QL}{PC}. \qquad (14)$$
 
-![Hình 38: Hình 4 lời giải MFTI Đề 1 bài 5 biểu diễn tam giác SPC với đường QL song song PC và góc alpha](public/kvant/1972-05/figures/scan-0063.jpg)
+![Hình 38: Hình 4 lời giải MFTI Đề 1 bài 5 biểu diễn tam giác SPC với đường QL song song PC và góc alpha](/public/kvant/1972-05/figures/scan-0063.jpg)
 
 Tiếp theo, $$PC$$ là đường cao đáy lăng trụ nên $$PC = b\dfrac{\sqrt{3}}{2}$$ và $$QL = QC\cdot\sin\alpha$$.
 
@@ -2324,7 +2324,7 @@ từ đó $$\dfrac{x}{a} = \dfrac{\sqrt{3}}{2}$$. Theo (12), đây chính là t�
 
 **1.** Một chiếc vòng tựa vào tường. Tại một điểm trên tường «bên trong» chiếc vòng có đóng một chiếc đinh sao cho vòng chạm vào đinh. Hãy tìm quỹ tích những điểm bên trong chiếc vòng để đóng chiếc đinh thứ hai sao cho chiếc vòng không thể dịch chuyển.
 
-![Hình 39: Minh họa bài 1 Kvant dành cho học sinh nhỏ tuổi vẽ chiếc vòng tựa vào tường với hai chiếc đinh đóng bên trong](public/kvant/1972-05/figures/scan-0064_a.jpg)
+![Hình 39: Minh họa bài 1 Kvant dành cho học sinh nhỏ tuổi vẽ chiếc vòng tựa vào tường với hai chiếc đinh đóng bên trong](/public/kvant/1972-05/figures/scan-0064_a.jpg)
 
 **2.** Trong bản mật mã dưới đây, các ký hiệu mã hóa các chữ số và các dấu $$+, -, =$$. Mỗi dòng chứa một phép tính số học thuộc dạng:
 
@@ -2332,17 +2332,17 @@ $$25 + 184 = 209 \quad \text{hoặc} \quad 2568 = 2573 - 5.$$
 
 Hãy thử xác định xem mỗi ký hiệu ứng với chữ số hoặc dấu phép tính nào.
 
-![Hình 40: Minh họa bài 2 Kvant dành cho học sinh nhỏ tuổi gồm bốn dòng mật mã phép tính bằng các ký hiệu hình học](public/kvant/1972-05/figures/scan-0064_a.jpg)
+![Hình 40: Minh họa bài 2 Kvant dành cho học sinh nhỏ tuổi gồm bốn dòng mật mã phép tính bằng các ký hiệu hình học](/public/kvant/1972-05/figures/scan-0064_a.jpg)
 
 **3.** Hãy thử cắt mỗi hình dưới đây thành hai hình bằng nhau, tức là thành hai hình có thể đặt chồng khít lên nhau. Trên hình đầu tiên có chỉ mẫu đường cắt cần tìm.
 
-![Hình 41: Minh họa bài 3 Kvant dành cho học sinh nhỏ tuổi gồm hình mẫu đã chia đôi và tám hình đa giác cần cắt thành hai phần bằng nhau](public/kvant/1972-05/figures/scan-0064_a.jpg)
+![Hình 41: Minh họa bài 3 Kvant dành cho học sinh nhỏ tuổi gồm hình mẫu đã chia đôi và tám hình đa giác cần cắt thành hai phần bằng nhau](/public/kvant/1972-05/figures/scan-0064_a.jpg)
 
 ## Gửi bạn đọc của chúng tôi! {#bai-19}
 
 *Ban biên tập · Thông tin phát hành · Bìa 4*
 
-![Hình 42: Minh họa bìa 4 tạp chí Kvant với biểu tượng nhân vật chữ k cùng các dấu chấm hỏi và chấm than](public/kvant/1972-05/figures/scan-0064_b.jpg)
+![Hình 42: Minh họa bìa 4 tạp chí Kvant với biểu tượng nhân vật chữ k cùng các dấu chấm hỏi và chấm than](/public/kvant/1972-05/figures/scan-0064_b.jpg)
 
 Vẫn đang tiếp tục nhận đặt mua dài hạn cho nửa cuối năm 1972 đối với tạp chí khoa học phổ thông về vật lý và toán học «Kvant».
 

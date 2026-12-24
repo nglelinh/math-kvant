@@ -72,7 +72,7 @@ Vì $$\alpha$$ là số vô tỉ nên nó không phải là trung điểm của 
 
 Như vậy, khẳng định của chúng ta đã được chứng minh.
 
-![Hình 1. Vị trí của số vô tỉ trên đoạn từ p/q đến (p+1)/q](public/kvant/1971-06/figures/scan-0002.jpg)
+![Hình 1. Vị trí của số vô tỉ trên đoạn từ p/q đến (p+1)/q](/public/kvant/1971-06/figures/scan-0002.jpg)
 
 *Hình 1.*
 
@@ -82,7 +82,7 @@ Một sự kiện sâu sắc hơn đáng kể là
 
 Định lý này tạo thành kết quả chính của bài viết. Việc chứng minh nó sẽ được hoàn tất ở § 4. Chứng minh của chúng tôi có lẽ không phải là ngắn nhất, nhưng chúng tôi ưu tiên nó vì tính trực quan hình học, cũng như vì nó dựa trên những ý tưởng tự bản thân đã rất thú vị.
 
-![Hình 2. Lưới tạo bởi các họ đường thẳng song song l và m](public/kvant/1971-06/figures/scan-0002.jpg)
+![Hình 2. Lưới tạo bởi các họ đường thẳng song song l và m](/public/kvant/1971-06/figures/scan-0002.jpg)
 
 *Hình 2.*
 
@@ -92,7 +92,7 @@ Chúng tôi sẽ chứng minh định lý này nhờ vào cái gọi là *lướ
 
 Giả sử trên mặt phẳng cho hai đường thẳng cắt nhau $$l_0$$ và $$m_0$$, và ngoài ra, cố định hai đoạn thẳng đơn vị (tỉ lệ): $$a$$ và $$b$$. Về hai phía của đường thẳng $$l_0$$, ta kẻ các đường thẳng song song $$l_{\pm 1}, l_{\pm 2}, \dots$$ cách nó các khoảng $$a, 2a, \dots$$. Tương tự, về hai phía của $$m_0$$, ở các khoảng cách $$b, 2b, \dots$$, ta kẻ các đường thẳng $$m_{\pm 1}, m_{\pm 2}, \dots$$. Ta đánh dấu tất cả các giao điểm của các đường thẳng $$l_i$$ với các đường thẳng $$m_j$$. Tập hợp các điểm này được gọi là *lưới* (hình 2).
 
-![Hình 3. Cùng một lưới có thể nhận được từ hai họ đường thẳng khác nhau](public/kvant/1971-06/figures/scan-0003.jpg)
+![Hình 3. Cùng một lưới có thể nhận được từ hai họ đường thẳng khác nhau](/public/kvant/1971-06/figures/scan-0003.jpg)
 
 *Hình 3.*
 
@@ -100,7 +100,7 @@ Cần nhấn mạnh rằng chúng ta gọi tập hợp các giao điểm của c
 
 Không cần phải tìm ví dụ về lưới ở đâu xa. Các giao điểm của các dòng kẻ trong vở «ô li» tạo thành một lưới. Trong khi đó, các điểm tương tự trong vở tập viết của học sinh lớp một lại không tạo thành lưới — khoảng cách giữa các đường kẻ ngang liền kề không bằng nhau (hình 4).
 
-![Hình 4. Ví dụ về lưới (bên trái) và không phải lưới (bên phải)](public/kvant/1971-06/figures/scan-0003.jpg)
+![Hình 4. Ví dụ về lưới (bên trái) và không phải lưới (bên phải)](/public/kvant/1971-06/figures/scan-0003.jpg)
 
 *Hình 4.*
 
@@ -114,11 +114,11 @@ Vì các điểm $$A, B, C$$ thuộc lưới nên mỗi điểm đều nằm tr�
 
 Định lý đã được chứng minh.
 
-![Hình 5. Minh họa chứng minh định lý về tính chất hình bình hành](public/kvant/1971-06/figures/scan-0004.jpg)
+![Hình 5. Minh họa chứng minh định lý về tính chất hình bình hành](/public/kvant/1971-06/figures/scan-0004.jpg)
 
 *Hình 5.*
 
-![Hình 6. Lưới đặc biệt R gắn với số vô tỉ alpha](public/kvant/1971-06/figures/scan-0004.jpg)
+![Hình 6. Lưới đặc biệt R gắn với số vô tỉ alpha](/public/kvant/1971-06/figures/scan-0004.jpg)
 
 *Hình 6.*
 
@@ -160,7 +160,7 @@ $$\text{a) } q \leqslant Nk, \qquad \text{b) } q\left\lvert \alpha - \frac{p}{q}
 
 *Chứng minh.* Hãy xem khẳng định của chúng ta có nghĩa là gì đối với lưới $$R$$ được dựng ở § 3. Như ta đã thấy, các xấp xỉ ứng với các điểm của lưới này, trong đó mẫu số bằng tung độ, còn hệ số chất lượng bằng giá trị tuyệt đối của hoành độ các điểm đó. Như vậy, ta cần chứng minh rằng tồn tại $$k$$ điểm của lưới $$R$$ nằm bên trong hình chữ nhật $$P$$ xác định bởi các bất đẳng thức: $$-\frac{1}{N} < x < \frac{1}{N}$$, $$0 < y < kN + 1$$ (xem hình 7).
 
-![Hình 7. Hình chữ nhật P với chiều rộng từ -1/N đến 1/N và chiều cao kN+1](public/kvant/1971-06/figures/scan-0005.jpg)
+![Hình 7. Hình chữ nhật P với chiều rộng từ -1/N đến 1/N và chiều cao kN+1](/public/kvant/1971-06/figures/scan-0005.jpg)
 
 *Hình 7.*
 
@@ -168,7 +168,7 @@ $$\text{a) } q \leqslant Nk, \qquad \text{b) } q\left\lvert \alpha - \frac{p}{q}
 
 Rõ ràng, hoặc trong mỗi hình chữ nhật nhỏ nằm đúng $$k$$ điểm của lưới, hoặc trong một trong số chúng (giả sử là $$p_m$$) nằm ít nhất $$k + 1$$ điểm của lưới (giả sử là $$A_0, A_1, \dots, A_k$$).
 
-![Hình 8. Hình chữ nhật mở rộng chia thành N hình chữ nhật bằng nhau](public/kvant/1971-06/figures/scan-0006.jpg)
+![Hình 8. Hình chữ nhật mở rộng chia thành N hình chữ nhật bằng nhau](/public/kvant/1971-06/figures/scan-0006.jpg)
 
 *Hình 8.*
 
@@ -180,7 +180,7 @@ Các điểm $$B_1, \dots, B_k$$ thuộc lưới $$R$$; thật vậy, hình $$A_
 
 Các điểm $$B_1, \dots, B_k$$ nằm trong hình chữ nhật $$P$$. Thật vậy, với $$1 \leqslant i \leqslant k$$, các đoạn $$A_0A_i$$ và $$OB_i$$ bằng và song song nên có hình chiếu lên trục $$Ox$$ bằng nhau. Nhưng đoạn $$A_0A_i$$ nằm trong hình chữ nhật $$p_m$$ nên hình chiếu của nó lên trục $$Ox$$ nhỏ hơn $$\frac{1}{N}$$. Do đó, hoành độ của điểm $$B_i$$ có giá trị tuyệt đối nhỏ hơn $$\frac{1}{N}$$, tức là $$B_i$$ nằm trong $$P$$. Vậy $$B_1, \dots, B_k$$ là $$k$$ điểm của lưới nằm trong hình chữ nhật $$P$$. Định lý đã được chứng minh.
 
-![Hình 9. Phép dựng các điểm B từ A trong hình chữ nhật P](public/kvant/1971-06/figures/scan-0006.jpg)
+![Hình 9. Phép dựng các điểm B từ A trong hình chữ nhật P](/public/kvant/1971-06/figures/scan-0006.jpg)
 
 *Hình 9.*
 
@@ -258,7 +258,7 @@ Giả sử bằng một cách nào đó ta đánh bật một electron ra khỏi
 
 Khi một nguyên tử nào đó thiếu electron, một electron có thể nhảy sang từ nguyên tử lân cận vốn đang có đúng đủ số electron cần thiết (hình 1, *a*). Nhưng khi đó sự thiếu hụt electron lại xuất hiện ở nguyên tử lân cận, tức là lỗ trống đã dịch chuyển sang nguyên tử lân cận (hình 1, *b*). Dĩ nhiên, trên thực tế chính các electron từ những nguyên tử đã lấp đầy nhảy sang các nguyên tử lân cận chưa lấp đầy, nhưng nói về chuyển động của lỗ trống lại tiện lợi hơn nhiều. Dù sao cũng chỉ có một lỗ trống, nhưng nó phản ánh chuyển động của rất nhiều electron. Chuyển động của lỗ trống giống như chuyển động của một hạt mang điện dương, bởi vì nếu dưới tác dụng của điện trường các electron di chuyển về một phía, thì «sự thiếu hụt» của chúng lại di chuyển về phía ngược lại.
 
-![Hình 1. Cơ chế dịch chuyển của lỗ trống trong tinh thể bán dẫn](public/kvant/1971-06/figures/scan-0010.jpg)
+![Hình 1. Cơ chế dịch chuyển của lỗ trống trong tinh thể bán dẫn](/public/kvant/1971-06/figures/scan-0010.jpg)
 
 *Hình 1.*
 
@@ -272,11 +272,11 @@ Các tinh thể bán dẫn được nuôi cực kỳ tinh khiết. Điều này 
 
 Còn tồn tại một cách khác để tạo ra các electron tự do trong chất bán dẫn. Hãy tưởng tượng một tinh thể gecmani trong đó một nguyên tử gecmani được thay thế bằng một nguyên tử asen. Nguyên tử gecmani có hóa trị 4, còn nguyên tử asen có hóa trị 5. Khi nguyên tử asen nằm trong vòng vây của các nguyên tử gecmani, electron thứ năm của asen liên kết với nó rất yếu (hình 2). Để tách electron đó ra, chỉ cần năng lượng $$0{,}1\text{ eV}$$, không vượt quá năng lượng nhiệt của tinh thể. Như vậy, một trong các electron của nguyên tử asen trở thành tự do và lang thang khắp tinh thể. Bằng cách pha vào chất bán dẫn những tạp chất có hóa trị cao hơn, ta luôn có thể thu được một số lượng đủ lớn các hạt mang điện âm. Trong trường hợp này, các nguyên tử tạp chất gọi là *đôno* (chất cho), còn bản thân chất bán dẫn chứa tạp chất loại đôno gọi là chất bán dẫn *loại n*.
 
-![Hình 2. Nguyên tử tạp chất cho asen trong tinh thể gecmani](public/kvant/1971-06/figures/scan-0011.jpg)
+![Hình 2. Nguyên tử tạp chất cho asen trong tinh thể gecmani](/public/kvant/1971-06/figures/scan-0011.jpg)
 
 *Hình 2.*
 
-![Hình 3. Nguyên tử tạp chất nhận nhôm trong tinh thể gecmani](public/kvant/1971-06/figures/scan-0011.jpg)
+![Hình 3. Nguyên tử tạp chất nhận nhôm trong tinh thể gecmani](/public/kvant/1971-06/figures/scan-0011.jpg)
 
 *Hình 3.*
 
@@ -292,11 +292,11 @@ Hãy lấy hai mẫu gecmani khác nhau (loại *p* và loại *n*) và áp sát
 
 ³ Trong trường hợp này người ta nói rằng đã tạo ra một *lớp chuyển tiếp p—n*.
 
-![Hình 4. Các hạt mang điện trong vùng p và vùng n khi vừa tiếp xúc](public/kvant/1971-06/figures/scan-0012.jpg)
+![Hình 4. Các hạt mang điện trong vùng p và vùng n khi vừa tiếp xúc](/public/kvant/1971-06/figures/scan-0012.jpg)
 
 *Hình 4.*
 
-![Hình 5. Điện tích và điện trường tại lớp chuyển tiếp p—n ở trạng thái cân bằng](public/kvant/1971-06/figures/scan-0012.jpg)
+![Hình 5. Điện tích và điện trường tại lớp chuyển tiếp p—n ở trạng thái cân bằng](/public/kvant/1971-06/figures/scan-0012.jpg)
 
 *Hình 5.*
 
@@ -304,7 +304,7 @@ Trước khi tạo tiếp xúc giữa hai mẫu, các electron trong vùng *n* v
 
 Tuy nhiên, toàn bộ quá trình này sớm muộn cũng phải dừng lại. Khi gecmani loại *n* đã tích điện dương và gecmani loại *p* tích điện âm, sẽ hình thành giống như một tụ điện, và tại ranh giới xuất hiện một điện trường mạnh hướng từ vùng *n* sang vùng *p* (hình 5). Điều đó có nghĩa là, chẳng hạn, các electron từ vùng *n* không còn có thể tự do sang vùng *p* nữa. Điện trường mạnh ở ranh giới buộc chúng phải quay trở lại. Có thể nói điều tương tự đối với các lỗ trống: điện trường mới xuất hiện làm giảm cơ hội để chúng đi sang vùng *n*. Như vậy, sẽ thiết lập một trạng thái cân bằng, trong đó gecmani loại *n* tích điện dương, gecmani loại *p* tích điện âm, còn trên ranh giới tồn tại một điện trường mạnh hướng từ vùng *n* sang vùng *p*.
 
-![Hình 6. Đồ thị phân bố điện thế qua lớp chuyển tiếp p—n](public/kvant/1971-06/figures/scan-0012.jpg)
+![Hình 6. Đồ thị phân bố điện thế qua lớp chuyển tiếp p—n](/public/kvant/1971-06/figures/scan-0012.jpg)
 
 *Hình 6.*
 
@@ -326,7 +326,7 @@ Toàn bộ các quá trình này nói chung rất dễ hiểu theo cách sau. Kh
 
 Như vậy, khi đặt lớp chuyển tiếp *p—n* dưới điện áp, sự trao đổi điện tích giữa vùng *p* và vùng *n* thay đổi và có dòng điện chạy qua lớp chuyển tiếp. Dòng điện này rất lớn ứng với một dấu của điện áp ngoài và rất nhỏ ứng với dấu ngược lại.
 
-![Hình 7. Sơ đồ mạch chỉnh lưu dùng điôt bán dẫn](public/kvant/1971-06/figures/scan-0014.jpg)
+![Hình 7. Sơ đồ mạch chỉnh lưu dùng điôt bán dẫn](/public/kvant/1971-06/figures/scan-0014.jpg)
 
 *Hình 7.*
 
@@ -348,13 +348,13 @@ Khi $$U_{\text{вх}} < 0$$, điện trở của điôt vô cùng lớn ($$R_D \
 
 Bây giờ chúng ta có thể xét đến *tranzito* — một hệ thống kết hợp hai lớp chuyển tiếp vừa nêu. Tranzito *p—n—p* là một thanh nhỏ chế tạo chẳng hạn từ gecmani, gồm ba phần ghép lại: vùng *p*, vùng *n* và lại một vùng *p* (hình 8). Mỗi lớp chuyển tiếp trong tranzito đều cư xử như đã mô tả ở trên. Cụ thể, tại mỗi lớp chuyển tiếp đều quan sát thấy một độ chênh lệch điện thế — sự hạ thế từ vùng *n* sang mỗi vùng *p*, sao cho phân bố điện thế tổng thể có dạng như trên hình 8.
 
-![Hình 8. Cấu tạo và phân bố điện thế của tranzito p—n—p](public/kvant/1971-06/figures/scan-0014.jpg)
+![Hình 8. Cấu tạo và phân bố điện thế của tranzito p—n—p](/public/kvant/1971-06/figures/scan-0014.jpg)
 
 *Hình 8.*
 
 Trong một tranzito đang hoạt động, mỗi vùng trong ba vùng đều được nối với nguồn điện áp ngoài. Vào vùng *n*, gọi là *cực gốc* (bazơ), người ta đặt một điện thế âm nhỏ, còn vùng *p* bên phải (*cực góp*, côlectơ) được nối với một điện thế âm lớn hơn đáng kể. Trên hình 9, phân bố điện thế trong tranzito *p—n—p* đang hoạt động được vẽ bằng đường liền nét.
 
-![Hình 9. Phân bố điện thế trong tranzito p—n—p đang hoạt động](public/kvant/1971-06/figures/scan-0015.jpg)
+![Hình 9. Phân bố điện thế trong tranzito p—n—p đang hoạt động](/public/kvant/1971-06/figures/scan-0015.jpg)
 
 *Hình 9.*
 
@@ -372,7 +372,7 @@ Mọi điều đã kể về tranzito *p—n—p* đều áp dụng nguyên vẹ
 
 *R. Fullman · Kvant 1971 № 6, tr. 16–22 · [Nguyên bản](https://www.kvant.digital/issues/1971/6/fullman-rost_kristallov-e3a548ad/)*
 
-![Các tinh thể mọc theo hình xoắn ốc trên bề mặt cacbua silic, phóng đại 250 lần](public/kvant/1971-06/figures/scan-0016.jpg)
+![Các tinh thể mọc theo hình xoắn ốc trên bề mặt cacbua silic, phóng đại 250 lần](/public/kvant/1971-06/figures/scan-0016.jpg)
 
 *Các tinh thể mọc theo hình xoắn ốc trên bề mặt cacbua silic, phóng đại 250 lần. Nguồn gốc của mỗi chồi mọc xoắn ốc là một lệch mạng xoắn ốc.*
 
@@ -386,7 +386,7 @@ Cấu trúc của tinh thể không hoàn hảo không tì vết như thoạt nh
 
 Bản thân việc xây dựng tinh thể chẳng khác gì việc xây một bức tường bằng gạch. Từ một đống nguyên tử hoặc phân tử tập hợp hoàn toàn hỗn loạn (tức là ở dạng khí hoặc chất lỏng), người ta lần lượt lấy những viên gạch thích hợp và xếp chúng thành một cấu trúc có trật tự. Nếu hình dung các đơn vị này (nguyên tử hay phân tử) là những khối lập phương nhỏ và giả sử chúng xếp nối tiếp nhau rồi đứng bất động tại chỗ, thì một tinh thể lý tưởng đang trong quá trình xây dựng sẽ trông giống như hình 1, *a*.
 
-![Hình 1. Tinh thể lý tưởng đang mọc (a) và có tính đến chuyển động nhiệt (b)](public/kvant/1971-06/figures/scan-0017.jpg)
+![Hình 1. Tinh thể lý tưởng đang mọc (a) và có tính đến chuyển động nhiệt (b)](/public/kvant/1971-06/figures/scan-0017.jpg)
 
 *Hình 1. Hình bên trái mô tả một tinh thể lý tưởng đang phát triển tại một thời điểm nào đó. Ở đây bỏ qua hoàn toàn chuyển động nhiệt của các phân tử. Hình bên phải cho khái niệm về ảnh hưởng của chuyển động nhiệt đó. Mỗi khối lập phương trên những hình vẽ rất sơ lược này đại diện cho một phân tử riêng lẻ.*
 
@@ -404,7 +404,7 @@ Vậy thì việc xây dựng tương đối dễ dàng các mặt phẳng tinh 
 
 Hãy tưởng tượng một mạng tinh thể gồm hai phần kề nhau, trong đó suốt chiều sâu của tinh thể, các lớp tinh thể của một phần (phần bên phải trên hình 2) nằm thấp hơn các lớp tương ứng của phần kia. Tại sao chúng ta gọi kiểu phá vỡ cấu trúc như vậy là lệch mạng xoắn ốc? Hãy cho một người quan sát tí hon đi vòng quanh mép trong của vết cắt trên bề mặt tinh thể, bắt đầu từ đầu trên của nó. Người đó sẽ kết thúc vòng đi ở mức thấp hơn một tầng. Và điều này sẽ lặp lại trong mỗi vòng đi tiếp theo, đưa người quan sát của chúng ta tiến theo đường xoắn ốc vào sâu trong tinh thể. Mô hình mà ta vừa mô tả gọi là *lệch mạng xoắn ốc phải*, bởi vì con đường xoắn ốc đi sâu vào tinh thể luôn buộc người đi phải rẽ phải.
 
-![Hình 2. Sự xuất hiện lệch mạng xoắn ốc và sự phát triển xoắn ốc của tinh thể](public/kvant/1971-06/figures/scan-0019.jpg)
+![Hình 2. Sự xuất hiện lệch mạng xoắn ốc và sự phát triển xoắn ốc của tinh thể](/public/kvant/1971-06/figures/scan-0019.jpg)
 
 *Hình 2. Hình a cho thấy sự xuất hiện của lệch mạng xoắn ốc, dẫn tới sự phát triển dạng xoắn ốc của tinh thể được minh họa ở các hình tiếp theo b, c, d.*
 
@@ -412,29 +412,29 @@ Ngay khi hình dung ra bức tranh tinh thể có lệch mạng, Frank lập t�
 
 Liệu bức tranh mới về sự phát triển tinh thể có đúng không? Sự xác nhận không phải chờ đợi lâu. Tại một hội nghị thảo luận về các vấn đề của lý thuyết này, người ta đã trình chiếu những bức ảnh chụp vi mô bề mặt tinh thể, trên đó phát hiện ra đúng những hình thái bậc thang xoắn ốc đã được tiên đoán. Điều này hoàn toàn giải đáp được câu hỏi. Những cuộc khảo sát chuyên sâu sau đó đối với tinh thể dưới kính hiển vi đã phát hiện ra nhiều kiểu tăng trưởng đa dạng mà chỉ có thể giải thích và đã được tiên đoán trước đó bởi lý thuyết lệch mạng xoắn ốc.
 
-![Hình 3. Sự hình thành các vòng khép kín do hai lệch mạng phải và trái](public/kvant/1971-06/figures/scan-0020.jpg)
+![Hình 3. Sự hình thành các vòng khép kín do hai lệch mạng phải và trái](/public/kvant/1971-06/figures/scan-0020.jpg)
 
 *Hình 3. Các vòng khép kín có thể xuất hiện từ những bậc thang bắt đầu và kết thúc trên bề mặt tinh thể (hình a), do sự lân cận của hai lệch mạng: một phải và một trái. Bậc thang như vậy bị ghim cố định ở cả hai đầu và chỉ có thể phát triển bằng cách phồng lên. Hình b cho thấy bậc thang đang bắt đầu phồng ra và cuộn lại. Hình tiếp theo cho thấy thời điểm phần nhô ra bên trái và bên phải khép kín với nhau. Ở hình cuối cùng, ta thấy phần bên trong tách khỏi lớp đã lấp đầy. Có thể thấy vết lõm trên bậc thang này, nó sẽ được lấp đầy ngay khi các phân tử bắt đầu phủ lên khoảng nền hình thành trên đỉnh vòng lớn lên từ khoảng nền ban đầu.*
 
 Trong tự nhiên hiếm khi hình thành các tinh thể đều đặn lý tưởng. Chúng thường chứa ít nhất một lệch mạng. Đó là điều kiện cần để tinh thể phát triển ở độ quá bão hòa nhỏ. Trong trường hợp tổng quát, tinh thể có rất nhiều lệch mạng. Sự hiện diện của nhiều lệch mạng khác nhau làm phức tạp bức tranh phát triển. Chẳng hạn, hai lệch mạng nằm gần nhau — một phải, một trái — có thể tạo thành một bậc thang bị ghim cố định ở cả hai đầu (hình 3, *a*). Khi các viên gạch mới đáp lên bậc thang này, nó dần mang hình bán nguyệt (hình 3, *b*). Cuối cùng ta thu được một bậc thang hình vòng (hình 3, *c*). Đó chính là một bề mặt tinh thể được xây kín trên tinh thể như vậy. Tuy nhiên, trong khi đó trên đỉnh của bậc thang ban đầu lại hình thành một bậc thang mới đóng vai trò làm nhân để xây hàng mới (hình 3, *d*). Khi quá trình này lặp lại, tinh thể lớn lên thành một tập hợp các vòng xếp sát nhau chứ không phải các đường xoắn ốc như khi chỉ có một lệch mạng xoắn ốc đơn lẻ. Ảnh chụp một tinh thể như vậy được trình bày trên hình 4. Các bậc thang ở đây có dạng hình chữ nhật chứ không phải hình tròn, vì điều kiện phát triển của tinh thể này ở vùng ngoại vi và ở tâm hơi khác nhau.
 
-![Hình 4. Bậc thang bốn lớp do bốn lệch mạng cùng loại nằm rất gần nhau](public/kvant/1971-06/figures/scan-0021.jpg)
+![Hình 4. Bậc thang bốn lớp do bốn lệch mạng cùng loại nằm rất gần nhau](/public/kvant/1971-06/figures/scan-0021.jpg)
 
 *Hình 4. Bậc thang bốn lớp hình thành do sự hiện diện của bốn lệch mạng cùng loại nằm rất gần nhau. Một chuỗi gồm nhiều lệch mạng hơn sẽ tạo ra các bậc thang nhiều lớp.*
 
 Chiều cao của bậc thang tinh thể có thể đo được. Hóa ra một số tinh thể có những bậc thang cao tới nhiều hàng nguyên tử (hình 5). Lý thuyết giải thích sự xuất hiện của các bậc thang nhiều hàng như vậy bằng sự tồn tại của một nhóm các lệch mạng nằm gần nhau, hơn nữa chúng đều cùng là lệch phải hoặc cùng là lệch trái. Từ mỗi lệch mạng, bậc thang nhận thêm một hàng nguyên tử. Trên hình 6 là tinh thể cadimi iođua có bậc thang cao nhiều hàng. Đoạn thẳng ngắn ở gần tâm đường xoắn ốc chính là tập hợp các lệch mạng xoắn ốc.
 
-![Hình 5. Các bậc thang tăng trưởng trên bề mặt tinh thể parafin](public/kvant/1971-06/figures/scan-0021.jpg)
+![Hình 5. Các bậc thang tăng trưởng trên bề mặt tinh thể parafin](/public/kvant/1971-06/figures/scan-0021.jpg)
 
 *Hình 5. Ảnh chụp vi mô cho phép phát hiện các bậc thang tăng trưởng trên bề mặt tinh thể parafin.*
 
-![Hình 6. Đường xoắn ốc đang mở rộng trên bề mặt tinh thể cadimi iođua](public/kvant/1971-06/figures/scan-0021.jpg)
+![Hình 6. Đường xoắn ốc đang mở rộng trên bề mặt tinh thể cadimi iođua](/public/kvant/1971-06/figures/scan-0021.jpg)
 
 *Hình 6. Đường xoắn ốc đang mở rộng ở bốn vị trí liên tiếp trên bề mặt tinh thể cadimi iođua. Bậc thang như vậy, với chiều cao gồm nhiều lớp, được sinh ra bởi một nhóm lớn các lệch mạng xếp sát nhau.*
 
 Lý thuyết cũng giúp làm sáng tỏ những đặc điểm khác của cấu trúc tinh thể từng khiến các nhà tinh thể học đau đầu trong thời gian dài. Đó là vấn đề xếp chồng các mặt phẳng tinh thể. Để hiểu điều này, cần nói rõ hơn một chút về hình dạng các đơn vị xây dựng tinh thể mà nãy giờ ta vẫn coi đơn giản là những viên gạch. Các khối xây dựng của tinh thể — các ô nguyên tử hay phân tử — không phải là viên gạch mà giống những quả cầu nhỏ hơn. Một số tinh thể có cấu trúc *xếp chặt*, nghĩa là các khối cầu này không xếp thẳng hàng ngay trên đầu nhau mà giống như xếp đạn đại bác (hay bi-a) thành hình tháp, trong đó mỗi quả cầu rơi vào hõm giữa các quả cầu lân cận. Rõ ràng mỗi lớp tiếp theo trong hình tháp như vậy có thể khớp chặt lên lớp trước theo hai vị trí khả dĩ. Trên hình 7, hai vị trí đặt các quả cầu của lớp trên được đánh dấu bằng các ký hiệu ▲ và ▼. Khi đặt một lớp lên lớp khác, điều kiện xếp chặt đòi hỏi tất cả các quả cầu của lớp đó phải nằm hoặc cùng ở các vị trí đánh dấu ▲, hoặc cùng ở các vị trí đánh dấu ▼. Lớp kế tiếp lại có thể khớp theo một trong hai vị trí đó. Giả sử các lớp được xếp sao cho quả cầu của chúng luân phiên hết vị trí này đến vị trí khác. Trình tự lớp như vậy được ký hiệu tượng trưng là ▲▼. Tuy nhiên, tinh thể thường xếp theo cách phức tạp hơn nhiều. Chẳng hạn, một dạng biến thể của tinh thể cacbua silic có cách sắp xếp: ▲▲▼▼▼▲▲▼▼▼ v.v. Ở đây lặp lại một nhóm gồm năm lớp. Trong một số loại tinh thể cacbua silic khác, nhóm lặp lại gồm tới 29 lớp.
 
-![Hình 7. Sơ đồ xếp chặt các phân tử dạng hình cầu](public/kvant/1971-06/figures/scan-0022.jpg)
+![Hình 7. Sơ đồ xếp chặt các phân tử dạng hình cầu](/public/kvant/1971-06/figures/scan-0022.jpg)
 
 *Hình 7. Trên sơ đồ, các phân tử xếp chặt được biểu diễn bằng các hình tròn. Các tam giác chỉ ra hai vị trí khả dĩ cho các phân tử của lớp tiếp theo.*
 
@@ -452,13 +452,13 @@ Năm 1936, nhà vật lý người Anh Bagnold đã nghiên cứu sự vận chu
 
 Hóa ra rằng nếu tốc độ gió nhỏ hơn một giá trị $$v_1$$ nào đó thì cát không chuyển động. Khi tốc độ gió lớn hơn $$v_1$$ nhưng nhỏ hơn một tốc độ $$v_2$$ nào đó, cát vẫn có thể nằm yên. Nhưng khi ấy, nếu có một hạt cát từ đâu đó rơi vào khối cát đang đứng yên, cú va chạm của nó sẽ làm bật tung lên một vài hạt cát khác. Những hạt cát này bị gió cuốn đi, rơi xuống, lại làm chuyển động những hạt cát khác, và kết quả là cát bị vận chuyển xuôi theo chiều gió. Khi tốc độ gió lớn hơn $$v_2$$, các hạt cát bay bổng lên trên, tạo thành một dòng cát — không khí có mật độ khá đáng kể nhưng giảm dần khi lên cao. Hình 1 cho chúng ta hình dung về quỹ đạo của các hạt cát.
 
-![Hình 1. Quỹ đạo các hạt cát bị gió cuốn đi theo thí nghiệm của Bagnold](public/kvant/1971-06/figures/scan-0023.jpg)
+![Hình 1. Quỹ đạo các hạt cát bị gió cuốn đi theo thí nghiệm của Bagnold](/public/kvant/1971-06/figures/scan-0023.jpg)
 
 *Hình 1.*
 
 Giờ đây ta có thể giải thích vì sao trong thời tiết có gió, tuyết lại lấp đầy các rãnh đào. Tại chỗ trũng xuống, dòng khí mở rộng ra (điều này thấy ngay trên bức tranh đường dòng ở hình 2), do đó tốc độ của nó giảm xuống. Kết quả là sự cân bằng giữa các hạt bị cuốn lên và các hạt rơi xuống bị phá vỡ: số hạt rơi xuống nhiều hơn số hạt bay lên, và chỗ trũng dần dần bị tuyết lấp đầy.
 
-![Hình 2. Bức tranh đường dòng của luồng gió đi qua chỗ trũng](public/kvant/1971-06/figures/scan-0024.jpg)
+![Hình 2. Bức tranh đường dòng của luồng gió đi qua chỗ trũng](/public/kvant/1971-06/figures/scan-0024.jpg)
 
 *Hình 2.*
 
@@ -482,7 +482,7 @@ Dùng compa, bạn có thể dễ dàng kiểm chứng rằng ở đây quả th
 
 Ảo giác tương tự cũng xuất hiện khi ngắm nhìn hình vẽ đặt ở phía dưới. Các đường tròn vẽ ở đây trông cũng giống như những đường xoắn ốc.
 
-![Ảo giác thị giác: các đường tròn đồng tâm trông như những đường xoắn ốc](public/kvant/1971-06/figures/scan-0024.jpg)
+![Ảo giác thị giác: các đường tròn đồng tâm trông như những đường xoắn ốc](/public/kvant/1971-06/figures/scan-0024.jpg)
 
 ## Lời giải các bài toán trong bài kiểm tra đầu vào Trường Toán học Từ xa (ZMSh) {#bai-6}
 
@@ -528,7 +528,7 @@ Hãy xác định mỗi người đến từ thành phố nào, trận đấu di
 
 **5.** Đề bài cho biết trong bốn khẳng định có hai khẳng định nào đó đúng và hai khẳng định kia sai, nhưng không nói rõ cặp nào đúng, cặp nào sai. Do đó ta sẽ xét một số trường hợp. Trong mỗi trường hợp, ta giả sử hai khẳng định xác định nào đó là đúng, còn hai khẳng định kia là sai. Để không bỏ sót trường hợp nào, trước hết hãy xác định xem có tất cả bao nhiêu trường hợp bằng cách dùng sơ đồ trên hình 1. Trên sơ đồ này, cứ hai chữ số bất kỳ trong bốn chữ số $$1, 2, 3, 4$$ đều được nối với nhau.
 
-![Hình 1. Sơ đồ nối các cặp khẳng định trong bài toán 5](public/kvant/1971-06/figures/scan-0026.jpg)
+![Hình 1. Sơ đồ nối các cặp khẳng định trong bài toán 5](/public/kvant/1971-06/figures/scan-0026.jpg)
 
 *Hình 1.*
 
@@ -568,7 +568,7 @@ b) Điểm $$A$$ không nằm trên đường thẳng $$BC$$. Khi đó ta có th
 
 **9.** *Đáp số.* Có thể. Ta mô tả cách thực hiện.
 
-![Hình 2. Hình trải phẳng của hình lập phương cạnh 1 nằm gọn trong hình vuông cạnh 3](public/kvant/1971-06/figures/scan-0027.jpg)
+![Hình 2. Hình trải phẳng của hình lập phương cạnh 1 nằm gọn trong hình vuông cạnh 3](/public/kvant/1971-06/figures/scan-0027.jpg)
 
 *Hình 2.*
 
@@ -576,7 +576,7 @@ Trên hình 2, phần tô màu hồng là hình gồm năm hình vuông $$1 \tim
 
 **10.** *Đáp số.* Có thể. Cách thực hiện được chỉ ra trên hình 3.
 
-![Hình 3. Cách xếp chín số từ 1 đến 9 quanh vòng tròn](public/kvant/1971-06/figures/scan-0027.jpg)
+![Hình 3. Cách xếp chín số từ 1 đến 9 quanh vòng tròn](/public/kvant/1971-06/figures/scan-0027.jpg)
 
 *Hình 3.*
 
@@ -594,7 +594,7 @@ Có thể dừng lời giải ở đây, nhưng chúng tôi sẽ giải thích c
 | **8** | − | − | + | − | + | − | − | | + |
 | **9** | − | + | − | + | − | − | + | + | |
 
-![Hình 4. Đồ thị biểu diễn các cặp số có thể đứng cạnh nhau trong bài toán 10](public/kvant/1971-06/figures/scan-0028.jpg)
+![Hình 4. Đồ thị biểu diễn các cặp số có thể đứng cạnh nhau trong bài toán 10](/public/kvant/1971-06/figures/scan-0028.jpg)
 
 *Hình 4.*
 
@@ -624,7 +624,7 @@ Giải bài toán nghĩa là điền các từ «có» hoặc «không» vào c�
 
 **12.** Rõ ràng các xe buýt vượt qua người đi bộ sau những khoảng thời gian bằng nhau. (Mỗi khoảng thời gian như vậy bằng $$\frac{v_1 t}{v_1 - v_2}$$, trong đó $$t$$ là khoảng thời gian giãn cách giữa các xe buýt, $$v_1$$ là vận tốc xe buýt, $$v_2$$ là vận tốc người đi bộ. Tuy nhiên ta sẽ không dùng công thức này.) Do đó giữa hai thời điểm liên tiếp bị xe buýt vượt qua, người đi bộ luôn đi được những quãng đường bằng nhau. Gọi quãng đường này là $$x$$.
 
-![Hình 5. Quãng đường AB dài 4 km và 6 điểm xe buýt vượt người đi bộ](public/kvant/1971-06/figures/scan-0029.jpg)
+![Hình 5. Quãng đường AB dài 4 km và 6 điểm xe buýt vượt người đi bộ](/public/kvant/1971-06/figures/scan-0029.jpg)
 
 *Hình 5.*
 
@@ -662,15 +662,15 @@ Hãy thử làm một con lắc như trên hình 1. Để làm điều đó, hã
 
 Hãy treo con lắc bằng hai đầu của sợi dây gấp đôi lên hai chiếc đinh hoặc đinh ghim (ví dụ, ở khung cửa). Bây giờ nếu kéo con lắc lệch khỏi vị trí cân bằng rồi thả ra, bạn sẽ thấy một cảnh tượng thú vị. Con lắc sẽ chuyển động theo hình elip, hơn nữa hình elip này liên tục biến đổi, kéo dài lúc về phía này, lúc về phía kia. Tại sao lại xảy ra điều đó?
 
-![Hình 1, 2, 3. Con lắc chữ Y, các lực trên con lắc thường và các lực trên con lắc chữ Y](public/kvant/1971-06/figures/scan-0030.jpg)
+![Hình 1, 2, 3. Con lắc chữ Y, các lực trên con lắc thường và các lực trên con lắc chữ Y](/public/kvant/1971-06/figures/scan-0030.jpg)
 
 *Hình 1.*
 
-![Các lực tác dụng lên con lắc đơn có một điểm treo](public/kvant/1971-06/figures/scan-0030.jpg)
+![Các lực tác dụng lên con lắc đơn có một điểm treo](/public/kvant/1971-06/figures/scan-0030.jpg)
 
 *Hình 2.*
 
-![Các lực căng dây tác dụng lên con lắc chữ Y khi bị lệch khỏi mặt phẳng treo](public/kvant/1971-06/figures/scan-0030.jpg)
+![Các lực căng dây tác dụng lên con lắc chữ Y khi bị lệch khỏi mặt phẳng treo](/public/kvant/1971-06/figures/scan-0030.jpg)
 
 *Hình 3.*
 
@@ -684,11 +684,11 @@ Con lắc của chúng ta lại khác. Ở đây, hai điểm treo cố định 
 
 Những đường cong mà con lắc của chúng ta vẽ ra được gọi là *hình Lissajous*. Hình Lissajous nhận được khi tổng hợp hai dao động vuông góc với nhau. Chúng có thể khá phức tạp, đặc biệt khi tần số của dao động dọc và dao động ngang gần nhau. Nếu hai tần số bằng nhau thì quỹ đạo chuyển động sẽ là hình elip. Hình vẽ trên hình 4 do một con lắc có phương trình chuyển động: $$x = \sin 3t$$, $$y = \sin 5t$$ vạch ra. Hình 5 ứng với dao động $$x = \sin 3t$$, $$y = \sin 4t$$.
 
-![Hình 4. Hình Lissajous ứng với x = sin 3t và y = sin 5t](public/kvant/1971-06/figures/scan-0031.jpg)
+![Hình 4. Hình Lissajous ứng với x = sin 3t và y = sin 5t](/public/kvant/1971-06/figures/scan-0031.jpg)
 
 *Hình 4.*
 
-![Hình 5. Hình Lissajous ứng với x = sin 3t và y = sin 4t](public/kvant/1971-06/figures/scan-0031.jpg)
+![Hình 5. Hình Lissajous ứng với x = sin 3t và y = sin 4t](/public/kvant/1971-06/figures/scan-0031.jpg)
 
 *Hình 5.*
 
@@ -696,7 +696,7 @@ Tỉ số tần số có thể thay đổi bằng cách thay đổi tỉ số ch
 
 Để quan sát các hình Lissajous, bạn có thể gắn vào dây treo của con lắc một cái xô nhỏ thủng đáy đựng cát, và trải lên sàn một tấm bìa sơn màu sẫm. Khi đó con lắc sẽ «vẽ» rõ nét quỹ đạo chuyển động của mình.
 
-![Hình 6. Ảnh chụp quỹ đạo con lắc chữ Y với sự đổi hướng đột ngột](public/kvant/1971-06/figures/scan-0032.jpg)
+![Hình 6. Ảnh chụp quỹ đạo con lắc chữ Y với sự đổi hướng đột ngột](/public/kvant/1971-06/figures/scan-0032.jpg)
 
 *Hình 6.*
 
@@ -704,7 +704,7 @@ Cũng có thể chụp ảnh quỹ đạo chuyển động của con lắc. Hãy
 
 Trên các hình 6 và 7 là những bức ảnh chụp quỹ đạo thu được bằng cách đó. Có thể thấy con lắc đã thay đổi phương dao động như thế nào. Trên hình 6, sự thay đổi này diễn ra đột ngột hơn. Thời gian phơi sáng của hai bức ảnh này khác nhau. Điều đó thấy ngay từ việc độ dài các quỹ đạo không như nhau.
 
-![Hình 7. Ảnh chụp quỹ đạo con lắc chữ Y với thời gian phơi sáng dài hơn](public/kvant/1971-06/figures/scan-0032.jpg)
+![Hình 7. Ảnh chụp quỹ đạo con lắc chữ Y với thời gian phơi sáng dài hơn](/public/kvant/1971-06/figures/scan-0032.jpg)
 
 *Hình 7.*
 
@@ -726,7 +726,7 @@ Ta thường xuyên bắt gặp các hình Lissajous trong những trường h�
 
 **М87.** Chứng minh rằng nếu ba đường tròn có cùng bán kính đi qua một điểm thì ba giao điểm còn lại từng đôi một của các đường tròn này nằm trên một đường tròn có cùng bán kính (hình 1).
 
-![Hình 1: Ba đường tròn cùng bán kính đi qua một điểm và đường tròn nét đứt đi qua ba giao điểm còn lại](public/kvant/1971-06/figures/scan-0033.jpg)
+![Hình 1: Ba đường tròn cùng bán kính đi qua một điểm và đường tròn nét đứt đi qua ba giao điểm còn lại](/public/kvant/1971-06/figures/scan-0033.jpg)
 
 **М88.** Các hệ số $$a, b, c$$ của phương trình $$x^3 + ax^2 + bx + c = 0$$ phải thỏa mãn điều kiện gì để ba nghiệm của nó lập thành một cấp số cộng?
 
@@ -734,7 +734,7 @@ Ta thường xuyên bắt gặp các hình Lissajous trong những trường h�
 
 **М89.** Chứng minh rằng trong mọi đa giác lồi, trừ hình bình hành, có thể chọn được ba cạnh mà khi kéo dài chúng sẽ tạo thành một tam giác bao trọn đa giác đã cho. (Chẳng hạn, trên hình 2, đa giác được viền bằng đường màu đen; ba đường thẳng màu đỏ thỏa mãn điều kiện bài toán, còn ba đường thẳng màu xanh thì không.)
 
-![Hình 2: Đa giác lồi viền đen với ba đường thẳng đỏ tạo thành tam giác bao trọn nó và ba đường thẳng xanh không thỏa mãn](public/kvant/1971-06/figures/scan-0033.jpg)
+![Hình 2: Đa giác lồi viền đen với ba đường thẳng đỏ tạo thành tam giác bao trọn nó và ba đường thẳng xanh không thỏa mãn](/public/kvant/1971-06/figures/scan-0033.jpg)
 
 *I. M. Yaglom*
 
@@ -752,7 +752,7 @@ $$\frac{\sqrt{x_2 - x_1}}{x_2} + \frac{\sqrt{x_3 - x_2}}{x_3} + \dots + \frac{\s
 
 **Ф99.** Trên hình 3 là các giản đồ $$V - T$$ của hai quá trình tròn. Trong quá trình nào chất khí thực hiện công lớn hơn: trong quá trình $$1 \to 2 \to 3 \to 1$$ hay trong quá trình $$1 \to 3 \to 4 \to 1$$?
 
-![Hình 3: Giản đồ V-T của hai quá trình tròn 1-2-3-1 và 1-3-4-1](public/kvant/1971-06/figures/scan-0034.jpg)
+![Hình 3: Giản đồ V-T của hai quá trình tròn 1-2-3-1 và 1-3-4-1](/public/kvant/1971-06/figures/scan-0034.jpg)
 
 *I. Sh. Slobodetsky*
 
@@ -774,7 +774,7 @@ $$\frac{\sqrt{x_2 - x_1}}{x_2} + \frac{\sqrt{x_3 - x_2}}{x_3} + \dots + \frac{\s
 
 Bài toán nhỏ này do Kobon Fujimura người Nhật Bản nghĩ ra. Hãy xếp mười đồng xu như trong hình vẽ. Cần bỏ đi ít nhất bao nhiêu đồng xu để không còn tìm thấy bất kỳ tam giác đều nào (với kích thước bất kỳ) có các đỉnh là tâm của các đồng xu còn lại?
 
-![Hình tam giác gồm 10 đồng xu xanh xếp thành 4 hàng](public/kvant/1971-06/figures/scan-0034.jpg)
+![Hình tam giác gồm 10 đồng xu xanh xếp thành 4 hàng](/public/kvant/1971-06/figures/scan-0034.jpg)
 
 ## Con số kỳ lạ {#bai-10}
 
@@ -786,7 +786,7 @@ Hãy tìm một số có mười chữ số sao cho chữ số đầu tiên củ
 
 *Chuyên mục Lời giải · Tạp chí Kvant 1971, Số 6 · tr. 35–45*
 
-![Tranh minh họa đầu mục Lời giải: ba chú lùn dùng kiếm cắt gọt quả cầu thành khối đa diện](public/kvant/1971-06/figures/scan-0035.jpg)
+![Tranh minh họa đầu mục Lời giải: ba chú lùn dùng kiếm cắt gọt quả cầu thành khối đa diện](/public/kvant/1971-06/figures/scan-0035.jpg)
 
 *Trong số này chúng tôi đăng lời giải các bài toán М34—М38.*
 
@@ -828,7 +828,7 @@ Phần lớn bạn đọc giải bài này đều cố xét thương của phép
 
 $$19 \left[\pi \left(\sqrt{21}\right)^2\right] = \pi (20^2 - 1^2) = 399\pi.$$
 
-![Hình 1: Khối đa diện ngoại tiếp mặt cầu bán kính 10 nằm bên trong mặt cầu bán kính 11](public/kvant/1971-06/figures/scan-0036.jpg)
+![Hình 1: Khối đa diện ngoại tiếp mặt cầu bán kính 10 nằm bên trong mặt cầu bán kính 11](/public/kvant/1971-06/figures/scan-0036.jpg)
 
 Nhưng khối đa diện ngoại tiếp mặt cầu bán kính $$10$$. *Từ đó* diện tích bề mặt của nó lớn hơn diện tích bề mặt mặt cầu này là $$4\pi (10)^2$$ *(nhắc lại: thể tích hình cầu bán kính $$R$$ là $$\frac{4}{3}\pi R^3$$, diện tích chỏm cầu có chiều cao $$h$$ là $$2\pi Rh$$, và riêng diện tích toàn bộ mặt cầu là $$4\pi R^2$$)*. Như vậy, một mặt $$S < 399\pi$$, mặt khác $$S > 400\pi$$. Mâu thuẫn thu được giải quyết bài toán. (Lời giải tương tự do D. Grigoryev từ Leningrad gửi đến.)
 
@@ -860,13 +860,13 @@ $$N(h) > 1{,}001 \frac{2}{h}.$$
 
 Giả sử tồn tại một cách bố trí bảy điểm và bảy đường thẳng như vậy. Trước hết ta chứng minh rằng *mọi cặp điểm trong các điểm đã cho đều nằm trên một trong các đường thẳng đã cho*. Thật vậy, nếu $$A$$ là một trong các điểm này thì qua $$A$$ có ba đường thẳng đi qua, và trên mỗi đường thẳng đó có hai điểm đã cho khác (không kể $$A$$); do đó $$A$$ và bất kỳ điểm nào trong sáu điểm còn lại đều nằm trên một trong các đường thẳng đã cho. Hoàn toàn tương tự ta chứng minh được rằng *mọi cặp đường thẳng trong các đường thẳng đã cho đều cắt nhau tại một trong các điểm đã cho*: nếu $$a$$ là một trong các đường thẳng đó thì qua mỗi điểm trong ba điểm nằm trên nó có hai đường thẳng đi qua (không kể $$a$$), và do đó mỗi đường thẳng còn lại đều cắt $$a$$ tại một trong các điểm đã cho.
 
-![Hình 2: Bao lồi của một tập hợp hữu hạn điểm là một đa giác lồi có các đỉnh tại một số điểm đó](public/kvant/1971-06/figures/scan-0038.jpg)
+![Hình 2: Bao lồi của một tập hợp hữu hạn điểm là một đa giác lồi có các đỉnh tại một số điểm đó](/public/kvant/1971-06/figures/scan-0038.jpg)
 
 Bây giờ ta xét bao lồi của tập hợp bảy điểm của chúng ta — hình lồi nhỏ nhất chứa cả bảy điểm đó. Đó sẽ là một đa giác lồi $$n$$ cạnh nào đó, với $$n \le 7$$ (có thể hình dung bằng cách đóng đinh vào bảy điểm đó rồi căng một sợi dây cao su bao quanh tất cả các đinh; sợi dây sẽ căng theo chu vi của một đa giác có đỉnh tại $$n$$ điểm đã cho, còn tất cả $$(7 - n)$$ điểm còn lại nằm bên trong hoặc trên biên của đa giác đó; xem hình 2). Rõ ràng trường hợp $$n \ge 4$$ là không thể — vì trên mỗi cạnh của đa giác $$n$$ cạnh phải có thêm một điểm thứ ba ngoài hai đỉnh, mà tổng cộng chỉ có bảy điểm. Trường hợp $$n = 3$$, khi bao lồi là một tam giác $$ABC$$ nào đó, cũng không thể. Thật vậy, nếu $$E$$ và $$F$$ là các điểm (trong số bảy điểm đã cho) nằm trên các cạnh $$AB$$ và $$BC$$, thì $$EF$$ và $$AC$$ — hai trong số các đường thẳng đã cho — phải cắt nhau tại một trong bảy điểm đã cho, thế nhưng chúng lại cắt nhau trên phần kéo dài của cạnh $$AC$$, tức là bên ngoài tam giác $$ABC$$. Ta gặp mâu thuẫn.
 
 Hình 3 sẽ giúp tìm ra lỗi sai cho những bạn đã gửi cho chúng tôi lời giải không đúng của bài toán này.
 
-![Hình 3: Cấu hình gần như thỏa mãn hoàn toàn các yêu cầu của bài toán М36, chỉ có một "đường thẳng" phải uốn cong](public/kvant/1971-06/figures/scan-0038.jpg)
+![Hình 3: Cấu hình gần như thỏa mãn hoàn toàn các yêu cầu của bài toán М36, chỉ có một "đường thẳng" phải uốn cong](/public/kvant/1971-06/figures/scan-0038.jpg)
 
 ### М37
 
@@ -876,9 +876,9 @@ Lời giải mà chúng tôi trình bày dưới đây gần với lời giải 
 
 Ta chứng minh rằng $$c = 4$$ thỏa mãn. Giả sử trong một hình chữ nhật kích thước $$a \times b$$ nào đó, tổng các số theo giá trị tuyệt đối bằng $$4 + \varepsilon$$, với $$\varepsilon > 0$$ ($$a < b$$). Ta dựng bốn hình vuông mà mỗi hình có ba cạnh nằm trên ba cạnh nào đó của hình chữ nhật $$a \times b$$ này; khi đó các đường thẳng chứa cạnh thứ tư của các hình vuông đó tạo thành một hình chữ nhật mới có kích thước $$2b - a$$ và $$\lvert 2a - b \rvert$$ (xem hình 4 và 5; trường hợp $$b = 2a$$ dĩ nhiên không thể xảy ra). Ta sẽ chứng minh rằng trong hình chữ nhật mới này, tổng các số theo giá trị tuyệt đối không nhỏ hơn $$4 + 3\varepsilon$$.
 
-![Hình 4: Trường hợp 2a > b](public/kvant/1971-06/figures/scan-0039.jpg)
+![Hình 4: Trường hợp 2a > b](/public/kvant/1971-06/figures/scan-0039.jpg)
 
-![Hình 5: Trường hợp 2a < b. Hình chữ nhật ban đầu a × b viền đỏ, hình mới 2a − b × (2b − a) viền đen](public/kvant/1971-06/figures/scan-0039.jpg)
+![Hình 5: Trường hợp 2a < b. Hình chữ nhật ban đầu a × b viền đỏ, hình mới 2a − b × (2b − a) viền đen](/public/kvant/1971-06/figures/scan-0039.jpg)
 
 Có thể coi rằng $$s_4 + s_5 + s_6 = 4 + \varepsilon$$ (nếu tổng này bằng $$-(4 + \varepsilon)$$, ta đổi dấu tất cả các số).
 
@@ -900,11 +900,11 @@ $$s_2 + s_5 + s_8 \ge 4 + 3\varepsilon.$$
 
 Như vậy, chúng ta đã chứng minh rằng nếu trong hình chữ nhật $$a_1 \times b_1$$ tổng các số theo giá trị tuyệt đối lớn hơn $$4 + \varepsilon$$, thì trong hình chữ nhật mới $$a_2 \times b_2$$, với $$a_2 = \lvert 2a_1 - b_1 \rvert$$, $$b_2 = 2b_1 - a_1$$, tổng các số theo giá trị tuyệt đối lớn hơn $$4 + 3\varepsilon$$. Từ hình chữ nhật $$a_2 \times b_2$$ ta có thể dựng theo đúng cách đó hình chữ nhật mới $$a_3 \times b_3$$ có tổng các số lớn hơn $$4 + 3 \cdot 3\varepsilon = 4 + 9\varepsilon$$, và cứ tiếp tục như vậy — một dãy vô hạn các hình chữ nhật $$a_1 \times b_1, a_2 \times b_2, a_3 \times b_3, \dots, a_n \times b_n, \dots$$ sao cho trong hình chữ nhật $$a_n \times b_n$$ tổng các số theo giá trị tuyệt đối lớn hơn $$4 + 3^{n-1}\varepsilon$$.
 
-![Hình 6: Đồ thị hàm số f(k) = &#124;1 − 2k&#124; / (2 − k) trên đoạn 0 ≤ k ≤ 1](public/kvant/1971-06/figures/scan-0040.jpg)
+![Hình 6: Đồ thị hàm số f(k) = &#124;1 − 2k&#124; / (2 − k) trên đoạn 0 ≤ k ≤ 1](/public/kvant/1971-06/figures/scan-0040.jpg)
 
 *Chú thích hình 6:* Đặt $$k_n = \frac{a_n}{b_n}$$. Khi đó $$k_{n+1} = f(k_n)$$, trong đó $$f(k) = \frac{\lvert 1 - 2k \rvert}{2 - k}$$. Đây là đồ thị hàm số trên đoạn $$0 \le k \le 1$$. Trong lời giải ta dùng tính chất: với mọi điểm $$M$$ ở nửa bên phải đồ thị thì $$MQ / MP > 2$$; nếu $$0 \le k \le \frac{1}{2}$$ thì $$0 \le f(k) \le \frac{1}{2}$$, hơn nữa $$f(f(k)) = k$$, tức là hàm $$f$$ trên đoạn $$0 \le k \le \frac{1}{2}$$ trùng với hàm ngược của nó và đồ thị đối xứng qua đường phân giác của góc phần tư thứ nhất.
 
-![Hình 7: Ví dụ phản chứng cho c = 2 (trong tất cả các ô để trống đều là số 0)](public/kvant/1971-06/figures/scan-0040.jpg)
+![Hình 7: Ví dụ phản chứng cho c = 2 (trong tất cả các ô để trống đều là số 0)](/public/kvant/1971-06/figures/scan-0040.jpg)
 
 Ta chứng minh rằng trong dãy này, tất cả các hình chữ nhật bắt đầu từ một chỉ số nào đó sẽ thuộc loại thứ hai, tức là thỏa mãn $$b_n > 2a_n$$. Thật vậy, trước hết dễ kiểm tra rằng nếu $$\frac{a_n}{b_n} < \frac{1}{2}$$, thì
 
@@ -940,7 +940,7 @@ $$AL = 2AP, \quad \angle PLA = 30^\circ,$$
 
 và vì $$AL = KL = ML$$ nên suy ra các góc nhọn của tam giác $$AKM$$ bằng $$15^\circ$$ và $$75^\circ$$. Tam giác $$ABC$$ cũng có các góc nhọn đó: $$\angle C = \angle BAD = \angle AKM$$.
 
-![Hình 8: Tam giác vuông ABC với đường cao AD, đường tròn đường kính AD và hình chữ nhật AKDM](public/kvant/1971-06/figures/scan-0041.jpg)
+![Hình 8: Tam giác vuông ABC với đường cao AD, đường tròn đường kính AD và hình chữ nhật AKDM](/public/kvant/1971-06/figures/scan-0041.jpg)
 
 Lời giải như trên do *S. Kotanov* (Tbilisi) và *V. Krivitsky* (làng Kletnoye, tỉnh Minsk) gửi đến.
 
@@ -994,9 +994,9 @@ Trước hết ta tìm cường độ dòng điện đi qua nguồn. Để làm 
 
 $$I_0 = \frac{30\text{ V}}{7{,}5\text{ }\Omega} = 4\text{ A}.$$
 
-![Hình 9: Sơ đồ mạch điện ban đầu gồm nguồn 30 V, các điện trở 15 Ω, 10 Ω và ampe kế A](public/kvant/1971-06/figures/scan-0042.jpg)
+![Hình 9: Sơ đồ mạch điện ban đầu gồm nguồn 30 V, các điện trở 15 Ω, 10 Ω và ampe kế A](/public/kvant/1971-06/figures/scan-0042.jpg)
 
-![Hình 10: Sơ đồ mạch điện tương đương khi coi điện trở ampe kế bằng 0](public/kvant/1971-06/figures/scan-0042.jpg)
+![Hình 10: Sơ đồ mạch điện tương đương khi coi điện trở ampe kế bằng 0](/public/kvant/1971-06/figures/scan-0042.jpg)
 
 Dòng điện qua nguồn bằng tổng dòng điện qua ampe kế và dòng điện $$I_1$$ đi qua điện trở $$R_1$$. Ta tìm $$I_1$$. Tại nút $$A$$, dòng điện $$I_0$$ chia đôi đều cho nhánh trên và nhánh dưới. Do đó qua điện trở $$R_2$$ có dòng điện $$I_2 = 2\text{ A}$$. Tại nút $$B$$, dòng điện này lại chia đôi đều cho hai điện trở giống nhau $$R_1$$ và $$R_3$$. Vì vậy qua $$R_1$$ có dòng điện $$1\text{ A}$$. Suy ra dòng điện qua ampe kế bằng $$I_0 - I_1 = 3\text{ A}$$.
 
@@ -1010,9 +1010,9 @@ Vì $$\operatorname{tg}\alpha = \frac{h}{AB / 2}$$ ($$h$$ là độ võng của 
 
 $$F = 4T \frac{h}{AB}.$$
 
-![Hình 11: Lực căng dây cung T và hợp lực F tác dụng lên mũi tên](public/kvant/1971-06/figures/scan-0043.jpg)
+![Hình 11: Lực căng dây cung T và hợp lực F tác dụng lên mũi tên](/public/kvant/1971-06/figures/scan-0043.jpg)
 
-![Hình 12: Đồ thị sự phụ thuộc của lực F vào độ võng h của dây cung](public/kvant/1971-06/figures/scan-0043.jpg)
+![Hình 12: Đồ thị sự phụ thuộc của lực F vào độ võng h của dây cung](/public/kvant/1971-06/figures/scan-0043.jpg)
 
 Như vậy lực tác dụng lên mũi tên tỷ lệ thuận với $$h$$ (hình 12). Không khó để tìm công của lực này. Nó bằng diện tích phần hình giới hạn bởi đồ thị lực theo độ võng và trục hoành *(có thể tính khác: lực cực đại bằng $$4T\frac{h_0}{AB}$$, lực cực tiểu bằng $$0$$ khi chưa kéo dây cung; nhân lực trung bình $$F_{\text{tb}} = 2T\frac{h_0}{AB}$$ với quãng đường $$h_0$$ ta được $$A = 2T\frac{h_0^2}{AB}$$)*.
 
@@ -1030,7 +1030,7 @@ $$H = \frac{2T h_0^2}{AB \cdot mg} \approx 5\text{ m}.$$
 
 **Đề bài.** *Tại sao lá cờ lại "phần phật" trong gió?*
 
-![Hình 13: Dòng không khí bao quanh một lá cờ hơi bị uốn cong và xoáy khí phía sau chỗ nhô lên](public/kvant/1971-06/figures/scan-0044.jpg)
+![Hình 13: Dòng không khí bao quanh một lá cờ hơi bị uốn cong và xoáy khí phía sau chỗ nhô lên](/public/kvant/1971-06/figures/scan-0044.jpg)
 
 Bài toán này rất dễ giải đối với những ai đã đọc bài viết của A. Einstein *Lý thuyết sơ cấp về sự bay và sóng trên mặt nước* trong *Kvant* số 5 năm 1970. Hành vi của lá cờ được giải thích hoàn toàn giống như sự hình thành sóng trên mặt nước.
 
@@ -1042,7 +1042,7 @@ Giả sử ở một vị trí nào đó, lá cờ hơi bị uốn cong (hình 1
 
 Vì vận tốc ban đầu của hai quả cầu bằng nhau và không đổi nên lò xo không bị biến dạng. Thật vậy, nếu ngược lại thì lên mỗi quả cầu sẽ có lực từ lò xo tác dụng gây ra gia tốc, làm vận tốc của quả cầu thay đổi theo thời gian. Sau khi quả cầu thứ nhất va chạm với tường, vận tốc của nó đổi sang hướng ngược lại. Hai quả cầu bắt đầu chuyển động ngược chiều lại gần nhau với vận tốc có độ lớn bằng nhau (xem hình 14), lò xo bị nén lại. Động năng của các quả cầu chuyển thành thế năng biến dạng của lò xo. Sau đó lò xo bắt đầu dãn ra, truyền cho hai quả cầu các vận tốc có cùng độ lớn và ngược hướng nhau. Trong quá trình đó, cũng giống như khi lò xo bị nén, khối tâm của hệ đứng yên đối với bức tường vì không có lực ngang nào tác dụng lên hệ. Từ định luật bảo toàn năng lượng suy ra rằng tại thời điểm quả cầu bên phải đập vào tường, độ lớn vận tốc của các quả cầu bằng vận tốc ban đầu của hệ. Sau khi va chạm với tường, vận tốc của quả cầu đó lại đổi hướng ngược lại và cả hai quả cầu cùng chuyển động ra xa tường với vận tốc bằng nhau. Vì tại thời điểm quả cầu đập vào tường lò xo không bị biến dạng, nên nó cũng không bị biến dạng trong chuyển động tiếp theo của hệ.
 
-![Hình 14: Các giai đoạn va chạm của hai quả cầu nối bằng lò xo với bức tường thẳng đứng](public/kvant/1971-06/figures/scan-0044.jpg)
+![Hình 14: Các giai đoạn va chạm của hai quả cầu nối bằng lò xo với bức tường thẳng đứng](/public/kvant/1971-06/figures/scan-0044.jpg)
 
 ### Ф58
 
@@ -1387,7 +1387,7 @@ Như vậy, thu được hệ phương trình:
 
 $$\begin{cases} \sin\left(\frac{x}{2} + y\right) = \sqrt{3}\sin\frac{x}{2}, \\ (\sqrt{3} - 1)\sin\left(x + \frac{y}{2}\right) = \sin\frac{y}{2}. \end{cases}$$
 
-![Hình 1: Tam giác ABC với hai đường phân giác AM và BN cắt nhau tại O](public/kvant/1971-06/figures/scan-0053.jpg)
+![Hình 1: Tam giác ABC với hai đường phân giác AM và BN cắt nhau tại O](/public/kvant/1971-06/figures/scan-0053.jpg)
 
 Đa số thí sinh giải theo cách này đều không tìm nổi lời giải của hệ phương trình khá phức tạp đó. Nhưng điều đáng tiếc không phải là họ không giải được hệ, mà là họ không thử tìm một cách giải khác cho bài toán. Bài toán này giải đơn giản hơn theo cách sau (cũng bằng đại số).
 
@@ -1421,7 +1421,7 @@ $$x^4 - 2x^3 - x^2 + 6x - 3 = 0.$$
 
 Tìm nghiệm của phương trình này là khó, vì vậy cần thử tìm một cách giải khác. Chẳng hạn, bài toán 2 có thể giải theo cách sau.
 
-![Hình 2: Tam giác vuông ABC với AB = AN = 1, MN = x, CN = y, CM = √3](public/kvant/1971-06/figures/scan-0054.jpg)
+![Hình 2: Tam giác vuông ABC với AB = AN = 1, MN = x, CN = y, CM = √3](/public/kvant/1971-06/figures/scan-0054.jpg)
 
 Đặt $$MN = x, CN = y$$. Khi đó dễ dàng thu được hệ phương trình sau:
 
@@ -1455,7 +1455,7 @@ Lưu ý rằng $$AC = BM, AM = BC$$, ta tìm được:
 
 $$\frac{BD}{AC} = \frac{BD}{BM} = \frac{\sqrt{DM \cdot AD}}{\sqrt{DM \cdot AM}} = \sqrt{\frac{AD}{BC}} = \sqrt{k}.$$
 
-![Hình 3: Hình thang vuông ABCD có hai đường chéo vuông góc và đường phụ BM song song AC](public/kvant/1971-06/figures/scan-0054.jpg)
+![Hình 3: Hình thang vuông ABCD có hai đường chéo vuông góc và đường phụ BM song song AC](/public/kvant/1971-06/figures/scan-0054.jpg)
 
 **4.** *Trên các cạnh $$AC$$ và $$BC$$ của tam giác $$ABC$$ lần lượt đặt các điểm $$N$$ và $$M$$ sao cho $$\frac{AN}{CN} = n, \frac{BM}{CM} = m$$. Các đường thẳng $$AM$$ và $$BN$$ cắt nhau tại $$O$$. Tìm các tỷ số $$\frac{AO}{MO}$$ và $$\frac{BO}{NO}$$.*
 
@@ -1467,7 +1467,7 @@ Do đó:
 
 $$KN = CN - CK = CN\left(1 - \frac{1}{1 + m}\right) = CN \frac{m}{1 + m}.$$
 
-![Hình 4: Tam giác ABC với các đoạn AM, BN cắt nhau tại O và đường phụ MK song song BN](public/kvant/1971-06/figures/scan-0055.jpg)
+![Hình 4: Tam giác ABC với các đoạn AM, BN cắt nhau tại O và đường phụ MK song song BN](/public/kvant/1971-06/figures/scan-0055.jpg)
 
 Từ sự đồng dạng của các tam giác $$AON$$ và $$AMK$$ ta tìm được các tỷ số cần tìm:
 
@@ -1564,7 +1564,7 @@ $$0 < x \le \frac{\pi}{3}, \qquad \frac{2}{3}\pi \le x < \pi.$$
 
 Bài toán thứ ba đã bộc lộ sự hiểu biết chưa vững về hàm số lượng giác ở nhiều thí sinh. Nhiều em lúng túng khi giải bất phương trình $$\sin x > 0$$. Chỉ có một phần tư số thí sinh viết đúng nghiệm của bất phương trình $$\sin x \le \frac{\sqrt{3}}{2}$$ kèm điều kiện phụ $$0 < x < \pi$$, điều vốn rất dễ thu được từ hình 1.
 
-![Hình 1: Các giá trị x đánh dấu màu đỏ là nghiệm của hệ bất phương trình (bên trái trên đường tròn lượng giác, bên phải trên trục Ox)](public/kvant/1971-06/figures/scan-0058.jpg)
+![Hình 1: Các giá trị x đánh dấu màu đỏ là nghiệm của hệ bất phương trình (bên trái trên đường tròn lượng giác, bên phải trên trục Ox)](/public/kvant/1971-06/figures/scan-0058.jpg)
 
 **4.** Bài toán này là bài khó nhất trong đề. Chúng tôi trình bày một trong vài cách giải đại số có thể có.
 
@@ -1572,7 +1572,7 @@ Trên hình 2, ta ký hiệu $$K$$ là trung điểm đoạn $$AB$$, $$E$$ là c
 
 $$S_{\triangle ABC} = \frac{1}{2} x \cdot AB = \frac{1}{2} x(AD + DB) = \frac{3}{2} x.$$
 
-![Hình 2: Dây cung AB căng cung 120°, AD = 2, BD = 1, CD = √2](public/kvant/1971-06/figures/scan-0058.jpg)
+![Hình 2: Dây cung AB căng cung 120°, AD = 2, BD = 1, CD = √2](/public/kvant/1971-06/figures/scan-0058.jpg)
 
 Chỉ còn phải tìm $$x$$. Hạ đường vuông góc từ điểm $$C$$ lên đường kéo dài đoạn $$OK$$ và gọi chân đường vuông góc là $$F$$. Theo cách dựng, $$CFKE$$ là hình chữ nhật, nên $$CF = EK = y$$, $$AK = \frac{AB}{2} = \frac{3}{2}$$, suy ra $$DK = 2 - \frac{3}{2} = \frac{1}{2}$$. Từ tam giác vuông $$CED$$ ta có phương trình thứ nhất:
 
@@ -1592,7 +1592,7 @@ Dựa vào hình 2, các bạn hãy thử tìm lời giải hình học cho bài
 
 $$\sin\alpha = \frac{1}{\sqrt{5}}, \qquad \cos\alpha = \frac{2}{\sqrt{5}}.$$
 
-![Hình 3: Lăng trụ đứng tam giác ABCA1B1C1 có AC = 6, AA1 = 8, BM = MB1 bị cắt bởi mặt phẳng AMN](public/kvant/1971-06/figures/scan-0059.jpg)
+![Hình 3: Lăng trụ đứng tam giác ABCA1B1C1 có AC = 6, AA1 = 8, BM = MB1 bị cắt bởi mặt phẳng AMN](/public/kvant/1971-06/figures/scan-0059.jpg)
 
 Ký hiệu $$\angle ACB$$ trong tam giác $$CAB$$ là $$\beta$$. Khi đó dễ dàng viết thể tích của lăng trụ đã cho là:
 
@@ -1678,7 +1678,7 @@ $$\frac{mv^2}{2} = m \frac{v_{2y}^2 + v_{2x}^2}{2} + \frac{m}{2} \frac{v_{1x}^2 
 
 Giải hệ này và chú ý hệ thức hiển nhiên $$v_1 = \sqrt{v_{1x}^2 + v_{1y}^2}$$, ta thu được cùng đáp số.
 
-![Hình 1: Quy tắc cộng vectơ động lượng và hình chiếu lên hai trục tọa độ x, y](public/kvant/1971-06/figures/scan-0061.jpg)
+![Hình 1: Quy tắc cộng vectơ động lượng và hình chiếu lên hai trục tọa độ x, y](/public/kvant/1971-06/figures/scan-0061.jpg)
 
 **2.** Nhiều thí sinh hiểu cụm từ "phản ứng kết thúc" là trong bình tạo thành $$3{,}4\text{ g}$$ nước. Tuy nhiên từ đề bài suy ra rằng trong bình có dư ôxi, vì để tạo thành $$1\text{ mol}$$ nước cần $$1\text{ mol}$$ hiđrô và chỉ $$\frac{1}{2}\text{ mol}$$ ôxi. Gọi $$m_1$$ và $$m_2$$ là khối lượng hiđrô và ôxi, $$\mu_1$$ và $$\mu_2$$ là khối lượng mol của chúng. Trước phản ứng trong bình có $$\frac{m_1}{\mu_1}$$ mol hiđrô và $$\frac{m_2}{\mu_2}$$ mol ôxi. Sau phản ứng trong bình tạo thành $$\frac{m_1}{\mu_1}$$ mol nước (toàn bộ hiđrô đã phản ứng hết, số mol nước bằng số mol hiđrô). Khi đó phản ứng đã tiêu thụ $$\frac{1}{2}\frac{m_1}{\mu_1}$$ mol ôxi, nên trong bình còn lại $$\frac{m_2}{\mu_2} - \frac{1}{2}\frac{m_1}{\mu_1}$$ mol ôxi.
 
@@ -1700,7 +1700,7 @@ $$T_2 = T_1 \cdot 4 = 1200\text{ K}.$$
 
 Ký hiệu điện trở vôn kế là $$r$$, hiệu điện thế cực đại trên vôn kế là $$U_0$$ và dòng điện chạy qua vôn kế ở hiệu điện thế đó là $$I_0$$ (hình 2). Khi dùng điện trở phụ $$R_g$$, hiệu điện thế cần đo $$U_s$$ phân bố giữa $$r$$ và $$R_g$$ theo tỷ lệ thuận với giá trị của chúng. Hiệu điện thế trên vôn kế dĩ nhiên vẫn không được vượt quá $$U_0$$, còn hiệu điện thế đo được $$U_s$$ có thể lớn hơn $$U_0$$. Dòng điện qua vôn kế và $$R_g$$ khi đó không vượt quá $$I_0$$.
 
-![Hình 2: Mắc điện trở phụ Rg nối tiếp với vôn kế có điện trở r](public/kvant/1971-06/figures/scan-0062.jpg)
+![Hình 2: Mắc điện trở phụ Rg nối tiếp với vôn kế có điện trở r](/public/kvant/1971-06/figures/scan-0062.jpg)
 
 Xuất phát từ những nhận xét này, cho ba trường hợp nêu trong bài toán ta có:
 
@@ -1744,7 +1744,7 @@ Mời các bạn tự giải đề thi sau:
 
 **3.** Nhiệt lượng nào tỏa ra trong mạch điện (xem hình 3) khi chuyển khóa $$K$$ từ vị trí $$1$$ sang vị trí $$2$$?
 
-![Hình 3: Sơ đồ mạch ba tụ điện có điện dung C, nguồn suất điện động E và khóa K chuyển từ vị trí 1 sang vị trí 2](public/kvant/1971-06/figures/scan-0062.jpg)
+![Hình 3: Sơ đồ mạch ba tụ điện có điện dung C, nguồn suất điện động E và khóa K chuyển từ vị trí 1 sang vị trí 2](/public/kvant/1971-06/figures/scan-0062.jpg)
 
 **4.** Trên một vệ tinh bay theo quỹ đạo tròn ở độ cao $$H = 100\text{ km}$$ có đặt một máy ảnh có tiêu cự vật kính $$F = 10\text{ cm}$$. Máy ảnh chụp bề mặt Trái Đất ngay dưới vệ tinh. Độ phân giải của phim (tức là kích thước nhỏ nhất của chi tiết ảnh có thể nhìn thấy, do cấu trúc hạt của lớp nhũ tương ảnh quyết định) là $$d = 10^{-2}\text{ mm}$$. Kích thước nhỏ nhất của vật thể được chụp là bao nhiêu? Cần chọn thời gian phơi sáng $$\tau$$ như thế nào để chuyển động quỹ đạo của vệ tinh không làm ảnh hưởng đến chất lượng ảnh?
 
@@ -1824,7 +1824,7 @@ Từ những lập luận tương tự, ta xác định được thời gian ph�
 
 *(xem "Kvant" số 5, tr. 39)*
 
-![Sơ đồ đường đi qua công viên vòng quanh hồ tròn bán kính R và đường vòng theo hai cạnh hình vuông ABCD](public/kvant/1971-06/figures/scan-0064.jpg)
+![Sơ đồ đường đi qua công viên vòng quanh hồ tròn bán kính R và đường vòng theo hai cạnh hình vuông ABCD](/public/kvant/1971-06/figures/scan-0064.jpg)
 
 Con đường thứ nhất — băng qua công viên — có độ dài (xem hình vẽ):
 
@@ -1880,7 +1880,7 @@ Học thuyết của Galilei, cũng như của Copernicus, đi ngược lại gi
 
 Trên ảnh các bạn thấy một số con tem bưu chính tưởng niệm nhà bác học vĩ đại này.
 
-![Bộ tem bưu chính của các nước (Yemen, Liên Xô, Ý, Paraguay, Ecuador, Tiệp Khắc) tưởng niệm Galileo Galilei](public/kvant/1971-06/figures/scan-0064_a.jpg)
+![Bộ tem bưu chính của các nước (Yemen, Liên Xô, Ý, Paraguay, Ecuador, Tiệp Khắc) tưởng niệm Galileo Galilei](/public/kvant/1971-06/figures/scan-0064_a.jpg)
 
 ## Trò chơi của Escott {#bai-19}
 
@@ -1888,4 +1888,4 @@ Trên ảnh các bạn thấy một số con tem bưu chính tưởng niệm nh�
 
 Bài toán này được nhà toán học người Mỹ Edward Brind Escott đề xuất vào tháng 8 năm 1938. Yêu cầu của bài toán là di chuyển từng khối một bên trong hình chữ nhật cho đến khi các khối $$1$$ và $$2$$ đổi chỗ cho các khối $$7$$ và $$10$$ như minh họa trên hình vẽ. Không được phép xoay các khối, ngay cả khi có đủ chỗ để xoay. Lời giải ngắn nhất được biết đến gồm $$66$$ nước đi. Hãy viết thư cho chúng tôi nếu các bạn giải được bài toán với ít nước đi hơn.
 
-![Sơ đồ trò chơi của Escott: trạng thái bắt đầu (bên trái) và trạng thái kết thúc (bên phải)](public/kvant/1971-06/figures/scan-0064_b.jpg)
+![Sơ đồ trò chơi của Escott: trạng thái bắt đầu (bên trái) và trạng thái kết thúc (bên phải)](/public/kvant/1971-06/figures/scan-0064_b.jpg)

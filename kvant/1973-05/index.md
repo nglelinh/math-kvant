@@ -104,7 +104,7 @@ Dưới đây sẽ trình bày một cách giải còn sơ cấp hơn nữa cho 
 
 *¹ Tất cả các kiến thức này có thể tìm thấy, chẳng hạn, trong bài viết của Ya. A. Smorodinsky «Chuyển động của các hành tinh», «Kvant» № 1, 1971.*
 
-![Hình 1: Minh họa Trái Đất và các quỹ đạo bay trong không gian quanh Trái Đất](public/kvant/1973-05/figures/scan-0003.jpg)
+![Hình 1: Minh họa Trái Đất và các quỹ đạo bay trong không gian quanh Trái Đất](/public/kvant/1973-05/figures/scan-0003.jpg)
 
 ### 1. Đặt bài toán. Các giả thiết ban đầu
 
@@ -146,7 +146,7 @@ $$L = m v p = m v r \sin \alpha$$ (3)
 
 Bây giờ hãy xét một vài bài toán cụ thể liên quan đến chuyển động của chất điểm theo quỹ đạo elip.
 
-![Hình 2: Quỹ đạo elip quanh tâm O với các vị trí M0, M, M1 (viễn điểm), M2 (cận điểm), khoảng cách r, r0, r1, r2 và cánh tay đòn p, p0](public/kvant/1973-05/figures/scan-0004.jpg)
+![Hình 2: Quỹ đạo elip quanh tâm O với các vị trí M0, M, M1 (viễn điểm), M2 (cận điểm), khoảng cách r, r0, r1, r2 và cánh tay đòn p, p0](/public/kvant/1973-05/figures/scan-0004.jpg)
 
 ### 2. Tính độc lập của bán trục lớn elip đối với hướng của vận tốc ban đầu
 
@@ -188,7 +188,7 @@ Nếu khoảng cách $$M_0 M > r'_0 + r' = 4a - r_0 - r$$, thì bài toán vô n
 
 Nếu $$M_0 M < r'_0 + r'$$, thì hai đường tròn nêu trên sẽ có hai giao điểm $$F_1$$ và $$F_2$$, như chỉ ra trên hình 3, và bài toán sẽ có hai nghiệm.
 
-![Hình 3: Cách xác định tiêu điểm thứ hai F1, F2 bằng giao của hai đường tròn tâm M0 và M với bán kính r'0 và r'](public/kvant/1973-05/figures/scan-0005.jpg)
+![Hình 3: Cách xác định tiêu điểm thứ hai F1, F2 bằng giao của hai đường tròn tâm M0 và M với bán kính r'0 và r'](/public/kvant/1973-05/figures/scan-0005.jpg)
 
 Nếu $$M_0 M = r'_0 + r'$$, thì hai đường tròn tiếp xúc nhau. Trong trường hợp này và chỉ trong trường hợp này mới tồn tại duy nhất một nghiệm.
 
@@ -222,9 +222,9 @@ $$v_{0\min} = \sqrt{2\gamma m_0 \left(\frac{1}{r_0} - \frac{1}{p}\right)}.$$
 
 Để tiện lợi, ta sẽ coi rằng điểm $$M_0$$ nằm phía trên cực Bắc trên phần kéo dài của trục Trái Đất (hình 5).
 
-![Hình 4: Elipxoit an toàn với tiêu điểm O và M0, và điểm M nằm trên mặt elipxoit](public/kvant/1973-05/figures/scan-0006.jpg)
+![Hình 4: Elipxoit an toàn với tiêu điểm O và M0, và điểm M nằm trên mặt elipxoit](/public/kvant/1973-05/figures/scan-0006.jpg)
 
-![Hình 5: Giao tuyến của elipxoit an toàn với bề mặt hình cầu Trái Đất bán kính R khi phóng từ M0](public/kvant/1973-05/figures/scan-0006.jpg)
+![Hình 5: Giao tuyến của elipxoit an toàn với bề mặt hình cầu Trái Đất bán kính R khi phóng từ M0](/public/kvant/1973-05/figures/scan-0006.jpg)
 
 Với các giá trị đủ nhỏ của $$v_0$$, elipxoit an toàn sẽ cắt bề mặt Trái Đất theo một vĩ tuyến nào đó. Từ hình 5 thấy rằng trục lớn của elipxoit an toàn, bằng $$4a - r_0 = M_0 M + R$$, tăng lên khi tăng góc $$\varphi$$. Khi $$\varphi = 180^\circ$$:
 
@@ -250,7 +250,7 @@ $$h = r_0 \sin^2 \alpha_0 = \frac{1}{2} r_0 (1 - \cos 2\alpha_0)$$
 
 (hình 6).
 
-![Hình 6: Quỹ đạo parabol với tiêu điểm O, đỉnh A, điểm phóng M0 và góc alpha0](public/kvant/1973-05/figures/scan-0007.jpg)
+![Hình 6: Quỹ đạo parabol với tiêu điểm O, đỉnh A, điểm phóng M0 và góc alpha0](/public/kvant/1973-05/figures/scan-0007.jpg)
 
 Hãy kiểm chứng rằng công thức này suy ra trực tiếp từ tính chất «quang học» của parabol: chùm tia song song chiếu vào gương parabol song song với trục của nó, sau khi phản xạ trên gương sẽ hội tụ tại tiêu điểm.
 
@@ -275,7 +275,7 @@ $$a = \frac{Q q r_0}{m r_0 v_0^2 + 2 Q q}.$$
 
 *Ya. I. Khurgin · Toán học ứng dụng · Trang 7–14*
 
-![Hình 7: Minh họa bài viết về điều khiển học và tìm kiếm khoáng sản dưới lòng đất](public/kvant/1973-05/figures/scan-0008.jpg)
+![Hình 7: Minh họa bài viết về điều khiển học và tìm kiếm khoáng sản dưới lòng đất](/public/kvant/1973-05/figures/scan-0008.jpg)
 
 ### Tìm kiếm
 
@@ -299,7 +299,7 @@ Bề mặt Trái Đất sâu xuống nhiều kilômét là một «chiếc bánh
 
 *¹ Từ «địa phương» (локальный) có nghĩa là cục bộ, không vượt ra ngoài những giới hạn nhất định.*
 
-![Hình 8: Sơ đồ phương pháp thăm dò địa chấn gồm vụ nổ, sóng phản xạ tại ranh giới tầng đang nghiên cứu, địa chấn kế và địa chấn đồ trên mặt đất](public/kvant/1973-05/figures/scan-0009.jpg)
+![Hình 8: Sơ đồ phương pháp thăm dò địa chấn gồm vụ nổ, sóng phản xạ tại ranh giới tầng đang nghiên cứu, địa chấn kế và địa chấn đồ trên mặt đất](/public/kvant/1973-05/figures/scan-0009.jpg)
 
 ### Mô hình
 
@@ -313,7 +313,7 @@ Tập hợp các giả thiết nêu trên tạo thành cái gọi là *mô hình
 
 Khi đó phải lưu ý một tình huống không kém phần quan trọng sau: một mô hình môi trường quá đơn giản chỉ cho phép giải bài toán chúng ta quan tâm một cách rất thô, còn một mô hình đủ phức tạp thì lại hoàn toàn không cho phép giải được (ít nhất là bằng các phương tiện hiện có và trong khoảng thời gian thực tế). Và người ta lại phải, như mọi khi, tìm sự dung hòa giữa mong muốn và khả năng...
 
-![Hình 9: Bản đồ đường đẳng sâu (đường mức) của tầng phản xạ, các đường đen biểu thị độ sâu tính bằng mét và các đường đỏ biểu thị hàm độ tin cậy](public/kvant/1973-05/figures/scan-0010.jpg)
+![Hình 9: Bản đồ đường đẳng sâu (đường mức) của tầng phản xạ, các đường đen biểu thị độ sâu tính bằng mét và các đường đỏ biểu thị hàm độ tin cậy](/public/kvant/1973-05/figures/scan-0010.jpg)
 
 ### Có nên tin vào bản đồ?
 
@@ -351,7 +351,7 @@ Trước hết cần đưa ra định nghĩa chặt chẽ cho đối tượng đ
 
 Ta xác định tại mỗi điểm $$Q$$ có tọa độ $$(x, y)$$ trên phần mặt phẳng đang nghiên cứu (bề mặt địa hình) một hàm số (khoảng cách từ bề mặt địa hình tới bề mặt vòm) $$h = H(Q) \equiv H(x, y)$$, các giá trị của nó mô tả bề mặt tầng đang nghiên cứu. Một *đường mức* là tập hợp các điểm $$Q$$ có tọa độ thỏa mãn phương trình $$H(x, y) = h_0$$, trong đó $$h_0$$ là một số xác định. *Nâng địa phương* là một miền trên mặt phẳng giới hạn bởi một đường mức khép kín ứng với một giá trị cố định nào đó $$h_0$$, mà ở mọi điểm bên trong nó đều có $$H(x, y) > h_0$$.
 
-![Hình 10: Lưới vuông bước a trên mặt phẳng với một đa giác khép kín bao quanh nút Q0 được tô xám](public/kvant/1973-05/figures/scan-0012.jpg)
+![Hình 10: Lưới vuông bước a trên mặt phẳng với một đa giác khép kín bao quanh nút Q0 được tô xám](/public/kvant/1973-05/figures/scan-0012.jpg)
 
 Ở đây cần đưa ra hai nhận xét.
 
@@ -393,11 +393,11 @@ Do đó, để tính giá trị hàm độ tin cậy, người ta dùng một th
 
 Một ý tưởng tự nhiên nảy ra: vẽ chồng các giá trị của hàm độ tin cậy lên bản đồ cấu trúc (tức bản đồ các đường mức của tầng đang xét dựng từ số liệu thăm dò địa chấn). Thậm chí có thể dùng các phép nội suy thông thường để vẽ các đường mức của hàm độ tin cậy (trên hình 9 và các hình tiếp theo, đường mức của hàm độ tin cậy được vẽ bằng đường màu đỏ).
 
-![Hình 11: Trường hợp hàm độ tin cậy lớn hơn 0,8 — nâng địa vật lý trùng khớp tốt với nâng thực tế được tô xám](public/kvant/1973-05/figures/scan-0014.jpg)
+![Hình 11: Trường hợp hàm độ tin cậy lớn hơn 0,8 — nâng địa vật lý trùng khớp tốt với nâng thực tế được tô xám](/public/kvant/1973-05/figures/scan-0014.jpg)
 
-![Hình 12: Trường hợp hàm độ tin cậy cực đại khoảng 0,5–0,6 — có sự lệch nhau giữa nâng địa vật lý và nâng thực tế](public/kvant/1973-05/figures/scan-0014.jpg)
+![Hình 12: Trường hợp hàm độ tin cậy cực đại khoảng 0,5–0,6 — có sự lệch nhau giữa nâng địa vật lý và nâng thực tế](/public/kvant/1973-05/figures/scan-0014.jpg)
 
-![Hình 13: Trường hợp nâng địa vật lý bị lệch rõ rệt nhưng vùng có giá trị hàm độ tin cậy cao nhất vẫn hướng về nâng thực tế](public/kvant/1973-05/figures/scan-0014.jpg)
+![Hình 13: Trường hợp nâng địa vật lý bị lệch rõ rệt nhưng vùng có giá trị hàm độ tin cậy cao nhất vẫn hướng về nâng thực tế](/public/kvant/1973-05/figures/scan-0014.jpg)
 
 Bây giờ có thể bắt đầu bàn luận về điều mới mẻ mà hàm độ tin cậy mang lại cho bản đồ cấu trúc.
 
@@ -417,7 +417,7 @@ Nhưng ở đây tôi muốn nhấn mạnh rằng các phương pháp tìm kiế
 
 Trên báo «Sovetsky Sport» ngày 24 tháng 12 năm 1972 có đăng bức biếm họa sau (in lại từ một tờ báo nước ngoài).
 
-![Hình 14: Biếm họa người chụp ảnh đứng trên ván nhảy ở bể bơi nhìn vận động viên nhảy cầu lao xuống ngược lại từ phía trên](public/kvant/1973-05/figures/scan-0015.jpg)
+![Hình 14: Biếm họa người chụp ảnh đứng trên ván nhảy ở bể bơi nhìn vận động viên nhảy cầu lao xuống ngược lại từ phía trên](/public/kvant/1973-05/figures/scan-0015.jpg)
 
 Họa sĩ đặt chú thích cho bức vẽ là: «Không lời». Chúng tôi đề xuất một chú thích khác: «Liệu chuyện như vậy có thể xảy ra không?» Hãy thử đánh giá bức biếm họa từ góc nhìn đó.
 
@@ -428,7 +428,7 @@ Họa sĩ đặt chú thích cho bức vẽ là: «Không lời». Chúng tôi �
 
 *B. Taylor, D. Langenberg, W. Parker · Vật lý · Trang 15–20*
 
-![Hình 15: Minh họa bài viết về các hằng số vật lý cơ bản với bàn tay cầm thước kẹp và biểu tượng nguyên tử](public/kvant/1973-05/figures/scan-0016.jpg)
+![Hình 15: Minh họa bài viết về các hằng số vật lý cơ bản với bàn tay cầm thước kẹp và biểu tượng nguyên tử](/public/kvant/1973-05/figures/scan-0016.jpg)
 
 *Trong số rất nhiều đại lượng vật lý đa dạng, có một vị trí hoàn toàn đặc biệt dành cho cái gọi là các hằng số vật lý cơ bản (hằng số Planck, vận tốc ánh sáng, điện tích và khối lượng electron, v.v.). Chúng ta gọi chúng là cơ bản không phải ngẫu nhiên. Những hằng số này gắn liền với các quy luật vật lý sâu sắc và tổng quát nhất của tự nhiên. Chúng xuất hiện trong những lý thuyết cơ bản, quan trọng nhất của vật lý hiện đại — có thể nói là trong nền móng của tri thức vật lý. Các nhà vật lý nỗ lực xác định giá trị của những đại lượng này với độ chính xác cao nhất có thể, đo đi đo lại chúng hết lần này đến lần khác. Các thí nghiệm xác định lại giá trị số của các hằng số cơ bản cho phép thu được thông tin về mức độ đúng đắn của các lý thuyết vật lý cơ bản. Đối với những thí nghiệm này, người ta thường áp dụng các phương pháp mới liên tục nảy sinh trong quá trình phát triển của vật lý.*
 
@@ -479,7 +479,7 @@ Trường hợp này minh họa rõ nét một thực tế chung: giá trị th�
 
 Có lẽ ví dụ hay nhất về những hệ quả quan trọng mà việc xác định lại cực kỳ chính xác các hằng số cơ bản có thể mang lại là các phép đo đại lượng $$e/h$$ do một nhóm nhà khoa học ở Đại học Pennsylvania tiến hành trong những năm gần đây; thành phần nhóm gồm các tác giả của bài báo này và E. Denenstein. Những phép đo này, được thực hiện nhờ việc phát hiện một hiện tượng quan sát được ở chất rắn tại nhiệt độ thấp, đã đem lại kết quả có ảnh hưởng đáng kể tới những lĩnh vực xa rời vật lý chất rắn như vật lý hạt cơ bản, điện động lực học lượng tử, vật lý tia X và vật lý nguyên tử. Hiện tượng kỳ diệu dùng trong phép đo, quan sát thấy trong các vật liệu siêu dẫn, được biết đến dưới tên gọi *hiệu ứng Josephson* (đối với dòng điện xoay chiều).
 
-![Hình 16: Ảnh chụp thiết bị thực hiện tiếp xúc siêu dẫn kiểu bánh kẹp tạo hiệu ứng Josephson với lớp cách điện dày khoảng 10 mũ trừ 7 cm](public/kvant/1973-05/figures/scan-0020.jpg)
+![Hình 16: Ảnh chụp thiết bị thực hiện tiếp xúc siêu dẫn kiểu bánh kẹp tạo hiệu ứng Josephson với lớp cách điện dày khoảng 10 mũ trừ 7 cm](/public/kvant/1973-05/figures/scan-0020.jpg)
 
 Hiện tượng này lần đầu tiên được sinh viên Đại học Cambridge là Josephson dự đoán vào năm 1962. Ông đã chứng minh về mặt lý thuyết rằng nếu đưa hai chất siêu dẫn (tức những chất mất hoàn toàn điện trở ở nhiệt độ gần không tuyệt đối) lại gần sát nhau và duy trì giữa chúng một hiệu điện thế không đổi $$U$$, thì qua khe hở giữa hai chất siêu dẫn sẽ xuất hiện một dòng điện xoay chiều không chịu điện trở — «dòng điện siêu dẫn xoay chiều».
 
@@ -506,7 +506,7 @@ Những phép đo này minh họa rõ ràng mối liên hệ tồn tại giữa 
 
 Cũng rất thú vị khi quan sát sự hiểu biết của chúng ta về các hằng số cơ bản thay đổi ra sao theo bước phát triển của vật lý. Làm ví dụ tiêu biểu, trên hình 17 chúng tôi đưa ra đồ thị cho thấy giá trị được chấp nhận của khối lượng electron thay đổi thế nào sau năm 1950. Bên cạnh mỗi điểm ghi giá trị $$m_e$$ (tính bằng đơn vị $$10^{-31}$$ kg). Các vạch thẳng đứng biểu thị sai số gán cho những giá trị này. Trên trục tung đặt độ lệch tương đối của các giá trị $$m_e$$ so với giá trị được chấp nhận năm 1969.
 
-![Hình 17: Đồ thị biến đổi giá trị khối lượng electron được chấp nhận từ năm 1950 đến 1970 theo năm hiệu chỉnh với thanh sai số thẳng đứng](public/kvant/1973-05/figures/scan-0021.jpg)
+![Hình 17: Đồ thị biến đổi giá trị khối lượng electron được chấp nhận từ năm 1950 đến 1970 theo năm hiệu chỉnh với thanh sai số thẳng đứng](/public/kvant/1973-05/figures/scan-0021.jpg)
 
 Đồ thị này cho thấy trực quan rằng không một tập hợp hằng số cơ bản nào có thể được coi là chân lý tối hậu. Chúng ta có thể hy vọng các giá trị năm 1969 gần với sự thật hơn các giá trị trước đó. Tuy nhiên, nếu là người thực tế, chúng ta không thể bác bỏ khả năng rằng trong tương lai có thể cần đến những thay đổi đáng kể tiếp theo đối với giá trị số của các hằng số. Ở đây hoàn toàn thích đáng khi trích dẫn lời của Goethe: «Chỉ có người không vươn tới điều gì mới không bao giờ mắc sai lầm».
 
@@ -522,7 +522,7 @@ Nếu chiếu vào phototransistor do bạn tự chế ánh sáng từ một bó
 
 Sơ đồ của bộ tiền khuếch đại đơn giản nhất được trình bày trên hình 18. Với các transistor $$T_2$$ và $$T_3$$, có thể dùng bất kỳ transistor tần số thấp nào. Nguồn nuôi bộ khuếch đại là pin đèn pin KBS-L-0,50.
 
-![Hình 18: Sơ đồ mạch điện bộ tiền khuếch đại dùng ba transistor T1, T2, T3 cho phototransistor thu bức xạ hồng ngoại](public/kvant/1973-05/figures/scan-0022.jpg)
+![Hình 18: Sơ đồ mạch điện bộ tiền khuếch đại dùng ba transistor T1, T2, T3 cho phototransistor thu bức xạ hồng ngoại](/public/kvant/1973-05/figures/scan-0022.jpg)
 
 *Giá trị linh kiện:* $$R_1 = 2 \text{ k}\Omega$$; $$R_2 = 100 \text{ k}\Omega$$; $$R_3 = 10 \text{ k}\Omega$$; $$R_4 = 100 \text{ k}\Omega$$; $$R_5 = 10 \text{ k}\Omega$$; $$T_2$$ và $$T_3$$ — bất kỳ transistor tần số thấp nào. Transistor $$T_1$$ có thể mắc theo cách khác — dùng hai chân phát (emitter) – cực gốc (base). Khi đó chân base được nối với cực dương của pin, còn điện trở $$R_1$$ cần chọn trong khoảng $$30 \div 50 \text{ k}\Omega$$.
 
@@ -766,13 +766,13 @@ Các khối đa diện đều lồi — tứ diện đều, bát diện đều, 
 
 *¹ Triết gia Hy Lạp cổ đại Plato (427–347 TCN), người nhắc tới các khối đa diện đều trong một tác phẩm của mình, thực ra không phải là người đầu tiên phát hiện ra chúng. Tứ diện, lập phương và thập nhị diện đều đã được biết tới từ rất lâu trước Plato. Chẳng hạn, khi khai quật khảo cổ người ta tìm thấy một mô hình thập nhị diện đều dùng làm đồ chơi trẻ em từ hơn 2500 năm trước.*
 
-![Hình 19: Khối đa diện đều thập nhị diện đều (lõi của khối đa diện hình sao)](public/kvant/1973-05/figures/scan-0027.jpg)
+![Hình 19: Khối đa diện đều thập nhị diện đều (lõi của khối đa diện hình sao)](/public/kvant/1973-05/figures/scan-0027.jpg)
 
-![Hình 20: Khối đa diện đều nhị thập diện đều](public/kvant/1973-05/figures/scan-0027.jpg)
+![Hình 20: Khối đa diện đều nhị thập diện đều](/public/kvant/1973-05/figures/scan-0027.jpg)
 
-![Hình 21: Sự tạo thành góc đa diện hình sao khi kéo dài các mặt của thập nhị diện đều](public/kvant/1973-05/figures/scan-0027.jpg)
+![Hình 21: Sự tạo thành góc đa diện hình sao khi kéo dài các mặt của thập nhị diện đều](/public/kvant/1973-05/figures/scan-0027.jpg)
 
-![Hình 22: Khối đa diện đều hình sao lớn](public/kvant/1973-05/figures/scan-0027.jpg)
+![Hình 22: Khối đa diện đều hình sao lớn](/public/kvant/1973-05/figures/scan-0027.jpg)
 
 Các khối Plato được xem xét trong sách giáo khoa phổ thông, trong đó có sách giáo khoa «Hình học» phần hai của A. P. Kiselev. Hãy nhắc lại định nghĩa khối đa diện đều đưa ra trong sách giáo khoa này: «Một khối đa diện được gọi là đều nếu *tất cả các mặt của nó là những đa giác đều bằng nhau và tất cả các góc đa diện bằng nhau*». Từ định nghĩa này suy ra rằng trong các khối đa diện đều, mọi góc phẳng, mọi góc nhị diện và mọi cạnh đều bằng nhau. Trong sách giáo khoa người ta chứng minh rằng ngoài các khối Plato (xem trang 4 bìa) không thể có bất kỳ khối đa diện đều nào khác.
 
@@ -784,11 +784,11 @@ Một năm sau (năm 1811), nhà toán học Pháp Augustin Louis Cauchy (1789�
 
 Các mặt phẳng chứa các mặt của khối đa diện hình sao khi cắt nhau sẽ tạo thành thêm một khối đa diện đều lồi nữa, tức là một khối Plato ngoại tiếp cùng mặt cầu đó. Khối Plato này được Cauchy gọi là *lõi* của khối đa diện hình sao đang xét. Do đó, có thể thu được khối đa diện hình sao bằng cách kéo dài các mặt phẳng chứa các mặt của một trong các khối Plato.
 
-![Hình 23: Khối nhị thập diện đều với các mặt lõi được đánh dấu](public/kvant/1973-05/figures/scan-0028.jpg)
+![Hình 23: Khối nhị thập diện đều với các mặt lõi được đánh dấu](/public/kvant/1973-05/figures/scan-0028.jpg)
 
-![Hình 24: Khối đa diện hình sao năm cánh tạo bởi kéo dài các mặt của lõi](public/kvant/1973-05/figures/scan-0028.jpg)
+![Hình 24: Khối đa diện hình sao năm cánh tạo bởi kéo dài các mặt của lõi](/public/kvant/1973-05/figures/scan-0028.jpg)
 
-![Hình 25: Sự kéo dài các cạnh của bát diện đều tạo thành hai tứ diện đều giao nhau](public/kvant/1973-05/figures/scan-0028.jpg)
+![Hình 25: Sự kéo dài các cạnh của bát diện đều tạo thành hai tứ diện đều giao nhau](/public/kvant/1973-05/figures/scan-0028.jpg)
 
 Liệu bất kỳ khối Plato nào cũng có thể làm lõi cho một khối đa diện đều hình sao hay không? Để làm rõ điều này, hãy xét các góc đa diện của khối đa diện hình sao. Các góc phẳng của một góc đa diện như vậy bằng nhau và nhờ sự bằng nhau của các góc nhị diện tương ứng, chúng có thể trùng khít lên nhau khi quay góc đa diện quanh một trục đi qua đỉnh của nó. Đồng thời với sự trùng khít của các góc phẳng, các mặt tương ứng của lõi (quay cùng với khối đa diện hình sao) cũng sẽ trùng khít lên nhau.
 
@@ -826,7 +826,7 @@ là một cấp số cộng vô hạn ($$d \ne 0$$), có thể chọn ra một d
 
 b) Hãy phát biểu và chứng minh định lý đảo.
 
-![Hình 26: Tứ giác nội tiếp ABCD với các đường vuông góc hạ từ giao điểm hai đường chéo xuống bốn cạnh và tứ giác tạo bởi các chân đường vuông góc](public/kvant/1973-05/figures/scan-0029.jpg)
+![Hình 26: Tứ giác nội tiếp ABCD với các đường vuông góc hạ từ giao điểm hai đường chéo xuống bốn cạnh và tứ giác tạo bởi các chân đường vuông góc](/public/kvant/1973-05/figures/scan-0029.jpg)
 
 **M204.** Ta gọi một số tự nhiên là *tốt* nếu trong biểu diễn thập phân của nó có xuất hiện liên tiếp các chữ số 1973, và gọi là *xấu* trong trường hợp ngược lại. (Ví dụ: số 197 639 917 là số xấu, số 116 519 732 là số tốt.) Chứng minh rằng tồn tại một số tự nhiên $$n$$ sao cho trong tất cả các số có $$n$$ chữ số (từ $$10^{n-1}$$ đến $$10^n - 1$$) số lượng các số tốt nhiều hơn số lượng các số xấu. Hãy cố gắng tìm số $$n$$ như vậy nhỏ nhất có thể.
 
@@ -848,7 +848,7 @@ b) có thể đánh dấu một số bài toán bằng dấu «$$+$$» và một
 
 *L. P. Bakanina*
 
-![Hình 27: Sơ đồ mạch cầu gồm ba điện trở R1, R2, R3 và hai điốt lý tưởng D1, D2 nối vào nguồn xoay chiều tại chốt 1 và 2](public/kvant/1973-05/figures/scan-0030.jpg)
+![Hình 27: Sơ đồ mạch cầu gồm ba điện trở R1, R2, R3 và hai điốt lý tưởng D1, D2 nối vào nguồn xoay chiều tại chốt 1 và 2](/public/kvant/1973-05/figures/scan-0030.jpg)
 
 **F215.** Hai bong bóng xà phòng bán kính $$R_1$$ và $$R_2$$ hợp nhất thành một bong bóng bán kính $$R_3$$. Hãy tìm áp suất khí quyển, nếu hệ số căng bề mặt của màng xà phòng bằng $$\sigma$$.
 
@@ -950,7 +950,7 @@ Ta chứng minh rằng $$D$$ trùng với tập hợp các điểm từ đó nh�
 
 Nối điểm $$O$$ với $$A_1, A_2$$ bằng các đoạn thẳng và xem đỉnh $$A_3$$ có thể nằm ở đâu.
 
-![Hình 1: Các vị trí tương đối có thể có của đỉnh A3 đối với đoạn thẳng OA2 và đường biên của hồ nước](public/kvant/1973-05/figures/scan-0032.jpg)
+![Hình 1: Các vị trí tương đối có thể có của đỉnh A3 đối với đoạn thẳng OA2 và đường biên của hồ nước](/public/kvant/1973-05/figures/scan-0032.jpg)
 
 Như thấy trên hình 1, đỉnh $$A_3$$ không thể nằm ở cùng phía với đỉnh $$A_1$$ đối với đường thẳng $$OA_2$$ (phần gạch sọc là phía của các đoạn thẳng mà hồ nước kề vào). Nghĩa là hai điểm $$A_1$$ và $$A_3$$ nằm ở hai phía khác nhau của đường thẳng $$OA_2$$.
 
@@ -958,7 +958,7 @@ Cho điểm $$X$$ chuyển động dọc theo bờ hồ (từ $$A_1$$ đến $$A
 
 Khi đoạn thẳng $$OX$$ quay trọn một vòng, điểm $$X$$ sẽ trùng với điểm $$A_1$$. Thật vậy, giả sử điểm $$X$$ không trùng với $$A_1$$; chẳng hạn $$OX < OA_1$$. Khi đó trong quá trình chuyển động tiếp theo, điểm $$X$$ sẽ không thể đến được điểm $$A_1$$, vì nó không thể ra khỏi phạm vi đa giác $$DA_2A_3\dots A_kA_{k+1}$$ (hình 2) — đường viền đa giác sẽ không khép kín.
 
-![Hình 2: Sơ đồ chứng minh bằng phản chứng rằng đoạn thẳng OX sau một vòng quay phải quay về đúng điểm A1](public/kvant/1973-05/figures/scan-0033.jpg)
+![Hình 2: Sơ đồ chứng minh bằng phản chứng rằng đoạn thẳng OX sau một vòng quay phải quay về đúng điểm A1](/public/kvant/1973-05/figures/scan-0033.jpg)
 
 Do đó, vào trong tam giác $$OA_1A_2$$ sẽ không có bất kỳ điểm nào của đường viền lọt vào, và bờ $$A_1A_2$$ — cũng có nghĩa là toàn bộ bờ hồ — đều nhìn thấy từ điểm $$O$$.
 
@@ -1013,9 +1013,9 @@ Bởi vì mỗi số tự nhiên đều có thể biểu diễn dưới dạng t
 
 *Chứng minh rằng nếu hai đường chéo của một tứ giác lồi vuông góc với nhau thì hình chiếu của giao điểm hai đường chéo lên cả bốn cạnh (hoặc phần kéo dài của chúng) đều nằm trên cùng một đường tròn.*
 
-![Hình 3: Tam giác ABC với đường cao BH và các đường vuông góc HK, HN](public/kvant/1973-05/figures/scan-0034.jpg)
+![Hình 3: Tam giác ABC với đường cao BH và các đường vuông góc HK, HN](/public/kvant/1973-05/figures/scan-0034.jpg)
 
-![Hình 4: Tứ giác lồi ABCD có hai đường chéo vuông góc và tứ giác nội tiếp KLMN](public/kvant/1973-05/figures/scan-0034.jpg)
+![Hình 4: Tứ giác lồi ABCD có hai đường chéo vuông góc và tứ giác nội tiếp KLMN](/public/kvant/1973-05/figures/scan-0034.jpg)
 
 Nhiều độc giả đã chỉ ra một cách đúng đắn rằng cụm từ "hoặc phần kéo dài của chúng" trong đề bài là không cần thiết, vì đường vuông góc hạ từ đỉnh góc vuông không thể rơi ra ngoài cạnh huyền.
 
@@ -1035,7 +1035,7 @@ do đó tứ giác này nội tiếp.
 
 *Trên các ô trắng của bàn cờ vô hạn lấp đầy nửa mặt phẳng trên (hình 5) người ta viết một số con số nào đó sao cho đối với mỗi ô đen, tổng các số nằm ở hai ô kề với nó bên phải và bên trái bằng tổng hai số khác nằm ở hai ô kề với nó phía trên và phía dưới. Biết số nằm ở một ô nào đó thuộc hàng thứ $$n$$ (dấu nhân màu xanh trên hình), cần tìm số nằm phía trên nó ở hàng thứ $$(n + 2)$$ (dấu chấm hỏi màu đỏ trên hình). Cần biết thêm ít nhất bao nhiêu số nữa nằm ở hai hàng dưới cùng (các chấm xanh trên hình) để làm được điều đó?*
 
-![Hình 5: Bàn cờ vô hạn nửa mặt phẳng trên với ô đã biết ở hàng n và ô cần tìm ở hàng n+2](public/kvant/1973-05/figures/scan-0034.jpg)
+![Hình 5: Bàn cờ vô hạn nửa mặt phẳng trên với ô đã biết ở hàng n và ô cần tìm ở hàng n+2](/public/kvant/1973-05/figures/scan-0034.jpg)
 
 Ta đặt các ký hiệu sau (xem hình 6): $$x$$ là số chưa biết ở hàng thứ $$(n + 2)$$, $$d_n$$ là số đã cho ở hàng thứ $$n$$. Các số $$a$$ và $$b$$ không được cho trước, nhưng ta biết rằng $$x + d_n = a + b$$, từ đó $$x = d_n + (a - d_n) + (b - d_n)$$. Vì $$b + d_{n-1} = d_n + b_n$$, nên $$b - d_n = b_n - d_{n-1}$$. Tương tự:
 
@@ -1049,9 +1049,9 @@ Suy ra, $$x = d_n + (a_1 - c_0) + (b_1 - d_0)$$.
 
 Vậy để xác định $$x$$, ngoài $$d_n$$, chỉ cần biết đúng 4 số $$a_1, b_1, c_0$$ và $$d_0$$ ở hàng thứ nhất và hàng thứ không.
 
-![Hình 6: Sơ đồ truyền hiệu số theo đường chéo từ hàng n xuống hai hàng dưới cùng](public/kvant/1973-05/figures/scan-0035.jpg)
+![Hình 6: Sơ đồ truyền hiệu số theo đường chéo từ hàng n xuống hai hàng dưới cùng](/public/kvant/1973-05/figures/scan-0035.jpg)
 
-![Hình 7: Trường hợp suy biến n = 0](public/kvant/1973-05/figures/scan-0035.jpg)
+![Hình 7: Trường hợp suy biến n = 0](/public/kvant/1973-05/figures/scan-0035.jpg)
 
 Liệu có thể chỉ dùng ít hơn bốn số được không?
 
@@ -1111,17 +1111,17 @@ Từ đó
 
 $$u = V \frac{\tau_0 - \tau}{\tau_0 + \tau}.$$
 
-![Hình 8: Đồ thị cường độ tín hiệu âm theo thời gian](public/kvant/1973-05/figures/scan-0036.jpg)
+![Hình 8: Đồ thị cường độ tín hiệu âm theo thời gian](/public/kvant/1973-05/figures/scan-0036.jpg)
 
-![Hình 9: Sơ đồ vị trí tàu ngầm và mặt trước, mặt sau của xung âm khi tàu lặn](public/kvant/1973-05/figures/scan-0036.jpg)
+![Hình 9: Sơ đồ vị trí tàu ngầm và mặt trước, mặt sau của xung âm khi tàu lặn](/public/kvant/1973-05/figures/scan-0036.jpg)
 
 ### Ф180
 
 *Người ta đặt một quả cầu kim loại vào trong một điện trường đều có cường độ $$E$$. Biết rằng mật độ điện tích mặt tại "cực" $$A$$ của quả cầu (hình 10) bằng $$\sigma_0$$. Hãy xác định mật độ điện tích mặt tại điểm $$B$$ mà hướng từ tâm quả cầu tới nó tạo một góc $$\alpha$$ với hướng của điện trường ngoài.*
 
-![Hình 10: Quả cầu kim loại trong điện trường đều E](public/kvant/1973-05/figures/scan-0036.jpg)
+![Hình 10: Quả cầu kim loại trong điện trường đều E](/public/kvant/1973-05/figures/scan-0036.jpg)
 
-![Hình 11: Phân tích vectơ cường độ điện trường E tại điểm B thành hai thành phần vuông góc E1 và E2](public/kvant/1973-05/figures/scan-0037.jpg)
+![Hình 11: Phân tích vectơ cường độ điện trường E tại điểm B thành hai thành phần vuông góc E1 và E2](/public/kvant/1973-05/figures/scan-0037.jpg)
 
 Rõ ràng sự phân bố điện tích cảm ứng trên quả cầu phải đối xứng qua trục $$AC$$. Vì tính chung cả quả cầu trung hòa điện nên điện tích ở phía trên và phía dưới "đường xích đạo" có dấu trái ngược nhau. Do đó, ở cực thứ hai $$C$$ mật độ điện tích mặt bằng $$-\sigma_0$$, còn trên đường xích đạo nó bằng không.
 
@@ -1543,7 +1543,7 @@ Lưu ý rằng trong trường hợp này hiệu suất của nguồn chỉ bằ
 
 *Bài toán 2.* Một chiếc xe trượt tuyết chở nặng chuyển động trên mặt phẳng nằm ngang dưới tác dụng của lực $$\mathbf{F}$$ đặt vào trọng tâm. Phương tác dụng của lực $$\mathbf{F}$$ phải tạo với phương ngang một góc $$\alpha$$ bằng bao nhiêu để xe chuyển động đều dưới tác dụng của lực nhỏ nhất? Hệ số ma sát giữa xe trượt và tuyết bằng $$k$$.
 
-![Hình 12: Các lực tác dụng lên xe trượt tuyết chuyển động trên mặt phẳng ngang](public/kvant/1973-05/figures/scan-0045.jpg)
+![Hình 12: Các lực tác dụng lên xe trượt tuyết chuyển động trên mặt phẳng ngang](/public/kvant/1973-05/figures/scan-0045.jpg)
 
 Phân tích lực $$\mathbf{F}$$ thành hai thành phần nằm ngang và thẳng đứng $$\mathbf{F}_x$$ và $$\mathbf{F}_y$$ (hình 12). Lực nén pháp tuyến của xe trượt lên tuyết bằng hiệu giữa trọng lượng của xe và thành phần thẳng đứng của lực $$\mathbf{F}$$:
 
@@ -1582,9 +1582,9 @@ Từ lời giải của bài toán này có thể rút ra một kết luận th�
 
 *Bài toán 3.* Hai điểm 1 và 2 chuyển động dọc theo hai trục $$x$$ và $$y$$ hướng về gốc tọa độ (hình 13). Tại thời điểm $$t_0 = 0$$, điểm 1 ở cách gốc tọa độ $$s_1 = 10\text{ cm}$$, còn điểm 2 ở cách gốc tọa độ $$s_2 = 5\text{ cm}$$. Điểm thứ nhất chuyển động với vận tốc $$v_1 = 2\text{ cm/s}$$, còn điểm thứ hai với vận tốc $$v_2 = 4\text{ cm/s}$$. Khoảng cách nhỏ nhất giữa chúng bằng bao nhiêu?
 
-![Hình 13: Hai điểm 1 và 2 chuyển động dọc theo hai trục tọa độ x và y hướng về gốc O](public/kvant/1973-05/figures/scan-0046.jpg)
+![Hình 13: Hai điểm 1 và 2 chuyển động dọc theo hai trục tọa độ x và y hướng về gốc O](/public/kvant/1973-05/figures/scan-0046.jpg)
 
-![Hình 14: Sơ đồ đường chạy trên bờ và đường bơi ra phao B của vận động viên](public/kvant/1973-05/figures/scan-0046.jpg)
+![Hình 14: Sơ đồ đường chạy trên bờ và đường bơi ra phao B của vận động viên](/public/kvant/1973-05/figures/scan-0046.jpg)
 
 Tại thời điểm $$t$$, khoảng cách giữa hai điểm bằng
 
@@ -1634,7 +1634,7 @@ Thay giá trị số của tất cả các đại lượng vào, ta thu được
 
 Độ dài $$L$$ không được sử dụng trong lời giải. Tuy nhiên vẫn cần phải biết nó. Các bạn hãy suy nghĩ xem tại sao.
 
-![Hình 15: Dốc trượt tuyết với điểm cao nhất H và điểm rời dốc h](public/kvant/1973-05/figures/scan-0047.jpg)
+![Hình 15: Dốc trượt tuyết với điểm cao nhất H và điểm rời dốc h](/public/kvant/1973-05/figures/scan-0047.jpg)
 
 ### Bài tập
 
@@ -1739,7 +1739,7 @@ Tại sao hai cuộn dây đang hút nhau lại bắt đầu đẩy nhau khi ng�
 
 *Bài toán 4. (2).* Một con lắc kép quay quanh trục thẳng đứng sao cho cả hai sợi dây đều nằm trong cùng một mặt phẳng với trục và tạo với trục các góc không đổi $$\alpha$$ và $$\beta$$ (hình 16). Độ dài hai sợi dây bằng nhau và bằng $$l$$. Hãy tìm vận tốc góc quay của con lắc. Gia tốc rơi tự do bằng $$g$$.
 
-![Hình 16: Con lắc kép gồm hai sợi dây dài l quay quanh trục thẳng đứng với các góc alpha và beta](public/kvant/1973-05/figures/scan-0049.jpg)
+![Hình 16: Con lắc kép gồm hai sợi dây dài l quay quanh trục thẳng đứng với các góc alpha và beta](/public/kvant/1973-05/figures/scan-0049.jpg)
 
 *Bài toán 5. (2).* Trong một bình hình trụ bán kính $$R$$ chứa chất lỏng khối lượng riêng $$\rho$$ đến độ cao $$h$$, ở sát đáy trên thành bên có một lỗ được nút lại bằng một cái nút. Cần thực hiện một công bằng bao nhiêu để đẩy nút vào trong bình một đoạn dài $$l$$?
 
@@ -1753,19 +1753,19 @@ Cái nút có dạng hình trụ bán kính $$r$$, chiều dài lớn hơn $$l$$
 
 *Bài toán 9. (4).* Trong mạch điện (hình 17) có dòng điện không đổi chạy qua. Người ta mở khóa $$K$$. Sau khoảng thời gian xấp xỉ bao lâu thì điện tích trên tụ điện giảm đi $$\frac{1}{1000}$$ giá trị ban đầu của nó?
 
-![Hình 17: Sơ đồ mạch điện gồm nguồn E, điện trở r, R, tụ điện C và khóa K](public/kvant/1973-05/figures/scan-0050.jpg)
+![Hình 17: Sơ đồ mạch điện gồm nguồn E, điện trở r, R, tụ điện C và khóa K](/public/kvant/1973-05/figures/scan-0050.jpg)
 
 *Bài toán 10. (4).* Một khối hộp trọng lượng $$P$$ được giữ lơ lửng trong không khí bởi $$N$$ tia nước phun thẳng đứng lên trên từ các lỗ có tiết diện $$S$$ mỗi lỗ. Vận tốc nước khi ra khỏi lỗ bằng $$v$$. Sau khi đập vào khối hộp, nước bắn tỏa ra trong mặt phẳng nằm ngang. Khối hộp được giữ ở độ cao bao nhiêu phía trên các lỗ? Khối lượng riêng của nước là $$\rho$$, gia tốc rơi tự do là $$g$$.
 
 *Bài toán 11. (5).* Khóa $$K$$ (hình 18) được đóng lần lượt vào từng tiếp điểm trong những khoảng thời gian bằng nhau rất nhỏ, trong đó sự thay đổi điện tích trên tụ điện trong mỗi lần đóng là rất nhỏ. Điện tích nào sẽ có trên tụ điện sau một số rất lớn lần chuyển mạch?
 
-![Hình 18: Sơ đồ mạch điện gồm hai nguồn E1, E2, hai điện trở R1, R2, tụ điện C và khóa chuyển mạch K](public/kvant/1973-05/figures/scan-0050.jpg)
+![Hình 18: Sơ đồ mạch điện gồm hai nguồn E1, E2, hai điện trở R1, R2, tụ điện C và khóa chuyển mạch K](/public/kvant/1973-05/figures/scan-0050.jpg)
 
 *Bài toán 12. (5).* Hãy xác định lực tác dụng lên bức tường thẳng đứng từ phía một quả tạ đang đổ tại thời điểm trục của quả tạ tạo với phương ngang một góc $$\alpha$$ (hình 19).
 
 Quả tạ bắt đầu chuyển động không vận tốc đầu. Trọng lượng mỗi quả cầu của quả tạ bằng $$P$$, khoảng cách giữa hai quả cầu lớn hơn rất nhiều so với bán kính quả cầu; bỏ qua ma sát.
 
-![Hình 19: Quả tạ tựa vào bức tường thẳng đứng và mặt sàn ngang đang đổ xuống](public/kvant/1973-05/figures/scan-0050.jpg)
+![Hình 19: Quả tạ tựa vào bức tường thẳng đứng và mặt sàn ngang đang đổ xuống](/public/kvant/1973-05/figures/scan-0050.jpg)
 
 *Bài toán 13. (5).* Trên một vòng không dẫn điện khối lượng $$m$$ và bán kính $$R$$ có phân bố đều một điện tích nhỏ $$q$$. Vòng có thể quay tự do quanh trục của nó. Tại thời điểm ban đầu vòng đứng yên. Có một từ trường vuông góc với mặt phẳng vòng mà cảm ứng từ trong vùng trung tâm của vòng có bán kính $$a \le R$$ bằng $$2B$$, còn ở phần còn lại bằng $$B$$. Sau đó trên toàn bộ không gian, từ trường giảm đều về không. Vòng sẽ đạt được vận tốc nào sau khi từ trường biến mất?
 
@@ -1951,7 +1951,7 @@ $$y_1 = f_1(x) = 2x + 1; \qquad y_2 = f_2(x) = x^2 + 2x - 3.$$
    a) Tổng của năm số tự nhiên liên tiếp chia hết cho 5.
    b) Nếu số nhỏ nhất trong năm số đó là số chẵn thì tổng đó cũng chia hết cho 2.
 
-![Hình 20: Tấm tôn hình chữ nhật 50 x 20 cm cắt bốn góc vuông cạnh x để làm hộp](public/kvant/1973-05/figures/scan-0054.jpg)
+![Hình 20: Tấm tôn hình chữ nhật 50 x 20 cm cắt bốn góc vuông cạnh x để làm hộp](/public/kvant/1973-05/figures/scan-0054.jpg)
 
 7.2. Từ một tấm tôn hình chữ nhật kích thước $$50 \times 20\text{ cm}$$, cần làm một chiếc hộp không nắp dạng hình hộp chữ nhật. Để làm điều đó, ở bốn góc tấm tôn người ta cắt bỏ bốn hình vuông cạnh $$x$$ (hình 20). Hình chữ nhật tô bóng có các cạnh $$a$$ và $$b$$ là đáy của chiếc hộp.
    a) Tính diện tích đáy khi $$x = 1{,}5$$.
@@ -1988,7 +1988,7 @@ $$\frac{8(2x + 1)}{5} < 3x + 2.$$
    c) Tính tọa độ giao điểm của tiếp tuyến này với trục $$t$$.
    d) Chứng minh rằng tất cả các hàm số có dạng $$y = f(x) = Ax^3 + Bx^2$$ ($$A \neq 0, B \neq 0$$) đều có điểm cực trị tại $$x = 0$$.
 
-![Hình 21: Hình thang cân nội tiếp trong nửa đường tròn bán kính r = 4 dm](public/kvant/1973-05/figures/scan-0055.jpg)
+![Hình 21: Hình thang cân nội tiếp trong nửa đường tròn bán kính r = 4 dm](/public/kvant/1973-05/figures/scan-0055.jpg)
 
 4. Từ một tấm sắt hình bán nguyệt bán kính $$4\text{ dm}$$, cần cắt ra một hình thang cân có diện tích lớn nhất (hình 21).
    a) Biểu diễn diện tích hình thang như một hàm của biến $$x$$.
@@ -2031,23 +2031,23 @@ chia hết cho 900.
 
 2. Có hai chiếc bình lớn đục không trong suốt. Một bình đựng dầu hỏa, bình kia đựng dầu hỏa lẫn nước. Làm thế nào có thể phân biệt hai bình này khi trong tay chỉ có một lực kế và một quả cân buộc vào sợi dây?
 
-![Hình 22: Cậu bé cầm lực kế kiểm tra hai chiếc bình đục với quả cân treo dây](public/kvant/1973-05/figures/scan-0056.jpg)
+![Hình 22: Cậu bé cầm lực kế kiểm tra hai chiếc bình đục với quả cân treo dây](/public/kvant/1973-05/figures/scan-0056.jpg)
 
 3. Tất cả các số tự nhiên từ 1 đến 100 được chia thành hai nhóm: các số chẵn và các số lẻ. Hãy xác định xem trong nhóm nào tổng tất cả các chữ số dùng để viết các số lớn hơn và lớn hơn bao nhiêu.
 
-![Hình 23: Hai bạn nhỏ chạy mang theo hai chữ số 4 và 3](public/kvant/1973-05/figures/scan-0056.jpg)
+![Hình 23: Hai bạn nhỏ chạy mang theo hai chữ số 4 và 3](/public/kvant/1973-05/figures/scan-0056.jpg)
 
 4. Chiếc ô tô thứ nhất đi với vận tốc $$60\text{ km/h}$$. Chiếc ô tô thứ hai phải đi với vận tốc nào để mỗi kilômét đi nhanh hơn 2 phút? Nhanh hơn 1 phút? Nói chung, chiếc ô tô thứ hai có thể đi nhanh hơn chiếc thứ nhất tối đa bao nhiêu phút trên 1 km?
 
-![Hình 24: Hai chiếc ô tô chạy quanh mặt đồng hồ đo thời gian](public/kvant/1973-05/figures/scan-0056.jpg)
+![Hình 24: Hai chiếc ô tô chạy quanh mặt đồng hồ đo thời gian](/public/kvant/1973-05/figures/scan-0056.jpg)
 
 5. Trên hình vẽ, trong công thức các chữ số được thay bằng các dấu sao có màu (mỗi chữ số một loại dấu sao riêng). Hãy khôi phục lại công thức.
 
-![Hình 25: Phép nhân các số có chữ số thay bằng dấu sao màu: ** nhân *** nhân ** bằng ******](public/kvant/1973-05/figures/scan-0056.jpg)
+![Hình 25: Phép nhân các số có chữ số thay bằng dấu sao màu: ** nhân *** nhân ** bằng ******](/public/kvant/1973-05/figures/scan-0056.jpg)
 
 6. Tại sao tay nắm cửa lại được gắn ở mép "tự do" của cánh cửa?
 
-![Hình 26: Hai bạn nhỏ chỉ vào tay nắm cửa ở hai bên mép cánh cửa](public/kvant/1973-05/figures/scan-0056.jpg)
+![Hình 26: Hai bạn nhỏ chỉ vào tay nắm cửa ở hai bên mép cánh cửa](/public/kvant/1973-05/figures/scan-0056.jpg)
 
 ## Về sự phân bố của các số nguyên tố {#bai-16}
 
@@ -2133,9 +2133,9 @@ Từ đó
 
 $$h = \frac{r_0}{2}(1 - \cos 2\alpha_0).$$
 
-![Hình 27: Quỹ đạo parabol với tiêu điểm O, đỉnh A, đường chuẩn đi qua B và điểm đầu M0](public/kvant/1973-05/figures/scan-0059.jpg)
+![Hình 27: Quỹ đạo parabol với tiêu điểm O, đỉnh A, đường chuẩn đi qua B và điểm đầu M0](/public/kvant/1973-05/figures/scan-0059.jpg)
 
-![Hình 28: Quỹ đạo hypebol với các tiêu điểm F, F', bán trục a, b và khoảng cách h](public/kvant/1973-05/figures/scan-0059.jpg)
+![Hình 28: Quỹ đạo hypebol với các tiêu điểm F, F', bán trục a, b và khoảng cách h](/public/kvant/1973-05/figures/scan-0059.jpg)
 
 2. Chất điểm chuyển động theo nhánh hypebol ra vô cực. Khi đó vận tốc giới hạn của nó có giá trị (theo công thức (1))
 
@@ -2283,7 +2283,7 @@ Nhưng $$CM = AC\sin\alpha = 2R\sin\beta\sin\alpha$$. Từ đó
 
 $$x = \frac{2R\sin\alpha\sin\beta}{1 + \cos(\alpha - \beta)}.$$
 
-![Hình 29: Tam giác ABC nội tiếp đường tròn tâm O với đường tròn tiếp xúc cạnh AB tâm O1](public/kvant/1973-05/figures/scan-0061.jpg)
+![Hình 29: Tam giác ABC nội tiếp đường tròn tâm O với đường tròn tiếp xúc cạnh AB tâm O1](/public/kvant/1973-05/figures/scan-0061.jpg)
 
 3. *Đáp án:* $$x = 2k\pi + \frac{\pi}{6}$$, $$x = 2k\pi + \arcsin\frac{\sqrt{17} - 1}{4}$$, $$k = 0, \pm 1, \pm 2, \dots$$
 
@@ -2325,7 +2325,7 @@ Bây giờ chỉ còn tính chiều cao $$S'O'$$. Ta có
 
 $$S'O' = \frac{a}{2} \cdot \frac{\frac{a}{2\cos 15^\circ}}{\frac{a}{4\cos 15^\circ}(2 - \sqrt{4 - \sqrt{3}})} = \frac{a}{2 - \sqrt{4 - \sqrt{3}}} = \frac{a}{\sqrt{3}}\left(2 + \sqrt{4 - \sqrt{3}}\right).$$
 
-![Hình 30: Hình chóp SABC và hình nón tròn xoay ngoại tiếp đáy ABC có đường sinh đi qua S](public/kvant/1973-05/figures/scan-0062.jpg)
+![Hình 30: Hình chóp SABC và hình nón tròn xoay ngoại tiếp đáy ABC có đường sinh đi qua S](/public/kvant/1973-05/figures/scan-0062.jpg)
 
 *Đề 2*
 
@@ -2401,7 +2401,7 @@ $$u_1 = \sqrt{v'^2 - v^2} = \sqrt{u(u - 2v)}.$$
 
 Nếu $$u \le 2v$$ thì không có các mảnh như vậy.
 
-![Hình 31: Giản đồ cộng vectơ vận tốc v, v' và u1 của mảnh hạt nhân bay vuông góc với chùm tia](public/kvant/1973-05/figures/scan-0063.jpg)
+![Hình 31: Giản đồ cộng vectơ vận tốc v, v' và u1 của mảnh hạt nhân bay vuông góc với chùm tia](/public/kvant/1973-05/figures/scan-0063.jpg)
 
 8. Xét ảnh trong máy ảnh của một phần nhỏ của con bọ có kích thước tuyến tính $$L_0$$. Độ rọi của ảnh phụ thuộc vào quang thông chiếu vào khẩu độ và diện tích của ảnh:
 
@@ -2474,7 +2474,7 @@ $$T = P\sin\alpha - \frac{mv^2}{l}.$$
 Theo định luật bảo toàn năng lượng
 
 $$Pl = \frac{mv^2}{2} + Pl\sin\alpha,$$
-![Hình 32: Phân tích lực tác dụng lên quả tạ đang đổ dựa vào tường thẳng đứng](public/kvant/1973-05/figures/scan-0065.jpg)
+![Hình 32: Phân tích lực tác dụng lên quả tạ đang đổ dựa vào tường thẳng đứng](/public/kvant/1973-05/figures/scan-0065.jpg)
 
 tức là
 
@@ -2551,7 +2551,7 @@ Có rất nhiều con tem và blốc tem được phát hành tại nhiều qu�
 
 Trên các con tem kỷ niệm 40 năm và 50 năm ngành khí tượng thủy văn Liên Xô, phát hành năm 1961 và năm 1971, mô tả các phương tiện nghiên cứu khí tượng hiện đại và các mảnh bản đồ thời tiết.
 
-![Hình 33: Bộ sưu tập tem bưu chính Liên Xô, Cuba và blốc tem CHDC Đức kỷ niệm ngành khí tượng học](public/kvant/1973-05/figures/scan-0066.jpg)
+![Hình 33: Bộ sưu tập tem bưu chính Liên Xô, Cuba và blốc tem CHDC Đức kỷ niệm ngành khí tượng học](/public/kvant/1973-05/figures/scan-0066.jpg)
 
 Trên ảnh còn có con tem Cuba thuộc bộ năm 1971 kỷ niệm Ngày Khí tượng Thế giới (bản đồ Cuba kèm sơ đồ đường đi của các cơn bão lớn nhất) và hai blốc tem đầy màu sắc do Cộng hòa Dân chủ Đức phát hành ngày 23 tháng 3 năm 1972 để kỷ niệm 100 năm cuộc họp các nhà khí tượng ở Leipzig. Trên một blốc tem mô tả bản đồ khí tượng đầu tiên của Đức và máy ghi gió (dụng cụ xác định hướng và tốc độ gió). Trên blốc tem kia mô tả bản đồ thời tiết hiện đại và vệ tinh khí tượng Liên Xô "Meteor".
 
@@ -2561,4 +2561,4 @@ Trên ảnh còn có con tem Cuba thuộc bộ năm 1971 kỷ niệm Ngày Khí 
 
 Giá 30 kop. Mã đặt báo 70465. Số 5.
 
-![Hình 34: Minh họa năm khối đa diện đều Platonic trên nền đen ở bìa 4 gồm khối thập nhị diện đều, tứ diện đều, nhị thập diện đều, bát diện đều và hình lập phương](public/kvant/1973-05/figures/scan-0067.jpg)
+![Hình 34: Minh họa năm khối đa diện đều Platonic trên nền đen ở bìa 4 gồm khối thập nhị diện đều, tứ diện đều, nhị thập diện đều, bát diện đều và hình lập phương](/public/kvant/1973-05/figures/scan-0067.jpg)

@@ -109,7 +109,7 @@ Trên trang bìa 4 bạn sẽ thấy một bức chân dung khác của Copernic
 ## Nicolaus Copernicus {#bai-2}
 *Ya. A. Smorodinsky · Lịch sử khoa học · Trang 2–8*
 
-![Hình 1: Chân dung Nicolaus Copernicus do một họa sĩ Ba Lan vô danh vẽ](public/kvant/1973-02/figures/scan-0003.jpg)
+![Hình 1: Chân dung Nicolaus Copernicus do một họa sĩ Ba Lan vô danh vẽ](/public/kvant/1973-02/figures/scan-0003.jpg)
 
 *Chân dung Nicolaus Copernicus, bản sao đăng tại đây, được vẽ bởi một họa sĩ Ba Lan vô danh đương thời với ông. Bức chân dung này được coi là một trong những hình ảnh đáng tin cậy nhất về nhà bác học. Bản dịch các chú thích ảnh do T. A. Krotova thực hiện.*
 
@@ -141,7 +141,7 @@ Người Ai Cập cổ đại đã biết rằng chuyển động của Mặt Tr
 
 Người Hy Lạp tiến xa hơn người Ai Cập rất nhiều. Họ bắt đầu suy nghĩ về cách toàn bộ hệ hành tinh được cấu tạo và cách các hành tinh chuyển động. Ngay từ thế kỷ III trước Công nguyên, Aristarchus xứ Samos đã nêu ra ý tưởng về hệ nhật tâm — hệ hành tinh với Mặt Trời ở trung tâm. Vào thế kỷ II trước Công nguyên, trên đảo Rhodes và tại Alexandria, Hipparchus đã quan sát các ngôi sao và trở thành người đầu tiên biết cách dự đoán vị trí Mặt Trời và Mặt Trăng bằng cách xây dựng lý thuyết chuyển động của chúng. Các nhà thiên văn nhận thấy rằng mỗi hành tinh chuyển động theo những quy tắc riêng của mình; do đó họ nói về lý thuyết của Sao Hỏa, lý thuyết của Mặt Trăng, v.v. Chỉ đến Kepler mới có thể hợp nhất những lý thuyết rời rạc ấy thành một sơ đồ thống nhất.
 
-![Hình 2: Mô hình sơ lược hệ địa tâm gồm bảy thiên cầu quay quanh Trái Đất](public/kvant/1973-02/figures/scan-0005.jpg)
+![Hình 2: Mô hình sơ lược hệ địa tâm gồm bảy thiên cầu quay quanh Trái Đất](/public/kvant/1973-02/figures/scan-0005.jpg)
 
 *Hình 1 (bài gốc).*
 
@@ -155,11 +155,11 @@ Ptolemy cho rằng ở trung tâm Vũ trụ là Trái Đất, còn xung quanh n�
 
 Điểm mù trong hệ thống tri thức của các nhà tự nhiên học cổ đại là họ không có một chút khái niệm nào về động lực học. Nguyên nhân gây ra chuyển động của vật thể nằm ngoài tầm hiểu biết của họ. Khi hòn đá bị đẩy, mọi thứ dường như dễ hiểu — dù ngay cả trong bài toán này họ cũng không thể (và không nghĩ đến) việc tìm ra bất kỳ hệ thức định lượng nào. Còn khi nói đến các hành tinh, không có chuyện bàn về nguyên nhân chuyển động — các hành tinh tự chuyển động đơn giản vì chuyển động nằm trong bản chất của chúng. Hầu như toàn bộ khoa học về chuyển động được mô tả trong sách của Copernicus như sau: «Aristotle nói rằng một vật đơn nhất và đơn giản vốn có chuyển động đơn giản; trong các chuyển động đơn giản thì một là thẳng, một là tròn; trong các chuyển động thẳng thì một đi lên, một đi xuống. Vì vậy, mọi chuyển động đơn giản hoặc đi xuống hướng về tâm, hoặc đi lên rời xa tâm, hoặc quay quanh tâm, và đó là chuyển động tròn. Chỉ có đất và nước, vốn được coi là nặng, mới chuyển động xuống dưới tức là hướng về tâm; còn không khí và lửa, có tính nhẹ, phải chuyển động lên trên và rời xa tâm. Và dường như hoàn toàn hợp lý khi gán cho bốn nguyên tố đó chuyển động thẳng, còn để cho các thiên thể quay tròn xung quanh tâm. Aristotle khẳng định như vậy.» Đó là toàn bộ cơ học của người cổ đại. Như vậy, các hành tinh phải chuyển động theo đường tròn và, chắc chắn là với vận tốc không đổi, bởi vì (lại trích từ Copernicus): «Chuyển động tròn bao giờ cũng diễn ra đều, vì nó có nguyên nhân không bao giờ suy giảm...» Từ đó nảy sinh sơ đồ hệ địa tâm. Nhưng hệ thống vẽ trên Hình 1, dù rất đẹp mắt, lại mâu thuẫn với quan sát; không thể dùng nó để lý giải chuyển động thực của các hành tinh.
 
-![Hình 3: Bản thảo cuốn De revolutionibus orbium coelestium mở tại trang vẽ Hệ Mặt Trời](public/kvant/1973-02/figures/scan-0006.jpg)
+![Hình 3: Bản thảo cuốn De revolutionibus orbium coelestium mở tại trang vẽ Hệ Mặt Trời](/public/kvant/1973-02/figures/scan-0006.jpg)
 
 *Bản thảo cuốn «De revolutionibus orbium coelestium» («Về sự quay của các thiên cầu»), mở ở trang nơi Copernicus dùng compa vẽ Hệ Mặt Trời, được lưu giữ tại Kraków; nếu chạm ngón tay vào giấy, vẫn còn có thể cảm nhận được những «rãnh hằn» do compa của nhà thiên văn học vĩ đại để lại. Trong lời tựa tác phẩm, Copernicus thú nhận rằng chỉ nhờ sự thuyết phục và trách móc của bạn bè ông mới đồng ý cho xuất bản luận thuyết của mình.*
 
-![Hình 4: Phòng xét xử trong lâu đài Heilsberg nơi Copernicus từng sống cùng người chú giám mục](public/kvant/1973-02/figures/scan-0006.jpg)
+![Hình 4: Phòng xét xử trong lâu đài Heilsberg nơi Copernicus từng sống cùng người chú giám mục](/public/kvant/1973-02/figures/scan-0006.jpg)
 
 *«Phòng xét xử» tại lâu đài Heilsberg. Tại đây Copernicus sống cùng người chú giám mục sau khi từ Ý trở về, cho đến khi vị giám mục quyền uy qua đời vào năm 1512.*
 
@@ -175,7 +175,7 @@ Tuy nhiên, những chuyển động đơn giản đó không thỏa mãn «nguy
 
 ### Đường tâm lệch và đường tròn cân bằng
 
-![Hình 5: Đường tâm lệch, vòng ngoại luân và đường tròn dẫn](public/kvant/1973-02/figures/scan-0007.jpg)
+![Hình 5: Đường tâm lệch, vòng ngoại luân và đường tròn dẫn](/public/kvant/1973-02/figures/scan-0007.jpg)
 
 *Hình 2 (bài gốc).*
 
@@ -187,7 +187,7 @@ Như vậy đã thiết lập được một sự tương đương động học
 
 (*) Chuyển động như vậy trong cơ học gọi là cặp quay.
 
-![Hình 6: Đường tròn cân bằng và đường tâm lệch](public/kvant/1973-02/figures/scan-0008.jpg)
+![Hình 6: Đường tròn cân bằng và đường tâm lệch](/public/kvant/1973-02/figures/scan-0008.jpg)
 
 *Hình 3 (bài gốc).*
 
@@ -201,7 +201,7 @@ Thời bấy giờ điều quan trọng nhất là tính toán chuyển động 
 
 ### Mặt Trời — trung tâm Vũ trụ
 
-![Hình 7: Sơ đồ hệ nhật tâm của Copernicus](public/kvant/1973-02/figures/scan-0009.jpg)
+![Hình 7: Sơ đồ hệ nhật tâm của Copernicus](/public/kvant/1973-02/figures/scan-0009.jpg)
 
 *Hình 4 (bài gốc).*
 
@@ -267,7 +267,7 @@ Tính chính xác không phải lúc nào cũng đồng nghĩa với tính đún
 
 Lời giải tự nhiên bật ra: $$p = 1,4 + 1,4 = 2,8\text{ (m)}$$, $$S = 1,4 \times 1,4 = 1,96\text{ (m}^2\text{)}$$. Nhưng đáp số này chính xác đến đâu? Nó hoàn toàn chính xác nếu chiều dài cạnh mảnh đất được cho chính xác tuyệt đối. Còn nếu nó không được cho sẵn, mà chẳng hạn được đo bằng thước dây chia vạch đề-xi-mét? Khi đó, tự nhiên ta phải giả thiết rằng $$1,4\text{ m}$$ là vạch chia của thước dây gần nhất với chiều dài thực của cạnh mảnh đất. Từ đó chỉ có thể khẳng định rằng chiều dài chính xác khác $$1,4\text{ m}$$ không quá $$0,05\text{ m}$$, nghĩa là giá trị tuyệt đối của sai số quan sát (nó được gọi là *sai số tuyệt đối* của đại lượng đo $$x$$ và ký hiệu là $$\Delta_x$$) không vượt quá $$0,05\text{ m}$$.
 
-![Hình 8: Đo cạnh mảnh đất hình vuông bằng thước dây chia vạch đề-xi-mét](public/kvant/1973-02/figures/scan-0012.jpg)
+![Hình 8: Đo cạnh mảnh đất hình vuông bằng thước dây chia vạch đề-xi-mét](/public/kvant/1973-02/figures/scan-0012.jpg)
 
 *Hình 1 (bài gốc).*
 
@@ -376,7 +376,7 @@ Cách (c) là một biến thể rút gọn của cách (b), trong đó các tí
 
 Tính gần đúng của dữ liệu ban đầu (sai số quan sát và đo đạc) không phải là nguyên nhân duy nhất gây sai số kết quả. Một nguồn sai số khác là tính gần đúng của chính quá trình tính toán. Nguyên nhân của hiện tượng này bắt nguồn hoặc từ việc về nguyên tắc không thể thực hiện phép tính chính xác (ví dụ $$\sqrt{2}$$, $$\sin 20^\circ$$), hoặc từ sự bất tiện khi dùng dạng chính xác của kết quả (chẳng hạn phân số đúng $$1/7$$ thường được thay bằng số thập phân gần đúng $$0,143$$). Việc xây dựng các phương pháp tính toán với độ chính xác lớn tùy ý cho trước là một hướng ứng dụng quan trọng của toán học cao cấp cổ điển. Độc giả sẽ có khái niệm về các phương pháp này khi xem trang cuối của bảng Bradis. Ở đó có nêu các công thức — gọi là *chuỗi vô hạn* — dùng để tính giá trị sin, tang, lôgarit và các hàm bảng khác. Phân tích các công thức đó làm lộ ra thủ thuật phương pháp luận cơ bản: thay việc tính hàm cần tìm bằng việc tính một đa thức, tức là một hàm khác đơn giản hơn có giá trị bằng giá trị hàm cần tìm với độ chính xác cho trước.
 
-![Hình 9: Các đoạn lồng nhau trong phương pháp xấp xỉ liên tiếp tính căn bậc hai](public/kvant/1973-02/figures/scan-0015.jpg)
+![Hình 9: Các đoạn lồng nhau trong phương pháp xấp xỉ liên tiếp tính căn bậc hai](/public/kvant/1973-02/figures/scan-0015.jpg)
 
 *Hình 2 (bài gốc).*
 
@@ -468,7 +468,7 @@ Tính chất nêu trên dễ dàng được kiểm tra trong trường hợp t�
 
 ### Sai số của phương pháp
 
-![Hình 10: Quỹ đạo parabol lý tưởng và đường cong đạn đạo thực tế khi máy bay thả bom](public/kvant/1973-02/figures/scan-0017.jpg)
+![Hình 10: Quỹ đạo parabol lý tưởng và đường cong đạn đạo thực tế khi máy bay thả bom](/public/kvant/1973-02/figures/scan-0017.jpg)
 
 *Hình 3 (bài gốc).*
 
@@ -582,7 +582,7 @@ thì có thể nói rằng quả nặng đang ở trạng thái cân bằng (nh�
 
 (*) Đó chính là lực ép phi công vào ghế khi máy bay lượn vòng gấp. Các lực thuộc loại này xuất hiện khi chuyển sang hệ quy chiếu phi quán tính được gọi là lực quán tính.
 
-![Hình 11: Các lực tác dụng lên quả nặng treo trên dây ở Trái Đất đang quay](public/kvant/1973-02/figures/scan-0020.jpg)
+![Hình 11: Các lực tác dụng lên quả nặng treo trên dây ở Trái Đất đang quay](/public/kvant/1973-02/figures/scan-0020.jpg)
 
 *Hình 1a và 1b (bài gốc).*
 
@@ -590,7 +590,7 @@ thì có thể nói rằng quả nặng đang ở trạng thái cân bằng (nh�
 
 Vấn đề kiểm tra nguyên lý tương đương đã từng thu hút Newton. Chính ông đã thực hiện thí nghiệm đầu tiên. Newton quan sát dao động của các con lắc làm từ các vật liệu khác nhau (Hình 2). Từ nguyên lý tương đương suy ra rằng chu kỳ dao động của con lắc có chiều dài xác định không phụ thuộc vào vật liệu làm nên con lắc. Ngược lại, nếu nguyên lý tương đương sai, chu kỳ sẽ phải phụ thuộc vào tỉ số giữa khối lượng hấp dẫn và khối lượng quán tính. Newton đã chứng minh chu kỳ con lắc không thay đổi với độ chính xác đến $$10^{-3}$$, tức là $$\frac{\Delta m}{m} < 0,001$$ (ở đây $$\Delta m$$ là hiệu giữa khối lượng hấp dẫn và khối lượng quán tính).
 
-![Hình 12: Thí nghiệm Newton với các con lắc làm bằng vật liệu khác nhau](public/kvant/1973-02/figures/scan-0021.jpg)
+![Hình 12: Thí nghiệm Newton với các con lắc làm bằng vật liệu khác nhau](/public/kvant/1973-02/figures/scan-0021.jpg)
 
 *Hình 2 (bài gốc): Thí nghiệm của Newton. Nếu $$m_{\text{h}} \neq m_{\text{q}}$$, thì chu kỳ dao động của các con lắc này sẽ khác nhau.*
 
@@ -600,7 +600,7 @@ Năm 1890, nhà vật lý Hungary Eötvös đã tiến hành những thí nghi�
 
 Ý tưởng của Eötvös là nếu treo một vật trên cân xoắn, sẽ có hai lực tác dụng lên nó: lực hút của Trái Đất tỉ lệ với khối lượng hấp dẫn, và lực quán tính ly tâm tỉ lệ với khối lượng quán tính.
 
-![Hình 13: Thí nghiệm Eötvös với cân xoắn và các hình chiếu lực nằm ngang](public/kvant/1973-02/figures/scan-0021.jpg)
+![Hình 13: Thí nghiệm Eötvös với cân xoắn và các hình chiếu lực nằm ngang](/public/kvant/1973-02/figures/scan-0021.jpg)
 
 *Hình 3 (bài gốc): Thí nghiệm Eötvös. Hình vẽ cho thấy hình chiếu của các lực tác dụng lên đòn cân xoắn. Nếu $$m_{\text{h}} \neq m_{\text{q}}$$, thì các lực $$f_1$$ và $$f_2$$ sẽ khác nhau, và sợi dây cân sẽ bị xoắn. Nếu đổi chỗ hai quả cầu bằng cách quay cân $$180^\circ$$, dây sẽ xoắn theo chiều ngược lại.*
 
@@ -614,7 +614,7 @@ Ngày nay người ta khó hiểu bằng cách nào Eötvös đạt được đ�
 
 ### Các thí nghiệm Dicke và Braginsky
 
-![Hình 14: Thí nghiệm Dicke với Mặt Trời làm nguồn lực hấp dẫn và đồ thị giả thuyết](public/kvant/1973-02/figures/scan-0022.jpg)
+![Hình 14: Thí nghiệm Dicke với Mặt Trời làm nguồn lực hấp dẫn và đồ thị giả thuyết](/public/kvant/1973-02/figures/scan-0022.jpg)
 
 *Hình 4 (bài gốc): Thí nghiệm Dicke. Hình vẽ biểu diễn sơ lược vị trí kim chỉ ghi nhận độ xoắn của dây cân xoắn ở các thời điểm khác nhau trong ngày, nếu $$m_{\text{h}} \neq m_{\text{q}}$$. Phía dưới là đồ thị giả thuyết chỉ số của kim trong một thí nghiệm như vậy.*
 
@@ -666,7 +666,7 @@ Trước khi phát biểu lại bài toán 2 để nhận được tương tự 
 
 Một đường gấp khúc khép kín gồm bốn đoạn thẳng mà các đỉnh của nó không cùng nằm trong một mặt phẳng gọi là *tứ giác không gian*. Đối với tứ diện có các đỉnh trùng với các đỉnh của tứ giác không gian, ta nói nó *được căng trên* tứ giác đó (Hình 1).
 
-![Hình 15: Tứ diện căng trên tứ giác không gian ABCD](public/kvant/1973-02/figures/scan-0024.jpg)
+![Hình 15: Tứ diện căng trên tứ giác không gian ABCD](/public/kvant/1973-02/figures/scan-0024.jpg)
 
 *Hình 1 (bài gốc).*
 
@@ -674,7 +674,7 @@ Dễ thấy rằng thể tích của tứ diện căng trên tứ giác không g
 
 **Bài toán 2′.** *Trong tất cả các tứ giác không gian có chu vi $$2p$$ và độ dài một cạnh $$h$$ cho trước, hãy tìm tứ giác sao cho tứ diện căng trên nó có thể tích lớn nhất.*
 
-![Hình 16: Tứ diện tạo bởi đường chéo hình hộp và ba cạnh nối tiếp nhau](public/kvant/1973-02/figures/scan-0024.jpg)
+![Hình 16: Tứ diện tạo bởi đường chéo hình hộp và ba cạnh nối tiếp nhau](/public/kvant/1973-02/figures/scan-0024.jpg)
 
 *Hình 2 (bài gốc).*
 
@@ -688,7 +688,7 @@ Sau khi giải bài toán này, ta dễ dàng giải được:
 
 Vì trong các hình bình hành có độ dài các cạnh cố định thì hình chữ nhật có diện tích lớn nhất, và trong các hình hộp có độ dài các cạnh cố định thì hình hộp chữ nhật có thể tích lớn nhất, nên khi giải bài toán 1 chỉ cần xét các hình hộp chữ nhật.
 
-![Hình 17: Hình chiếu tứ giác không gian ABCD lên mặt phẳng vuông góc với AB](public/kvant/1973-02/figures/scan-0024.jpg)
+![Hình 17: Hình chiếu tứ giác không gian ABCD lên mặt phẳng vuông góc với AB](/public/kvant/1973-02/figures/scan-0024.jpg)
 
 *Hình 3 (bài gốc).*
 
@@ -716,13 +716,13 @@ $$V = \frac{1}{3} h S, \qquad (1)$$
 
 Công thức (1) gợi ý ngay hướng giải bài toán 2′: cần chọn độ dài và vị trí các cạnh $$BC$$, $$CD$$ và $$AD$$ (Hình 3) sao cho diện tích tam giác $$BEF$$ là lớn nhất có thể.
 
-![Hình 18: Hình trải phẳng của ba mặt bên ABFD, FDCE và CEB](public/kvant/1973-02/figures/scan-0025.jpg)
+![Hình 18: Hình trải phẳng của ba mặt bên ABFD, FDCE và CEB](/public/kvant/1973-02/figures/scan-0025.jpg)
 
 *Hình 4 (bài gốc).*
 
 Để đạt điều đó, trước hết ta lo sao cho chu vi của tam giác đó là lớn nhất. Hãy trải phẳng các mặt $$ABFD$$, $$FDCE$$, $$CEB$$ chiếu tứ giác $$ABCD$$ lên mặt phẳng $$\Pi$$. Trong hình phẳng thu được (Hình 4), độ dài đoạn $$B_1B_2$$ bằng chu vi tam giác $$BFE$$, từ đó rõ ràng chu vi này lớn nhất khi các đoạn $$AD$$, $$DC$$, $$CB$$ tạo cùng một góc $$\alpha = \arccos \frac{h}{2p - h}$$ với cạnh $$AB$$ (Hình 5). Như vậy, tứ giác không gian có cạnh $$AB = h$$ và chu vi $$2p$$ sao cho tam giác $$BEF$$ có chu vi lớn nhất có thể thu được bằng cách dựng sau: gấp một hình chữ nhật có cạnh $$AB_1 = h$$ và đường chéo $$AB_2 = 2p - h$$ thành một lăng trụ tam giác sao cho hai điểm $$B_1$$ và $$B_2$$ trùng nhau, và cạnh bên của nó là đoạn $$AB_1$$. Khi đó đường $$B_1ADCB_2$$ biến thành tứ giác không gian cần tìm.
 
-![Hình 19: Hình trải phẳng tối ưu với đường chéo thẳng AB2 = 2p - h](public/kvant/1973-02/figures/scan-0025.jpg)
+![Hình 19: Hình trải phẳng tối ưu với đường chéo thẳng AB2 = 2p - h](/public/kvant/1973-02/figures/scan-0025.jpg)
 
 *Hình 5 (bài gốc).*
 
@@ -764,7 +764,7 @@ Giả sử cho một đường gấp khúc không gian $$n$$ cạnh $$A_0 A_1 \d
 
 Đối với khối đa diện có các mặt là các tam giác $$A_0 A_1 A_2$$, $$A_0 A_2 A_3$$, ..., $$A_0 A_{n-1} A_n$$ và các tam giác $$A_n A_0 A_1$$, $$A_n A_1 A_2$$, ..., $$A_n A_{n-2} A_{n-1}$$, ta nói rằng nó *được căng trên khung đơn giản đó* (Hình 6) (các mặt vừa nêu tạo thành «lớp vỏ» của nó).
 
-![Hình 20: Khối đa diện căng trên khung đơn giản A0A1...An và hình chiếu trên mặt phẳng Pi](public/kvant/1973-02/figures/scan-0026.jpg)
+![Hình 20: Khối đa diện căng trên khung đơn giản A0A1...An và hình chiếu trên mặt phẳng Pi](/public/kvant/1973-02/figures/scan-0026.jpg)
 
 *Hình 6 (bài gốc).*
 
@@ -794,7 +794,7 @@ Ta đã biết rằng trong số các đa giác $$n$$ cạnh có độ dài các
 
 Hãy bỏ điều kiện buộc khung phải được ghép từ các đoạn thẳng: ta xét các đường cong «trơn». Một đường cong gọi là trơn nếu tại mỗi điểm của nó có thể kẻ được tiếp tuyến và hướng của tiếp tuyến biến đổi «mượt mà» khi vị trí tiếp điểm thay đổi nhỏ. Như vậy ta không xét các đường cong có «điểm gãy», tuy rằng với giá phải làm phức tạp lập luận đôi chút ta vẫn có thể mở rộng kết quả sang những đường cong như thế. Một đường cong không gian trơn $$AB$$ gọi là *khung trơn đơn giản* nếu mọi mặt phẳng đi qua hai đầu mút $$A$$ và $$B$$ của nó có không quá một điểm chung với nó.
 
-![Hình 21: Vật thể căng trên một vòng đường xoắn ốc nằm trên mặt trụ tròn](public/kvant/1973-02/figures/scan-0027.jpg)
+![Hình 21: Vật thể căng trên một vòng đường xoắn ốc nằm trên mặt trụ tròn](/public/kvant/1973-02/figures/scan-0027.jpg)
 
 *Hình 7 (bài gốc).*
 
@@ -1193,7 +1193,7 @@ Trước hết hãy suy ra công thức liên hệ khối lượng và vận t�
 
 Để tránh điều đó, ta hãy hình dung rằng sự cháy diễn ra không liên tục, mà thành từng phần nhỏ. Chẳng hạn, mỗi lần tên lửa phóng ra một phần bằng $$\frac{1}{N}$$ khối lượng của nó, giống như bắn ra một viên đạn có khối lượng nhỏ hơn khối lượng tên lửa lúc đó $$N$$ lần (Hình 1).
 
-![Hình 22: Mô hình rời rạc hóa chuyển động tên lửa bắn từng phần khối lượng 1/N](public/kvant/1973-02/figures/scan-0036.jpg)
+![Hình 22: Mô hình rời rạc hóa chuyển động tên lửa bắn từng phần khối lượng 1/N](/public/kvant/1973-02/figures/scan-0036.jpg)
 
 *Hình 1 (bài gốc).*
 
@@ -1271,7 +1271,7 @@ $$\eta = \eta_0 \left(\frac{v}{V}\right)^2 e^{-v/V}.$$
 
 Đồ thị sự phụ thuộc của $$\eta$$ vào $$\frac{v}{V}$$ được vẽ trên Hình 2.
 
-![Hình 23: Đồ thị sự phụ thuộc của hiệu suất tên lửa vào tỉ số v/V](public/kvant/1973-02/figures/scan-0038.jpg)
+![Hình 23: Đồ thị sự phụ thuộc của hiệu suất tên lửa vào tỉ số v/V](/public/kvant/1973-02/figures/scan-0038.jpg)
 
 *Hình 2 (bài gốc).*
 
@@ -1312,7 +1312,7 @@ Việc chế tạo các động cơ mạnh với vận tốc phụt lớn sử d
 
 Một con cáo chạy thẳng với vận tốc không đổi. Một con chó đuổi theo con cáo với cùng độ lớn vận tốc ấy, và chạy sao cho lúc nào cũng nhìn thấy con cáo ở ngay trước mặt mình. Con cáo xuất phát từ điểm $$L_0$$ (Hình 1) theo hướng mũi tên chỉ. Con chó tại thời điểm ban đầu ở điểm $$C_0$$. *Với những vị trí $$C_0$$ nào thì con chó đuổi kịp con cáo?*
 
-![Hình 24: Con cáo xuất phát tại L0 chạy thẳng, con chó đuổi theo từ C0](public/kvant/1973-02/figures/scan-0040.jpg)
+![Hình 24: Con cáo xuất phát tại L0 chạy thẳng, con chó đuổi theo từ C0](/public/kvant/1973-02/figures/scan-0040.jpg)
 
 *Hình 1 (bài gốc).*
 
@@ -1328,7 +1328,7 @@ Lời giải đó (không đòi hỏi biết khái niệm đạo hàm) sẽ đư
 
 **1.** Ký hiệu đường thẳng mà con cáo $$L$$ chạy là $$l$$. Tại điểm $$L_0$$ dựng đường thẳng $$p$$ vuông góc với $$l$$ (Hình 2).
 
-![Hình 25: Phân tích vận tốc con chó khi C0 ở phía sau L0](public/kvant/1973-02/figures/scan-0040.jpg)
+![Hình 25: Phân tích vận tốc con chó khi C0 ở phía sau L0](/public/kvant/1973-02/figures/scan-0040.jpg)
 
 *Hình 2 (bài gốc).*
 
@@ -1343,11 +1343,11 @@ Phân tích vận tốc $$\mathbf{v}$$ của con chó thành hai thành phần: 
 
 **2.** Mọi chuyện cho đến giờ vẫn đơn giản. Khó khăn bắt đầu khi điểm $$C_0$$ nằm ngoài đường thẳng $$l$$ và ở phía trước $$L_0$$ (phía trên đường vuông góc $$p$$).
 
-![Hình 26: Vùng an toàn cho cáo giữa hai tia q1, q2 tạo góc 45 độ với l và p](public/kvant/1973-02/figures/scan-0041.jpg)
+![Hình 26: Vùng an toàn cho cáo giữa hai tia q1, q2 tạo góc 45 độ với l và p](/public/kvant/1973-02/figures/scan-0041.jpg)
 
 *Hình 3 (bài gốc).*
 
-![Hình 27: Phỏng đoán ban đầu về vùng an toàn mở rộng cho cáo](public/kvant/1973-02/figures/scan-0041.jpg)
+![Hình 27: Phỏng đoán ban đầu về vùng an toàn mở rộng cho cáo](/public/kvant/1973-02/figures/scan-0041.jpg)
 
 *Hình 4 (bài gốc).*
 
@@ -1363,7 +1363,7 @@ Trực giác mách bảo rằng vùng an toàn cho con cáo còn có thể mở 
 
 Ta thực hiện một bước quyết định giúp đơn giản hóa đột ngột toàn bộ lập luận sau đó. Chọn hệ tọa độ vuông góc $$x, y$$ sao cho nó chuyển động đều cùng với con cáo (*) theo hướng trục $$y$$. Giả sử tại thời điểm ban đầu con cáo ở gốc tọa độ của hệ chuyển động (điểm $$O$$). Khi đó nó sẽ luôn nằm tại điểm này.
 
-![Hình 28: Xác định vectơ vận tốc tổng hợp của con chó trong hệ tọa độ chuyển động](public/kvant/1973-02/figures/scan-0041.jpg)
+![Hình 28: Xác định vectơ vận tốc tổng hợp của con chó trong hệ tọa độ chuyển động](/public/kvant/1973-02/figures/scan-0041.jpg)
 
 *Hình 5 (bài gốc): a) Điểm C; b) Vận tốc bù trừ chuyển động của hệ tọa độ; c) Hai vectơ vận tốc thành phần; d) Quy tắc hình bình hành tìm vận tốc tổng hợp.*
 
@@ -1377,7 +1377,7 @@ Theo đề bài, con chó chạy thẳng về phía con cáo (theo góc nhìn ng
 
 (*) Đối với người quan sát bất động.
 
-![Hình 29: Trường vectơ vận tốc tổng hợp của con chó phụ thuộc vào vị trí điểm C](public/kvant/1973-02/figures/scan-0042.jpg)
+![Hình 29: Trường vectơ vận tốc tổng hợp của con chó phụ thuộc vào vị trí điểm C](/public/kvant/1973-02/figures/scan-0042.jpg)
 
 *Hình 6 (bài gốc).*
 
@@ -1413,7 +1413,7 @@ Vậy mọi điểm cách đều $$O$$ và $$d$$ đều nằm trên parabol có 
 
 (*) Điểm $$O$$ gọi là *tiêu điểm*, còn đường thẳng $$d$$ gọi là *đường chuẩn* của parabol.
 
-![Hình 30: Parabol có tiêu điểm O và đường chuẩn d có phương trình y = -a](public/kvant/1973-02/figures/scan-0043.jpg)
+![Hình 30: Parabol có tiêu điểm O và đường chuẩn d có phương trình y = -a](/public/kvant/1973-02/figures/scan-0043.jpg)
 
 *Hình 7 (bài gốc).*
 
@@ -1429,7 +1429,7 @@ Nhưng đẳng thức tương đương $$x^2 = -ab$$ là không thể, vì $$x^2
 
 **4.** Lấy trên mặt phẳng $$(x, y)$$ một điểm $$C_0$$ không nằm trên trục $$y$$, ngoài ra tùy ý. Từ nó dựng theo hướng ngược chiều trục $$y$$ một đoạn $$C_0 D_0 = OC_0$$ (Hình 8) và kẻ qua điểm $$D_0$$ đường thẳng $$d$$ song song với trục $$x$$. Ký hiệu khoảng cách giữa trục $$x$$ và đường thẳng $$d$$ là $$a$$. Theo mục 2, parabol (A) cách đều $$O$$ và $$d$$ và đi qua điểm $$C_0$$.
 
-![Hình 31: Dựng đoạn C0D0 = OC0 và đường chuẩn d qua D0](public/kvant/1973-02/figures/scan-0043.jpg)
+![Hình 31: Dựng đoạn C0D0 = OC0 và đường chuẩn d qua D0](/public/kvant/1973-02/figures/scan-0043.jpg)
 
 *Hình 8 (bài gốc).*
 
@@ -1439,7 +1439,7 @@ Ta chứng minh rằng con chó sẽ chạy đúng theo parabol này (đối v�
 
 Ai từng leo dây (dù chỉ một sợi chứ chưa nói đến hai sợi cùng lúc) đều dễ hình dung chuyện gì sẽ xảy ra. Khi lần tay kéo dây, con chó (tức con khỉ) của chúng ta sẽ tiến lại gần điểm $$O$$ và đường thẳng $$d$$ với cùng một vận tốc. Sau một khoảng thời gian nó sẽ tới điểm $$C_1$$ (Hình 9); chiếc vòng trượt không ma sát trên đường thẳng $$d$$ sẽ di chuyển tới vị trí $$D_1$$ sao cho $$C_1 D_1 \perp d$$; vì hai sợi dây cùng ngắn đi một đoạn bằng nhau, nên hai đoạn $$OC_1$$ và $$C_1 D_1$$ sẽ bằng nhau.
 
-![Hình 32: Mô hình con khỉ kéo đồng thời hai sợi dây về phía điểm O và đường thẳng d](public/kvant/1973-02/figures/scan-0044.jpg)
+![Hình 32: Mô hình con khỉ kéo đồng thời hai sợi dây về phía điểm O và đường thẳng d](/public/kvant/1973-02/figures/scan-0044.jpg)
 
 *Hình 9 (bài gốc).*
 
@@ -1461,7 +1461,7 @@ Giả sử $$C$$ là một điểm trên parabol (A) có tọa độ $$(x, y)$$,
 
 Như vậy, khi $$a/2 \leqslant x \leqslant a$$ thì tốc độ $$u(x) < 2v$$; từ $$a/2$$ đến $$a/4$$ hình chiếu $$E$$ chuyển động với tốc độ $$u(x)$$ nhỏ hơn $$v$$; từ $$a/4$$ đến $$a/8$$ với tốc độ $$u(x) < v/2$$, v.v. Nghĩa là thời gian đi qua mỗi đoạn trong các đoạn đó đều lớn hơn $$T$$ ($$T = \frac{a}{2} : 2v = \frac{a}{4} : v = \frac{a}{8} : \frac{v}{2}$$, v.v.). Do đó $$E$$ không thể tới điểm $$x = 0$$ trong bất kỳ khoảng thời gian hữu hạn nào. Nói cách khác, $$CL$$ *luôn lớn hơn* $$(r_0 - y_0)/2$$.
 
-![Hình 33: Tính vận tốc u(x) của hình chiếu E trên trục x tiến về gốc tọa độ O](public/kvant/1973-02/figures/scan-0044.jpg)
+![Hình 33: Tính vận tốc u(x) của hình chiếu E trên trục x tiến về gốc tọa độ O](/public/kvant/1973-02/figures/scan-0044.jpg)
 
 *Hình 10 (bài gốc).*
 
@@ -1538,11 +1538,11 @@ a) đường cao $$AA'$$ bằng cạnh $$BC$$;
 
 *D. Yu. Grigoryev*
 
-![Hình 1: Ba đoạn thẳng AB, EF và CD đồng quy tại O, với E trên AC và F trên BD](public/kvant/1973-02/figures/scan-0046.jpg)
+![Hình 1: Ba đoạn thẳng AB, EF và CD đồng quy tại O, với E trên AC và F trên BD](/public/kvant/1973-02/figures/scan-0046.jpg)
 
 **М190\*.** Trên mặt phẳng cho hai đường thẳng $$a$$ và $$b$$. Tại điểm $$A_1$$, nằm trên đường thẳng $$a$$ ở khoảng cách nhỏ hơn $$1$$ so với đường thẳng $$b$$, có một con bọ chét đang ngồi. Sau đó con bọ chét lần lượt nhảy tới các điểm $$B_1, A_2, B_2, A_3, B_3, \dots$$, tuân theo các quy tắc sau (Hình 2):
 
-![Hình 2: Quỹ đạo nhảy zíc-zắc của con bọ chét giữa hai đường thẳng a và b qua các điểm A1, B1, A2, B2, A3, B3, A4, B4, A5](public/kvant/1973-02/figures/scan-0046.jpg)
+![Hình 2: Quỹ đạo nhảy zíc-zắc của con bọ chét giữa hai đường thẳng a và b qua các điểm A1, B1, A2, B2, A3, B3, A4, B4, A5](/public/kvant/1973-02/figures/scan-0046.jpg)
 
 (1) các điểm $$A_1, A_2, A_3, \dots$$ nằm trên đường thẳng $$a$$, các điểm $$B_1, B_2, B_3, \dots$$ nằm trên đường thẳng $$b$$;
 
@@ -1564,13 +1564,13 @@ Chứng minh rằng nếu góc giữa hai đường thẳng $$a$$ và $$b$$ đo 
 
 **Ф201.** Nếu mắc một ắc-quy vào một điện trở nào đó thì sự phụ thuộc của dòng điện trong mạch vào thời gian sẽ như đường màu đỏ trên Hình 3. Nếu mắc vào cùng điện trở đó một ắc-quy khác giống hệt nhưng đã phóng điện một phần thì sự phụ thuộc của dòng điện vào thời gian sẽ như đường màu xanh trên Hình 3. Nếu mắc cả hai ắc-quy đó song song với nhau vào cùng điện trở ấy thì ban đầu trong mạch sẽ có dòng điện $$1{,}5\text{ A}$$. Hãy vẽ đồ thị biến thiên tiếp theo của dòng điện trong mạch theo thời gian.
 
-![Hình 3: Đồ thị sự phụ thuộc của cường độ dòng điện I tính bằng ampe theo thời gian t tính bằng giờ của hai ắc-quy](public/kvant/1973-02/figures/scan-0047.jpg)
+![Hình 3: Đồ thị sự phụ thuộc của cường độ dòng điện I tính bằng ampe theo thời gian t tính bằng giờ của hai ắc-quy](/public/kvant/1973-02/figures/scan-0047.jpg)
 
 Điện trở trong của ắc-quy không thay đổi trong quá trình phóng điện.
 
 **Ф202.** Một ống bán kính $$r$$ chứa đầy chất xốp có khối lượng riêng $$\rho_0$$. Một pít-tông không trọng lượng chịu tác dụng của một lực không đổi $$F$$, chuyển động vào trong ống và nén chặt chất đó tới khối lượng riêng $$\rho$$ (Hình 4). Pít-tông chuyển động với vận tốc bao nhiêu nếu sự nén chặt xảy ra đột ngột (gián đoạn), tức là trong ống giống như có một bề mặt di chuyển với một vận tốc nào đó, ở bên phải của nó khối lượng riêng của chất là $$\rho_0$$, còn ở bên trái là $$\rho$$? Ở thời điểm ban đầu bề mặt đó trùng với mặt phẳng của pít-tông.
 
-![Hình 4: Ống chứa chất xốp bị pít-tông đẩy bởi lực F, phân chia vùng khối lượng riêng rho bên trái và rho0 bên phải](public/kvant/1973-02/figures/scan-0047.jpg)
+![Hình 4: Ống chứa chất xốp bị pít-tông đẩy bởi lực F, phân chia vùng khối lượng riêng rho bên trái và rho0 bên phải](/public/kvant/1973-02/figures/scan-0047.jpg)
 
 ## Lời giải các bài toán М146–М150; Ф164–Ф169 {#bai-11}
 
@@ -1586,13 +1586,13 @@ a) Rõ ràng là trong bảy đỉnh nhất định phải tìm thấy hai đỉ
 
 Ký hiệu hai đỉnh này là $$A_1$$ và $$A_2$$. Có thể coi rằng các quân cờ ở đó có màu trắng (Hình 1). Nhận thấy rằng tồn tại ba đỉnh, mỗi đỉnh cùng với hai đỉnh $$A_1$$ và $$A_2$$ tạo thành một tam giác cân; ký hiệu chúng là $$A_0$$, $$A_3$$ và $$B$$. Nếu ở một trong các đỉnh đó có quân cờ trắng thì tam giác tương ứng — $$A_0 A_1 A_2$$, $$A_3 A_1 A_2$$ hoặc $$B A_1 A_2$$ — là tam giác cần tìm. Còn nếu ở cả ba đỉnh đó đều là quân cờ đen thì tam giác $$A_0 A_3 B$$ là tam giác cần tìm.
 
-![Hình 1: Hình 7-giác đều với hai đỉnh kề nhau A1, A2 màu trắng và ba đỉnh A0, A3, B màu đen](public/kvant/1973-02/figures/scan-0048.jpg)
+![Hình 1: Hình 7-giác đều với hai đỉnh kề nhau A1, A2 màu trắng và ba đỉnh A0, A3, B màu đen](/public/kvant/1973-02/figures/scan-0048.jpg)
 
 Cũng chính lập luận đó áp dụng được cho mọi hình $$n$$-giác đều với $$n \ge 5$$ lẻ (vai trò của $$A_0, A_3$$ là các đỉnh kề với $$A_1$$ và $$A_2$$, còn vai trò của $$B$$ là điểm giữa của cung lớn $$A_1 A_2$$).
 
 б) Với $$n = 8$$, khẳng định sai. Một ví dụ về cách đặt các quân cờ đen và trắng sao cho không có ba quân cờ nào cùng màu nằm ở các đỉnh của một tam giác cân được vẽ trên Hình 2, a. Còn dễ dàng hơn để xây dựng các ví dụ tương tự cho $$n = 3, 4$$ và $$6$$ (Hình 2, б, в, г); có thể có những ví dụ khác.
 
-![Hình 2: Các cách xếp quân cờ đen trắng phản ví dụ cho hình 8-giác, 3-giác, 4-giác và 6-giác đều](public/kvant/1973-02/figures/scan-0048.jpg)
+![Hình 2: Các cách xếp quân cờ đen trắng phản ví dụ cho hình 8-giác, 3-giác, 4-giác và 6-giác đều](/public/kvant/1973-02/figures/scan-0048.jpg)
 
 в) Đáp số: khẳng định đúng với $$n = 5$$, $$n = 7$$ và $$n \ge 9$$.
 
@@ -1610,7 +1610,7 @@ Xét $$A_1 A_2 A_3$$ và $$A_6 A_7 A_8$$ suy ra $$A_2$$ và $$A_8$$ — trắng.
 
 Xét $$A_2 A_5 A_8$$ suy ra mâu thuẫn.
 
-![Hình 3: Chuỗi chín đỉnh liên tiếp A1 đến A9 dùng để chứng minh bằng phản chứng cho n lớn hơn hoặc bằng 9](public/kvant/1973-02/figures/scan-0049.jpg)
+![Hình 3: Chuỗi chín đỉnh liên tiếp A1 đến A9 dùng để chứng minh bằng phản chứng cho n lớn hơn hoặc bằng 9](/public/kvant/1973-02/figures/scan-0049.jpg)
 
 Có thể chỉ ra rằng khẳng định mạnh hơn sau đây cũng đúng: *với mọi cách phân hoạch tập hợp $$\{1, 2, \dots, 9\}$$ thành hai tập con, trong ít nhất một tập con sẽ gặp ba số mà một số bằng nửa tổng hai số kia*. Chúng ta đã chứng minh khẳng định này với giả thiết bổ sung rằng $$4$$ và $$5$$ thuộc cùng một tập con. Các trường hợp khác xét tương tự.
 
@@ -1642,9 +1642,9 @@ $$\frac{AD}{CD} = \frac{\sin \angle C}{\sin \angle A} = \frac{\sin(180^\circ - \
 
 ở đây $$180^\circ - \angle D$$ là đại lượng không đổi, $$\sin(180^\circ - \angle D) > 0$$, còn $$\operatorname{ctg} \angle A$$ giảm đơn điệu khi $$\angle A$$ tăng từ $$0$$ đến $$180^\circ - \angle D$$, tức là khi điểm $$D$$ chuyển động từ $$C$$ đến $$A$$. Từ đó suy ra rằng ứng với điều kiện (3) chỉ có một vị trí xác định duy nhất của điểm $$D$$ (với $$A, B$$ và $$C$$ cho trước).
 
-![Hình 4: Tứ giác nội tiếp ABCD với các tiếp tuyến tại A và C cắt nhau tại K trên phần kéo dài của BD](public/kvant/1973-02/figures/scan-0049.jpg)
+![Hình 4: Tứ giác nội tiếp ABCD với các tiếp tuyến tại A và C cắt nhau tại K trên phần kéo dài của BD](/public/kvant/1973-02/figures/scan-0049.jpg)
 
-![Hình 5: Tam giác ACD nội tiếp đường tròn minh họa định lý hàm sin](public/kvant/1973-02/figures/scan-0049.jpg)
+![Hình 5: Tam giác ACD nội tiếp đường tròn minh họa định lý hàm sin](/public/kvant/1973-02/figures/scan-0049.jpg)
 
 Như vậy, điều kiện (3) không chỉ cần mà còn đủ để các điểm $$B, D$$ và giao điểm của các tiếp tuyến dựng tại $$A$$ và $$C$$ nằm trên một đường thẳng.
 
@@ -1662,7 +1662,7 @@ $$AB \cdot CD = BC \cdot AD.$$
 
 $$\frac{BL_1}{L_1 D} = \frac{AB}{AD}.$$
 
-![Hình 6: Tứ giác ABCD với các đường phân giác góc A và C cắt đường chéo BD tại L1 và L2](public/kvant/1973-02/figures/scan-0049.jpg)
+![Hình 6: Tứ giác ABCD với các đường phân giác góc A và C cắt đường chéo BD tại L1 và L2](/public/kvant/1973-02/figures/scan-0049.jpg)
 
 Tương tự, nếu $$L_2$$ là giao điểm của phân giác góc $$C$$ với $$BD$$, thì
 
@@ -1720,7 +1720,7 @@ tương đương với bất đẳng thức $$n \le \lambda$$. Như vậy, khi c
 
 Trên Hình 7 để minh họa có vẽ đồ thị của dãy $$n \to x_n$$ với $$\lambda = 2{,}5$$.
 
-![Hình 7: Đồ thị các giá trị của dãy số x_n theo n với lambda bằng 2,5](public/kvant/1973-02/figures/scan-0050.jpg)
+![Hình 7: Đồ thị các giá trị của dãy số x_n theo n với lambda bằng 2,5](/public/kvant/1973-02/figures/scan-0050.jpg)
 
 **М149.** *Gọi $$O$$ là giao điểm hai đường chéo của tứ giác $$ABCD$$. Chứng minh rằng:*
 
@@ -1736,7 +1736,7 @@ $$x_2 + x_3 + y_2 = x_1 + x_4 + y_2,$$
 
 cộng chúng lại với nhau (và trừ phương trình này cho phương trình kia), ta tìm được: $$x_2 = x_4$$, $$x_1 = x_3$$. Do đó, $$ABCD$$ là hình bình hành.
 
-![Hình 8: Tứ giác ABCD với bốn cạnh x1, x2, x3, x4 và hai đường chéo y1, y2](public/kvant/1973-02/figures/scan-0051.jpg)
+![Hình 8: Tứ giác ABCD với bốn cạnh x1, x2, x3, x4 và hai đường chéo y1, y2](/public/kvant/1973-02/figures/scan-0051.jpg)
 
 Từ đẳng thức
 
@@ -1748,7 +1748,7 @@ bây giờ suy ra rằng $$y_1 = y_2$$, tức là $$ABCD$$ là hình chữ nhậ
 
 *N. B. Vasilyev*
 
-![Hình 9: Tứ giác ABCD và tam giác A'OB' đối xứng với AOB qua giao điểm hai đường chéo O](public/kvant/1973-02/figures/scan-0051.jpg)
+![Hình 9: Tứ giác ABCD và tam giác A'OB' đối xứng với AOB qua giao điểm hai đường chéo O](/public/kvant/1973-02/figures/scan-0051.jpg)
 
 **М150.** *Từ các số $$1, 2, \dots, k$$ lập tất cả các bộ có thể $$(a_1, a_2, \dots, a_n)$$ độ dài $$n$$ (dễ thấy rằng có $$k^n$$ bộ). Chọn hai tập con $$P$$ và $$Q$$ của các bộ đó (một bộ có thể vừa thuộc $$P$$, vừa thuộc $$Q$$). Biết rằng nếu lấy một bộ bất kỳ $$(p_1, p_2, \dots, p_n)$$ từ $$P$$ và một bộ bất kỳ $$(q_1, q_2, \dots, q_n)$$ từ $$Q$$ thì chúng sẽ trùng nhau ở ít nhất một vị trí (tức là $$p_i = q_i$$ với một $$i$$ nào đó). Khi đó hoặc trong $$P$$, hoặc trong $$Q$$ có không quá $$k^{n-1}$$ bộ.*
 
@@ -1766,7 +1766,7 @@ a) $$k = 2$$. Ta gọi bộ $$\bar{d}$$ là đối với bộ $$d$$, nếu $$\ba
 
 б) Với $$n = 1$$ khẳng định là hiển nhiên. Với $$n = 2$$ bài toán có thể phát biểu như sau: $$k^2$$ điểm được xếp trên mặt phẳng tại các nút lưới vuông $$(k-1) \times (k-1)$$ (Hình 10). Một số điểm trong đó cần được tô màu đỏ, một số — màu xanh sao cho bất kỳ điểm đỏ nào và bất kỳ điểm xanh nào cũng nằm cùng một cột hoặc cùng một hàng (tức là tình huống в không thể xảy ra). Một điểm có thể tô cả hai màu (trường hợp г). Cần
 
-![Hình 10: Bốn lưới điểm vuông minh họa các trường hợp tô màu đỏ và xanh cho n bằng 2](public/kvant/1973-02/figures/scan-0051.jpg)
+![Hình 10: Bốn lưới điểm vuông minh họa các trường hợp tô màu đỏ và xanh cho n bằng 2](/public/kvant/1973-02/figures/scan-0051.jpg)
 chứng minh rằng luôn có một màu nào đó có không quá $$k$$ điểm. Các hình a) và б) tương ứng với hai trường hợp sau:
 
 1) *Trong tập con $$P$$ có hai bộ $$(a_1, a_2)$$ và $$(b_1, b_2)$$ sao cho $$a_1 \ne b_1$$ và $$a_2 \ne b_2$$.*
@@ -1849,7 +1849,7 @@ S. Abramov (Moskva) **6**; N. Azhishchev (thị trấn Litovka, tỉnh Lvov) **1
 
 **Ф164.** *Một khối lập phương bằng xốp có khối lượng $$M = 100\text{ g}$$ nằm trên một giá đỡ nằm ngang. Chiều cao của khối lập phương là $$a = 10\text{ cm}$$. Từ bên dưới, một viên đạn bay thẳng đứng có khối lượng $$m = 10\text{ g}$$ bắn xuyên qua khối lập phương (Hình 11). Vận tốc của viên đạn khi đi vào khối lập phương là $$v_1 = 100\text{ m/s}$$, khi bay ra là $$v_2 = 95\text{ m/s}$$. Hỏi khối lập phương có nảy lên không?*
 
-![Hình 11: Viên đạn bay thẳng đứng từ dưới lên xuyên qua khối lập phương bằng xốp](public/kvant/1973-02/figures/scan-0053.jpg)
+![Hình 11: Viên đạn bay thẳng đứng từ dưới lên xuyên qua khối lập phương bằng xốp](/public/kvant/1973-02/figures/scan-0053.jpg)
 
 Khối lập phương có thể nảy lên nếu lực $$F$$ tác dụng lên nó từ phía viên đạn lớn hơn trọng lực $$Mg \approx 1\text{ N}$$. Ta sẽ tìm lực này. Để làm điều đó, ta xét viên đạn. Tác dụng lên nó từ phía khối lập phương là một lực có cùng độ lớn nhưng ngược chiều, cùng với trọng lực $$mg$$.
 
@@ -1881,7 +1881,7 @@ $$\frac{E_2}{E_1} = \frac{\Phi_2 / S_2}{\Phi_1 / S_1} = \frac{\Phi_2}{\Phi_1} \c
 
 Bây giờ ta tìm tỉ số diện tích của hai ảnh. Ảnh của Mặt Trời nằm trong tiêu diện của thấu kính. Ký hiệu tiêu cự của thấu kính là $$F$$, còn góc trông Mặt Trời từ Trái Đất là $$\alpha$$. Vì Mặt Trời nằm rất xa Trái Đất nên có thể coi rằng từ mỗi điểm của Mặt Trời chiếu tới thấu kính một chùm tia song song, hội tụ trong tiêu diện của thấu kính. Do đó góc $$\alpha$$ là góc giữa các chùm tia đi từ hai điểm biên của Mặt Trời.
 
-![Hình 12: Chùm tia sáng song song từ các điểm biên Mặt Trời đi qua thấu kính hội tụ tại tiêu diện](public/kvant/1973-02/figures/scan-0054.jpg)
+![Hình 12: Chùm tia sáng song song từ các điểm biên Mặt Trời đi qua thấu kính hội tụ tại tiêu diện](/public/kvant/1973-02/figures/scan-0054.jpg)
 
 Từ Hình 12 thấy rằng bán kính ảnh của Mặt Trời bằng
 
@@ -1903,7 +1903,7 @@ Vậy, độ rọi của ảnh Mặt Trời tăng lên hai lần.
 
 **Ф166.** *Trong một xi-lanh đặt nằm ngang, ở một phía của pít-tông bị giữ cố định có $$1\text{ mol}$$ khí lý tưởng. Ở phần kia của xi-lanh là chân không. Lò xo đặt giữa pít-tông và thành xi-lanh (Hình 13) ở trạng thái không biến dạng. Xi-lanh được cách nhiệt với môi trường xung quanh.*
 
-![Hình 13: Xi-lanh cách nhiệt nằm ngang chứa khí lý tưởng ở một phía pít-tông và lò xo ở phía chân không](public/kvant/1973-02/figures/scan-0055.jpg)
+![Hình 13: Xi-lanh cách nhiệt nằm ngang chứa khí lý tưởng ở một phía pít-tông và lò xo ở phía chân không](/public/kvant/1973-02/figures/scan-0055.jpg)
 
 *Người ta thả pít-tông ra, và sau khi cân bằng được thiết lập, thể tích do khí chiếm tăng gấp đôi. Nhiệt độ của khí và áp suất của nó thay đổi như thế nào? Nhiệt dung của xi-lanh, pít-tông và lò xo coi là nhỏ không đáng kể.*
 
@@ -1979,7 +1979,7 @@ $$P_2 = \frac{P_1}{2 \left(1 + \frac{1}{4} \frac{R}{c_V}\right)}.$$
 
 **Ф167.** *Vào đầu ra của một «hộp đen» người ta mắc một ampe kế lý tưởng. Nếu mắc vào đầu vào của «hộp» một bộ pin có suất điện động $$E$$ và điện trở trong $$r$$, thì dòng điện qua ampe kế nhỏ đúng bằng 2 lần so với trường hợp khi mắc vào đầu vào của hộp hai bộ pin như thế nối tiếp nhau. Hãy vẽ sơ đồ đơn giản nhất có thể về cấu tạo bên trong của «hộp đen».*
 
-![Hình 14: Sơ đồ thử nghiệm hộp đen chỉ chứa một điện trở R mắc nối tiếp với ampe kế](public/kvant/1973-02/figures/scan-0056.jpg)
+![Hình 14: Sơ đồ thử nghiệm hộp đen chỉ chứa một điện trở R mắc nối tiếp với ampe kế](/public/kvant/1973-02/figures/scan-0056.jpg)
 
 Sơ đồ bên trong hộp không thể chỉ gồm các điện trở. Thật vậy, xét sơ đồ vẽ trên Hình 14, trong đó $$R$$ là điện trở của «hộp». Khi mắc một nguồn, qua ampe kế phải có dòng điện
 
@@ -2001,7 +2001,7 @@ $$R + r = R + 2r,$$
 
 Việc mắc điện trở song song với đầu vào hoặc đầu ra của hộp cũng không cứu vãn được tình hình. (Hãy tự chứng minh điều đó!). Do đó sơ đồ bên trong hộp phải chứa một phần tử «tích cực» — một nguồn điện.
 
-![Hình 15: Sơ đồ hộp đen có chứa nguồn điện E1 và điện trở trong r1 mắc ngược chiều nguồn ngoài E](public/kvant/1973-02/figures/scan-0056.jpg)
+![Hình 15: Sơ đồ hộp đen có chứa nguồn điện E1 và điện trở trong r1 mắc ngược chiều nguồn ngoài E](/public/kvant/1973-02/figures/scan-0056.jpg)
 
 Xét một trong các sơ đồ có thể, vẽ trên Hình 15, và chứng tỏ rằng nó thỏa mãn điều kiện bài toán.
 
@@ -2025,7 +2025,7 @@ $$E_1 = -E \frac{2r}{3r + r_1}.$$
 
 **Ф168.** *Một chiếc bút chì lục giác được đẩy trượt dọc theo mặt phẳng nằm ngang như vẽ trên Hình 16. Với những giá trị nào của hệ số ma sát giữa bút chì và mặt phẳng thì bút chì sẽ trượt trên mặt phẳng mà không quay?*
 
-![Hình 16: Các lực tác dụng lên bút chì lục giác trượt trên mặt phẳng ngang: trọng lực mg, phản lực N, lực ma sát Fтр và hợp lực R](public/kvant/1973-02/figures/scan-0056.jpg)
+![Hình 16: Các lực tác dụng lên bút chì lục giác trượt trên mặt phẳng ngang: trọng lực mg, phản lực N, lực ma sát Fтр và hợp lực R](/public/kvant/1973-02/figures/scan-0056.jpg)
 
 Tác dụng lên bút chì đang chuyển động từ phía mặt phẳng có hai lực: phản lực pháp tuyến $$N$$ và lực ma sát $$F_{\text{ms}}$$. Vì bút chì không chuyển động theo phương thẳng đứng nên lực $$N$$ có độ lớn bằng trọng lực:
 
@@ -2047,7 +2047,7 @@ Từ đây ta tìm được hệ số ma sát phải thỏa mãn:
 
 $$\alpha < \frac{1}{\sqrt{3}}.$$
 
-![Hình 17: Các lực tác dụng lên bút chì lục giác trong hệ quy chiếu gắn với bút chì, kèm lực quán tính Fи](public/kvant/1973-02/figures/scan-0057.jpg)
+![Hình 17: Các lực tác dụng lên bút chì lục giác trong hệ quy chiếu gắn với bút chì, kèm lực quán tính Fи](/public/kvant/1973-02/figures/scan-0057.jpg)
 
 Nhiều bạn đọc gửi thư cho chúng tôi đã giải bài toán này bằng cách dùng hệ quy chiếu không gắn với mặt phẳng, mà gắn với bút chì. Đó là hệ quy chiếu phi quán tính, và trong đó còn có lực quán tính $$F_{\text{qt}} = ma$$ tác dụng lên bút chì, trong đó $$a$$ là gia tốc của bút chì đối với mặt phẳng.
 
@@ -2065,7 +2065,7 @@ $$\alpha < \frac{1}{\sqrt{3}}.$$
 
 **Ф169.** *Đối với liên lạc vũ trụ tầm xa, người ta dùng một vệ tinh có thể tích $$V = 100\text{ m}^3$$, chứa đầy không khí ở điều kiện chuẩn. Một thiên thạch đục thủng trên vỏ vệ tinh một lỗ có diện tích $$S = 1\text{ cm}^2$$. Hãy ước lượng thời gian để áp suất bên trong vệ tinh thay đổi $$1\%$$. Coi nhiệt độ của khí là không đổi. Hằng số khí phổ quát bằng $$8{,}3 \cdot 10^3\text{ J/(độ}\cdot\text{kmol)}$$.*
 
-![Hình 18: Mô hình các phân tử khí chuyển động với vận tốc căn quân phương về phía lỗ thủng diện tích S trên vỏ vệ tinh](public/kvant/1973-02/figures/scan-0057.jpg)
+![Hình 18: Mô hình các phân tử khí chuyển động với vận tốc căn quân phương về phía lỗ thủng diện tích S trên vỏ vệ tinh](/public/kvant/1973-02/figures/scan-0057.jpg)
 
 Để ước lượng, có thể giả thiết rằng mỗi phân tử không khí trong vệ tinh chỉ có thể chuyển động dọc theo một trong ba trục vuông góc với nhau, một trong số đó vuông góc với mặt phẳng của lỗ (mô hình đơn giản hóa này thường được dùng trong thuyết động học chất khí). Khi đó dọc theo trục này tại bất kỳ thời điểm nào có $$1/3$$ tổng số phân tử không khí trong vệ tinh chuyển động, trong đó vận tốc của một nửa số phân tử đó, tức là $$1/6$$ tổng số phân tử, hướng về phía lỗ. Trong số đó, sau thời gian $$\tau$$ sẽ đến được và thoát ra khỏi vệ tinh những phân tử nằm cách lỗ một khoảng $$l = \bar{v}\tau$$, tức là những phân tử ở thời điểm ban đầu nằm trong thể tích $$V_0 = S \bar{v} \tau$$, trong đó $$\bar{v}$$ là vận tốc căn quân phương của các phân tử. (Để ước lượng, ta coi rằng tất cả các phân tử chuyển động với tốc độ có cùng độ lớn bằng vận tốc căn quân phương $$\bar{v}$$.) Nếu số phân tử trong một đơn vị thể tích bằng $$n$$, thì tổng cộng trong thời gian $$\tau$$ sẽ có
 
@@ -2479,7 +2479,7 @@ $$2\sin^2 3x + \sin^2 6x = 2.$$
 
 Trong «Kvant» số 8 năm 1972 (tr. 46), trong bài báo «Các kính vạn hoa» có kể rằng trên bức ảnh chụp trong kính vạn hoa có thể thu được hai hình ảnh tại một điểm: các phần khác nhau của ống kính sẽ chụp các hình ảnh khác nhau, nếu ít nhất một góc của kính vạn hoa khác với $$\frac{180^\circ}{n}$$.
 
-![Hình 23: Hai bức ảnh chụp trong kính vạn hoa không đều cho thấy các hình ảnh chồng lấn nhau rõ rệt](public/kvant/1973-02/figures/scan-0067.jpg)
+![Hình 23: Hai bức ảnh chụp trong kính vạn hoa không đều cho thấy các hình ảnh chồng lấn nhau rõ rệt](/public/kvant/1973-02/figures/scan-0067.jpg)
 
 Khi đó cần đặt ống kính càng gần đỉnh góc này càng tốt. Nhưng nếu khép khẩu ống kính lại thì sự chồng lấn sẽ biến mất. Trên các bức ảnh trong bài báo cũ, sự khác biệt giữa các tấm ảnh là không đáng kể. Ở đây chúng tôi đăng những bức ảnh thuyết phục hơn.
 
@@ -2543,7 +2543,7 @@ Chúng tôi đề nghị bạn đọc tạp chí làm bài kiểm tra theo các 
 
 *Ban biên tập · «Kvant» dành cho học sinh nhỏ tuổi · Trang 68*
 
-![Hình 24: Minh họa vui các bài toán dành cho học sinh nhỏ tuổi gồm chuột và mèo, người kéo xà lan trên kênh và ô tô chạy trên đường cao tốc](public/kvant/1973-02/figures/scan-0069.jpg)
+![Hình 24: Minh họa vui các bài toán dành cho học sinh nhỏ tuổi gồm chuột và mèo, người kéo xà lan trên kênh và ô tô chạy trên đường cao tốc](/public/kvant/1973-02/figures/scan-0069.jpg)
 
 1. Chuột cách hang 20 bước. Mèo cách chuột 5 bước nhảy. Trong khi mèo nhảy một bước thì chuột đi được 3 bước, và một bước nhảy của mèo dài bằng 10 bước của chuột.
 
@@ -2568,7 +2568,7 @@ Một chiếc thuyền giấy dễ dàng nổi trên mặt nước, nhưng khi g
 
 Hóa ra là có thể. Người đầu tiên làm ra món đồ chơi như vậy là nhà bác học và triết gia vĩ đại người Pháp René Descartes, và ngày nay người ta gọi nó là «thợ lặn Đề-các» (theo tiếng Latinh, René Descartes đọc là Renatus Cartesius). Chỉ khác là trong đó không khí không đi ra hay đi vào, mà bị nén lại hoặc giãn ra.
 
-![Hình 25: Minh họa cấu tạo thí nghiệm thợ lặn Đề-các với chai sữa đầy nước đậy màng cao su và lọ thuốc nhỏ úp ngược bên trong](public/kvant/1973-02/figures/scan-0070.jpg)
+![Hình 25: Minh họa cấu tạo thí nghiệm thợ lặn Đề-các với chai sữa đầy nước đậy màng cao su và lọ thuốc nhỏ úp ngược bên trong](/public/kvant/1973-02/figures/scan-0070.jpg)
 
 Cấu tạo của «thợ lặn» được vẽ trên hình. Hãy lấy một chai sữa, một lọ thuốc nhỏ bằng thủy tinh và một quả bóng bay cao su (bạn sẽ phải hy sinh nó). Đổ đầy nước vào chai gần tới cổ. Hạ lọ thuốc úp miệng xuống nước và nghiêng đi để cho một ít nước chảy vào trong. Lượng nước trong lọ cần được điều chỉnh sao cho lọ lơ lửng ngay trên mặt nước, chỉ cần một cú chạm nhẹ nhất là chìm xuống dưới nước (tiện nhất là lấy một ống hút và thổi không khí qua nó vào lọ dưới nước cho đến khi lọ nổi lên). Sau đó bịt miệng chai bằng màng cao su cắt từ quả bóng bay và buộc chặt bằng sợi chỉ quanh cổ chai.
 
@@ -2899,7 +2899,7 @@ $$S_{\text{tp}} = 8a^2 \operatorname{ctg}^2 \frac{\alpha}{2} \cos\alpha \cos^2 \
 
 Ở đây lỗi sai hay gặp nhất là vẽ sai bán kính hình cầu tới tiếp điểm. Nhiều thí sinh vẽ nó song song với đáy hình chóp.
 
-![Hình 26: Hình chóp tứ giác đều S.ABCD nội tiếp hình cầu tâm O bán kính OM](public/kvant/1973-02/figures/scan-0077.jpg)
+![Hình 26: Hình chóp tứ giác đều S.ABCD nội tiếp hình cầu tâm O bán kính OM](/public/kvant/1973-02/figures/scan-0077.jpg)
 
 3. $$\cos 7x + \sin^2 2x = \cos^2 2x - \cos x$$;
 
@@ -2957,7 +2957,7 @@ $$S_{\text{đáy}} = \frac{1}{2} AC \cdot BD \cdot \sin\gamma = \frac{1}{2} H^2 
 
 $$V = \frac{1}{2} H^3 \operatorname{ctg}\alpha \operatorname{ctg}\beta \sin\gamma.$$
 
-![Hình 27: Hình lăng trụ tứ giác đứng ABCD với các đường chéo nghiêng các góc alpha, beta và hai đường chéo đáy cắt nhau góc gamma](public/kvant/1973-02/figures/scan-0077.jpg)
+![Hình 27: Hình lăng trụ tứ giác đứng ABCD với các đường chéo nghiêng các góc alpha, beta và hai đường chéo đáy cắt nhau góc gamma](/public/kvant/1973-02/figures/scan-0077.jpg)
 
 Nhiều thí sinh khi dùng công thức $$S = \frac{d_1 d_2}{2}\sin\gamma$$ để tính diện tích đáy lại mặc định rằng đáy của lăng trụ đứng là hình vuông, hình chữ nhật hoặc hình bình hành. Ở đây cần giải thích xem đáy là hình gì và chứng minh tính hợp lệ của công thức này.
 
@@ -2981,7 +2981,7 @@ Một số thí sinh cô lập căn thức và bình phương hai vế phương 
 
 1. Bài toán có nhiều lời giải thú vị dùng định lý hàm sin, định lý hàm tang, kẻ thêm đường phụ, v.v. Ta nêu một trong số đó (Hình 3):
 
-![Hình 28: Tam giác vuông ABC với đường cao BD và trung tuyến BK chia góc đỉnh B thành ba góc alpha bằng nhau](public/kvant/1973-02/figures/scan-0077.jpg)
+![Hình 28: Tam giác vuông ABC với đường cao BD và trung tuyến BK chia góc đỉnh B thành ba góc alpha bằng nhau](/public/kvant/1973-02/figures/scan-0077.jpg)
 
 $$\operatorname{tg} 2\alpha = \frac{3a}{h}, \quad 3\operatorname{tg}\alpha = \frac{3a}{h}, \quad \operatorname{tg} 2\alpha = 3\operatorname{tg}\alpha,$$
 
@@ -3070,7 +3070,7 @@ $$x = \frac{k\pi}{2}, \quad x = \frac{\pi}{8}(2k + 1) \quad (k = 0, \pm 1, \pm 2
 
 *(xem «Kvant» số 1, 1973)*
 
-![Hình 29: Lời giải xếp hình ghép hình hai con thiên nga và một con lạc đà cho mục Vườn thú của chúng tôi](public/kvant/1973-02/figures/scan-0079.jpg)
+![Hình 29: Lời giải xếp hình ghép hình hai con thiên nga và một con lạc đà cho mục Vườn thú của chúng tôi](/public/kvant/1973-02/figures/scan-0079.jpg)
 
 ### Cho mẩu tin «Thợ lặn Đề-các»
 
@@ -3096,7 +3096,7 @@ Không thể làm được áp kế. Khi độ sâu chìm của «thợ lặn» 
 
 1. Để giải, hãy dùng Hình 4. Ở đây mười ô vuông tương ứng với các ô của bàn cờ đặc biệt của chúng ta, còn các đoạn thẳng nối những ô vuông mà giữa chúng có thể thực hiện nước đi của quân mã. Ô c3 đóng vai trò như ô «trung chuyển»: sự liên thông giữa hai nhánh ô mà ta thấy trên hình, cũng như với ô a2, chỉ có thể đi qua nó.
 
-![Hình 30: Sơ đồ đồ thị 10 ô vuông biểu diễn các nước đi khả dĩ của quân mã trên bàn cờ đặc biệt](public/kvant/1973-02/figures/scan-0079.jpg)
+![Hình 30: Sơ đồ đồ thị 10 ô vuông biểu diễn các nước đi khả dĩ của quân mã trên bàn cờ đặc biệt](/public/kvant/1973-02/figures/scan-0079.jpg)
 
 2. Hãy vẽ một hình tương tự Hình 4. Từ đó sẽ suy ra ngay lời giải, tổng cộng cần 22 nước đi.
 
@@ -3248,7 +3248,7 @@ Ngày 19 tháng 2 năm 1973 đánh dấu 500 năm ngày sinh của nhà bác h�
 
 Đa số mọi người thường tin vào kinh nghiệm thực tiễn của mình. Kinh nghiệm mách bảo rằng, chẳng hạn, buổi sáng Mặt Trời mọc ở phía đông, di chuyển trên bầu trời và buổi tối lặn ở phía tây. Kinh nghiệm thực tiễn đó được phản ánh trong học thuyết về cấu tạo vũ trụ của nhà bác học Hy Lạp cổ đại Claudius Ptolemy, người khẳng định rằng Trái Đất nằm ở trung tâm vũ trụ, còn xung quanh nó chuyển động Mặt Trời, các hành tinh và các vì sao. Học thuyết Ptolemy phù hợp tốt với Kinh Thánh, nơi nói rằng khi tạo ra thế giới, Chúa tạo ra Trái Đất trước tiên. Suốt nhiều thế kỷ, các nhà khoa học hiệu chỉnh các bảng tính của Ptolemy để dự đoán các hiện tượng thiên văn khác nhau, nhưng không ai nghi ngờ bản thân hệ địa tâm của thế giới.
 
-![Hình 31: Bộ tem Ba Lan 1971 kèm cuống, tem Ba Lan 1923 và tem Cộng hòa Ả Rập Yemen dành tặng Nikolai Copernicus](public/kvant/1973-02/figures/scan-0082.jpg)
+![Hình 31: Bộ tem Ba Lan 1971 kèm cuống, tem Ba Lan 1923 và tem Cộng hòa Ả Rập Yemen dành tặng Nikolai Copernicus](/public/kvant/1973-02/figures/scan-0082.jpg)
 
 Copernicus đã bác bỏ những quan niệm sai lầm này về cấu tạo vũ trụ. Ông đi đến kết luận rằng tất cả các hành tinh đều chuyển động theo các quỹ đạo tròn quanh Mặt Trời và xác lập rằng Trái Đất quay quanh Mặt Trời trong một năm, đồng thời tự quay quanh trục của mình. Lý thuyết của Copernicus đã tạo nên một cuộc cách mạng trong thiên văn học và làm lung lay nền tảng giáo lý của nhà thờ.
 
@@ -3262,7 +3262,7 @@ Trên ảnh các bạn cũng thấy một con tem của Cộng hòa Ả Rập Ye
 
 *Nikolai Copernicus · Bìa 4*
 
-![Hình 32: Bìa 4 với chân dung Nikolai Copernicus, trích dẫn về hệ nhật tâm và hình minh họa các quỹ đạo hành tinh trên nền bầu trời sao](public/kvant/1973-02/figures/scan-0083.jpg)
+![Hình 32: Bìa 4 với chân dung Nikolai Copernicus, trích dẫn về hệ nhật tâm và hình minh họa các quỹ đạo hành tinh trên nền bầu trời sao](/public/kvant/1973-02/figures/scan-0083.jpg)
 
 «...cuối cùng, sau rất nhiều quan sát lâu dài, tôi phát hiện rằng nếu so sánh chuyển động của các thiên thể lang thang khác với chuyển động tròn của Trái Đất và tính toán các chuyển động đó theo chu kỳ quay của từng thiên thể, thì sẽ thu được chính các hiện tượng quan sát thấy ở các thiên thể ấy. Hơn nữa, thứ tự và độ lớn của các thiên thể, tất cả các thiên cầu và thậm chí bản thân bầu trời hóa ra liên kết với nhau chặt chẽ đến mức không thể dời chỗ bất kỳ bộ phận nào mà không gây ra sự hỗn loạn trong các phần còn lại và trong toàn bộ vũ trụ.»
 

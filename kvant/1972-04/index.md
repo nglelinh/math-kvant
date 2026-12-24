@@ -47,7 +47,7 @@ Nguồn lưu trữ bản gốc tiếng Nga: [Архив журнала «Ква�
 
 *Ban biên tập · Ngày Du hành Vũ trụ · Trang 2–3*
 
-![Hình 1: Ảnh chụp chân đáp của thiết bị vũ trụ trên bề mặt Mặt Trăng](public/kvant/1972-04/figures/scan-0002.jpg)
+![Hình 1: Ảnh chụp chân đáp của thiết bị vũ trụ trên bề mặt Mặt Trăng](/public/kvant/1972-04/figures/scan-0002.jpg)
 
 Năm 1972 đánh dấu tròn 15 năm kể từ ngày phóng vệ tinh nhân tạo đầu tiên của Trái Đất và 11 năm kể từ chuyến bay đầu tiên của con người vào vũ trụ. Cả hai sự kiện đó đều diễn ra trên đất nước chúng ta. Liên Xô sẽ mãi mãi lưu giữ trong ký ức nhân loại như quốc gia đầu tiên mở đường vươn ra khoảng không vũ trụ.
 
@@ -59,7 +59,7 @@ Các vệ tinh nhân tạo Xô Viết thuộc loạt «Meteor» đã cho phép x
 
 Vệ tinh mang lại sự trợ giúp vô giá trong việc nghiên cứu chế độ thủy văn và lập bản đồ những vùng khó tiếp cận, tìm kiếm khoáng sản và bảo vệ tài nguyên rừng, tạo thuận lợi cho công tác dẫn đường của tàu thủy và máy bay cũng như phòng chống sâu bệnh trong nông nghiệp.
 
-![Hình 2: Một trong những bức ảnh toàn cảnh bề mặt Mặt Trăng do Lunokhod-1 chụp với vết bánh xe in trên lớp đất đá](public/kvant/1972-04/figures/scan-0003.jpg)
+![Hình 2: Một trong những bức ảnh toàn cảnh bề mặt Mặt Trăng do Lunokhod-1 chụp với vết bánh xe in trên lớp đất đá](/public/kvant/1972-04/figures/scan-0003.jpg)
 
 Chuyến bay dài ngày của hai nhà du hành vũ trụ Xô Viết A. G. Nikolayev và V. I. Sevastyanov trên con tàu «Soyuz-9» đã khẳng định khả năng con người làm việc lâu dài và hiệu quả bên ngoài khí quyển Trái Đất. Các nhà du hành đã nhiều lần bước ra khoảng không mở; các hệ thống điều khiển trong những chuyến bay theo nhóm đã được hoàn thiện; đã thực hiện ghép nối các tàu vũ trụ; đã thử nghiệm thành công các phương pháp hàn trong vũ trụ. Vấn đề xây dựng các đài quan sát quỹ đạo — nơi những nhóm nhà khoa học luân phiên theo định kỳ sẽ tiến hành các nghiên cứu khoa học theo một chương trình rộng lớn — đã được đưa vào chương trình nghị sự. Trạm khoa học quỹ đạo có người lái đầu tiên đã được thành lập ở nước ta vào ngày 7 tháng 6 năm 1971 sau khi ghép nối thành công trạm khoa học quỹ đạo «Salyut» và tàu vũ trụ «Soyuz-11».
 
@@ -89,7 +89,7 @@ d) Hãy nhận xét rằng bài toán này có thể phát biểu như sau. Xét
 
 Để khỏi nhầm lẫn giữa các từ «hình lập phương», «khối lập phương» và «khối lập phương được chọn», ta nên phát biểu lại bài toán bằng các thuật ngữ khác. Toàn bộ khối lập phương $$n \times n \times n$$ ta sẽ gọi là «bàn cờ không gian», mỗi khối $$1 \times 1 \times 1$$ gọi là «ô», còn mỗi khối được chọn gọi là «ô có quân xe đứng». Ta sẽ coi rằng một quân xe đứng ở ô $$x$$ nào đó khống chế (chiếu) tất cả các ô nằm dọc theo ba đường thẳng song song với các cạnh của khối lập phương và đi qua tâm của ô $$x$$ (trong đó ta quy ước quân xe cũng khống chế chính ô $$x$$ đó, xem hình 1). Khi ấy câu hỏi của đề bài có thể phát biểu thành: có thể xếp ít nhất bao nhiêu quân xe trên bàn cờ $$n \times n \times n$$ để chúng khống chế toàn bộ bàn cờ (tức là tất cả các ô không trừ ô nào)?
 
-![Hình 3: Quân xe đứng ở ô 222 màu hồng khống chế mười ô trên bàn cờ 4x4x4 gồm 222, 122, 322, 422, 212, 232, 242, 221, 223 và 224](public/kvant/1972-04/figures/scan-0004.jpg)
+![Hình 3: Quân xe đứng ở ô 222 màu hồng khống chế mười ô trên bàn cờ 4x4x4 gồm 222, 122, 322, 422, 212, 232, 242, 221, 223 và 224](/public/kvant/1972-04/figures/scan-0004.jpg)
 
 *Bài tập 1.* Hãy giải bài toán tương tự cho bàn cờ «phẳng» $$n \times n$$. (Đáp số: $$n$$. Lưu ý rằng nếu trên bàn cờ $$n \times n$$ có ít hơn $$n$$ quân xe thì sẽ tồn tại một hàng và một cột không có quân xe nào.)
 
@@ -121,13 +121,13 @@ bằng cách sử dụng nhận xét sau: nếu xếp $$n_1$$ quân xe dọc the
 
 Với $$n=2$$, hiển nhiên hai quân xe là đủ để khống chế cả tám ô (hình 2), tức là $$A_2 = 2$$. Khảo sát trường hợp $$n=3$$ khó hơn một chút. Một ví dụ về cách xếp năm quân xe được thể hiện ở hình 3.
 
-![Hình 4: Hai quân xe 111 và 222 khống chế toàn bộ bàn cờ 2x2x2](public/kvant/1972-04/figures/scan-0005.jpg)
+![Hình 4: Hai quân xe 111 và 222 khống chế toàn bộ bàn cờ 2x2x2](/public/kvant/1972-04/figures/scan-0005.jpg)
 
-![Hình 5: Năm quân xe 111, 223, 232, 322 và 333 trên bàn cờ 3x3x3](public/kvant/1972-04/figures/scan-0005.jpg)
+![Hình 5: Năm quân xe 111, 223, 232, 322 và 333 trên bàn cờ 3x3x3](/public/kvant/1972-04/figures/scan-0005.jpg)
 
 Trong hình vẽ đó đã khá khó để quan sát. Khi $$n$$ tăng lên, tình hình còn tệ hơn nữa. Vì vậy cần nghĩ ra một cách thuận tiện hơn để mô tả cách xếp các quân xe. Tất nhiên có thể đơn giản liệt kê toàn bộ «tọa độ» của các quân xe như đã làm ở chú thích dưới các hình vẽ, nhưng chúng tôi sẽ đề xuất một cách ghi trực quan hơn.
 
-![Hình 6: Biểu diễn trên mặt bằng cách xếp năm quân xe ở hình 3](public/kvant/1972-04/figures/scan-0006.jpg)
+![Hình 6: Biểu diễn trên mặt bằng cách xếp năm quân xe ở hình 3](/public/kvant/1972-04/figures/scan-0006.jpg)
 
 Ta sẽ gọi *lớp* là tập hợp các ô có tâm nằm trong một mặt phẳng song song với một trong các mặt của bàn cờ, và *đường* là tập hợp các ô có tâm nằm trên cùng một đường thẳng song song với cạnh; một lớp gồm $$n^2$$ ô, một đường gồm $$n$$ ô. Ta vẽ hình chiếu của bàn cờ lên một trong các mặt, chẳng hạn mặt phẳng $$Ox_1x_2$$ (nhìn từ phía trước), và tại mỗi ô của bàn cờ $$n \times n$$ thu được ta viết số hiệu của lớp có chứa quân xe chiếu xuống ô này. Khi đó cách xếp quân xe vẽ ở hình 3 sẽ được ghi lại như hình 4 (trường hợp có nhiều hơn một quân xe nằm trên cùng một đường sẽ không xuất hiện ở đây, nên tại mỗi ô của bàn cờ $$n \times n$$ sẽ ghi không quá một số). Hãy lưu ý rằng trên hình 4, đối với mỗi ô trống, trong hàng và cột giao nhau tại ô đó đều xuất hiện đủ tất cả các số hiệu: $$1, 2$$ và $$3$$. Điều đó có nghĩa là mỗi ô của bàn cờ $$3 \times 3 \times 3$$ không bị khống chế theo hướng $$x_3$$ thì đều bị khống chế theo hướng $$x_1$$ hoặc theo hướng $$x_2$$.
 
@@ -151,9 +151,9 @@ Chỉ còn phải chứng minh rằng với số lượng quân xe ít hơn thì
 
 Giả sử $$M$$ quân xe được xếp sao cho chúng khống chế tất cả các ô của bàn cờ. Trong tất cả các lớp, ta chọn lớp có ít quân xe nhất (nếu có nhiều lớp như vậy thì chọn một lớp bất kỳ). Có thể coi rằng lớp đó nằm song song với mặt phẳng $$Ox_1x_2$$. Ký hiệu lớp này là $$S$$, và số quân xe trong đó là $$m$$. Giả sử $$m$$ quân xe này khống chế $$m_1$$ hàng theo hướng $$x_1$$ và $$m_2$$ hàng theo hướng $$x_2$$ (có thể coi rằng $$m_1 \geqslant m_2$$; dĩ nhiên $$m \geqslant m_1$$ và $$m \geqslant m_2$$). Khi đó trong lớp $$S$$, các quân xe này để lại $$(n-m_1)(n-m_2)$$ ô chưa bị khống chế, và các ô này phải bị khống chế theo hướng $$x_3$$. (Trên hình 6, lớp $$S$$ là lớp phía trước, các ô có quân xe đứng được tô màu đỏ, $$n=9, m=m_1=4, m_2=3$$.)
 
-![Hình 7: Ví dụ cách xếp tối ưu quân xe trên mặt phẳng hình chiếu khi n chẵn](public/kvant/1972-04/figures/scan-0007.jpg)
+![Hình 7: Ví dụ cách xếp tối ưu quân xe trên mặt phẳng hình chiếu khi n chẵn](/public/kvant/1972-04/figures/scan-0007.jpg)
 
-![Hình 8: Ví dụ cách xếp tối ưu quân xe trên mặt phẳng hình chiếu khi n lẻ](public/kvant/1972-04/figures/scan-0007.jpg)
+![Hình 8: Ví dụ cách xếp tối ưu quân xe trên mặt phẳng hình chiếu khi n lẻ](/public/kvant/1972-04/figures/scan-0007.jpg)
 
 Xét tất cả $$n$$ lớp «ngang» — tức là các lớp song song với mặt phẳng $$Ox_1x_3$$. Trong $$n-m_1$$ lớp trong số đó không chứa quân xe nào của lớp $$S$$, như ta đã thấy, phải có không ít hơn $$(n-m_1)(n-m_2)$$ quân xe. Trong mỗi lớp còn lại trong số $$m_1$$ lớp đó (các lớp tô màu xanh lá trên hình 6) có không ít hơn $$m$$ quân xe (theo cách chọn $$m$$). Vì vậy
 
@@ -161,9 +161,9 @@ $$M \geqslant (n-m_1)(n-m_2) + m m_1 \geqslant (n-m_1)^2 + m_1^2.$$
 
 Nhưng giá trị nhỏ nhất của vế phải khi $$m_1$$ nguyên, như dễ dàng chứng minh, đúng bằng $$\frac{n^2}{2}$$ khi $$n$$ chẵn và bằng $$\frac{n^2+1}{2}$$ khi $$n$$ lẻ (đồ thị hàm số $$f(x) = (n-x)^2 + x^2$$ được vẽ ở hình 7).
 
-![Hình 9: Lớp S mặt trước và các lớp ngang trên khối lập phương n = 9](public/kvant/1972-04/figures/scan-0007.jpg)
+![Hình 9: Lớp S mặt trước và các lớp ngang trên khối lập phương n = 9](/public/kvant/1972-04/figures/scan-0007.jpg)
 
-![Hình 10: Đồ thị hàm số f(x) = (n - x) bình phương cộng x bình phương](public/kvant/1972-04/figures/scan-0007.jpg)
+![Hình 10: Đồ thị hàm số f(x) = (n - x) bình phương cộng x bình phương](/public/kvant/1972-04/figures/scan-0007.jpg)
 
 ### Cách chứng minh thứ hai
 
@@ -233,7 +233,7 @@ từ đó suy ra $$M \leqslant n^k / k$$.
 
 *V. E. Belonuchkin, S. M. Kozel · Vật lý · Trang 10–18*
 
-![Hình 11: Đài thiên văn với mái vòm mở để lộ kính thiên văn lớn bên trong](public/kvant/1972-04/figures/scan-0010.jpg)
+![Hình 11: Đài thiên văn với mái vòm mở để lộ kính thiên văn lớn bên trong](/public/kvant/1972-04/figures/scan-0010.jpg)
 
 Kính thiên văn xứng đáng được xem là một trong những phát minh vĩ đại nhất mọi thời đại. Kể từ khi dụng cụ thô sơ đầu tiên mở ra cho Galilei thấy các vệ tinh của Sao Mộc, hàng thế kỷ đã trôi qua mang theo những tiến bộ khổng lồ trong mọi lĩnh vực khoa học. Ý nghĩa của kính thiên văn như một công cụ nhận thức thế giới không hề thay đổi. Nó mở ra cho chúng ta những khoảng không bao la của Vũ trụ vốn không thể quan sát bằng mắt thường.
 
@@ -251,7 +251,7 @@ Cùng với mắt người, kính thiên văn tạo thành một hệ thống th
 
 Có nhiều loại kính thiên văn khác nhau. Tùy thuộc vào hệ quang học nào được dùng làm vật kính và thị kính, người ta phân biệt một số kiểu kính thiên văn. Vật kính của kính thiên văn có thể là một thấu kính (hoặc hệ thấu kính) (hình 1, *a, b*). Những kính thiên văn như vậy gọi là kính khúc xạ. Nếu dùng hệ gương làm vật kính (chẳng hạn như ở hình 1, *c*), người ta gọi là kính phản xạ.
 
-![Hình 12: a) Kính thiên văn Kepler; b) Kính thiên văn Galilei; c) Kính thiên văn phản xạ hệ Cassegrain có vật kính gồm một gương lõm và một gương lồi](public/kvant/1972-04/figures/scan-0011.jpg)
+![Hình 12: a) Kính thiên văn Kepler; b) Kính thiên văn Galilei; c) Kính thiên văn phản xạ hệ Cassegrain có vật kính gồm một gương lõm và một gương lồi](/public/kvant/1972-04/figures/scan-0011.jpg)
 
 Ở đây chúng ta sẽ không bàn về ưu và nhược điểm của các hệ quang học khác nhau. Để trả lời các câu hỏi đặt ra, chỉ cần xét một sơ đồ quang học, chẳng hạn kính thiên văn đơn giản nhất là ống ngắm Kepler (hình 1, *a*).
 
@@ -259,7 +259,7 @@ Vật kính của ống ngắm Kepler là một thấu kính hội tụ tiêu c�
 
 Giả sử ta dùng ống ngắm Kepler để quan sát bề mặt Mặt Trăng. Hình ảnh ta nhìn thấy khác gì so với khi nhìn bằng mắt thường? Trước hết, tất nhiên là ở kích thước. Nếu hai điểm nào đó trên bề mặt Mặt Trăng được mắt thường nhìn dưới góc $$\alpha$$, thì khi quan sát qua kính thiên văn mắt thấy ảnh của chúng dưới một góc khác, lớn hơn là $$\beta$$ (hình 2) (\*). Độ phóng đại góc do kính thiên văn tạo ra được đặc trưng bởi tỷ số $$\gamma = \frac{\beta}{\alpha}$$. Khoảng cách giữa ảnh của hai điểm đang xét trên bề mặt Mặt Trăng trên võng mạc mắt trong trường hợp đầu là $$l' = \alpha f$$, còn trong trường hợp sau là $$l'_1 = \beta f$$ ($$f$$ là tiêu cự của thủy tinh thể); nó tăng lên $$\gamma = \frac{l'_1}{l'} = \frac{\beta}{\alpha}$$ lần.
 
-![Hình 13: Góc trông vật khi quan sát bằng mắt thường và khi quan sát qua kính thiên văn Kepler](public/kvant/1972-04/figures/scan-0012.jpg)
+![Hình 13: Góc trông vật khi quan sát bằng mắt thường và khi quan sát qua kính thiên văn Kepler](/public/kvant/1972-04/figures/scan-0012.jpg)
 
 Do đó, độ phóng đại góc của kính thiên văn cũng chính là thước đo độ phóng đại kích thước dài của ảnh trên võng mạc mắt. Nếu kích thước dài của ảnh trên võng mạc tăng $$\gamma$$ lần thì diện tích của ảnh tăng $$\gamma^2 = \frac{\beta^2}{\alpha^2}$$ lần.
 
@@ -277,7 +277,7 @@ $$\gamma = \frac{\beta}{\alpha} = \frac{f_1}{f_2},$$
 
 tức là độ phóng đại của kính thiên văn có giá trị số bằng tỷ số độ dài tiêu cự của vật kính và thị kính.
 
-![Hình 14: Đường đi của chùm tia song song qua vật kính và thị kính trong ống ngắm Kepler](public/kvant/1972-04/figures/scan-0013.jpg)
+![Hình 14: Đường đi của chùm tia song song qua vật kính và thị kính trong ống ngắm Kepler](/public/kvant/1972-04/figures/scan-0013.jpg)
 
 Bây giờ ta đã biết cách chế tạo một kính thiên văn có độ phóng đại lớn: cần dùng vật kính tiêu cự dài và thị kính tiêu cự ngắn. Nhưng không được quên rằng kính thiên văn và mắt người quan sát tạo thành một hệ quang học thống nhất. Vì vậy, khi lựa chọn các thông số tối ưu cho vật kính và thị kính, cần tính đến cả các thông số của mắt với tư cách một dụng cụ quang học. Hãy phân tích điều này kỹ hơn. Chẳng hạn, hãy xét vấn đề độ sáng của ảnh bề mặt Mặt Trăng khi quan sát qua kính thiên văn.
 
@@ -307,7 +307,7 @@ $$E' \sim d_{\text{зр}}^2.$$
 
 Độ rọi ảnh của một vật có kích thước trải rộng trên võng mạc khi nhìn bằng mắt thường là $$E_0$$ rõ ràng tỷ lệ thuận với $$d_{\text{зр}}^2$$. Như vậy, với điều kiện $$d > d_{\text{зр}}$$, độ rọi ảnh trên võng mạc mắt giống hệt như khi nhìn bằng mắt thường. Khi $$d < d_{\text{зр}}$$, độ rọi ảnh trên võng mạc khi nhìn qua kính thiên văn nhỏ hơn $$E_0$$.
 
-![Hình 15: Chùm tia trong kính thiên văn khi đường kính chùm ló lớn hơn đường kính con ngươi nên phần rìa vật kính không làm việc](public/kvant/1972-04/figures/scan-0014.jpg)
+![Hình 15: Chùm tia trong kính thiên văn khi đường kính chùm ló lớn hơn đường kính con ngươi nên phần rìa vật kính không làm việc](/public/kvant/1972-04/figures/scan-0014.jpg)
 
 Vậy nên chọn độ phóng đại bao nhiêu cho kính thiên văn là hợp lý? Câu trả lời quy về việc chọn thị kính đúng cho một vật kính đã cho.
 
@@ -323,7 +323,7 @@ Khi chọn độ phóng đại, các nhà thiên văn tính đến việc đư�
 
 Bây giờ ta phát biểu câu hỏi cuối cùng và rất quan trọng. Ta đã thấy rằng khi $$d < d_{\text{зр}}$$ (tức $$\gamma > \gamma_{\text{норм}}$$) có sự suy giảm độ sáng của ảnh. Nhưng giả sử ta đang quan sát qua kính thiên văn một vật rất sáng và việc giảm độ sáng khi $$d < d_{\text{зр}}$$ không đáng kể (chẳng hạn, khi quan sát bề mặt Mặt Trời, dù sao người ta cũng phải làm suy yếu ánh sáng Mặt Trời đi nhiều lần để không hại mắt). Nếu chọn độ phóng đại $$\gamma > \gamma_{\text{норм}}$$, ta sẽ nhận được ảnh lớn hơn trên võng mạc. Liệu khi đó ta có nhìn thấy thêm chi tiết mới nào của vật không?
 
-![Hình 16: Nhiễu xạ sóng qua lỗ nhỏ với góc phân kỳ chùm tia nhiễu xạ gần bằng 2 lambda chia D](public/kvant/1972-04/figures/scan-0014.jpg)
+![Hình 16: Nhiễu xạ sóng qua lỗ nhỏ với góc phân kỳ chùm tia nhiễu xạ gần bằng 2 lambda chia D](/public/kvant/1972-04/figures/scan-0014.jpg)
 
 Về bản chất, đây là câu hỏi về chất lượng ảnh, và có thể phát biểu khác đi: liệu ảnh có hoàn toàn đồng dạng với bản thân vật hay không? Rõ ràng nếu hệ quang học gây ra quang sai thì sự đồng dạng đó không tồn tại. Nhưng hãy giả sử hệ quang học là lý tưởng và việc quan sát diễn ra trong bầu khí quyển hoàn toàn yên tĩnh. Hóa ra ngay cả trong trường hợp này ảnh cũng không hoàn toàn đồng dạng với vật quan sát. Tồn tại những sự biến dạng do một nguyên nhân về nguyên tắc không thể loại trừ được — đó là hiện tượng nhiễu xạ của sóng ánh sáng.
 
@@ -333,7 +333,7 @@ Như vậy, do nhiễu xạ, sóng lấn vào vùng bóng hình học. Có thể
 
 Nhiễu xạ dẫn đến việc các chùm tia phía sau thấu kính không hội tụ tại một điểm (tiêu điểm) như trong quang hình học, mà tạo thành một vùng sáng (xem hình 6; tỷ lệ của hình nhiễu xạ được phóng to rất nhiều). Chỉ còn bước cuối cùng là bỏ màn chắn có lỗ đi. Khi đó vai trò của màn chắn ấy chính là vành đỡ thấu kính, và trong công thức xác định kích thước vết sáng trung tâm nêu trên, $$D$$ phải được hiểu là đường kính của chính thấu kính.
 
-![Hình 17: Nhiễu xạ tại tiêu diện của thấu kính hội tụ](public/kvant/1972-04/figures/scan-0015.jpg)
+![Hình 17: Nhiễu xạ tại tiêu diện của thấu kính hội tụ](/public/kvant/1972-04/figures/scan-0015.jpg)
 
 Ta đi đến một kết luận hết sức quan trọng: ảnh của một điểm sáng do vật kính tạo ra không phải là một điểm, mà là một vết nhiễu xạ. Chính sự tồn tại của nhiễu xạ đặt ra giới hạn cho khả năng phân biệt các chi tiết của vật ở xa nhờ kính thiên văn.
 
@@ -341,7 +341,7 @@ Chẳng hạn, giả sử ta quan sát qua kính thiên văn hai ngôi sao có g
 
 $$\psi_{\min} \approx \frac{\lambda}{D}.$$
 
-![Hình 18: Ảnh nhiễu xạ trong tiêu diện vật kính khi quan sát hai ngôi sao gần nhau: a) phân giải tốt; b) độ phân giải gần tới giới hạn](public/kvant/1972-04/figures/scan-0016.jpg)
+![Hình 18: Ảnh nhiễu xạ trong tiêu diện vật kính khi quan sát hai ngôi sao gần nhau: a) phân giải tốt; b) độ phân giải gần tới giới hạn](/public/kvant/1972-04/figures/scan-0016.jpg)
 
 Hai ngôi sao hoặc hai điểm của một vật trải rộng (chẳng hạn Mặt Trăng) nằm cách nhau một góc nhỏ hơn $$\psi_{\min}$$ sẽ không thể phân giải được. Chính vì thế ảnh của các ngôi sao không thể phân biệt được với ảnh của các vật điểm.
 
@@ -391,7 +391,7 @@ Chúng ta thường nghĩ về kính thiên văn như sự kết hợp của cá
 
 Giảng viên một trường cao đẳng Mỹ là Hooper đang ở nhà xem tivi cảnh các nhà du hành vũ trụ đổ bộ lên Mặt Trăng. Đột nhiên ông nhận thấy từ một khoang của con tàu có một vật nặng nào đó treo lủng lẳng trên thứ gì giống như dây cáp đang đung đưa. Một ý tưởng đơn giản nhưng tuyệt đẹp lóe lên trong đầu ông. Nhìn đồng hồ, ông xác định được chu kỳ dao động mà mình đang theo dõi là khoảng $$5\text{ giây}$$.
 
-![Hình 19: Minh họa giảng viên Hooper nhìn đồng hồ theo dõi con lắc trên Mặt Trăng qua màn hình tivi](public/kvant/1972-04/figures/scan-0018.jpg)
+![Hình 19: Minh họa giảng viên Hooper nhìn đồng hồ theo dõi con lắc trên Mặt Trăng qua màn hình tivi](/public/kvant/1972-04/figures/scan-0018.jpg)
 
 Chiều dài dây treo có thể ước lượng bằng cách so sánh với chiều cao của nhà du hành đứng bên cạnh; nó hóa ra xấp xỉ $$1\text{ m}$$. Từ đó, áp dụng công thức con lắc đơn
 
@@ -436,9 +436,9 @@ Giả sử lấy một điểm $$M$$ bất kỳ trên mặt phẳng. Qua $$M$$ t
 
 Ngược lại, với mỗi cặp hai số $$x, y$$ ta có thể đặt tương ứng một điểm nào đó của mặt phẳng có tọa độ là $$x$$ và $$y$$.
 
-![Hình 20: Hệ tọa độ xiên với góc phi giữa hai trục Ox và Oy](public/kvant/1972-04/figures/scan-0019.jpg)
+![Hình 20: Hệ tọa độ xiên với góc phi giữa hai trục Ox và Oy](/public/kvant/1972-04/figures/scan-0019.jpg)
 
-![Hình 21: Lưới gồm các hình thoi cạnh 1 và góc phi](public/kvant/1972-04/figures/scan-0020.jpg)
+![Hình 21: Lưới gồm các hình thoi cạnh 1 và góc phi](/public/kvant/1972-04/figures/scan-0020.jpg)
 
 Như vậy ta đã thiết lập một tương ứng một–một giữa các điểm trên mặt phẳng và các cặp số.
 
@@ -448,9 +448,9 @@ Bây giờ ta tìm công thức tính khoảng cách giữa hai điểm $$A(x_1,
 
 $$AB^2 = (x_1 - x_2)^2 + 2\cos\varphi (x_1 - x_2)(y_1 - y_2) + (y_1 - y_2)^2.$$
 
-![Hình 22: Tính bình phương khoảng cách AB trong hệ tọa độ xiên bằng định lý côsin](public/kvant/1972-04/figures/scan-0020.jpg)
+![Hình 22: Tính bình phương khoảng cách AB trong hệ tọa độ xiên bằng định lý côsin](/public/kvant/1972-04/figures/scan-0020.jpg)
 
-![Hình 23: Lưới các tam giác cân nhọn thu được bằng cách kẻ đường chéo ngắn của các hình thoi và đánh dấu tâm đường tròn ngoại tiếp](public/kvant/1972-04/figures/scan-0020.jpg)
+![Hình 23: Lưới các tam giác cân nhọn thu được bằng cách kẻ đường chéo ngắn của các hình thoi và đánh dấu tâm đường tròn ngoại tiếp](/public/kvant/1972-04/figures/scan-0020.jpg)
 
 Bây giờ ta đặt $$\cos\varphi = \frac{a}{2}$$ (tất nhiên với điều kiện $$0 < a < 2$$ (\*)) và quay trở lại bài toán ban đầu. Đề bài của nó có thể tóm gọn như sau.
 
@@ -472,9 +472,9 @@ c) Tìm giá trị lớn nhất của hàm số $$\bar{f}_a(x, y)$$.
 
 Trong tất cả các hình thoi của lưới, ta kẻ các đường chéo ngắn hơn. Kết quả là ta thu được một lưới có cùng các nút nhưng gồm các tam giác cân nhọn bằng nhau (xem hình 4).
 
-![Hình 24: Lưới các hình lục giác màu đỏ tạo bởi việc nối tâm đường tròn ngoại tiếp của các tam giác có chung cạnh](public/kvant/1972-04/figures/scan-0021.jpg)
+![Hình 24: Lưới các hình lục giác màu đỏ tạo bởi việc nối tâm đường tròn ngoại tiếp của các tam giác có chung cạnh](/public/kvant/1972-04/figures/scan-0021.jpg)
 
-![Hình 25: Miền Dirichlet hình lục giác với tâm là nút O](public/kvant/1972-04/figures/scan-0021.jpg)
+![Hình 25: Miền Dirichlet hình lục giác với tâm là nút O](/public/kvant/1972-04/figures/scan-0021.jpg)
 
 Bên trong mỗi tam giác, ta chấm màu đỏ tâm đường tròn ngoại tiếp của nó. Sau đó nối các tâm của những tam giác có chung một cạnh bằng các đoạn thẳng màu đỏ (xem hình 5).
 
@@ -516,7 +516,7 @@ trong đó $$m$$ và $$n$$ là các số nguyên tùy ý.
 
 Khi $$a = 0$$ và $$a = 2$$ bài toán trở nên đơn giản hơn nhiều.
 
-![Hình 26: Lưới miền Dirichlet gồm các hình vuông trong trường hợp a = 0 và hệ tọa độ vuông góc](public/kvant/1972-04/figures/scan-0022.jpg)
+![Hình 26: Lưới miền Dirichlet gồm các hình vuông trong trường hợp a = 0 và hệ tọa độ vuông góc](/public/kvant/1972-04/figures/scan-0022.jpg)
 
 Thật vậy, $$f_0(x, y) = x^2 + y^2$$. Mọi lập luận của ta vẫn giữ nguyên (có thể coi $$\varphi = \frac{\pi}{2}$$ và hệ tọa độ $$Oxy$$ trở thành vuông góc, xem hình 7), chỉ khác là thay vì các hình lục giác ta thu được các hình vuông và đánh giá $$\bar{f}_0(x, y) \leqslant \frac{1}{2}$$. Trường hợp $$a = 2$$, khi $$f_2(x, y) = (x+y)^2$$, cần xét riêng: ở đây $$\bar{f}_2(x, y)$$ bằng bình phương hiệu giữa số $$x+y$$ và số nguyên gần nó nhất, nên giá trị lớn nhất của $$\bar{f}_2(x, y)$$ bằng $$\frac{1}{4}$$.
 
@@ -566,7 +566,7 @@ Dịp năm mới, O. Anderson gửi tặng người quen một tấm bưu thiế
 
 *(\*) Ghi chú nhỏ này được lấy từ tạp chí «Priroda» № 12, 1971, đăng lại có chỉnh sửa đôi chút.*
 
-![Hình 27: Bưu thiếp năm mới hài hước của giáo sư O. Anderson với dòng thơ tiếng Anh và hình nhà du hành vũ trụ cùng chú chuột bên tảng pho mát Mặt Trăng](public/kvant/1972-04/figures/scan-0024.jpg)
+![Hình 27: Bưu thiếp năm mới hài hước của giáo sư O. Anderson với dòng thơ tiếng Anh và hình nhà du hành vũ trụ cùng chú chuột bên tảng pho mát Mặt Trăng](/public/kvant/1972-04/figures/scan-0024.jpg)
 
 Dưới đây, giáo sư O. Anderson đưa ra bảng vận tốc truyền âm $$v_{\text{зв}}$$ ($$\text{km/giây}$$) trong các mẫu đã nghiên cứu:
 
@@ -615,9 +615,9 @@ Về mặt hình học, ta có thể hình dung như sau. Ở lần tung đầu 
 
 Hôm qua ta đã làm thế này: chia đôi đoạn $$(0, 1)$$, một nửa — đoạn $$(0, 1/2)$$ — giao cho mình, nửa kia — đoạn $$(1/2, 1)$$ — giao cho Borya. Rồi ta tìm xem số $$A$$ rơi vào phần của ai. Để làm điều đó ta xác định số $$A$$ với độ chính xác cần thiết (chỉ cần đúng một lần tung đồng xu vì ta chỉ quan tâm chữ số $$a_1$$). Nếu $$a_1 = 0$$ thì mình lấy đồng xu, nếu $$a_1 = 1$$ thì Borya lấy.
 
-![Hình 28: Chia đoạn 0 đến 1 thành hai phần bằng nhau cho Alyosha và Borya](public/kvant/1972-04/figures/scan-0026.jpg)
+![Hình 28: Chia đoạn 0 đến 1 thành hai phần bằng nhau cho Alyosha và Borya](/public/kvant/1972-04/figures/scan-0026.jpg)
 
-![Hình 29: Chia đoạn 0 đến 1 thành ba phần bằng nhau cho Alyosha, Borya và Vitya](public/kvant/1972-04/figures/scan-0026.jpg)
+![Hình 29: Chia đoạn 0 đến 1 thành ba phần bằng nhau cho Alyosha, Borya và Vitya](/public/kvant/1972-04/figures/scan-0026.jpg)
 
 Còn hôm nay ta có thể chia đoạn thành ba phần bằng nhau: $$(0, 1/3)$$ — cho mình, $$(1/3, 2/3)$$ — cho Borya, $$(2/3, 1)$$ — cho Vitya — rồi bằng cách tung đồng xu, ta xác định số $$A$$ với độ chính xác đủ dùng, và do đó xác định được chủ nhân của đồng xu.»
 
@@ -627,7 +627,7 @@ Cuộc tranh cãi còn tiếp diễn, nhưng lúc ấy Vitya lên tiếng. Cậu
 
 Alyosha và Borya đồng ý ngay. Borya tung đồng xu, trúng cách của Vitya, và sau hai lần tung nữa đồng xu thuộc về Vitya. Ba cậu bé ra về, vừa đi vừa bàn luận ưu và nhược điểm của những cách đã đề xuất, đồng thời cố ước lượng xem theo cách của Alyosha thực sự có thể phải tung bao nhiêu lần.
 
-![Hình 30: Đồng xu đang nảy gần mốc 1/3 trong lúc ba bạn cúi xuống nhìn](public/kvant/1972-04/figures/scan-0026.jpg)
+![Hình 30: Đồng xu đang nảy gần mốc 1/3 trong lúc ba bạn cúi xuống nhìn](/public/kvant/1972-04/figures/scan-0026.jpg)
 
 Các bạn cũng hãy thử giải một vài bài toán, giả sử rằng ba cậu bé đã tìm được một đồng xu tốt, khi tung trung bình một nửa số lần ra mặt huy hiệu và một nửa số lần ra mặt số.
 
@@ -667,13 +667,13 @@ Cách nào hợp lý hơn? Trả lời câu hỏi đó là các bạn đã giả
 
 Có một bảng ô vuông hình chữ nhật kích thước $$m \times n$$ và các quân tốt: $$m$$ quân trắng và $$m$$ quân đen. Ở vị trí ban đầu, các quân tốt được đặt trên bảng sao cho trong mỗi cột dọc có đúng một quân trắng và một quân đen, trong đó quân trắng phải nằm cao hơn quân đen (hình 1).
 
-![Hình 31: Vị trí ban đầu trên bảng m nhân n với mỗi cột có một quân trắng ở trên một quân đen](public/kvant/1972-04/figures/scan-0027.jpg)
+![Hình 31: Vị trí ban đầu trên bảng m nhân n với mỗi cột có một quân trắng ở trên một quân đen](/public/kvant/1972-04/figures/scan-0027.jpg)
 
 Hai người cùng chơi. Mỗi nước đi, được phép di chuyển một quân bất kỳ (của mình) theo cột dọc tiến lên hoặc lùi xuống một số ô bất kỳ (khác không). Không được nhảy qua quân của đối phương hoặc chiếm ô mà quân đối phương đang đứng. Ai dồn được đối thủ vào thế không thể thực hiện nước đi tiếp theo sẽ thắng. (Trên hình 2 thể hiện thế thua của quân đen.) Và cuối cùng là quy tắc cuối: quân trắng đi trước.
 
 Hãy xác định với những vị trí ban đầu nào thì quân trắng thắng bất kể chiến thuật của quân đen, và với những vị trí nào thì quân đen thắng.
 
-![Hình 32: Thế thua của quân đen khi toàn bộ các quân đen bị quân trắng ép sát xuống hàng cuối cùng](public/kvant/1972-04/figures/scan-0027.jpg)
+![Hình 32: Thế thua của quân đen khi toàn bộ các quân đen bị quân trắng ép sát xuống hàng cuối cùng](/public/kvant/1972-04/figures/scan-0027.jpg)
 
 *(Xem tiếp ở trang 41)*
 
@@ -719,13 +719,13 @@ $$\beta = 2\pi \frac{\sqrt{6}}{3} = \frac{2\pi\sqrt{6}}{3} \approx 120^\circ \cd
 
 *(\*) Xem bài viết của A. P. Savin «Cực đại, cực tiểu và định lý về các số trung bình», «Kvant» № 11, 1970.*
 
-![Hình 33: Thiết diện dọc trục của hình nón với chiều cao H, đường sinh L, bán kính đáy R và nửa góc ở đỉnh alpha chia 2](public/kvant/1972-04/figures/scan-0028.jpg)
+![Hình 33: Thiết diện dọc trục của hình nón với chiều cao H, đường sinh L, bán kính đáy R và nửa góc ở đỉnh alpha chia 2](/public/kvant/1972-04/figures/scan-0028.jpg)
 
-![Hình 34: Hình quạt trải phẳng mặt xung quanh của hình nón có bán kính L, cung 2 pi R và góc ở tâm beta](public/kvant/1972-04/figures/scan-0028.jpg)
+![Hình 34: Hình quạt trải phẳng mặt xung quanh của hình nón có bán kính L, cung 2 pi R và góc ở tâm beta](/public/kvant/1972-04/figures/scan-0028.jpg)
 
-![Hình 35: Bóng đèn điện di động trên đường thẳng đứng OB chiếu sáng điểm A trên mặt phẳng ngang OA](public/kvant/1972-04/figures/scan-0028.jpg)
+![Hình 35: Bóng đèn điện di động trên đường thẳng đứng OB chiếu sáng điểm A trên mặt phẳng ngang OA](/public/kvant/1972-04/figures/scan-0028.jpg)
 
-![Hình 36: Tứ diện đều SABC với nguyên tử cacbon ở tâm O và bốn liên kết hóa trị hướng về bốn đỉnh](public/kvant/1972-04/figures/scan-0029.jpg)
+![Hình 36: Tứ diện đều SABC với nguyên tử cacbon ở tâm O và bốn liên kết hóa trị hướng về bốn đỉnh](/public/kvant/1972-04/figures/scan-0029.jpg)
 
 Ta tính thể tích lớn nhất của hình nón. Để làm điều đó, thay giá trị $$\sin\frac{\alpha}{2}$$ tìm được ở (4) vào (2):
 
@@ -783,9 +783,9 @@ Trên bìa tạp chí vẽ một hình vuông được tô màu kỳ lạ. Nếu
 
 Trước khi bắt tay vào chứng minh khẳng định này, ta hãy xét kỹ hơn cách dựng mặt xuyến từ hình vuông.
 
-![Hình 37: a) Dán hình vuông thành hình trụ; b) Dán hai đáy của hình trụ lại thành mặt xuyến](public/kvant/1972-04/figures/scan-0030.jpg)
+![Hình 37: a) Dán hình vuông thành hình trụ; b) Dán hai đáy của hình trụ lại thành mặt xuyến](/public/kvant/1972-04/figures/scan-0030.jpg)
 
-![Hình 38: Biến dạng liên tục mặt xuyến hình bánh vòng thành chiếc cốc uống nước có quai](public/kvant/1972-04/figures/scan-0030.jpg)
+![Hình 38: Biến dạng liên tục mặt xuyến hình bánh vòng thành chiếc cốc uống nước có quai](/public/kvant/1972-04/figures/scan-0030.jpg)
 
 Bước đầu tiên — dán thành hình trụ — không gây thắc mắc gì, nhưng bước tiếp theo — dán hai đáy hình trụ — đã không còn hiển nhiên nữa. Bởi vì nếu hình vuông làm bằng giấy chẳng hạn, thì làm sao từ hình trụ giấy có thể tạo thành chiếc bánh vòng thanh thoát như trên hình? Nỗ lực dán hình trụ của bạn sẽ chỉ dẫn đến một hình góc cạnh có các nếp gấp giống như hộp xếp của đàn accordion hay chân váy xếp ly. Còn nếu hình vuông làm bằng cao su thì sau khi dán xong ta có thể thu được một chiếc săm xe ô tô khá đẹp. Bơm hơi vào, ta sẽ có một mặt xuyến.
 
@@ -823,7 +823,7 @@ Ta chứng minh định lý Euler trong trường hợp tổng quát.
 
 *(\*) $$\chi$$ là chữ cái Hy Lạp «chi».*
 
-![Hình 39: Hình tam giác và hình vuông đồng phôi với hình tròn, còn hình vành khăn thì không đồng phôi với hình tròn](public/kvant/1972-04/figures/scan-0031.jpg)
+![Hình 39: Hình tam giác và hình vuông đồng phôi với hình tròn, còn hình vành khăn thì không đồng phôi với hình tròn](/public/kvant/1972-04/figures/scan-0031.jpg)
 
 Hãy hình dung rằng bản đồ của chúng ta là sơ đồ các thửa ruộng lúa, trong đó biên giới các nước là các con đê ngăn cách thửa này với thửa kia.
 
@@ -851,7 +851,7 @@ Cuối cùng, ta quay lại bài toán nêu ở đầu bài: «Liệu có tồn 
 
 Ta sẽ chứng minh rằng chỉ cần xét những bản đồ mà tại mỗi đỉnh có đúng ba nước gặp nhau.
 
-![Hình 40: Tách một đỉnh có nhiều hơn ba nước gặp nhau thành các đỉnh chỉ có ba nước gặp nhau](public/kvant/1972-04/figures/scan-0032.jpg)
+![Hình 40: Tách một đỉnh có nhiều hơn ba nước gặp nhau thành các đỉnh chỉ có ba nước gặp nhau](/public/kvant/1972-04/figures/scan-0032.jpg)
 
 Thật vậy, giả sử tại một đỉnh nào đó của bản đồ cần tìm có nhiều hơn ba nước gặp nhau (xem hình 4). Không khó để biến đổi bản đồ sao cho tại mọi đỉnh đều có đúng ba nước gặp nhau; khi đó số nước giữ nguyên không đổi còn số đỉnh tăng lên. Cách biến đổi này thấy rất rõ trên hình vẽ. Đồng thời những nước vốn có biên giới chung (chứ không chỉ chung đỉnh) thì sau khi biến đổi vẫn có biên giới chung.
 
@@ -885,9 +885,9 @@ Tồn tại những bản đồ trên mặt xuyến đòi hỏi phải có bảy
 
 Tồn tại những bản đồ trên mặt «krendel» đòi hỏi phải có tám màu khác nhau để tô đúng.
 
-![Hình 41: Hình trải phẳng của tứ diện được tô đúng bằng bốn màu](public/kvant/1972-04/figures/scan-0033.jpg)
+![Hình 41: Hình trải phẳng của tứ diện được tô đúng bằng bốn màu](/public/kvant/1972-04/figures/scan-0033.jpg)
 
-![Hình 42: Mặt krendel là mặt xuyến hai lỗ](public/kvant/1972-04/figures/scan-0033.jpg)
+![Hình 42: Mặt krendel là mặt xuyến hai lỗ](/public/kvant/1972-04/figures/scan-0033.jpg)
 
 Điều thú vị là để tô đúng bất kỳ bản đồ nào trên mặt xuyến thì bảy màu là đủ. Còn trên mặt «krendel» thì tám màu là đủ để tô đúng bất kỳ bản đồ nào.
 
@@ -908,7 +908,7 @@ Cho đến nay người ta chưa tìm thấy bất kỳ bản đồ nào mà b�
 
 *A. A. Presman · Toán học · Trang 34–35*
 
-![Hình 43: Ảnh minh họa dựng hình bằng compa và thước kẻ](public/kvant/1972-04/figures/scan-0034.jpg)
+![Hình 43: Ảnh minh họa dựng hình bằng compa và thước kẻ](/public/kvant/1972-04/figures/scan-0034.jpg)
 
 Cách giải phương trình bậc hai bằng đồ thị nhờ parabol khá bất tiện. Nếu vẽ parabol theo từng điểm thì mất nhiều thời gian, mà độ chính xác của kết quả thu được lại không cao.
 
@@ -936,11 +936,11 @@ Từ đây rút ra cách tìm nghiệm của phương trình bậc hai $$ax^2 + 
 
 *Hãy dựng hai điểm $$S\left(-\frac{b}{2a}, \frac{c+a}{2a}\right)$$ (tâm đường tròn) và $$A(0, 1)$$. Sau đó vẽ đường tròn bán kính $$SA$$. Hoành độ các giao điểm của đường tròn với trục $$Ox$$ chính là các nghiệm của phương trình bậc hai ban đầu.*
 
-![Hình 44: Đường tròn tâm S đi qua A(0, 1) cắt trục Ox tại hai điểm B(x1, 0) và C(x2, 0)](public/kvant/1972-04/figures/scan-0034.jpg)
+![Hình 44: Đường tròn tâm S đi qua A(0, 1) cắt trục Ox tại hai điểm B(x1, 0) và C(x2, 0)](/public/kvant/1972-04/figures/scan-0034.jpg)
 
-![Hình 45: Trường hợp bán kính đường tròn bằng tung độ tâm nên đường tròn tiếp xúc với trục Ox tại B(x1, 0)](public/kvant/1972-04/figures/scan-0035.jpg)
+![Hình 45: Trường hợp bán kính đường tròn bằng tung độ tâm nên đường tròn tiếp xúc với trục Ox tại B(x1, 0)](/public/kvant/1972-04/figures/scan-0035.jpg)
 
-![Hình 46: Trường hợp bán kính đường tròn nhỏ hơn tung độ tâm nên không cắt trục Ox; đoạn tiếp tuyến BC biểu diễn phần ảo của nghiệm phức](public/kvant/1972-04/figures/scan-0035.jpg)
+![Hình 46: Trường hợp bán kính đường tròn nhỏ hơn tung độ tâm nên không cắt trục Ox; đoạn tiếp tuyến BC biểu diễn phần ảo của nghiệm phức](/public/kvant/1972-04/figures/scan-0035.jpg)
 
 Chứng minh chi tiết tính đúng đắn của cách làm trên được dành lại cho độc giả. Ta lưu ý ba trường hợp cần xét, đồng thời chỉ ra cách tìm bằng đồ thị các nghiệm *phức* (!) của phương trình ban đầu.
 
@@ -988,11 +988,11 @@ $$\lvert a \rvert = \lvert x + iy \rvert = \sqrt{x^2 + y^2} = OA. \qquad (1)$$
 
 $$\lvert a_1 + a_2 \rvert \leqslant \lvert a_1 \rvert + \lvert a_2 \rvert. \qquad (2)$$
 
-![Hình 47: Điểm A(x, y) biểu diễn số phức a = x + iy với khoảng cách OA bằng môđun của a](public/kvant/1972-04/figures/scan-0036.jpg)
+![Hình 47: Điểm A(x, y) biểu diễn số phức a = x + iy với khoảng cách OA bằng môđun của a](/public/kvant/1972-04/figures/scan-0036.jpg)
 
-![Hình 48: Cách dựng điểm biểu diễn tổng hai số phức theo quy tắc hình bình hành và khi thẳng hàng](public/kvant/1972-04/figures/scan-0036.jpg)
+![Hình 48: Cách dựng điểm biểu diễn tổng hai số phức theo quy tắc hình bình hành và khi thẳng hàng](/public/kvant/1972-04/figures/scan-0036.jpg)
 
-![Hình 49: Cách dựng điểm biểu diễn hiệu hai số phức từ hai điểm A1 và A2](public/kvant/1972-04/figures/scan-0036.jpg)
+![Hình 49: Cách dựng điểm biểu diễn hiệu hai số phức từ hai điểm A1 và A2](/public/kvant/1972-04/figures/scan-0036.jpg)
 
 Dấu bằng trong (2) có nghĩa là ba điểm $$O, A_1$$ và $$A_2$$ nằm trên cùng một đường thẳng, đồng thời điểm $$O$$ không thuộc đoạn thẳng $$A_1 A_2$$.
 
@@ -1012,11 +1012,11 @@ Nếu các điểm $$O, A_1$$ và $$A_2$$ cùng thuộc một đường thẳng 
 
 Như vậy, *môđun của hiệu hai số phức không lớn hơn tổng môđun của chúng và không nhỏ hơn hiệu môđun của chúng.*
 
-![Hình 50: Bất đẳng thức môđun cho tổng ba số phức a + b + c](public/kvant/1972-04/figures/scan-0037.jpg)
+![Hình 50: Bất đẳng thức môđun cho tổng ba số phức a + b + c](/public/kvant/1972-04/figures/scan-0037.jpg)
 
-![Hình 51: Hai điểm A(x, y) và A1(-x, -y) biểu diễn hai số phức đối nhau đối xứng qua gốc O](public/kvant/1972-04/figures/scan-0037.jpg)
+![Hình 51: Hai điểm A(x, y) và A1(-x, -y) biểu diễn hai số phức đối nhau đối xứng qua gốc O](/public/kvant/1972-04/figures/scan-0037.jpg)
 
-![Hình 52: Minh họa bất đẳng thức 2 OM nhân AB nhỏ hơn hoặc bằng OA bình phương cộng OB bình phương](public/kvant/1972-04/figures/scan-0037.jpg)
+![Hình 52: Minh họa bất đẳng thức 2 OM nhân AB nhỏ hơn hoặc bằng OA bình phương cộng OB bình phương](/public/kvant/1972-04/figures/scan-0037.jpg)
 
 Dễ kiểm chứng (hình 4) tính đúng đắn của chẳng hạn bất đẳng thức sau:
 
@@ -1052,9 +1052,9 @@ trong đó $$M$$ là trung điểm đoạn $$AB$$, $$O$$ là gốc tọa độ (
 
 Như vậy, *tổng bình phương hai cạnh của một tam giác không nhỏ hơn tích của cạnh thứ ba với hai lần đường trung tuyến ứng với cạnh đó.*
 
-![Hình 53: Tam giác ABC và điểm O bất kỳ trên mặt phẳng minh họa bất đẳng thức (8)](public/kvant/1972-04/figures/scan-0038.jpg)
+![Hình 53: Tam giác ABC và điểm O bất kỳ trên mặt phẳng minh họa bất đẳng thức (8)](/public/kvant/1972-04/figures/scan-0038.jpg)
 
-![Hình 54: Tam giác ABC nội tiếp đường tròn tâm O với các khoảng cách k1, k2, k3 từ O đến các cạnh BC, CA, AB](public/kvant/1972-04/figures/scan-0038.jpg)
+![Hình 54: Tam giác ABC nội tiếp đường tròn tâm O với các khoảng cách k1, k2, k3 từ O đến các cạnh BC, CA, AB](/public/kvant/1972-04/figures/scan-0038.jpg)
 
 2. Dễ kiểm chứng đẳng thức sau:
 
@@ -1246,7 +1246,7 @@ b) (*) Chứng minh rằng từ số $$4$$ có thể thu được mọi số t�
 
 Trên bàn có $$n$$ đống sỏi; ngoài ra, mỗi người trong hai người chơi đều có một số viên sỏi (có thể các người chơi không biết đối thủ đang có bao nhiêu viên sỏi). Trong mỗi lượt đi, người chơi có thể hoặc lấy bất kỳ số viên sỏi nào từ một đống bất kỳ, hoặc đặt bất kỳ số viên sỏi nào vào một trong các đống, hoặc đặt bất kỳ số viên sỏi nào thẳng xuống bàn để tạo thành một đống mới. Người thắng cuộc là người sau lượt đi của mình gom hết được toàn bộ số sỏi về phía mình.
 
-![Hình 1: Minh họa hai người chơi trò chơi sỏi Nim mới](public/kvant/1972-04/figures/scan-0041.jpg)
+![Hình 1: Minh họa hai người chơi trò chơi sỏi Nim mới](/public/kvant/1972-04/figures/scan-0041.jpg)
 
 Hãy xác định với những trạng thái ban đầu nào (tức là số sỏi trong mỗi đống và số sỏi mỗi người chơi đang giữ) thì người đi trước thắng, và với những trạng thái nào thì người đi sau thắng.
 
@@ -1254,7 +1254,7 @@ Hãy xác định với những trạng thái ban đầu nào (tức là số s�
 
 *N. B. Vasilyev, I. Sh. Slobodetsky · Chuyên mục bài toán của «Kvant» · Trang 42–53*
 
-![Hình 2: Hình minh họa bốn con kiến cùng khiêng một thanh rơm](public/kvant/1972-04/figures/scan-0042.jpg)
+![Hình 2: Hình minh họa bốn con kiến cùng khiêng một thanh rơm](/public/kvant/1972-04/figures/scan-0042.jpg)
 
 ### Trong số này chúng tôi đăng lời giải các bài toán M96–M100
 
@@ -1286,7 +1286,7 @@ $$B^n \le A^{C_{2n}^{n-1}}.$$
 
 *Trong hình thang $$ABCD$$ có hai đáy $$AB = a$$ và $$CD = b$$, người ta kẻ đoạn thẳng $$A_1B_1$$ nối trung điểm hai đường chéo. Trong hình thang $$A_1B_1CD$$ mới thu được, lại kẻ đoạn thẳng $$A_2B_2$$ nối trung điểm hai đường chéo, và cứ tiếp tục như vậy (hình 1). Trong dãy độ dài các đoạn thẳng $$AB, A_1B_1, A_2B_2, \dots$$ có thể có số nào xuất hiện hai lần không? Dãy này có đơn điệu (tăng hoặc giảm) không? Nó có tiến tới một giới hạn nào không?*
 
-![Hình 3: Hình 1 của bài M97 vẽ hình thang ABCD với các đoạn thẳng A1B1, A2B2, A3B3 nối trung điểm hai đường chéo](public/kvant/1972-04/figures/scan-0042.jpg)
+![Hình 3: Hình 1 của bài M97 vẽ hình thang ABCD với các đoạn thẳng A1B1, A2B2, A3B3 nối trung điểm hai đường chéo](/public/kvant/1972-04/figures/scan-0042.jpg)
 
 Gọi $$A_1$$ và $$B_1$$ là trung điểm các đường chéo $$AC$$ và $$BD$$ của hình thang; $$E$$ và $$F$$ là trung điểm hai cạnh bên $$AD$$ và $$BC$$ (hình 2). Vì $$A_1F$$ là đường trung bình của tam giác $$ACB$$, còn $$B_1F$$ là đường trung bình của tam giác $$DCB$$, nên hai điểm $$A_1$$ và $$B_1$$ nằm trên đoạn $$EF$$ và
 
@@ -1310,15 +1310,15 @@ Như vậy, mọi số hạng tiếp sau $$a_m$$ đều nhỏ hơn $$b$$ và do 
 
 $$a_{n+1} = \frac{b - a_n}{2}. \qquad (2)$$
 
-![Hình 4: Hình 2 của bài M97 vẽ hình thang ABCD với các trung điểm E, F của hai cạnh bên và A1, B1 của hai đường chéo](public/kvant/1972-04/figures/scan-0043.jpg)
+![Hình 4: Hình 2 của bài M97 vẽ hình thang ABCD với các trung điểm E, F của hai cạnh bên và A1, B1 của hai đường chéo](/public/kvant/1972-04/figures/scan-0043.jpg)
 
 *(Chú thích: (*) E. B. Dynkin, S. A. Molchanov, A. L. Rozental, A. K. Tolpygo, «Các bài toán toán học», xuất bản lần 3, «Nauka», 1971, bài 147.)*
 
-![Hình 5: Hình 3 của bài M97 vẽ đồ thị đường gấp khúc biểu diễn dãy số a_n hội tụ về b/3](public/kvant/1972-04/figures/scan-0043.jpg)
+![Hình 5: Hình 3 của bài M97 vẽ đồ thị đường gấp khúc biểu diễn dãy số a_n hội tụ về b/3](/public/kvant/1972-04/figures/scan-0043.jpg)
 
 *Chú thích hình 3: Các số hạng của dãy $$a_n$$ xác định bởi điều kiện $$a_0 = a$$, $$a_{n+1} = \left\lvert \frac{a_n - b}{2} \right\rvert$$ là hoành độ các đỉnh của đường gấp khúc tô màu xanh lá cây. Các đoạn của đường gấp khúc này luân phiên song song với các trục $$Ox, Oy$$, còn các đỉnh của nó nằm luân phiên trên đường thẳng $$y = x$$ và trên đồ thị hàm số $$y = \left\lvert \frac{x - b}{2} \right\rvert$$.*
 
-![Hình 6: Hình 4 của bài M97 vẽ sơ đồ các số hạng a_n dao động quanh b/3](public/kvant/1972-04/figures/scan-0044.jpg)
+![Hình 6: Hình 4 của bài M97 vẽ sơ đồ các số hạng a_n dao động quanh b/3](/public/kvant/1972-04/figures/scan-0044.jpg)
 
 Phương trình $$x = \frac{b - x}{2}$$ có nghiệm duy nhất $$x = \frac{b}{3}$$. Vì vậy nếu dãy $$\{a_n\}$$ có giới hạn thì giới hạn đó bằng $$\frac{b}{3}$$.
 
@@ -1328,7 +1328,7 @@ $$\delta_{n+1} = -\frac{\delta_n}{2} \qquad (3)$$
 
 khi chuyển từ $$n$$ sang $$n+1$$, hiệu $$a_n - \frac{b}{3} = \delta_n$$ đổi dấu và giảm đi một nửa về giá trị tuyệt đối. Bây giờ mọi điều đều rõ ràng: trong dãy $$a_n$$ không có số nào xuất hiện hai lần, vì mỗi số hạng đều gần $$\frac{b}{3}$$ hơn số hạng đứng trước. Dãy này không đơn điệu, nhưng tiến tới giới hạn $$\frac{b}{3}$$ (hình 3, 4).
 
-![Hình 7: Hình 5 của bài M97 vẽ trường hợp suy biến khi a_m = b tạo thành hình bình hành và tam giác](public/kvant/1972-04/figures/scan-0044.jpg)
+![Hình 7: Hình 5 của bài M97 vẽ trường hợp suy biến khi a_m = b tạo thành hình bình hành và tam giác](/public/kvant/1972-04/figures/scan-0044.jpg)
 
 Rất tiếc, một số độc giả viết: «Vì dãy không đơn điệu nên nó không tiến tới giới hạn». Lập luận đó tất nhiên là sai. Ta chứng minh chặt chẽ bằng định nghĩa giới hạn rằng
 
@@ -1360,7 +1360,7 @@ Lời giải thứ nhất dựa trên nhận xét sau: bốn số cuối cùng c
 
 *(Chú thích: (*) Lời giải tương tự có trong cuốn sách của D. O. Shklyarsky, N. N. Chentzov và I. M. Yaglom, «Các bài toán và định lý chọn lọc của toán học sơ cấp», xuất bản lần 4, «Nauka», 1965, bài 10.)*
 
-![Hình 8: Hình 6 của bài M98 biểu diễn bảng tam giác số theo mô-đun 2 với bốn số cuối mỗi hàng lặp lại chu kỳ 4](public/kvant/1972-04/figures/scan-0044.jpg)
+![Hình 8: Hình 6 của bài M98 biểu diễn bảng tam giác số theo mô-đun 2 với bốn số cuối mỗi hàng lặp lại chu kỳ 4](/public/kvant/1972-04/figures/scan-0044.jpg)
 
 Một lời giải khác, do nhiều độc giả đề xuất, là chứng minh bằng phản chứng. Giả sử một dòng nào đó toàn gồm các chữ số 1:
 
@@ -1384,7 +1384,7 @@ không có số nào chia hết cho 3 (thậm chí tất cả đều chia 3 dư 
 
 $$1, \quad 1 + 3 = 4, \quad 1 + 3 + 3^2 = 13, \quad 1 + 3 + 3^2 + 3^3 = 40, \dots$$
 
-![Hình 9: Hình 7 của bài M98 biểu diễn bảng tam giác số theo mô-đun 3 bằng các chấm tròn vàng, đen và đỏ](public/kvant/1972-04/figures/scan-0045.jpg)
+![Hình 9: Hình 7 của bài M98 biểu diễn bảng tam giác số theo mô-đun 3 bằng các chấm tròn vàng, đen và đỏ](/public/kvant/1972-04/figures/scan-0045.jpg)
 
 Trong thư gửi về, các độc giả còn nêu thêm những tính chất khác của các số trong bảng này. Rất nhiều tính chất khác nhau có thể suy ra từ việc ở dòng thứ $$n$$ của bảng là các hệ số của đa thức
 
@@ -1420,7 +1420,7 @@ Dấu đẳng thức xảy ra khi và chỉ khi $$ABCM$$ là tứ giác lồi n�
 
 **Chứng minh bổ đề.** Chọn điểm $$P$$ sao cho $$\angle BAP = \angle CAM$$ và $$\angle MAP = \angle CAB$$, đồng thời $$PA = \frac{AB \cdot AM}{AC}$$ (hình 8).
 
-![Hình 10: Hình 8 của bài M99 vẽ tứ giác ABCM và điểm P dựng thêm để chứng minh bất đẳng thức Ptolemy](public/kvant/1972-04/figures/scan-0045.jpg)
+![Hình 10: Hình 8 của bài M99 vẽ tứ giác ABCM và điểm P dựng thêm để chứng minh bất đẳng thức Ptolemy](/public/kvant/1972-04/figures/scan-0045.jpg)
 
 Khi đó $$\triangle BAP \sim \triangle CAM$$ (tam giác thứ nhất thu được từ tam giác thứ hai bằng phép vị tự tỉ số $$AB : AC$$ và phép quay một góc $$BAC$$), còn $$\triangle MAP \sim \triangle CAB$$ (tam giác thứ nhất thu được từ tam giác thứ hai bằng phép quay một góc $$CAM$$ và phép vị tự tỉ số $$AM : AC$$). Bây giờ áp dụng bất đẳng thức tam giác:
 
@@ -1542,7 +1542,7 @@ $$F \sin \alpha + N - mg = 0.$$
 
 $$N = mg - F \sin \alpha.$$
 
-![Hình 11: Hình 9 của bài Ф108 vẽ các lực tác dụng lên cộng rơm khi kéo chếch một góc alpha so với mặt bàn](public/kvant/1972-04/figures/scan-0047.jpg)
+![Hình 11: Hình 9 của bài Ф108 vẽ các lực tác dụng lên cộng rơm khi kéo chếch một góc alpha so với mặt bàn](/public/kvant/1972-04/figures/scan-0047.jpg)
 
 Cộng rơm sẽ chuyển động trên bàn khi thành phần nằm ngang của lực $$F$$ lớn hơn lực ma sát $$kN$$:
 
@@ -1564,7 +1564,7 @@ Còn có một lời giải thú vị khác cho bài toán này. Tuy đàn kiế
 
 Giả sử lực $$F$$ tác dụng vào một đầu của cộng rơm (hình 10). Cộng rơm sẽ bắt đầu quay, trong đó điểm mà cộng rơm quay quanh không trùng với trung điểm của nó.
 
-![Hình 12: Hình 10 của bài Ф108 vẽ phân bố lực khi đẩy ngang vào một đầu của cộng rơm](public/kvant/1972-04/figures/scan-0047.jpg)
+![Hình 12: Hình 10 của bài Ф108 vẽ phân bố lực khi đẩy ngang vào một đầu của cộng rơm](/public/kvant/1972-04/figures/scan-0047.jpg)
 
 Lực ma sát của mỗi phần cộng rơm tỉ lệ với trọng lượng của phần đó:
 
@@ -1618,7 +1618,7 @@ $$I = \frac{u}{r_2 + \frac{r_1 r}{r_1 + r}}.$$
 
 $$u_1 = \frac{u}{r_2 + \frac{r_1 r}{r_1 + r}} \cdot \frac{r_1 r}{r_1 + r}. \qquad (1)$$
 
-![Hình 13: Hình 11 của bài Ф110 vẽ mạch điện gồm nguồn điện, hai điện trở r1, r2 mắc nối tiếp và vôn kế V](public/kvant/1972-04/figures/scan-0048.jpg)
+![Hình 13: Hình 11 của bài Ф110 vẽ mạch điện gồm nguồn điện, hai điện trở r1, r2 mắc nối tiếp và vôn kế V](/public/kvant/1972-04/figures/scan-0048.jpg)
 
 Hoàn toàn tương tự:
 
@@ -1650,7 +1650,7 @@ Nếu tốc độ truyền sóng nổ lớn hơn tốc độ cháy của dây th
 
 Giả sử đường cong màu đỏ trên hình 12 là đường cần đặt sợi dây sao cho sóng nổ tới điểm $$O$$ cùng một lúc. Chọn trên đường cong hai điểm gần nhau $$A$$ và $$B$$ sao cho có thể coi đoạn cong $$AB$$ là đoạn thẳng (để làm được điều này, đoạn $$AB$$ phải rất nhỏ so với các khoảng cách $$r_0$$ và $$r_1$$ từ điểm $$O$$ tới $$A$$ và $$B$$). Gọi $$\tau$$ là thời gian đoạn dây $$AB$$ cháy hết. Khi đó $$AB = v\tau$$. Việc $$AB$$ nhỏ có nghĩa là $$\tau$$ nhỏ. Khi $$\tau \to 0$$, điểm $$B$$ tiến về $$A$$ và phương của đoạn thẳng $$AB$$ tiến về phương tiếp tuyến của đường cong đỏ tại $$A$$.
 
-![Hình 14: Hình 12 của bài Ф111 vẽ đường cong xoắn ốc lôgarit đặt dây cháy chậm sao cho sóng nổ đến O cùng lúc](public/kvant/1972-04/figures/scan-0049.jpg)
+![Hình 14: Hình 12 của bài Ф111 vẽ đường cong xoắn ốc lôgarit đặt dây cháy chậm sao cho sóng nổ đến O cùng lúc](/public/kvant/1972-04/figures/scan-0049.jpg)
 
 Hãy tìm góc $$\alpha$$ hợp bởi đoạn $$AB$$ và bán kính $$OA$$. Trên bán kính $$OA$$ lấy đoạn $$OC$$ bằng độ dài bán kính $$r_2$$ (tức $$r_1$$), rồi nối $$BC$$. Vì đoạn $$AB$$ nhỏ nên đoạn $$BC$$ gần trùng với cung tròn bán kính $$r_1$$ tâm $$O$$ và góc $$ACB$$ gần vuông (khi $$\tau \to 0$$ thì $$\angle ACB \to \frac{\pi}{2}$$). Điều đó có nghĩa là
 
@@ -1724,7 +1724,7 @@ Từ (3) và (4) suy ra:
 
 $$\frac{\sin \beta_1}{\sin \gamma_3} = \frac{n_3}{n_2} n_2 = n_3.$$
 
-![Hình 15: Hình 13 của bài Ф112 vẽ đường truyền tia sáng qua chồng k bản mặt song song có chiết suất khác nhau](public/kvant/1972-04/figures/scan-0050.jpg)
+![Hình 15: Hình 13 của bài Ф112 vẽ đường truyền tia sáng qua chồng k bản mặt song song có chiết suất khác nhau](/public/kvant/1972-04/figures/scan-0050.jpg)
 
 Rõ ràng, tiếp tục viết liên tiếp các hệ thức giữa góc tới và góc khúc xạ đối với từng bản, ta sẽ thu được rằng góc truyền tia sáng trong mỗi bản giống hệt như khi ánh sáng chiếu vào bản đó trực tiếp từ không khí:
 
@@ -1734,7 +1734,7 @@ $$\frac{\sin \beta_1}{\sin \gamma_i} = n_i.$$
 
 $$n_{k+1} = 1 \quad \text{và} \quad \frac{\sin \beta_1}{\sin \gamma_{k+1}} = 1, \quad \text{tức là } \beta_1 = \gamma_{k+1}.$$
 
-![Hình 16: Hình 14 của bài Ф112 minh họa độ dịch chuyển h_i của tia sáng khi đi qua bản mặt song song thứ i](public/kvant/1972-04/figures/scan-0051.jpg)
+![Hình 16: Hình 14 của bài Ф112 minh họa độ dịch chuyển h_i của tia sáng khi đi qua bản mặt song song thứ i](/public/kvant/1972-04/figures/scan-0051.jpg)
 
 Độ dịch chuyển của tia sáng rõ ràng bằng tổng các độ dịch chuyển trong từng bản riêng lẻ:
 
@@ -1768,7 +1768,7 @@ Trong trường hợp cục nước đá bị dầu hỏa bao phủ hoàn toàn 
 
 Bây giờ giả sử dầu hỏa không phủ kín cục nước đá. Rõ ràng nếu trong bình chỉ có nước và nước đá thì sau khi nước đá tan hết, mực nước sẽ không thay đổi. Quả thật, vì áp lực lên đáy bình bằng trọng lượng phần chứa trong bình, mà trọng lượng đó không đổi khi nước đá tan, nên áp suất lên đáy bình không đổi. Nhưng nước đá không tác dụng trực tiếp lên đáy — nó nổi trên mặt nước. Vì thế áp suất lên đáy bằng áp suất cột nước $$P = \rho_n g h_n$$. Sau khi nước đá tan, áp suất lên đáy vẫn là $$P = \rho_n g h_n'$$. Điều đó có nghĩa là $$h_n = h_n'$$.
 
-![Hình 17: Hình 15 của bài Ф113 vẽ bình chứa nước có cục băng nổi và lớp dầu hỏa đổ lên trên](public/kvant/1972-04/figures/scan-0052.jpg)
+![Hình 17: Hình 15 của bài Ф113 vẽ bình chứa nước có cục băng nổi và lớp dầu hỏa đổ lên trên](/public/kvant/1972-04/figures/scan-0052.jpg)
 
 Trong trường hợp của chúng ta, áp suất lên đáy bình cũng không thay đổi. Nhưng lúc này nó bằng tổng áp suất của hai cột nước và dầu hỏa:
 
@@ -1804,9 +1804,9 @@ Lời giải đúng được gửi bởi: S. Araslanova (làng N-Ivkino, tỉnh 
 
 *Hai quả cầu khối lượng $$m_1$$ và $$m_2$$ có thể dao động trên hai lò xo có cùng độ cứng dọc theo một thanh gắn với khối hộp khối lượng $$M$$ (hình 16). Khối hộp nằm trên mặt phẳng nằm ngang. Ban đầu hai quả cầu được kéo lại gần nhau bằng một sợi chỉ có lực căng $$T$$. Người ta đốt đứt sợi chỉ. Với hệ số ma sát tối thiểu nào giữa khối hộp và mặt phẳng thì khối hộp sẽ không dịch chuyển?*
 
-![Hình 18: Hình 16 của bài Ф114 vẽ hai quả cầu nối lò xo trên thanh gắn với khối hộp M khi bị buộc bằng sợi chỉ](public/kvant/1972-04/figures/scan-0052.jpg)
+![Hình 18: Hình 16 của bài Ф114 vẽ hai quả cầu nối lò xo trên thanh gắn với khối hộp M khi bị buộc bằng sợi chỉ](/public/kvant/1972-04/figures/scan-0052.jpg)
 
-![Hình 19: Hình 17 của bài Ф114 vẽ trạng thái hai lò xo bị biến dạng cực đại cùng về một phía sau khi đốt chỉ](public/kvant/1972-04/figures/scan-0052.jpg)
+![Hình 19: Hình 17 của bài Ф114 vẽ trạng thái hai lò xo bị biến dạng cực đại cùng về một phía sau khi đốt chỉ](/public/kvant/1972-04/figures/scan-0052.jpg)
 
 Ta coi khối hộp đứng yên trên mặt phẳng. Khi đó hai quả cầu sẽ thực hiện dao động điều hòa trên hai lò xo với các tần số khác nhau ($$\omega_1 = \sqrt{\frac{k}{m_1}}$$ và $$\omega_2 = \sqrt{\frac{k}{m_2}}$$, trong đó $$k$$ là độ cứng lò xo). Vì các tần số khác nhau nên nhất định sẽ đến một thời điểm cả hai quả cầu cùng lệch về một phía và cả hai lò xo đều biến dạng cực đại (hình 17). Rõ ràng lúc đó độ biến dạng của mỗi lò xo đúng bằng độ biến dạng ban đầu trước khi đốt chỉ, chỉ có điều lúc này một lò xo bị dãn còn một lò xo bị nén. Thật vậy, cơ năng toàn phần của mỗi quả cầu cùng với lò xo gắn vào nó sau khi đốt chỉ không đổi. Tại thời điểm biến dạng cực đại, quả cầu đứng yên nên toàn bộ cơ năng bằng thế năng biến dạng đàn hồi của lò xo. Từ việc thế năng biến dạng bằng nhau suy ra độ biến dạng của mỗi lò xo bằng độ biến dạng ban đầu.
 
@@ -1824,7 +1824,7 @@ Lời giải đúng được gửi bởi: S. Alekseev (làng Bobryshevo, tỉnh 
 
 *Một «hộp đen» — chiếc hộp kín chứa mạch điện chưa biết bên trong — có hai đầu ra. Người ta mắc nối tiếp với hộp một điện trở $$R = 4\,\Omega$$ rồi nối mạch đó vào một nguồn điện có suất điện động $$E_1 = 5\text{ V}$$ (hình 18). Khi đó trong mạch có dòng điện $$I_1 = 1\text{ A}$$ chạy qua. Nếu nối mạch vào nguồn điện có suất điện động $$E_2 = 20\text{ V}$$ thì dòng điện trong mạch là $$I_2 = 2\text{ A}$$. Hỏi mạch điện nào nằm bên trong hộp? Bỏ qua điện trở trong của các nguồn.*
 
-![Hình 20: Hình 18 của bài Ф115 vẽ sơ đồ hộp đen chứa nguồn điện E và điện trở r mắc nối tiếp](public/kvant/1972-04/figures/scan-0053.jpg)
+![Hình 20: Hình 18 của bài Ф115 vẽ sơ đồ hộp đen chứa nguồn điện E và điện trở r mắc nối tiếp](/public/kvant/1972-04/figures/scan-0053.jpg)
 
 Chúng tôi nhận được nhiều sơ đồ dùng rơ-le và các mạch phức tạp chứa đèn điện tử hay linh kiện bán dẫn. Tuy nhiên trong hộp hoàn toàn có thể chỉ chứa một sơ đồ rất đơn giản: một điện trở $$r$$ mắc nối tiếp với một nguồn điện $$E$$ ($$E_1 < E < E_2$$) (hình 18).
 
@@ -1850,7 +1850,7 @@ Lời giải đúng được gửi bởi: A. Baevsky (Gomel), V. Belov (Vologda)
 
 *L. E. Evtushik · Thực hành dành cho thí sinh thi đại học · Trang 54–59*
 
-![Hình 21: Hình minh họa mở đầu bài Đường thẳng và mặt phẳng](public/kvant/1972-04/figures/scan-0054.jpg)
+![Hình 21: Hình minh họa mở đầu bài Đường thẳng và mặt phẳng](/public/kvant/1972-04/figures/scan-0054.jpg)
 
 Năm 1962, các thí sinh thi vào khoa Cơ - Toán Đại học Tổng hợp Quốc gia Moskva (MGU) đã gặp bài toán sau.
 
@@ -1878,9 +1878,9 @@ Trong trường hợp đó, người ta nói đường thẳng $$h$$ vuông góc
 
 Thật vậy, lấy một đường thẳng $$c$$ bất kỳ trong mặt phẳng $$P$$ và kẻ qua điểm $$K$$ ba đường thẳng: $$a' \parallel a$$, $$b' \parallel b$$, $$c' \parallel c$$ (hình 1). Theo giả thiết $$h \perp a$$, điều này theo định nghĩa góc giữa hai đường thẳng chéo nhau (ở đây là $$h$$ và $$a$$) có nghĩa là $$h \perp a'$$. Tương tự, $$h \perp b'$$. Vì $$a'$$ và $$b'$$ không trùng nhau (do theo giả thiết $$a \nparallel b$$), nên theo định lý 1 suy ra $$h \perp c'$$. Nhưng $$c \parallel c'$$, do đó $$h \perp c$$.
 
-![Hình 22: Hình 1 của bài Đường thẳng và mặt phẳng minh họa định lý 2 về đường thẳng vuông góc với mặt phẳng](public/kvant/1972-04/figures/scan-0055.jpg)
+![Hình 22: Hình 1 của bài Đường thẳng và mặt phẳng minh họa định lý 2 về đường thẳng vuông góc với mặt phẳng](/public/kvant/1972-04/figures/scan-0055.jpg)
 
-![Hình 23: Hình 2 của bài Đường thẳng và mặt phẳng vẽ hình chóp tam giác ABCD có đường cao AK đi qua trực tâm K của đáy BCD](public/kvant/1972-04/figures/scan-0055.jpg)
+![Hình 23: Hình 2 của bài Đường thẳng và mặt phẳng vẽ hình chóp tam giác ABCD có đường cao AK đi qua trực tâm K của đáy BCD](/public/kvant/1972-04/figures/scan-0055.jpg)
 
 Bây giờ hãy nhớ lại đề bài 1 và nhìn vào hình 2. Ta nhận thấy rằng vì đường thẳng $$AK$$ vuông góc với mặt phẳng $$BCD$$ nên $$DC \perp AK$$. Nhưng $$DC \perp MB$$ (theo giả thiết $$MB$$ là đường cao của mặt $$BCD$$). Do đó, theo định lý 2, $$DC$$ vuông góc với mặt phẳng $$ABK$$. Đường thẳng $$AB$$ nằm trong mặt phẳng này, suy ra $$DC \perp AB$$. Bây giờ nhớ lại theo giả thiết $$AB \perp AC$$. Vậy $$AB \perp DC$$ và $$AB \perp AC$$, suy ra theo định lý 2, $$AB$$ vuông góc với mặt phẳng $$ACD$$, tức là $$AB \perp AD$$. Tương tự, ta chứng minh được $$AC \perp AD$$. Tiếp theo là các phép tính đơn giản đã nêu ở đầu bài. Như các bạn thấy, toàn bộ lời giải bài toán thực chất chỉ là hai lần áp dụng định lý 2 kết hợp sử dụng triệt để các tính chất của hình chóp đã cho trong đề bài.
 
@@ -1898,7 +1898,7 @@ Sau khi chứng minh xong khẳng định đó, có thể rút ra kết luận:
 
 Bây giờ ta sẽ chứng minh thêm một tính chất nữa của hình chóp trực tâm.
 
-![Hình 24: Hình 3 của bài Đường thẳng và mặt phẳng vẽ hình hộp ngoại tiếp hình chóp trực tâm ABCD](public/kvant/1972-04/figures/scan-0056.jpg)
+![Hình 24: Hình 3 của bài Đường thẳng và mặt phẳng vẽ hình hộp ngoại tiếp hình chóp trực tâm ABCD](/public/kvant/1972-04/figures/scan-0056.jpg)
 
 **Bài toán 2.** *Độ dài các cạnh của hình chóp trực tâm $$ABCD$$ liên hệ với nhau bởi hệ thức:*
 
@@ -1916,13 +1916,13 @@ Lời giải bài toán này khá dài, vì vậy ta sẽ tách riêng các bư�
 
 *Ký hiệu.* Giả sử $$ABCD$$ là tứ giác đã cho (hình 4) và $$AB = \frac{a}{2}\sqrt{5}$$. Gọi hai mặt phẳng vuông góc với nhau là $$Q'$$ và $$Q''$$, còn giao tuyến của chúng là đường thẳng $$l$$. Gọi $$B'$$ là hình chiếu của $$B$$ lên $$Q'$$, $$B''$$ là hình chiếu của $$B$$ lên $$Q''$$. Tương tự, $$D'$$ là hình chiếu của $$D$$ lên $$Q'$$ và $$D''$$ là hình chiếu của $$D$$ lên $$Q''$$. Ta sẽ giả sử rằng điểm $$A$$ nằm trên đường thẳng $$l$$. Giả thiết này, cũng như các khẳng định khác giúp đơn giản hóa việc tính chu vi tứ giác $$ABCD$$, đều phải được chứng minh.
 
-![Hình 25: Hình 4 của bài Đường thẳng và mặt phẳng vẽ tứ giác ABCD và hai mặt phẳng vuông góc Q', Q'' giao nhau theo đường thẳng l](public/kvant/1972-04/figures/scan-0056.jpg)
+![Hình 25: Hình 4 của bài Đường thẳng và mặt phẳng vẽ tứ giác ABCD và hai mặt phẳng vuông góc Q', Q'' giao nhau theo đường thẳng l](/public/kvant/1972-04/figures/scan-0056.jpg)
 
 *Chứng minh các căn cứ.* 1. Hình chiếu của tứ giác $$ABCD$$ lên một mặt phẳng $$P$$ bất kỳ sẽ không thay đổi nếu ta thay mặt phẳng $$P$$ bằng mặt phẳng $$P' \parallel P$$ (hình 5).
 
 Thật vậy, hình $$A_1D_1C_1B_1A_2D_2C_2B_2$$ là một hình lăng trụ đứng, và hai hình chiếu của tứ giác ($$A_1B_1C_1D_1$$ và $$A_2B_2C_2D_2$$) là hai đáy bằng nhau của nó. Do đó, hình chiếu của tứ giác $$ABCD$$ vẫn là những hình vuông cạnh $$a$$ nếu ta coi rằng cả hai mặt phẳng $$Q'$$ và $$Q''$$ đều được tịnh tiến song song với chính chúng đi qua điểm $$A$$. Điều này làm đơn giản hóa hình vẽ và tính toán.
 
-![Hình 26: Hình 5 của bài Đường thẳng và mặt phẳng vẽ lăng trụ đứng chiếu tứ giác ABCD lên hai mặt phẳng song song](public/kvant/1972-04/figures/scan-0057.jpg)
+![Hình 26: Hình 5 của bài Đường thẳng và mặt phẳng vẽ lăng trụ đứng chiếu tứ giác ABCD lên hai mặt phẳng song song](/public/kvant/1972-04/figures/scan-0057.jpg)
 
 2. Nếu hình chiếu của tứ giác $$ABCD$$ là một hình vuông thì bản thân tứ giác $$ABCD$$ là một hình bình hành.
 
@@ -1962,9 +1962,9 @@ Bài toán tiếp theo được ra trong kỳ thi viết của khoa Vật lý MG
 
 **Bài toán 4.** *Từ hai đầu mút của đoạn thẳng $$AB = a$$ xuất phát hai tia $$Ax \perp AB$$ và $$By \perp AB$$, trong đó $$Ax \perp By$$. Trên tia $$Ax$$ đặt đoạn thẳng $$AP = u$$, còn trên tia $$By$$ đặt đoạn thẳng $$BQ = v$$ sao cho $$2uv = a^2$$. Chứng minh rằng khoảng cách từ trung điểm của đoạn thẳng $$AB$$ đến đường thẳng $$PQ$$ bằng $$\frac{a}{2}$$.*
 
-![Hình 27: Hình 6 của bài Đường thẳng và mặt phẳng vẽ đoạn thẳng AB và hai tia vuông góc Ax, By trong không gian](public/kvant/1972-04/figures/scan-0058.jpg)
+![Hình 27: Hình 6 của bài Đường thẳng và mặt phẳng vẽ đoạn thẳng AB và hai tia vuông góc Ax, By trong không gian](/public/kvant/1972-04/figures/scan-0058.jpg)
 
-![Hình 28: Hình 7 của bài Đường thẳng và mặt phẳng vẽ các tam giác OBQ, OAP trải phẳng (a) và tam giác OPQ (b)](public/kvant/1972-04/figures/scan-0058.jpg)
+![Hình 28: Hình 7 của bài Đường thẳng và mặt phẳng vẽ các tam giác OBQ, OAP trải phẳng (a) và tam giác OPQ (b)](/public/kvant/1972-04/figures/scan-0058.jpg)
 
 Nếu suy ngẫm kỹ đề bài, ta sẽ nhận thấy tính bất ngờ của khẳng định cần chứng minh. Thật vậy, đoạn thẳng $$PQ$$ (hình 6) không có vị trí cố định, vì các đoạn $$AP = u$$ và $$BQ = v$$ có thể thay đổi miễn sao $$2uv = a^2$$ không đổi. Thế mà khoảng cách từ trung điểm của $$AB$$ đến đoạn thẳng di động $$PQ$$ lại luôn không đổi và đúng bằng $$\frac{a}{2}$$.
 
@@ -1976,11 +1976,11 @@ Như vậy ta đã phát hiện ra rằng luôn luôn $$PQ = BQ + AP$$. Chính s
 
 **Lời giải.** Gọi $$ABCD$$ là hình chóp đã cho (hình 8), trong đó theo giả thiết $$AB = AC = BD = CD$$ và $$AD = BC$$ (không khó chứng minh rằng có đúng hai cạnh đối diện của hình chóp phải bằng đáy của tam giác cân). Ký hiệu độ dài đường cao $$DK$$ của hình chóp là $$h$$ (ta tạm chưa biết điểm $$K$$ nằm ở đâu). Trước hết cần xác định những cạnh nào của hình chóp là lớn nhất và đường cao nằm trong mặt nào.
 
-![Hình 29: Hình 8 của bài Đường thẳng và mặt phẳng vẽ hình chóp tam giác ABCD có các mặt là những tam giác cân bằng nhau](public/kvant/1972-04/figures/scan-0058.jpg)
+![Hình 29: Hình 8 của bài Đường thẳng và mặt phẳng vẽ hình chóp tam giác ABCD có các mặt là những tam giác cân bằng nhau](/public/kvant/1972-04/figures/scan-0058.jpg)
 
 Đường cao của hình chóp không thể nằm trong mặt $$ADC$$ hay trong mặt $$ABD$$ bằng nó, bởi khi ấy đường cao tương ứng của mặt kia sẽ lớn hơn $$h$$ (độ dài đường xiên lớn hơn độ dài đường vuông góc). Do đó đường cao $$DK$$ của hình chóp phải nằm trong mặt $$BDC$$, suy ra $$DK \perp AK$$.
 
-![Hình 30: Hình 9 của bài Đường thẳng và mặt phẳng vẽ hình chóp SABC có các góc phẳng ở đỉnh S là góc vuông và tâm mặt cầu ngoại tiếp O](public/kvant/1972-04/figures/scan-0059.jpg)
+![Hình 30: Hình 9 của bài Đường thẳng và mặt phẳng vẽ hình chóp SABC có các góc phẳng ở đỉnh S là góc vuông và tâm mặt cầu ngoại tiếp O](/public/kvant/1972-04/figures/scan-0059.jpg)
 
 Nhưng theo giả thiết $$DK = AK = h$$, do đó $$AD = BC = h\sqrt{2}$$, $$KC = \frac{h}{2}\sqrt{2}$$ và
 
@@ -2166,19 +2166,19 @@ Các bài toán áp dụng định luật Coulomb cho tương tác của các đ
 
 Các quả cầu nằm ở ba đỉnh của tam giác đều $$ABC$$ (hình 1). Cạnh góc vuông $$AD$$ của tam giác $$AOD$$ ($$OD$$ là đường thẳng đứng) bằng $$\frac{l}{2}$$ vì nằm đối diện góc $$30^\circ$$. Cạnh góc vuông $$DE$$ của tam giác $$ADE$$ bằng $$\frac{l}{4}$$. Cạnh $$AC = 2AE = 2\sqrt{\frac{l^2}{4} - \frac{l^2}{16}} = \frac{l\sqrt{3}}{2}$$.
 
-![Hình 31: Hình 1 của bài Giải bài toán tĩnh điện vẽ ba quả cầu tích điện treo cùng một điểm tạo thành tam giác đều ABC](public/kvant/1972-04/figures/scan-0062.jpg)
+![Hình 31: Hình 1 của bài Giải bài toán tĩnh điện vẽ ba quả cầu tích điện treo cùng một điểm tạo thành tam giác đều ABC](/public/kvant/1972-04/figures/scan-0062.jpg)
 
 Lực mà mỗi quả cầu chịu từ phía một quả cầu lân cận bằng $$F_1 = \frac{4q^2}{3l^2}$$ (hình 2). Hợp lực mà hai quả cầu bất kỳ tác dụng lên quả cầu thứ ba bằng:
 
 $$F = 2F_1 \cos \alpha = \frac{4q^2}{l^2\sqrt{3}}.$$
 
-![Hình 32: Hình 2 của bài Giải bài toán tĩnh điện vẽ hợp lực tĩnh điện tác dụng lên mỗi quả cầu trong tam giác đều](public/kvant/1972-04/figures/scan-0063.jpg)
+![Hình 32: Hình 2 của bài Giải bài toán tĩnh điện vẽ hợp lực tĩnh điện tác dụng lên mỗi quả cầu trong tam giác đều](/public/kvant/1972-04/figures/scan-0063.jpg)
 
 Quả cầu nằm cân bằng khi thành phần nằm ngang của lực căng dây $$T' = T\sin \alpha = F$$, còn thành phần thẳng đứng $$T'' = T\cos \alpha = mg$$ (hình 1). Suy ra $$\operatorname{tg} \alpha = \frac{F}{mg}$$ và $$q = \frac{l}{2}\sqrt{mg} \approx 100$$ đơn vị CGSE.
 
 Khi giải các bài toán về định luật Coulomb cần lưu ý rằng định luật này chỉ áp dụng cho tương tác giữa các vật mang điện dạng điểm và không áp dụng trực tiếp cho các vật có hình dạng tùy ý. Ta chỉ có thể coi các vật là điện tích điểm khi kích thước hình học của chúng rất nhỏ so với khoảng cách giữa chúng. Do đó khi tính lực tương tác giữa hai vật mà một trong hai hoặc cả hai đều không phải điện tích điểm, ta phải tưởng tượng chia nhỏ vật lớn thành các phần tử nhỏ sao cho mỗi phần tử có thể coi như một điện tích điểm.
 
-![Hình 33: Hình 3 của bài Giải bài toán tĩnh điện vẽ vòng dây mảnh mang điện q chịu lực từ điện tích Q đặt tại tâm](public/kvant/1972-04/figures/scan-0063.jpg)
+![Hình 33: Hình 3 của bài Giải bài toán tĩnh điện vẽ vòng dây mảnh mang điện q chịu lực từ điện tích Q đặt tại tâm](/public/kvant/1972-04/figures/scan-0063.jpg)
 
 **Bài toán 2.** *Một vòng dây mảnh bán kính $$R$$ mang điện tích $$q$$. Tại tâm vòng dây có đặt một điện tích $$Q$$ cùng dấu với $$q$$, trong đó $$Q \gg q$$. Xác định lực kéo căng vòng dây.*
 
@@ -2240,7 +2240,7 @@ Trong trường hợp $$q < 0$$, $$T_2 \approx 1{,}35\text{ s}$$ và $$T_2 - T_0
 
 **Bài toán 5.** *Trong một điện trường đều rất mạnh có cường độ $$E$$, trên cùng một đường sức tại hai điểm 1 và 2 cách nhau khoảng $$l_0$$ có đặt một proton và một electron (hình 4). Vận tốc ban đầu của cả hai hạt đều bằng không. Hỏi khoảng cách giữa hai hạt sau thời gian $$\tau$$ kể từ lúc bắt đầu chuyển động bằng bao nhiêu?*
 
-![Hình 34: Hình 4 của bài Giải bài toán tĩnh điện vẽ proton và electron nằm trên cùng một đường sức của điện trường đều E](public/kvant/1972-04/figures/scan-0065.jpg)
+![Hình 34: Hình 4 của bài Giải bài toán tĩnh điện vẽ proton và electron nằm trên cùng một đường sức của điện trường đều E](/public/kvant/1972-04/figures/scan-0065.jpg)
 
 Chọn gốc tọa độ tại điểm 2 nơi đặt electron và chiều dương theo chiều của vectơ cường độ điện trường. Bỏ qua tương tác giữa hai hạt với nhau (do điện trường rất mạnh), ta có thể coi chuyển động của electron và proton là biến đổi đều. Khi đó, theo công thức động học quen thuộc, tọa độ proton ở thời điểm $$\tau$$ là:
 
@@ -2282,7 +2282,7 @@ Tính chất cường độ điện trường bên trong vật dẫn bằng khô
 
 $$E = E_1 + E_2 = 2E_1 = 4\pi \sigma.$$
 
-![Hình 35: Hình 5 của bài Giải bài toán tĩnh điện vẽ điện trường E1 và E2 gần bề mặt vật dẫn tích điện](public/kvant/1972-04/figures/scan-0066.jpg)
+![Hình 35: Hình 5 của bài Giải bài toán tĩnh điện vẽ điện trường E1 và E2 gần bề mặt vật dẫn tích điện](/public/kvant/1972-04/figures/scan-0066.jpg)
 
 ### Bài tập
 
@@ -2320,13 +2320,13 @@ Dưới đây chúng tôi giới thiệu một số bài toán vật lý đã đ
 
 **6.** Một mol nitơ (coi là khí lý tưởng, $$\mu = 28$$) làm chất tác nhân trong chu trình khép kín $$1\text{–}2\text{–}3\text{–}4$$ (xem hình 1). Biết: $$P_1 = 2\text{ at}$$, $$V_1 = 10\text{ l}$$, $$T_1 = 244\text{ K}$$; $$P_2 = 4\text{ at}$$, $$V_2 = 20\text{ l}$$ và các nhiệt dung riêng $$c_V = 0{,}179\text{ cal/(g}\cdot\text{độ)}$$ và $$c_P = 0{,}25\text{ cal/(g}\cdot\text{độ)}$$. Hỏi nhiệt lượng truyền vào hệ bằng bao nhiêu và trên những đoạn nào của chu trình?
 
-![Hình 36: Hình 1 của bài Thi tuyển sinh vật lý MGU vẽ chu trình khép kín 1-2-3-4 của một mol nitơ trên giản đồ P-V](public/kvant/1972-04/figures/scan-0067.jpg)
+![Hình 36: Hình 1 của bài Thi tuyển sinh vật lý MGU vẽ chu trình khép kín 1-2-3-4 của một mol nitơ trên giản đồ P-V](/public/kvant/1972-04/figures/scan-0067.jpg)
 
 **7.** Hai bình giống nhau được nối bằng một ống ngắn có van áp suất cho khí đi từ bình này sang bình kia khi độ chênh áp suất $$\Delta p \ge 80\text{ cmHg}$$. Một bình chứa khí có áp suất $$P = 760\text{ mmHg}$$ ở nhiệt độ $$t_1 = 17^\circ\text{C}$$, bình kia là chân không. Áp suất trong hai bình sẽ ổn định ở giá trị nào nếu nung nóng cả hai bình lên nhiệt độ $$t_2 = 109^\circ\text{C}$$?
 
 **8.** Qua một đèn điốt có hai điện cực phẳng có dòng điện $$I$$ chạy qua. Hiệu điện thế trên đèn là $$U$$. Các electron đập vào anốt đèn với lực $$F$$ bằng bao nhiêu, nếu coi vận tốc của chúng tại catốt bằng không? Biết tỉ số điện tích trên khối lượng electron là $$\frac{e}{m} = \lambda$$.
 
-![Hình 37: Hình 2 của bài Thi tuyển sinh vật lý MGU vẽ sơ đồ hai cuộn dây quấn trên cùng một lõi sắt](public/kvant/1972-04/figures/scan-0068.jpg)
+![Hình 37: Hình 2 của bài Thi tuyển sinh vật lý MGU vẽ sơ đồ hai cuộn dây quấn trên cùng một lõi sắt](/public/kvant/1972-04/figures/scan-0068.jpg)
 
 **9.** Trên một lõi sắt có quấn hai cuộn dây (I và II–III), trong đó cuộn thứ hai (II–III) có ba đầu ra (xem hình 2). Khi mắc cuộn I vào mạng điện xoay chiều thì hiệu điện thế trên phần II của cuộn thứ hai là $$U_2 = 20\text{ V}$$, còn trên phần III là $$U_3 = 100\text{ V}$$. Nếu mắc hai đầu $$2\text{–}2$$ vào cùng mạng điện đó thì trên cuộn I có hiệu điện thế $$U_1' = 13{,}3\text{ V}$$. Cuộn I có $$N_1 = 300$$ vòng dây. Hãy tìm số vòng dây $$N_2$$ và $$N_3$$ của hai phần II và III của cuộn thứ hai. Bỏ qua sự rò từ thông.
 
@@ -2344,7 +2344,7 @@ Khi Huygens suy ngẫm về các định luật va chạm của các quả cầu
 
 Giả sử một người đứng trên con thuyền trôi theo dòng nước làm thí nghiệm va chạm giữa hai quả cầu giống nhau, lướt qua một người khác đang đứng trên bờ (tranh minh họa lấy từ cuốn sách của U. I. Frankfurt và A. M. Frenk, «Christiaan Huygens», Moskva, Nhà xuất bản Viện Hàn lâm Khoa học Liên Xô, 1962). Người trên thuyền đưa hai tay lại gần nhau sao cho các quả cầu bắt đầu chuyển động đều với vận tốc chẳng hạn $$\pm v$$, trong đó $$v$$ là vận tốc của con thuyền.
 
-![Hình 38: Tranh minh họa thí nghiệm va chạm hai quả cầu trên thuyền trôi lấy từ sách về Christiaan Huygens](public/kvant/1972-04/figures/scan-0068.jpg)
+![Hình 38: Tranh minh họa thí nghiệm va chạm hai quả cầu trên thuyền trôi lấy từ sách về Christiaan Huygens](/public/kvant/1972-04/figures/scan-0068.jpg)
 
 Trước khi va chạm, quả cầu ở tay $$A$$ đứng yên đối với người quan sát trên bờ, còn quả cầu ở tay $$B$$ chuyển động đối với người trên bờ với vận tốc $$2v$$. Sau va chạm, vai trò của hai quả cầu đổi cho nhau: quả cầu $$B$$ dừng lại, còn quả cầu $$A$$ chuyển động theo chiều con thuyền với vận tốc gấp đôi $$2v$$. Như vậy, từ bài toán va chạm của hai quả cầu giống nhau chuyển động ngược chiều nhau, ta suy ra được lời giải của bài toán va chạm giữa một vật đang chuyển động và một vật ban đầu đứng yên.
 
@@ -2358,7 +2358,7 @@ Tên tuổi Ehrenfest ngày nay có lẽ không nổi tiếng bằng tên tuổi
 
 Ehrenfest là một nhà bác học tài năng, một nhà sư phạm xuất sắc đã đào tạo nên cả một thế hệ nhà vật lý nổi tiếng (học trò của ông có Enrico Fermi), đồng thời là một con người có phẩm chất tâm hồn vô cùng cao đẹp. Bất cứ ai đọc cuốn sách nhỏ của V. Ya. Frenkel (*) đều sẽ cảm nhận được trọn vẹn điều đó. Trong lời giới thiệu của nhà xuất bản ghi rằng cuốn sách là tiểu sử khoa học của Ehrenfest; gọi chính xác hơn thì đó là những ghi chép tiểu sử. Sách không trình bày một cách có hệ thống từng năm cuộc đời và hoạt động khoa học của nhà bác học. Tác giả kể về những chặng đường riêng lẻ trên hành trình không dễ dàng của Ehrenfest, về các người thầy của ông — Boltzmann, Lorentz, Klein, về tình bạn ấm áp gắn kết Ehrenfest với Einstein và Bohr, về mối liên hệ chặt chẽ với các nhà vật lý Xô viết.
 
-![Hình 39: Ảnh bìa cuốn sách Paul Ehrenfest của V. Ya. Frenkel](public/kvant/1972-04/figures/scan-0069.jpg)
+![Hình 39: Ảnh bìa cuốn sách Paul Ehrenfest của V. Ya. Frenkel](/public/kvant/1972-04/figures/scan-0069.jpg)
 
 Ehrenfest đã sống năm năm ở nước Nga trước cách mạng (tại đây từ Paul ông được gọi là Pavel Sigizmundovich) và đóng vai trò to lớn trong việc hình thành nền vật lý lý thuyết Nga. Sau Cách mạng Tháng Mười, Ehrenfest nhiều lần trở lại đất nước chúng tôi, chân thành yêu mến nó và hết lòng góp phần phát triển, làm hưng thịnh khoa học Xô viết.
 
@@ -2456,7 +2456,7 @@ Cuốn sách của Viện sĩ Pontecorvo — học trò của Fermi — và V. N
 
 *V. A. Leshkovtsev · Góc người sưu tập · Trang 72–73*
 
-![Hình 40: Bộ tem bưu chính Liên Xô kỷ niệm Ngày Vũ trụ học giai đoạn 1962–1966](public/kvant/1972-04/figures/scan-0072.jpg)
+![Hình 40: Bộ tem bưu chính Liên Xô kỷ niệm Ngày Vũ trụ học giai đoạn 1962–1966](/public/kvant/1972-04/figures/scan-0072.jpg)
 
 Ngày 12 tháng 4 năm 1961, trong lịch sử khoa học và kỹ thuật đã diễn ra một sự kiện kiệt xuất — con người lần đầu tiên bay vào không gian vũ trụ. Nhà du hành vũ trụ đầu tiên là người cộng sản Xô viết Yuri Alekseevich Gagarin.
 
@@ -2468,7 +2468,7 @@ Năm 1964, nhân Ngày Vũ trụ học, người ta phát hành bộ ba con tem:
 
 Trên một trong hai con tem phát hành năm 1965 có hình sân bay vũ trụ (xem góc dưới bên trái). Hai con tem năm 1966 dành cho những thành công của chúng ta trong việc nghiên cứu Mặt Trăng: con thứ nhất vẽ quỹ đạo bay của trạm tự động «Luna-9» hạ cánh mềm xuống bề mặt Mặt Trăng ở vùng Đại Dương Bão tố ngày 3 tháng 2 năm 1966; con thứ hai vẽ quỹ đạo bay của trạm «Luna-10» — vệ tinh nhân tạo đầu tiên của Mặt Trăng.
 
-![Hình 41: Bộ tem bưu chính Liên Xô kỷ niệm Ngày Vũ trụ học giai đoạn 1967–1971](public/kvant/1972-04/figures/scan-0073.jpg)
+![Hình 41: Bộ tem bưu chính Liên Xô kỷ niệm Ngày Vũ trụ học giai đoạn 1967–1971](/public/kvant/1972-04/figures/scan-0073.jpg)
 
 Phía trên bên phải là hai con tem phát hành nhân Ngày Vũ trụ học năm 1967. Con bên trái vẽ nhà du hành vũ trụ A. A. Leonov trong khoảnh khắc bước ra ngoài khoảng không vũ trụ. Con tiếp theo vẽ một trong những tàu «Luna» của Liên Xô gần Mặt Trăng.
 
@@ -2540,7 +2540,7 @@ $$\left(\cos x + \frac{1}{2}\right)\left(\sin x - \sqrt{\frac{1}{2}}\right) < 0.
 
 **3.** $$V = \frac{4}{3}$$. *Lời giải.* Gọi $$SABCD$$ là hình chóp đã cho (xem hình 1), trong đó $$AC = 2BD$$. Khi đó góc $$BAD$$ là góc nhọn (vì sao?), do đó hình thoi $$ABCD$$ không phải là hình vuông. Trước hết ta chứng minh rằng trong tam giác cân $$ABS$$, hai cạnh $$AB$$ và $$AS$$ bằng nhau.
 
-![Hình 42: Hình 1 phần đáp án MGU vẽ hình chóp SABCD có đáy là hình thoi](public/kvant/1972-04/figures/scan-0074.jpg)
+![Hình 42: Hình 1 phần đáp án MGU vẽ hình chóp SABCD có đáy là hình thoi](/public/kvant/1972-04/figures/scan-0074.jpg)
 
 Giả sử ngược lại; khi đó hoặc $$AS = BS$$ hoặc $$BS = AB$$.
 
@@ -2592,7 +2592,7 @@ ta suy ra
 
 $$xy = zu. \qquad (4)$$
 
-![Hình 43: Hình 2 phần đáp án MGU vẽ tứ giác ABCD nội tiếp và ngoại tiếp đường tròn](public/kvant/1972-04/figures/scan-0075.jpg)
+![Hình 43: Hình 2 phần đáp án MGU vẽ tứ giác ABCD nội tiếp và ngoại tiếp đường tròn](/public/kvant/1972-04/figures/scan-0075.jpg)
 
 Vì $$x + z = y + u$$ (từ đâu mà có?), nên thay $$x = y + u - z$$ vào đẳng thức (4) ta thu được $$y = z$$, và khi đó $$x = u$$ (hãy trình bày phép biến đổi).
 
@@ -2706,7 +2706,7 @@ $$P = \frac{q^2 \cos \alpha}{16\pi \varepsilon_0 l^2 \sin^2 \alpha} \approx 6{,}
 
 **4.** Mỗi điện tích tạo ra tại điểm $$D$$ cường độ điện trường $$E_1 = \frac{q}{a^2}$$ (xem hình 1). Cường độ điện trường tổng hợp bằng tổng của ba vectơ.
 
-![Hình 44: Hình 1 phần đáp án tĩnh điện vẽ tứ diện đều ABCD với ba điện tích dương ở đáy](public/kvant/1972-04/figures/scan-0077.jpg)
+![Hình 44: Hình 1 phần đáp án tĩnh điện vẽ tứ diện đều ABCD với ba điện tích dương ở đáy](/public/kvant/1972-04/figures/scan-0077.jpg)
 
 Các vectơ hợp với phương thẳng đứng góc $$90^\circ - \alpha$$, trong đó $$\alpha$$ là góc giữa cạnh tứ diện và đường cao $$h$$ của tam giác $$ABC$$. Các thành phần nằm ngang của ba vectơ cộng lại bằng không. Các thành phần thẳng đứng bằng nhau và đều bằng $$\frac{q}{a^2}\sin \alpha$$. Vì $$\sin \alpha = \sqrt{\frac{2}{3}}$$, nên $$E = \sqrt{6}\frac{q}{a^2}$$.
 
@@ -2736,7 +2736,7 @@ Lực căng dây nhỏ nhất tại điểm cao nhất $$B$$. Dây chưa bị ch
 
 $$T_B = \frac{mV_B^2}{R} - mg \ge 0.$$
 
-![Hình 45: Hình 1 phần đáp án vật lý MGU vẽ quả cầu chuyển động trong mặt phẳng thẳng đứng tại B và A](public/kvant/1972-04/figures/scan-0077.jpg)
+![Hình 45: Hình 1 phần đáp án vật lý MGU vẽ quả cầu chuyển động trong mặt phẳng thẳng đứng tại B và A](/public/kvant/1972-04/figures/scan-0077.jpg)
 
 Từ định luật bảo toàn cơ năng:
 
@@ -2756,7 +2756,7 @@ Suy ra:
 
 $$T = \frac{m\omega^2}{2l}(l^2 - a^2).$$
 
-![Hình 46: Hình 2 phần đáp án vật lý MGU vẽ thanh đồng chất quay quanh trục thẳng đứng đi qua đầu A](public/kvant/1972-04/figures/scan-0078.jpg)
+![Hình 46: Hình 2 phần đáp án vật lý MGU vẽ thanh đồng chất quay quanh trục thẳng đứng đi qua đầu A](/public/kvant/1972-04/figures/scan-0078.jpg)
 
 *Ghi chú.* Khi $$a \to 0$$, lực căng cực đại $$T_A = \frac{m\omega^2 l}{2}$$. Khi $$a \to l$$ thì $$T_C \to 0$$, $$m_C \to 0$$.
 
@@ -2802,7 +2802,7 @@ $$N = mg - F\sin \alpha,$$
 
 $$F_{\text{ms}} = kN.$$
 
-![Hình 47: Hình 3 phần đáp án vật lý MGU vẽ các lực tác dụng lên vật bị kéo trên mặt phẳng ngang](public/kvant/1972-04/figures/scan-0078.jpg)
+![Hình 47: Hình 3 phần đáp án vật lý MGU vẽ các lực tác dụng lên vật bị kéo trên mặt phẳng ngang](/public/kvant/1972-04/figures/scan-0078.jpg)
 
 1) $$\alpha_1 = 60^\circ$$, $$a = 0$$:
 
@@ -2824,7 +2824,7 @@ Theo quá trình đẳng áp 2–3 xác định $$T_3$$:
 
 $$\frac{V_1}{T_2} = \frac{V_2}{T_3}, \qquad T_3 = 4T_1.$$
 
-![Hình 48: Hình 4 phần đáp án vật lý MGU vẽ các đường đẳng nhiệt đi qua các điểm 1, 2, 3, 4 của chu trình](public/kvant/1972-04/figures/scan-0079.jpg)
+![Hình 48: Hình 4 phần đáp án vật lý MGU vẽ các đường đẳng nhiệt đi qua các điểm 1, 2, 3, 4 của chu trình](/public/kvant/1972-04/figures/scan-0079.jpg)
 
 Nhiệt lượng truyền vào hệ:
 
@@ -2916,7 +2916,7 @@ $$\frac{AB}{d - x} = \frac{A'B'}{x}, \qquad \frac{AB}{d - x + R} = \frac{A'B'}{R
 
 ($$R = OC$$ là bán kính cong của gương).
 
-![Hình 49: Hình 5 phần đáp án vật lý MGU minh họa dựng đường đi của tia sáng qua gương cầu lõm](public/kvant/1972-04/figures/scan-0080.jpg)
+![Hình 49: Hình 5 phần đáp án vật lý MGU minh họa dựng đường đi của tia sáng qua gương cầu lõm](/public/kvant/1972-04/figures/scan-0080.jpg)
 
 Theo giả thiết $$\frac{AB}{A'B'} = m$$. Từ các phương trình trên ta tìm được:
 
@@ -2934,7 +2934,7 @@ Do đó:
 
 $$k = \frac{E_2}{E_1} = \frac{5}{4}.$$
 
-![Hình 50: Hình 6 phần đáp án vật lý MGU vẽ sơ đồ nguồn sáng S, màn chắn và gương cầu lõm ở hai trường hợp a và b](public/kvant/1972-04/figures/scan-0080.jpg)
+![Hình 50: Hình 6 phần đáp án vật lý MGU vẽ sơ đồ nguồn sáng S, màn chắn và gương cầu lõm ở hai trường hợp a và b](/public/kvant/1972-04/figures/scan-0080.jpg)
 
 ### Cho mục «Hai trò chơi»
 
@@ -2964,7 +2964,7 @@ Giả sử $$k_1, k_2, \dots, k_n$$ là số viên sỏi trong các đống ở 
 
 *Ban biên tập · «Kvant» dành cho học sinh nhỏ tuổi · Bìa 3 (0080_a)*
 
-![Hình 51: Minh họa trang Kvant dành cho học sinh nhỏ tuổi gồm các câu đố 1 đến 6](public/kvant/1972-04/figures/scan-0080_a.jpg)
+![Hình 51: Minh họa trang Kvant dành cho học sinh nhỏ tuổi gồm các câu đố 1 đến 6](/public/kvant/1972-04/figures/scan-0080_a.jpg)
 
 **1.** Hãy giải bài toán đố số bằng chữ sau, biết mỗi chữ cái thay thế cho một chữ số:
 
@@ -2984,7 +2984,7 @@ $$\begin{array}{ccccc} \text{ааф} & - & \text{де} & = & \text{кс} \\ : & 
 
 *Ban biên tập · Bìa 4 · Bìa 4 (0080_b)*
 
-![Hình 52: Hình trải phẳng mặt chiếc bánh vòng krendel chia thành 8 nước đôi một giáp nhau](public/kvant/1972-04/figures/scan-0080_b.jpg)
+![Hình 52: Hình trải phẳng mặt chiếc bánh vòng krendel chia thành 8 nước đôi một giáp nhau](/public/kvant/1972-04/figures/scan-0080_b.jpg)
 
 Trên hình bên trái là hình trải phẳng bề mặt của một «chiếc bánh vòng» (*krendel* — mặt vòng xuyến hai lỗ; xem thêm hình 6, trang 33). Hình trải phẳng này thể hiện một bản đồ gồm tám nước mà mỗi nước đều có biên giới chung với tất cả bảy nước còn lại.
 

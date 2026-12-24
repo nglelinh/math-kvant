@@ -97,11 +97,11 @@ Chẳng hạn, các nhà sinh học không nghiên cứu từng cây riêng lẻ
 
 Để phân hoạch một tập hợp, tức là phân bố các phần tử của nó vào các lớp sao cho mỗi phần tử rơi vào đúng một và chỉ một lớp, người ta thường dùng các dấu hiệu khác nhau vốn có ở các phần tử của tập hợp đó. Ví dụ, các vật thể vẽ trên hình 1 có thể được phân hoạch thành các lớp theo màu sắc (hình 2, a), theo hình dạng (hình 2, b) hoặc theo một dấu hiệu nào khác.
 
-![Hình 1: Tập hợp các hình lập phương và hình cầu với các màu hồng, xanh dương và đen](public/kvant/1972-02/figures/scan-0002.jpg)
+![Hình 1: Tập hợp các hình lập phương và hình cầu với các màu hồng, xanh dương và đen](/public/kvant/1972-02/figures/scan-0002.jpg)
 
-![Hình 2: Các vật thể ở hình 1 được phân hoạch theo màu sắc (mục a)](public/kvant/1972-02/figures/scan-0003.jpg)
+![Hình 2: Các vật thể ở hình 1 được phân hoạch theo màu sắc (mục a)](/public/kvant/1972-02/figures/scan-0003.jpg)
 
-![Hình 3: Các vật thể ở hình 1 được phân hoạch theo hình dạng khối lập phương và khối cầu (mục b)](public/kvant/1972-02/figures/scan-0003.jpg)
+![Hình 3: Các vật thể ở hình 1 được phân hoạch theo hình dạng khối lập phương và khối cầu (mục b)](/public/kvant/1972-02/figures/scan-0003.jpg)
 
 Tuy nhiên, để phân hoạch một tập hợp thành các lớp, chúng ta không cần đến những tính chất vốn có của *từng phần tử riêng lẻ* cho bằng những quy tắc chỉ ra rằng hai phần tử được chọn tùy ý của tập hợp đã cho phải được xếp vào cùng một lớp hay khác lớp. Chẳng hạn, tất cả các đường thẳng trong mặt phẳng có thể được phân hoạch thành các lớp nếu ta quy ước xếp hai đường thẳng vào cùng một lớp khi và chỉ khi chúng song song với nhau. Trong phép phân hoạch thu được, hai đường thẳng bất kỳ (không nhất thiết phân biệt *)) thuộc cùng một lớp thì song song, còn hai đường thẳng bất kỳ thuộc các lớp khác nhau thì không song song. Trong ví dụ này, ta không dùng một dấu hiệu mà từng đường thẳng riêng lẻ có hoặc không có, mà dùng một tính chất áp dụng cho các cặp đường thẳng (đường thẳng $$a$$ và $$b$$ song song hoặc không song song). Người ta nói phép phân hoạch các đường thẳng vừa xây dựng được *cảm sinh bởi quan hệ song song*.
 
@@ -165,7 +165,7 @@ Như vậy, nếu ta cần làm rõ xem một quan hệ $$\Theta$$ nào đó có
 
 Ví dụ, tập hợp tất cả các đường tròn trong mặt phẳng được tách thành các lớp các đường tròn đồng tâm, bởi vì quan hệ đồng tâm của các đường tròn có tính phản xạ, đối xứng và bắc cầu (đương nhiên, ở đây ta coi mỗi đường tròn đồng tâm với chính nó).
 
-![Hình 4: Hai họ đường tròn đồng tâm màu đen và màu hồng chồng lên nhau minh họa các lớp tương đương](public/kvant/1972-02/figures/scan-0006.jpg)
+![Hình 4: Hai họ đường tròn đồng tâm màu đen và màu hồng chồng lên nhau minh họa các lớp tương đương](/public/kvant/1972-02/figures/scan-0006.jpg)
 
 Cũng rất dễ kiểm tra rằng quan hệ đồng dạng của các tam giác có tính phản xạ, đối xứng và bắc cầu. Do đó, tập hợp tất cả các tam giác được phân hoạch thành các lớp các tam giác đồng dạng.
 
@@ -266,7 +266,7 @@ Chúng ta biết tuổi của đá Mặt Trăng nhờ hàm lượng tương đ�
 
 Giả thuyết về tầng băng vĩnh cửu và lớp nước sâu trên Mặt Trăng được nhà vật lý thiên văn người Mỹ Gold đưa ra năm 1961. Tuy nhiên, kết luận của ông về sự tồn tại của băng và nước ở sâu trong vỏ Mặt Trăng dựa trên một số giả định.
 
-![Hình 1: Mặt cắt lớp vỏ Mặt Trăng gồm lớp regolith, vỏ khô xốp, đá đóng băng lẫn băng, tầng nước lẫn đá và đá khô cùng các phân tử hơi nước thoát ra](public/kvant/1972-02/figures/scan-0011.jpg)
+![Hình 1: Mặt cắt lớp vỏ Mặt Trăng gồm lớp regolith, vỏ khô xốp, đá đóng băng lẫn băng, tầng nước lẫn đá và đá khô cùng các phân tử hơi nước thoát ra](/public/kvant/1972-02/figures/scan-0011.jpg)
 
 Thứ nhất, người ta cho rằng tổng lượng nước nguyên sinh trong $$1\text{ kg}$$ vật chất của Trái Đất và Mặt Trăng là như nhau, và tổng lượng nước nguyên sinh này được ước tính qua độ sâu trung bình của đại dương thế giới (lớp nước thu được khi chia thể tích nước của các đại dương, biển, băng Bắc Cực và Nam Cực, băng vùng núi cho diện tích bề mặt Trái Đất). Trên Trái Đất độ sâu này khoảng $$\sim 1\text{ km}$$.
 
@@ -284,7 +284,7 @@ Băng ngầm dưới đất cũng tồn tại trên Trái Đất. Ở những kh
 
 Bây giờ ta hãy đi từ lòng sâu lên bề mặt Mặt Trăng. Nước, băng và hơi sẽ ứng xử ra sao vào ban ngày ($$t = +120\,^\circ\text{C}$$) và ban đêm ($$t = -160\,^\circ\text{C}$$) ngay trên bề mặt, không có lớp vỏ Mặt Trăng bảo vệ? Câu trả lời nằm trong cái gọi là giản đồ trạng thái của nước (hình 2), mà chúng tôi sẽ trình bày ngay sau đây.
 
-![Hình 2: Giản đồ trạng thái của nước theo áp suất và nhiệt độ, biểu diễn ba vùng băng, nước, hơi, điểm ba O và các đường đẳng áp trên Trái Đất (AA) và trên Mặt Trăng (ЛЛ)](public/kvant/1972-02/figures/scan-0012.jpg)
+![Hình 2: Giản đồ trạng thái của nước theo áp suất và nhiệt độ, biểu diễn ba vùng băng, nước, hơi, điểm ba O và các đường đẳng áp trên Trái Đất (AA) và trên Mặt Trăng (ЛЛ)](/public/kvant/1972-02/figures/scan-0012.jpg)
 
 Trên trục tung ta đặt áp suất tác dụng lên nước, băng hoặc hơi, còn trên trục hoành đặt nhiệt độ của chúng. Mỗi điểm trên mặt phẳng giới hạn bởi các trục tọa độ $$P$$ và $$t^\circ$$ ứng với một trạng thái xác định của nước (băng, nước lỏng hoặc hơi).
 
@@ -310,7 +310,7 @@ Bạn đọc có thể nảy sinh câu hỏi sau: hơi nước trong không khí
 
 Đối với đường nóng chảy thì không có câu hỏi như vậy. Trong trường hợp này áp suất tác dụng lên mặt phân cách bằng áp suất khí quyển hoặc lớn hơn nếu băng bị phủ bởi một lớp nước (hình 3).
 
-![Hình 3: Áp suất khí quyển và áp suất thủy tĩnh tác dụng lên mặt phân cách giữa lớp nước có độ dày h và lớp băng bên dưới](public/kvant/1972-02/figures/scan-0013.jpg)
+![Hình 3: Áp suất khí quyển và áp suất thủy tĩnh tác dụng lên mặt phân cách giữa lớp nước có độ dày h và lớp băng bên dưới](/public/kvant/1972-02/figures/scan-0013.jpg)
 
 Đối với đường cân bằng nước – hơi, mọi chuyện phức tạp hơn. Mọi điểm bên phải đường cong màu đỏ ứng với trạng thái bền là hơi, bên trái ứng với trạng thái bền là nước. Nếu áp suất hơi nước nhỏ hơn áp suất trên đường cong đỏ, nước ở nhiệt độ đó sẽ bay hơi hoàn toàn (hơi bên trên nó chưa bão hòa). Trong không khí, áp suất hơi nước thường vào khoảng $$0{,}013\text{ at}$$, tức là $$60\%$$ áp suất hơi bão hòa. Vì vậy nước rót ra đĩa theo thời gian bao giờ cũng bay hơi hết. Khi không khí lạnh đi, áp suất $$0{,}013\text{ at}$$ trở nên lớn hơn áp suất hơi bão hòa ở nhiệt độ mới và hơi nước ngưng tụ (ví dụ: sương buổi sáng).
 
@@ -380,11 +380,11 @@ c) Ta gọi một mạch có $$n$$ đầu vào và $$n$$ đầu ra là *$$n$$-ph
 
 Hãy đánh giá cận trên và cận dưới cho số bộ chuyển mạch trong một mạch $$n$$-phổ quát tối thiểu.
 
-![Hình 1: Bộ chuyển mạch hai đầu vào và hai đầu ra ở hai trạng thái nối thẳng và bắt chéo](public/kvant/1972-02/figures/scan-0016.jpg)
+![Hình 1: Bộ chuyển mạch hai đầu vào và hai đầu ra ở hai trạng thái nối thẳng và bắt chéo](/public/kvant/1972-02/figures/scan-0016.jpg)
 
-![Hình 2: Mạch chuyển mạch ba đầu vào và ba đầu ra gồm ba bộ chuyển mạch](public/kvant/1972-02/figures/scan-0016.jpg)
+![Hình 2: Mạch chuyển mạch ba đầu vào và ba đầu ra gồm ba bộ chuyển mạch](/public/kvant/1972-02/figures/scan-0016.jpg)
 
-![Hình 3: Mạch tám đầu vào và tám đầu ra xây dựng từ hai khối bốn phổ quát A và B](public/kvant/1972-02/figures/scan-0016.jpg)
+![Hình 3: Mạch tám đầu vào và tám đầu ra xây dựng từ hai khối bốn phổ quát A và B](/public/kvant/1972-02/figures/scan-0016.jpg)
 
 Ta xét mạch sau đây (hình 4). Tính $$4$$-phổ quát của mạch này có thể dễ dàng kiểm tra bằng cách chọn trạng thái thích hợp cho các bộ chuyển mạch đối với tất cả $$4! = 24$$ cách nối yêu cầu. Lưu ý rằng trong thực tế làm ngược lại sẽ tiện hơn: xét tất cả $$2^5 = 32$$ trạng thái khác nhau của mạch và ghi ra xem mỗi trạng thái thực hiện cách nối nào (bạn hãy thử làm việc đó!).
 
@@ -406,11 +406,11 @@ Ta sẽ nói rằng cách nối này gồm $$8$$ liên kết: liên kết thứ 
 
 Lưu ý rằng bất kỳ liên kết nào (chẳng hạn, nối đầu vào thứ $$3$$ với đầu ra thứ $$5$$) trong mạch của ta có thể thực hiện theo đúng hai cách — qua khối $$A$$ và qua khối $$B$$ (hình 5 và 6). Mỗi khối này đều có $$4$$ đầu vào và $$4$$ đầu ra. Để thực hiện cách nối của ta, ta phải phân bố tất cả $$8$$ liên kết vào hai khối $$A$$ và $$B$$ sao cho có $$4$$ liên kết đi qua $$A$$ và $$4$$ liên kết đi qua $$B$$. Đồng thời ta phải chú ý sao cho hai liên kết khác nhau không đi qua cùng một đầu vào hoặc cùng một đầu ra của khối $$A$$ hay khối $$B$$.
 
-![Hình 4: Mạch bốn phổ quát gồm năm bộ chuyển mạch](public/kvant/1972-02/figures/scan-0017.jpg)
+![Hình 4: Mạch bốn phổ quát gồm năm bộ chuyển mạch](/public/kvant/1972-02/figures/scan-0017.jpg)
 
-![Hình 5: Đường nối từ đầu vào 3 đến đầu ra 5 đi qua khối A](public/kvant/1972-02/figures/scan-0017.jpg)
+![Hình 5: Đường nối từ đầu vào 3 đến đầu ra 5 đi qua khối A](/public/kvant/1972-02/figures/scan-0017.jpg)
 
-![Hình 6: Đường nối từ đầu vào 3 đến đầu ra 5 đi qua khối B](public/kvant/1972-02/figures/scan-0018.jpg)
+![Hình 6: Đường nối từ đầu vào 3 đến đầu ra 5 đi qua khối B](/public/kvant/1972-02/figures/scan-0018.jpg)
 
 Ta xét đầu vào thứ nhất và thứ năm của mạch. Mỗi đầu vào này có thể được nối vào đầu vào thứ nhất của khối $$A$$ hoặc đầu vào thứ nhất của khối $$B$$. Do đó, một trong hai đầu vào này phải nối vào khối $$A$$, đầu vào kia nối vào khối $$B$$, nếu không hai liên kết sẽ cùng đi vào một đầu vào của một khối nào đó. Các cặp đầu vào sau đây cũng phải được nối vào hai khối khác nhau: thứ $$2$$ và thứ $$6$$, thứ $$3$$ và thứ $$7$$, thứ $$4$$ và thứ $$8$$. Dễ thấy rằng điều kiện phân bố liên kết vào các khối như thế không chỉ cần mà còn đủ để các liên kết khác nhau trong mạch không đi qua cùng một đầu vào của các khối $$A$$ và $$B$$. Để phát biểu điều kiện tương tự cho các đầu ra của các khối $$A$$ và $$B$$, ta nên để ý đến sự bố trí đối xứng của các đầu vào và đầu ra trong mạch. Ta kết luận rằng các cặp đầu ra sau đây của mạch phải được nối vào các khối khác nhau: thứ $$1$$ và thứ $$5$$, thứ $$2$$ và thứ $$6$$, thứ $$3$$ và thứ $$7$$, thứ $$4$$ và thứ $$8$$.
 
@@ -422,7 +422,7 @@ $$\begin{matrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\ \downarrow & \downarrow & \dow
 
 được biểu diễn theo cách đó trên hình 7.
 
-![Hình 7: Đồ thị các hình chữ nhật biểu diễn tám liên kết được nối bằng các cạnh màu đỏ và xanh dương tạo thành các vòng chẵn](public/kvant/1972-02/figures/scan-0018.jpg)
+![Hình 7: Đồ thị các hình chữ nhật biểu diễn tám liên kết được nối bằng các cạnh màu đỏ và xanh dương tạo thành các vòng chẵn](/public/kvant/1972-02/figures/scan-0018.jpg)
 
 Bất kể cách nối là gì, từ mỗi hình chữ nhật xuất phát đúng một đường xanh dương và đúng một đường đỏ. Do đó hình vẽ luôn gồm một hoặc nhiều «vòng». Trong mỗi «vòng», các đường đỏ và xanh dương xen kẽ nhau, nếu không sẽ có một hình chữ nhật xuất phát hai đường cùng màu. Suy ra mỗi «vòng» đều chứa một số chẵn hình chữ nhật.
 
@@ -430,11 +430,11 @@ Dùng hình vẽ đó, ta dễ dàng phân bố các liên kết vào các khố
 
 Tuy nhiên ta lưu ý rằng việc phân bố liên kết vào các khối luôn có thể tiến hành sao cho một trong các bộ chuyển mạch (chẳng hạn bộ chuyển mạch dưới cùng bên trái) nằm ở một trạng thái định sẵn nào đó. (Nói cách khác, ta có thể loại bỏ bộ chuyển mạch này khỏi mạch mà mạch vẫn không mất tính phổ quát.) Khi đó, trong «vòng» chứa liên kết đi qua bộ chuyển mạch đã chọn, ta chỉ cần bắt đầu việc phân bố các liên kết vào các khối từ chính liên kết ấy.
 
-![Hình 8: Mạch tám phổ quát đã lược bỏ bộ chuyển mạch dưới cùng bên trái](public/kvant/1972-02/figures/scan-0019.jpg)
+![Hình 8: Mạch tám phổ quát đã lược bỏ bộ chuyển mạch dưới cùng bên trái](/public/kvant/1972-02/figures/scan-0019.jpg)
 
-![Hình 9: Mạch chuyển mạch đệ quy tổng quát cho 2k đầu vào và 2k đầu ra](public/kvant/1972-02/figures/scan-0019.jpg)
+![Hình 9: Mạch chuyển mạch đệ quy tổng quát cho 2k đầu vào và 2k đầu ra](/public/kvant/1972-02/figures/scan-0019.jpg)
 
-![Hình 10: Mạch chuyển mạch đệ quy tổng quát cho 2k cộng 1 đầu vào và 2k cộng 1 đầu ra](public/kvant/1972-02/figures/scan-0019.jpg)
+![Hình 10: Mạch chuyển mạch đệ quy tổng quát cho 2k cộng 1 đầu vào và 2k cộng 1 đầu ra](/public/kvant/1972-02/figures/scan-0019.jpg)
 
 Để đánh giá cận trên cho số bộ chuyển mạch trong một mạch $$n$$-phổ quát tối thiểu, ta sẽ xây dựng các mạch $$n$$-phổ quát với càng ít bộ chuyển mạch càng tốt. Phép chứng minh tính $$8$$-phổ quát của mạch (xem hình 3) nêu trên có thể dễ dàng tổng quát hóa cho trường hợp số đầu vào chẵn bất kỳ. Cách làm đó cho phép, khi đã có mạch $$8$$-phổ quát, xây dựng được mạch $$16$$-phổ quát khá tiết kiệm, rồi mạch $$32$$-phổ quát v.v. Có thể tính được rằng nếu $$n = 2^k$$ và ta dùng mạch (hình 4) làm các khối $$4$$-phổ quát, thì mạch thu được có $$2k \cdot 2^k - \frac{11}{4} \cdot 2^k = 2n \cdot \log_2 n - \frac{11}{4} \cdot n$$ bộ chuyển mạch. Nếu $$n$$ không bằng một lũy thừa nguyên của hai, ta có thể dùng mạch phổ quát cho số đầu vào lớn hơn bằng lũy thừa nguyên của hai gần nhất. Vì lũy thừa nguyên của hai gần nhất phía trên vượt quá $$n$$ không quá hai lần, suy ra với mọi $$n$$ đều tồn tại một mạch $$n$$-phổ quát chứa không quá $$4 n \cdot \log_2 n$$ bộ chuyển mạch.
 
@@ -474,7 +474,7 @@ Rõ ràng những phương tiện có trong tay Galileo khi ấy không thể gi
 
 Những phép đo vận tốc ánh sáng đầu tiên được thực hiện vào năm 1676. Nhà thiên văn học trẻ người Đan Mạch Ole Rømer bắt đầu làm việc tại Đài thiên văn Paris mới thành lập. Giống như mọi nhà thiên văn thời bấy giờ, Rømer biết rằng khoảng thời gian giữa các lần nhật thực (che khuất) của Io — một vệ tinh của Sao Mộc — không cố định trong năm. Nếu xác định thời điểm bắt đầu một lần che khuất khi Trái Đất ở điểm trên quỹ đạo sao cho khoảng cách Trái Đất – Sao Mộc là nhỏ nhất (hình 1: $$З_1$$ là vị trí Trái Đất, $$Ю_1$$ là vị trí Sao Mộc), ta có thể dự đoán thời điểm bắt đầu lần che khuất tiếp theo của Io (biết chu kỳ quay của Io quanh Sao Mộc).
 
-![Hình 1: Sơ đồ phương pháp của Rømer xác định vận tốc ánh sáng qua sự chậm trễ thời điểm che khuất vệ tinh Io của Sao Mộc khi Trái Đất đi từ vị trí З1 sang З2](public/kvant/1972-02/figures/scan-0021.jpg)
+![Hình 1: Sơ đồ phương pháp của Rømer xác định vận tốc ánh sáng qua sự chậm trễ thời điểm che khuất vệ tinh Io của Sao Mộc khi Trái Đất đi từ vị trí З1 sang З2](/public/kvant/1972-02/figures/scan-0021.jpg)
 
 Tuy nhiên, lần che khuất tiếp theo lại xảy ra hơi muộn hơn thời điểm đã tính trước. Dần dần thời gian «chậm trễ» tăng lên, sau đó giảm đi, và khoảng một năm sau (hơn một chút) thời điểm bắt đầu lần che khuất của Io được quan sát từ Trái Đất đúng vào lúc phù hợp với tính toán. Độ chậm trễ cực đại được ghi nhận vào khoảng nửa năm sau thời điểm Trái Đất và Sao Mộc ở các vị trí $$З_1$$ và $$Ю_1$$, tức là khi Trái Đất ở vị trí $$З_2$$, còn Sao Mộc ở vị trí $$Ю_2$$ (xem hình 1). Khoảng cách $$З_2 Ю_2$$ (Trái Đất – Sao Mộc) lớn hơn khoảng cách $$З_1 Ю_1$$ một lượng bằng đường kính quỹ đạo Trái Đất. Rømer cho rằng độ chậm trễ cực đại khi bắt đầu lần che khuất của Io bằng thời gian $$\tau$$ ánh sáng đi hết quãng đường bằng đường kính quỹ đạo Trái Đất $$d$$, tức là $$\tau = d / c$$. Độ chậm trễ cực đại theo các phép đo thời đó bằng $$1320\text{ s}$$, đường kính quỹ đạo Trái Đất được coi xấp xỉ $$283$$ triệu kilômét. Dùng các số liệu đó, Rømer thu được giá trị vận tốc ánh sáng $$c = 214\,300\text{ km/s}$$.
 
@@ -482,7 +482,7 @@ Người tiếp theo đo vận tốc ánh sáng là nhà thiên văn học ngư�
 
 Hiện tượng quang sai ở chỗ vị trí biểu kiến của các ngôi sao trên bầu trời trong suốt một năm vạch nên những hình elip dẹt ít hay nhiều, có trục lớn bằng nhau. Bradley giả thiết rằng elip quang sai xuất hiện do sự cộng hợp giữa vận tốc ánh sáng truyền tới từ ngôi sao và vận tốc chuyển động quay của Trái Đất quanh Mặt Trời. Giả sử — ông nói — Trái Đất đứng yên tại điểm trên quỹ đạo gần ngôi sao nhất; ta hướng kính thiên văn vào ngôi sao đó sao cho ảnh của nó nằm đúng tâm thị trường của kính. Sau đó ta trả lại cho Trái Đất vận tốc chuyển động quỹ đạo thường lệ của nó ($$v = 30\text{ km/giờ}$$). Khi đó trong khoảng thời gian $$\tau$$ ánh sáng từ ngôi sao truyền trong ống kính thiên văn ($$\tau = \frac{l}{c}$$, với $$c$$ là vận tốc ánh sáng, $$l$$ là chiều dài ống kính), Trái Đất đi trên quỹ đạo một quãng đường bằng $$v \cdot \tau$$, và ảnh ngôi sao sẽ lệch khỏi tâm thị trường một khoảng đúng bằng thế (hình 2, a). Để đưa ảnh ngôi sao về chỗ cũ, rõ ràng phải nghiêng kính thiên văn về phía chuyển động của Trái Đất một góc $$\alpha$$ sao cho $$\operatorname{tg}\alpha = \frac{v\tau}{l}$$ (hình 2, b). Vì $$l = c\tau$$, nên $$\operatorname{tg}\alpha = \frac{v\tau}{c\tau} = \frac{v}{c}$$. Từ đó $$c = \frac{v}{\operatorname{tg}\alpha}$$.
 
-![Hình 2: Giải thích hiện tượng quang sai của ánh sáng khi ống kính thiên văn dài l đứng thẳng (a) và khi nghiêng một góc α theo chiều chuyển động của Trái Đất (b)](public/kvant/1972-02/figures/scan-0022.jpg)
+![Hình 2: Giải thích hiện tượng quang sai của ánh sáng khi ống kính thiên văn dài l đứng thẳng (a) và khi nghiêng một góc α theo chiều chuyển động của Trái Đất (b)](/public/kvant/1972-02/figures/scan-0022.jpg)
 
 Điều tương tự cũng xảy ra ở điểm đối diện trên quỹ đạo Trái Đất, nhưng kính thiên văn cần được nghiêng về phía ngược lại. Như vậy, hướng nhìn tới cùng một ngôi sao có thể lệch nhau nhiều nhất một góc $$2\alpha$$. Các phép đo cho thấy $$2\alpha = 41''$$. Trong quan sát thiên văn, đương nhiên người ta không nghiêng kính theo cách đó. Nhờ sự thay đổi hướng vận tốc của Trái Đất, ảnh ngôi sao ở những ngày khác nhau sẽ nằm tại những điểm khác nhau trong thị trường kính và trong một năm sẽ vạch ra một hình elip. Trục lớn của elip này nhìn từ tâm vật kính dưới góc $$2\alpha$$. Biết góc $$\alpha$$, Bradley đã tìm ra vận tốc ánh sáng và thu được giá trị $$303\,000\text{ km/s}$$. Đó là vào năm 1728.
 
@@ -490,7 +490,7 @@ Tuy nhiên các nhà khoa học vẫn chưa hài lòng, họ muốn đo vận t�
 
 Năm 1849, nhà vật lý người Pháp Armand Hippolyte Louis Fizeau đã nghĩ ra một cách khá đơn giản cho việc này. Sơ đồ của ông như sau (hình 3). Tia sáng từ nguồn $$S$$ rọi tới tấm gương bán mạ $$П$$, phản xạ từ đó đi qua các thấu kính hội tụ tới gương cố định $$З$$.
 
-![Hình 3: Sơ đồ thí nghiệm đo vận tốc ánh sáng của Fizeau bằng bánh xe răng cưa K đặt cách gương cố định З một khoảng D](public/kvant/1972-02/figures/scan-0022.jpg)
+![Hình 3: Sơ đồ thí nghiệm đo vận tốc ánh sáng của Fizeau bằng bánh xe răng cưa K đặt cách gương cố định З một khoảng D](/public/kvant/1972-02/figures/scan-0022.jpg)
 
 Phản xạ từ gương $$З$$, tia sáng quay trở lại theo đúng con đường cũ và đi xuyên qua tấm gương bán mạ $$П$$ tới mắt người quan sát. Nếu trên đường đi của tia sáng ta đặt một bánh xe răng cưa $$K$$, thì người quan sát chỉ thấy ánh sáng từ nguồn khi cả trên đường đi tới gương $$З$$ lẫn đường quay về, tia sáng đều lọt qua khe giữa các răng của bánh xe $$K$$. Nếu làm bánh xe $$K$$ quay với vận tốc góc $$\omega$$ sao cho tia sáng đi từ tấm $$П$$ qua khe giữa các răng, sau khi phản xạ từ gương $$З$$ quay lại lại đập đúng vào răng kề với khe đó, thì người quan sát sẽ không thấy ánh sáng. Khi đó xảy ra điều người ta gọi là *lần tắt thứ nhất*.
 
@@ -508,7 +508,7 @@ Trong thế kỷ XVIII, vật lý học chứng kiến cuộc tranh luận dai d
 
 Ánh sáng từ nguồn $$S$$, đi qua tấm gương bán mạ $$П$$ và thấu kính $$Л$$, phản xạ từ gương phẳng $$З_1$$ tới gương cầu lõm $$З_2$$ rồi sau đó truyền tới người quan sát tại điểm $$S'$$ (hình 4). Gương $$З_1$$ có thể quay quanh một trục vuông góc với mặt phẳng hình vẽ. Khoảng cách giữa $$З_1$$ và $$З_2$$ (chiều dài cơ sở) bằng tiêu cự của gương $$З_2$$, tức là bằng nửa bán kính của nó vốn là $$4\text{ m}$$. Nhờ đó người quan sát luôn thấy tia phản xạ từ $$П$$ tại cùng một vị trí, bất kể gương $$З_1$$ ở tư thế nào, miễn là nó đứng yên. Nhưng khi gương $$З_1$$ quay, thì trong khoảng thời gian ánh sáng đi từ $$З_1$$ tới $$З_2$$ và quay về, gương $$З_1$$ đã kịp quay đi một góc nào đó, và hướng tia tới (đập vào gương $$З_1$$ sau khi qua tấm $$П$$ và thấu kính $$Л$$) không còn trùng với hướng tia về (đi qua quãng đường $$З_2 З_1$$ rồi được gương $$З_1$$ phản xạ về tấm $$П$$). Kết quả là ảnh của nguồn do người quan sát ghi nhận bị dịch chuyển so với ảnh thấy khi gương đứng yên, tới điểm $$S_1'$$.
 
-![Hình 4: Sơ đồ thí nghiệm đo vận tốc ánh sáng của Foucault dùng gương phẳng quay З1 và gương cầu lõm З2](public/kvant/1972-02/figures/scan-0024.jpg)
+![Hình 4: Sơ đồ thí nghiệm đo vận tốc ánh sáng của Foucault dùng gương phẳng quay З1 và gương cầu lõm З2](/public/kvant/1972-02/figures/scan-0024.jpg)
 
 Nếu chiều dài cơ sở là $$r$$, thì ánh sáng đi hết quãng đường $$З_1 З_2$$ rồi quay về trong khoảng thời gian $$\Delta t = \frac{2r}{c}$$. Trong thời gian đó, gương $$З_1$$ quay với tần số $$n$$ (vòng/s) sẽ quay đi một góc $$\alpha = 2\pi n \cdot \frac{2r}{c}$$. Do đó theo định luật phản xạ, góc giữa các tia $$1$$ và $$2$$ (xem hình 4) trên quãng đường $$З_1 П$$ bằng $$2\alpha = 8\pi n \cdot \frac{r}{c}$$.
 
@@ -636,7 +636,7 @@ Khí quyển Trái Đất liên tục bị các tia vũ trụ bắn phá. Thành
 
 $${}^{14}_{7}\text{N} + {}^{1}_{0}n \longrightarrow {}^{14}_{6}\text{C} + {}^{1}_{1}p.$$
 
-![Hình 1: Đôi dép của người da đỏ cổ đại có niên đại khoảng 9000 năm](public/kvant/1972-02/figures/scan-0028.jpg)
+![Hình 1: Đôi dép của người da đỏ cổ đại có niên đại khoảng 9000 năm](/public/kvant/1972-02/figures/scan-0028.jpg)
 
 Trong nguyên tử mới có nhiều hơn hai nơtrôn so với hạt nhân của đồng vị cacbon phổ biến nhất $${}^{12}\text{C}$$. Cacbon nặng $${}^{14}\text{C}$$ được gọi là *cacbon phóng xạ*. Hạt nhân cacbon phóng xạ phát ra electron (hạt beta) và biến thành nitơ: $${}^{14}\text{C} \longrightarrow {}^{14}\text{N}$$. Tốc độ của quá trình này được đặc trưng bởi khoảng thời gian để một nửa số nguyên tử $${}^{14}\text{C}$$ ban đầu biến thành nitơ. Thời gian đó gọi là *chu kỳ bán rã* và thường ký hiệu là $$T_{1/2}$$. Đối với đồng vị $${}^{14}\text{C}$$, $$T_{1/2} = 5600$$ năm. Nếu trôi qua thêm $$T_{1/2}$$ năm nữa, một nửa số nguyên tử còn lại lại phân rã và chỉ còn một phần tư — $$\left(\frac{1}{2}\right)^2$$, còn sau thời gian $$t$$ bằng $$n$$ chu kỳ bán rã, chỉ còn lại $$\left(\frac{1}{2}\right)^n$$ phần số nguyên tử $${}^{14}\text{C}$$:
 
@@ -656,9 +656,9 @@ $$\lg \frac{N}{N_0} = \frac{t}{T_{1/2}} \lg\left(\frac{1}{2}\right); \qquad (2)$
 
 $$t = T_{1/2} \frac{\lg(N/N_0)}{\lg(1/2)} = T_{1/2} \frac{\lg(N_0/N)}{\lg 2}.$$
 
-![Hình 2: Sợi dây thừng do cư dân cổ đại Peru sử dụng cách đây khoảng 3000 năm](public/kvant/1972-02/figures/scan-0029.jpg)
+![Hình 2: Sợi dây thừng do cư dân cổ đại Peru sử dụng cách đây khoảng 3000 năm](/public/kvant/1972-02/figures/scan-0029.jpg)
 
-![Hình 3: Mảnh vải lanh bọc một trong các cuộn giấy cổ tìm thấy gần Biển Chết, niên đại khoảng 2000 năm](public/kvant/1972-02/figures/scan-0029.jpg)
+![Hình 3: Mảnh vải lanh bọc một trong các cuộn giấy cổ tìm thấy gần Biển Chết, niên đại khoảng 2000 năm](/public/kvant/1972-02/figures/scan-0029.jpg)
 
 Số lần phân rã mỗi phút $$A$$ tỉ lệ thuận với số nguyên tử $$N$$. Vì vậy, tại thời điểm ban đầu $$A_0 = k N_0 = 14$$, còn tại thời điểm $$t$$ khi số nguyên tử là $$N$$ thì $$A = k N$$. Do đó:
 
@@ -672,7 +672,7 @@ $$t = T_{1/2} \frac{\lg(14/A)}{\lg 2} = 18400 \lg(14/A).$$
 
 Ở đây $$t$$ là tuổi tính theo năm.
 
-![Hình 4: Tấm chiếu cói từ Nevada (Mỹ) có niên đại khoảng 3000 năm](public/kvant/1972-02/figures/scan-0030.jpg)
+![Hình 4: Tấm chiếu cói từ Nevada (Mỹ) có niên đại khoảng 3000 năm](/public/kvant/1972-02/figures/scan-0030.jpg)
 
 Khi người ta đưa cacbon lấy từ đôi dép tìm thấy trong hang động vào máy đếm hạt beta, giá trị $$A$$ đo được bằng $$4{,}5$$ phân rã mỗi phút. Từ đó suy ra tuổi của hiện vật khoảng $$9000$$ năm.
 
@@ -728,19 +728,19 @@ Hiện nay ta biết rằng một đám mây quá lạnh sẽ giữ trạng thá
 
 Dù tinh thể tuyết rất đa dạng, ta có thể phân loại chúng theo ba dạng cơ bản: các cột lăng trụ lục giác (hình 1a), các tấm lục giác mỏng (hình 1b) và các ngôi sao phân nhánh (hình 1c). Không khó để giải thích hình dạng lục giác của tinh thể tuyết và bông tuyết. Việc nghiên cứu tinh thể băng bằng tia Röntgen cho thấy các phân tử nước trong tinh thể băng sắp xếp sao cho mỗi phân tử được bao quanh bởi sáu phân tử lân cận. Tâm của các phân tử này tạo thành một lục giác đều (hình 2). Còn về nguyên nhân tạo nên sự khác nhau giữa các dạng tinh thể, cho đến gần đây các nhà khoa học vẫn chưa có ý kiến thống nhất. Theo một số giả thuyết, hình dạng tinh thể chủ yếu do mức độ quá bão hòa hơi nước của không khí xung quanh quyết định, chứ không phải do nhiệt độ đám mây. Nhưng các nghiên cứu đã chỉ ra rằng các tinh thể có hình dạng khác nhau mọc lên ở những nhiệt độ khác nhau.
 
-![Hình 1: Tinh thể tuyết dạng cột lăng trụ lục giác (mục a)](public/kvant/1972-02/figures/scan-0033.jpg)
+![Hình 1: Tinh thể tuyết dạng cột lăng trụ lục giác (mục a)](/public/kvant/1972-02/figures/scan-0033.jpg)
 
-![Hình 2: Tinh thể tuyết dạng tấm lục giác mỏng (mục b)](public/kvant/1972-02/figures/scan-0033.jpg)
+![Hình 2: Tinh thể tuyết dạng tấm lục giác mỏng (mục b)](/public/kvant/1972-02/figures/scan-0033.jpg)
 
-![Hình 3: Tinh thể tuyết dạng ngôi sao phân nhánh (mục c)](public/kvant/1972-02/figures/scan-0033.jpg)
+![Hình 3: Tinh thể tuyết dạng ngôi sao phân nhánh (mục c)](/public/kvant/1972-02/figures/scan-0033.jpg)
 
-![Hình 4: Mô hình sắp xếp các phân tử nước trong tinh thể băng tạo thành cấu trúc lục giác đều](public/kvant/1972-02/figures/scan-0033.jpg)
+![Hình 4: Mô hình sắp xếp các phân tử nước trong tinh thể băng tạo thành cấu trúc lục giác đều](/public/kvant/1972-02/figures/scan-0033.jpg)
 
 Những đám mây ti trên cao có nhiệt độ dưới $$-30\,^\circ\text{C}$$ chủ yếu gồm các tinh thể tuyết dạng cột lăng trụ dài khoảng nửa milimét. Các đám mây ở độ cao trung bình, có nhiệt độ biến đổi từ $$-15\,^\circ\text{C}$$ đến $$-30\,^\circ\text{C}$$, gồm các tinh thể dạng lăng trụ và tấm mỏng. Trong các đám mây thấp có nhiệt độ dao động từ $$-5\,^\circ\text{C}$$ đến $$0\,^\circ\text{C}$$, ta có thể bắt gặp các tinh thể hình tấm lục giác, lăng trụ ngắn và những ngôi sao đẹp mê hồn có đường kính cỡ vài milimét. Chính những ngôi sao này là nền tảng của bông tuyết. Ở nhiệt độ vài độ dưới không, các tinh thể nhỏ dính lại với nhau tạo thành bông tuyết.
 
 Tất cả những điều đó chứng tỏ hình dạng tinh thể chủ yếu được quyết định bởi nhiệt độ nơi chúng phát triển. Điều này cũng được xác nhận bởi các thí nghiệm nuôi tinh thể băng trong phòng thí nghiệm. Các tinh thể băng được nuôi trong một buồng đặc biệt, nơi nhiệt độ và lượng hơi nước được kiểm soát chặt chẽ. Người ta dùng một sợi chỉ mảnh làm mầm. Nhiệt độ trong buồng ở các đoạn khác nhau dọc theo sợi chỉ là khác nhau. Hình 3 là ảnh chụp một đoạn sợi chỉ phủ đầy tinh thể băng. Chiều dài đoạn này khoảng $$6\text{ cm}$$. Bên phải hình vẽ ghi nhiệt độ trong buồng. Ở phần trên sợi chỉ chủ yếu mọc các tấm lục giác cực nhỏ. Thấp hơn là các lăng trụ lục giác, tiếp theo là tấm lục giác, ngôi sao phân nhánh và lại là tấm lục giác. Ở nhiệt độ dưới $$-25\,^\circ\text{C}$$, các lăng trụ lục giác lại xuất hiện.
 
-![Hình 5: Ảnh chụp sợi chỉ mảnh phủ các tinh thể băng ở các vùng nhiệt độ khác nhau dọc theo buồng nuôi từ −3 đến −16 độ C](public/kvant/1972-02/figures/scan-0034.jpg)
+![Hình 5: Ảnh chụp sợi chỉ mảnh phủ các tinh thể băng ở các vùng nhiệt độ khác nhau dọc theo buồng nuôi từ −3 đến −16 độ C](/public/kvant/1972-02/figures/scan-0034.jpg)
 
 Các thí nghiệm cho thấy chính nhiệt độ quyết định hình dạng tinh thể. Còn lượng hơi nước ảnh hưởng đến tốc độ phát triển. Tuy nhiên cho đến nay bản chất chính xác của sự phát triển tinh thể tuyết vẫn chưa được làm sáng tỏ.
 
@@ -802,11 +802,11 @@ $$\triangle KPD = \triangle CMK \quad (\text{cạnh – góc – góc}),$$
 
 nên $$S_{\triangle KPD} = S_{\triangle CMK}$$, do đó $$S_{ABCD} = S_{ABMP}$$.
 
-![Hình 1: Hình thang ABCD với trung điểm K của cạnh bên CD, đường vuông góc KH hạ xuống AB và hình bình hành ABMP cùng diện tích](public/kvant/1972-02/figures/scan-0037.jpg)
+![Hình 1: Hình thang ABCD với trung điểm K của cạnh bên CD, đường vuông góc KH hạ xuống AB và hình bình hành ABMP cùng diện tích](/public/kvant/1972-02/figures/scan-0037.jpg)
 
-![Hình 2: Tứ giác lồi được bao bởi hình bình hành có các cạnh song song với hai đường chéo của nó](public/kvant/1972-02/figures/scan-0037.jpg)
+![Hình 2: Tứ giác lồi được bao bởi hình bình hành có các cạnh song song với hai đường chéo của nó](/public/kvant/1972-02/figures/scan-0037.jpg)
 
-![Hình 3: Hình bình hành ABCD với các đoạn thẳng nối mỗi đỉnh với trung điểm cạnh đối diện tạo thành hình bình hành ở giữa](public/kvant/1972-02/figures/scan-0037.jpg)
+![Hình 3: Hình bình hành ABCD với các đoạn thẳng nối mỗi đỉnh với trung điểm cạnh đối diện tạo thành hình bình hành ở giữa](/public/kvant/1972-02/figures/scan-0037.jpg)
 
 Bây giờ chúng tôi mời các bạn giải những bài toán sau đây. Chúng được sắp xếp về cơ bản theo thứ tự sao cho lời giải bài trước giúp giải bài sau. Một số bài có kèm chỉ dẫn hoặc thậm chí lời giải (như bài 1 ta vừa xét ở trên). Dĩ nhiên không bắt buộc phải đi đúng theo các chỉ dẫn này: các bài toán có thể có những cách giải khác không hề kém hơn cách chúng tôi nghĩ tới. Dấu hoa thị đánh dấu những bài toán khó nhất.
 
@@ -822,11 +822,11 @@ Bây giờ chúng tôi mời các bạn giải những bài toán sau đây. Ch�
 
 **6.** *Trong hình bình hành $$ABCD$$, kẻ bốn đoạn thẳng: nối đỉnh $$B$$ với trung điểm cạnh $$DC$$, đỉnh $$A$$ với trung điểm cạnh $$BC$$, đỉnh $$D$$ với trung điểm cạnh $$AB$$ và đỉnh $$C$$ với trung điểm cạnh $$AD$$. Chứng minh rằng tứ giác tạo bởi bốn đoạn thẳng ấy là hình bình hành và diện tích của nó bằng một phần năm diện tích hình bình hành $$ABCD$$ (hình 3).*
 
-![Hình 4: Bát giác đều nội tiếp trong một hình vuông](public/kvant/1972-02/figures/scan-0038.jpg)
+![Hình 4: Bát giác đều nội tiếp trong một hình vuông](/public/kvant/1972-02/figures/scan-0038.jpg)
 
-![Hình 5: Hai tam giác ABC và ADB có chung đáy AB và hai đỉnh C, D nằm trên đường thẳng song song với AB](public/kvant/1972-02/figures/scan-0038.jpg)
+![Hình 5: Hai tam giác ABC và ADB có chung đáy AB và hai đỉnh C, D nằm trên đường thẳng song song với AB](/public/kvant/1972-02/figures/scan-0038.jpg)
 
-![Hình 6: Hai tam giác ABC và ABD có chung đường cao AH hạ từ A xuống đường thẳng BCD](public/kvant/1972-02/figures/scan-0038.jpg)
+![Hình 6: Hai tam giác ABC và ABD có chung đường cao AH hạ từ A xuống đường thẳng BCD](/public/kvant/1972-02/figures/scan-0038.jpg)
 
 **7.** *Chứng minh rằng diện tích bát giác đều bằng nửa tích đường chéo lớn nhất và đường chéo nhỏ nhất của nó.*
 
@@ -849,17 +849,17 @@ Từ đó suy ra một hệ thức tổng quát hơn:
 
 - *nếu hai tam giác có chung một góc, thì diện tích của chúng tỉ lệ với tích hai cạnh kề góc đó* (xem hình 7; $$S_{\triangle ABC} / S_{\triangle ABD} = BC / BD$$, $$S_{\triangle ABD} / S_{\triangle EBD} = AB / EB$$, do đó $$S_{\triangle ABC} / S_{\triangle EBD} = (AB \cdot BC) / (EB \cdot BD)$$).
 
-![Hình 7: So sánh diện tích các tam giác ABC, ABD và EBD có chung góc B](public/kvant/1972-02/figures/scan-0038.jpg)
+![Hình 7: So sánh diện tích các tam giác ABC, ABD và EBD có chung góc B](/public/kvant/1972-02/figures/scan-0038.jpg)
 
 Nói riêng, nếu hai tam giác đồng dạng và các cạnh của tam giác thứ nhất lớn gấp $$k$$ lần các cạnh tương ứng của tam giác thứ hai, thì diện tích tam giác thứ nhất lớn gấp $$k^2$$ lần diện tích tam giác thứ hai.
 
 Trong các bài toán tiếp theo, lời giải dựa đúng trên những nhận xét này: so sánh diện tích các tam giác có cùng đáy, cùng chiều cao hoặc cùng góc. Hãy cố gắng tìm ra con đường giải đơn giản và đẹp nhất!
 
-![Hình 8: Hai đoạn thẳng AC và BD cắt nhau tại O giữa hai đường thẳng song song BC và AD](public/kvant/1972-02/figures/scan-0039.jpg)
+![Hình 8: Hai đoạn thẳng AC và BD cắt nhau tại O giữa hai đường thẳng song song BC và AD](/public/kvant/1972-02/figures/scan-0039.jpg)
 
-![Hình 9: Tam giác cân với hai đường thẳng nối trung điểm đường cao xuống hai đỉnh đáy](public/kvant/1972-02/figures/scan-0039.jpg)
+![Hình 9: Tam giác cân với hai đường thẳng nối trung điểm đường cao xuống hai đỉnh đáy](/public/kvant/1972-02/figures/scan-0039.jpg)
 
-![Hình 10: Hai tứ giác lồi có các trung điểm cạnh trùng nhau](public/kvant/1972-02/figures/scan-0039.jpg)
+![Hình 10: Hai tứ giác lồi có các trung điểm cạnh trùng nhau](/public/kvant/1972-02/figures/scan-0039.jpg)
 
 **9.** *$$O$$ là giao điểm của hai đoạn thẳng $$AC$$ và $$BD$$ (hình 8). Điều kiện cần và đủ để diện tích hai tam giác $$AOB$$ và $$DOC$$ bằng nhau là hai đường thẳng $$BC$$ và $$AD$$ song song. Hãy chứng minh!*
 
@@ -909,11 +909,11 @@ Bài toán 12 có luôn có nghiệm không? Nghiệm có luôn duy nhất khôn
 
 **22\*.** *Giả sử $$K$$ và $$L$$ là trung điểm các cạnh $$AB$$ và $$CD$$ của tứ giác lồi $$ABCD$$, các đoạn thẳng $$DK$$ và $$AL$$ cắt nhau tại điểm $$P$$, còn các đoạn thẳng $$CK$$ và $$BL$$ cắt nhau tại điểm $$Q$$. Khi đó tổng diện tích hai tam giác $$APD$$ và $$BQC$$ bằng diện tích tứ giác $$PKQL$$ (hình 12).*
 
-![Hình 11: Hai đường thẳng chia mỗi cạnh trong hai cạnh đối diện của tứ giác lồi thành ba phần bằng nhau](public/kvant/1972-02/figures/scan-0040.jpg)
+![Hình 11: Hai đường thẳng chia mỗi cạnh trong hai cạnh đối diện của tứ giác lồi thành ba phần bằng nhau](/public/kvant/1972-02/figures/scan-0040.jpg)
 
-![Hình 12: Tứ giác lồi ABCD với trung điểm K, L của AB, CD và các đoạn thẳng DK, AL, CK, BL cắt nhau tại P, Q](public/kvant/1972-02/figures/scan-0040.jpg)
+![Hình 12: Tứ giác lồi ABCD với trung điểm K, L của AB, CD và các đoạn thẳng DK, AL, CK, BL cắt nhau tại P, Q](/public/kvant/1972-02/figures/scan-0040.jpg)
 
-![Hình 13: Tam giác ABC với trung tuyến BK, điểm M bên trong và giao điểm N của MC với BK](public/kvant/1972-02/figures/scan-0040.jpg)
+![Hình 13: Tam giác ABC với trung tuyến BK, điểm M bên trong và giao điểm N của MC với BK](/public/kvant/1972-02/figures/scan-0040.jpg)
 
 Cho đến đây ta mới chỉ xét các bài toán yêu cầu chứng minh hai diện tích bằng nhau hoặc tìm tỉ số diện tích. Bây giờ là một số bài toán mà khi giải nên sử dụng bất đẳng thức giữa các diện tích.
 
@@ -925,7 +925,7 @@ Hãy nghĩ xem dùng bài này như thế nào để giải bài toán tiếp th
 
 **24\*.** *Chứng minh rằng nếu bên trong tứ giác $$ABCD$$ tồn tại điểm $$O$$ sao cho các đoạn thẳng $$OA, OB, OC, OD$$ chia nó thành bốn phần cùng diện tích, thì ít nhất một trong hai đường chéo của nó chia đôi đường chéo kia. Hãy phát biểu và chứng minh định lý đảo.*
 
-![Hình 14: Hình thang ABCD với đường chéo AC và đường thẳng song song với hai đáy cắt AB, AC, CD tại K, L, M](public/kvant/1972-02/figures/scan-0041.jpg)
+![Hình 14: Hình thang ABCD với đường chéo AC và đường thẳng song song với hai đáy cắt AB, AC, CD tại K, L, M](/public/kvant/1972-02/figures/scan-0041.jpg)
 
 **25.** *Trên hai cạnh của góc $$A$$ lấy các điểm $$B$$ và $$C$$. Qua trung điểm $$K$$ của đoạn thẳng $$BC$$ kẻ một đường thẳng cắt hai cạnh của góc tại $$D$$ và $$E$$. Chứng minh rằng diện tích tam giác $$ADE$$ lớn hơn diện tích tam giác $$ABC$$.*
 
@@ -996,13 +996,13 @@ Khi tính toán, giả sử con tàu chuyển động trên quỹ đạo tròn c
 
 **Ф141.** Từ một «hộp đen» chứa một mạch điện không rõ cấu tạo, người ta đưa ra ba dây dẫn. Hai trong số đó được nối đất, rồi đo sự phụ thuộc của dòng điện chạy qua dây dẫn thứ ba vào hiệu điện thế giữa đầu dây này và đất. Bằng cách lần lượt nối đất các cặp dây khác nhau, người ta vẽ được đồ thị cho ba cách mắc khả dĩ của mạch. Các đồ thị đó được cho trên hình 1. Dòng điện được coi là dương nếu nó đi vào mạch bên trong hộp, và âm trong trường hợp ngược lại. Hãy đề xuất những sơ đồ đơn giản nhất cho phần bên trong «hộp đen» và xác định các thông số của chúng.
 
-![Hình 1: Sơ đồ mạch hộp đen ba cực và đồ thị U phụ thuộc vào I cho ba cách nối đất](public/kvant/1972-02/figures/scan-0043.jpg)
+![Hình 1: Sơ đồ mạch hộp đen ba cực và đồ thị U phụ thuộc vào I cho ba cách nối đất](/public/kvant/1972-02/figures/scan-0043.jpg)
 
 *B. B. Bukhovtsev*
 
 **Ф142.** Một quả cầu thép treo trên sợi dây dài $$l$$ được kéo lệch đến vị trí nằm ngang rồi buông ra. Đúng lúc sợi dây hợp góc $$\alpha = 30^\circ$$ với phương thẳng đứng, quả cầu đập vào một tấm thép cố định (hình 2). Sau khi va chạm với tấm thép, quả cầu sẽ nảy lên tới độ cao nào nếu coi va chạm là hoàn toàn đàn hồi?
 
-![Hình 2: Quả cầu thép treo trên dây dài l đập vào tấm thép cố định khi dây hợp góc alpha với phương thẳng đứng](public/kvant/1972-02/figures/scan-0043.jpg)
+![Hình 2: Quả cầu thép treo trên dây dài l đập vào tấm thép cố định khi dây hợp góc alpha với phương thẳng đứng](/public/kvant/1972-02/figures/scan-0043.jpg)
 
 *G. L. Kotkin*
 
@@ -1032,15 +1032,15 @@ $$2\angle CR'P' = \smile EP' + \smile M'E' = \smile ME + \smile EP' = 360^\circ 
 
 Lời giải này chỉ có một khiếm khuyết đáng kể: nó rõ ràng dựa vào hình 1 và chưa tính đến trường hợp cấu hình mô tả trong đề bài có dạng hoàn toàn khác; các điểm trên đường thẳng có thể sắp xếp theo thứ tự khác, một số điểm trong $$B, R$$ hay thậm chí toàn bộ đường thẳng $$l$$ có thể nằm ngoài đường tròn (hình 2), v.v. Làm thế nào để khắc phục thiếu sót này? Cần hoặc là liệt kê toàn bộ các trường hợp vị trí tương đối có thể xảy ra, hoặc là sửa lại lời giải sao cho nó áp dụng ngay cho mọi trường hợp. Ta sẽ chỉ ra cách làm điều đó nhờ một định nghĩa «góc giữa hai đường thẳng» hơi khác thường.
 
-![Hình 3: Minh họa lời giải bài M84 khi đường thẳng l cắt đường tròn](public/kvant/1972-02/figures/scan-0045.jpg)
+![Hình 3: Minh họa lời giải bài M84 khi đường thẳng l cắt đường tròn](/public/kvant/1972-02/figures/scan-0045.jpg)
 
-![Hình 4: Cấu hình khác của bài M84 khi đường thẳng l nằm ngoài đường tròn](public/kvant/1972-02/figures/scan-0045.jpg)
+![Hình 4: Cấu hình khác của bài M84 khi đường thẳng l nằm ngoài đường tròn](/public/kvant/1972-02/figures/scan-0045.jpg)
 
 Cho $$l_1$$ và $$l_2$$ là hai đường thẳng trên mặt phẳng cắt nhau tại $$O$$. Ký hiệu $$\measuredangle(l_1, l_2)$$ là góc cần quay đường thẳng $$l_1$$ quanh điểm $$O$$ ngược chiều kim đồng hồ để nó trùng với $$l_2$$ ($$0^\circ < \measuredangle(l_1, l_2) < 180^\circ$$). Nếu $$l_1$$ và $$l_2$$ song song hoặc trùng nhau thì theo định nghĩa $$\measuredangle(l_1, l_2) = 0$$. Hãy kiểm chứng rằng với mọi cặp điểm cho trước $$U, V$$ và góc $$\alpha$$ ($$0^\circ < \alpha < 180^\circ$$), tập hợp các điểm $$X$$ thỏa mãn $$\measuredangle(UX, VX) = \alpha$$ là một đường tròn (nói chính xác hơn, trừ chính hai điểm $$U$$ và $$V$$); nói cách khác, *bốn điểm $$U, V, X_1, X_2$$ cùng nằm trên một đường tròn khi và chỉ khi $$\measuredangle(UX_1, VX_1) = \measuredangle(UX_2, VX_2) \neq 0$$* (hình 3, a; việc so sánh hình 3, a và 3, b làm rõ ưu thế của cách định nghĩa góc mới này).
 
-![Hình 5: Quỹ tích các điểm X thỏa mãn góc định hướng bằng alpha và góc thông thường bằng alpha](public/kvant/1972-02/figures/scan-0045.jpg)
+![Hình 5: Quỹ tích các điểm X thỏa mãn góc định hướng bằng alpha và góc thông thường bằng alpha](/public/kvant/1972-02/figures/scan-0045.jpg)
 
-![Hình 6: Cách phát biểu khác của bài M84 qua ánh xạ f trên đường thẳng l](public/kvant/1972-02/figures/scan-0045.jpg)
+![Hình 6: Cách phát biểu khác của bài M84 qua ánh xạ f trên đường thẳng l](/public/kvant/1972-02/figures/scan-0045.jpg)
 
 Quay lại bài toán của chúng ta. Khẳng định năm điểm $$C, N, P', S, R'$$ cùng nằm trên một đường tròn (từ đó suy ra $$R'$$ trùng $$S$$) được suy ra từ các đẳng thức:
 
@@ -1063,11 +1063,11 @@ Với những ai quen thuộc với các khái niệm cơ bản của hình họ
 
 *Lời giải.* Chia đáy hộp thành lưới các ô vuông $$1 \times 1$$ và đánh dấu những ô nằm ở vị trí lẻ trong các hàng lẻ (xem hình 5). Nhận thấy rằng mỗi viên gạch $$1 \times 4$$ khi đặt lên bốn ô vuông ở đáy hộp sẽ luôn phủ một số *chẵn* ô được đánh dấu (hai ô hoặc không ô nào), còn mỗi viên gạch $$2 \times 2$$ luôn phủ đúng *một* ô được đánh dấu. Do đó, nếu các viên gạch lát kín toàn bộ đáy hộp, số viên gạch $$2 \times 2$$ phải cùng tính chẵn lẻ với tổng số ô được đánh dấu trên đáy hộp. Vì vậy, khi số viên gạch $$2 \times 2$$ thay đổi đi 1 (hoặc bất kỳ số lẻ nào), ta không thể lát kín lại đáy hộp được nữa.
 
-![Hình 7: Lưới ô vuông đáy hộp với các ô ở vị trí lẻ trong hàng lẻ được đánh dấu](public/kvant/1972-02/figures/scan-0046.jpg)
+![Hình 7: Lưới ô vuông đáy hộp với các ô ở vị trí lẻ trong hàng lẻ được đánh dấu](/public/kvant/1972-02/figures/scan-0046.jpg)
 
-![Hình 8: Hai loại gạch kích thước 1x4 và 2x2](public/kvant/1972-02/figures/scan-0046.jpg)
+![Hình 8: Hai loại gạch kích thước 1x4 và 2x2](/public/kvant/1972-02/figures/scan-0046.jpg)
 
-![Hình 9: Hai loại gạch ba ô vuông: hình chữ nhật 1x3 và hình góc](public/kvant/1972-02/figures/scan-0046.jpg)
+![Hình 9: Hai loại gạch ba ô vuông: hình chữ nhật 1x3 và hình góc](/public/kvant/1972-02/figures/scan-0046.jpg)
 
 Hãy suy nghĩ xem khẳng định của bài toán còn đúng hay không nếu thay các viên gạch $$1 \times 4$$ và $$2 \times 2$$ (hình 6) bằng các viên gạch gồm ba ô vuông: hình chữ nhật $$1 \times 3$$ và «hình góc» (hình 7). Lời giải câu hỏi này nằm ở cuối tạp chí, trang 64, nhưng đừng vội xem ngay!
 
@@ -1081,9 +1081,9 @@ Các lời giải đúng cho bài toán được gửi bởi: *A. Grigoryan* và
 
 *Lời giải.* Giả sử ba đường tròn bán kính $$r$$ có tâm $$O_1, O_2, O_3$$ cùng cắt nhau tại $$A$$ và ngoài ra còn cắt nhau từng đôi tại $$B_1$$ (của $$O_2$$ và $$O_3$$), $$B_2$$ (của $$O_3$$ và $$O_1$$) và $$B_3$$ (của $$O_1$$ và $$O_2$$). Hiển nhiên trung điểm $$C_1, C_2, C_3$$ của các đoạn thẳng $$AB_1, AB_2, AB_3$$ đồng thời cũng là trung điểm của các đoạn thẳng $$O_2O_3, O_3O_1, O_1O_2$$ tương ứng (hình 8). Do đó, mỗi tam giác $$B_1B_2B_3$$ và $$O_1O_2O_3$$ đều có các cạnh gấp đôi các cạnh tương ứng của tam giác $$C_1C_2C_3$$ (và song song với chúng). Suy ra $$\triangle B_1B_2B_3 = \triangle O_1O_2O_3$$. Rõ ràng bán kính đường tròn ngoại tiếp tam giác $$O_1O_2O_3$$ bằng $$r$$ (thật vậy, $$AO_1 = AO_2 = AO_3 = r$$), nên bán kính đường tròn ngoại tiếp tam giác $$B_1B_2B_3$$ cũng bằng $$r$$, điều phải chứng minh.
 
-![Hình 10: Hai đường tròn cùng bán kính tâm O2 và O3 giao nhau tại A và B1](public/kvant/1972-02/figures/scan-0047.jpg)
+![Hình 10: Hai đường tròn cùng bán kính tâm O2 và O3 giao nhau tại A và B1](/public/kvant/1972-02/figures/scan-0047.jpg)
 
-![Hình 11: Ba đường tròn cùng bán kính đi qua A cùng các tam giác O1O2O3, B1B2B3, C1C2C3 và D1D2D3](public/kvant/1972-02/figures/scan-0047.jpg)
+![Hình 11: Ba đường tròn cùng bán kính đi qua A cùng các tam giác O1O2O3, B1B2B3, C1C2C3 và D1D2D3](/public/kvant/1972-02/figures/scan-0047.jpg)
 
 Nhiều bạn đọc đã chứng minh $$\triangle B_1B_2B_3 = \triangle O_1O_2O_3$$ bằng cách phức tạp hơn, phải xét riêng các trường hợp vị trí tương đối khác nhau của hai tam giác này (trong lời giải của mình, chúng tôi cố ý không viện dẫn hình vẽ có kẻ đủ các đoạn thẳng nói trên để nhấn mạnh rằng chứng minh không phụ thuộc vào vị trí của chúng). Có thể thu được một lời giải hoàn toàn tương tự bằng cách xét thay cho tam giác $$C_1C_2C_3$$ tam giác $$D_1D_2D_3$$, trong đó $$D_1, D_2, D_3$$ lần lượt là các điểm đối xứng xuyên tâm với $$A$$ trên các đường tròn $$O_1, O_2, O_3$$; hãy chứng minh rằng $$B_1, B_2, B_3$$ là trung điểm các cạnh của tam giác $$D_1D_2D_3$$. Một điểm thú vị khác trong cấu hình thu được (hình 9) là điểm $$A$$ vừa là tâm đường tròn ngoại tiếp các tam giác $$O_1O_2O_3$$ và $$D_1D_2D_3$$, vừa là trực tâm của các tam giác $$B_1B_2B_3$$ và $$C_1C_2C_3$$; tuy nhiên tính chất sau chưa được dùng trong lời giải của chúng tôi.
 
@@ -1117,9 +1117,9 @@ Trong số này chúng tôi công bố lời giải các bài toán Ф92–Ф99.
 
 *Lời giải.* Viết các phương trình chuyển động của vòng tròn và tấm ván (theo định luật II Newton).
 
-![Hình 12: Các lực và gia tốc tác dụng lên vòng tròn và tấm ván trong bài Ф92](public/kvant/1972-02/figures/scan-0048.jpg)
+![Hình 12: Các lực và gia tốc tác dụng lên vòng tròn và tấm ván trong bài Ф92](/public/kvant/1972-02/figures/scan-0048.jpg)
 
-![Hình 13: Vận tốc tấm ván và mặt đất trong hệ quy chiếu gắn với tâm vòng tròn trong bài Ф92](public/kvant/1972-02/figures/scan-0048.jpg)
+![Hình 13: Vận tốc tấm ván và mặt đất trong hệ quy chiếu gắn với tâm vòng tròn trong bài Ф92](/public/kvant/1972-02/figures/scan-0048.jpg)
 
 Theo phương ngang, có hai lực tác dụng lên vòng tròn là lực $$F$$ và lực ma sát $$F_{\text{ms}}$$ giữa tấm ván và vòng tròn (xem hình 10). Trọng tâm của vật — ở đây là tâm vòng tròn — chuyển động như thể mọi lực tác dụng lên vật đều đặt tại đó. Do vậy ta có:
 
@@ -1167,7 +1167,7 @@ $$\sin\alpha = \dfrac{1}{n}. \qquad (1)$$
 
 Điều này suy ra từ định luật khúc xạ ánh sáng $$\left(\dfrac{\sin\alpha}{\sin\beta} = \dfrac{1}{n}\right)$$ và điều kiện $$\beta = 90^\circ$$.
 
-![Hình 14: Tia sáng truyền trong tia nước chảy ra từ lỗ nhỏ ở thành bình trong bài Ф93](public/kvant/1972-02/figures/scan-0049.jpg)
+![Hình 14: Tia sáng truyền trong tia nước chảy ra từ lỗ nhỏ ở thành bình trong bài Ф93](/public/kvant/1972-02/figures/scan-0049.jpg)
 
 Tiếp tuyến với tia nước tại điểm $$A$$ hợp với phương ngang một góc $$\gamma = 90^\circ - \alpha$$. Như vậy, tia sáng thoát ra khỏi tia nước mà không bị phản xạ toàn phần khi góc $$\gamma$$ giữa tiếp tuyến tại $$A$$ và phương ngang thỏa mãn $$\cos\gamma = \dfrac{1}{n}$$.
 
@@ -1207,7 +1207,7 @@ Công toàn phần do khí thực hiện sau một chu trình hiển nhiên bằ
 
 $$A = A_1 - A_2 = (P_2 - P_1)(V_2 - V_1) = R(T_3 + T_1 - T_2 - T_4).$$
 
-![Hình 15: Chu trình gồm hai đẳng tích và hai đẳng áp trên giản đồ P-V trong bài Ф94](public/kvant/1972-02/figures/scan-0050.jpg)
+![Hình 15: Chu trình gồm hai đẳng tích và hai đẳng áp trên giản đồ P-V trong bài Ф94](/public/kvant/1972-02/figures/scan-0050.jpg)
 
 Vì điểm 2 và điểm 4 nằm trên cùng một đường đẳng nhiệt nên nhiệt độ khí tại đó bằng nhau. Đặt $$T = T_2 = T_4$$. Khi đó $$A = R(T_3 + T_1 - 2T)$$. Các điểm 3 và 4 nằm trên cùng một đường đẳng tích nên $$\dfrac{P_2}{P_1} = \dfrac{T_3}{T}$$. Các điểm 2 và 1 cũng nằm trên cùng một đường đẳng tích nên $$\dfrac{P_2}{P_1} = \dfrac{T}{T_1}$$. Từ hai phương trình này ta tìm được:
 
@@ -1223,9 +1223,9 @@ $$A = R(T_1 + T_3 - 2\sqrt{T_1 T_3}).$$
 
 *Lời giải.* Nếu vật không dịch chuyển so với nước thì lực ma sát do nước tác dụng lên nó bằng không. Do đó thành phần trọng lực song song với mặt nước (hình 14) sẽ tăng tốc cho vật cho đến khi lực ma sát của nước (với vận tốc nhỏ, lực này tỉ lệ với vận tốc vật) cân bằng với nó. Khi đó vật sẽ trôi với vận tốc lớn hơn vận tốc dòng chảy.
 
-![Hình 16: Các lực tác dụng lên vật trôi trên mặt sông nghiêng trong bài Ф95](public/kvant/1972-02/figures/scan-0050.jpg)
+![Hình 16: Các lực tác dụng lên vật trôi trên mặt sông nghiêng trong bài Ф95](/public/kvant/1972-02/figures/scan-0050.jpg)
 
-![Hình 17: Lớp vỏ mỏng nhẹ chứa nước tương đương với vật nổi trên sông trong bài Ф95](public/kvant/1972-02/figures/scan-0050.jpg)
+![Hình 17: Lớp vỏ mỏng nhẹ chứa nước tương đương với vật nổi trên sông trong bài Ф95](/public/kvant/1972-02/figures/scan-0050.jpg)
 
 Bây giờ hãy tưởng tượng ta giữ nguyên một lớp vỏ mỏng, cứng và không khối lượng bao quanh phần chìm của vật, bỏ vật đi và đổ nước vào lớp vỏ sao cho thể tích nước bằng thể tích phần chìm của vật (hình 15). Vì vật nổi nên khối lượng nước đổ vào đúng bằng khối lượng vật. Do vậy, lớp vỏ chứa nước hoàn toàn tương đương với vật đã lấy đi. Nhưng nước trong lớp vỏ chẳng khác gì nước ngoài sông. Ma sát trong chất lỏng chỉ gắn với độ nhớt của chính chất lỏng chứ không phụ thuộc vào bề mặt vật (vì luôn có một lớp mỏng phân tử nước «bám dính» vào bề mặt vật nên ma sát thực chất là sự tương tác giữa các phân tử nước với nhau). Nghĩa là có thể bỏ hẳn lớp vỏ đi mà lực ma sát vẫn không đổi. Thành thử vật phải trôi với vận tốc đúng bằng vận tốc dòng chảy.
 
@@ -1261,7 +1261,7 @@ $$\dfrac{mv^2}{2} - 2mgh = \dfrac{mv^2}{2} - \dfrac{mv^2}{4} = \dfrac{mv^2}{4}.$
 
 Ký hiệu $$E_1, E_2$$ là các suất điện động cảm ứng xuất hiện trong hai mạch vòng I và II (hình 16), còn $$R_1, R_2$$ là điện trở của hai vòng đó.
 
-![Hình 18: Hai cách uốn vòng dây hình số tám: dây cắt nhau và không cắt nhau trong bài Ф97](public/kvant/1972-02/figures/scan-0051.jpg)
+![Hình 18: Hai cách uốn vòng dây hình số tám: dây cắt nhau và không cắt nhau trong bài Ф97](/public/kvant/1972-02/figures/scan-0051.jpg)
 
 Nếu hai đoạn dây bắt chéo nhau (hình 16, a), khi đi dọc theo toàn bộ mạch kín dễ thấy hai suất điện động $$E_1$$ và $$E_2$$ hướng ngược nhau. Do đó cường độ dòng điện chạy trong dây là:
 
@@ -1321,7 +1321,7 @@ Lại nạp tụ 1 đến hiệu điện thế $$E$$ và mắc lại đúng sơ 
 
 Lặp lại thao tác này nhiều lần, ta có thể nạp tụ 2 đến hiệu điện thế lớn gần tùy ý tới $$2E$$. Khi đó mắc nối tiếp nguồn và cả hai tụ điện, ta thu được hiệu điện thế gần tùy ý tới $$4E$$.
 
-![Hình 19: Sơ đồ mạch dùng nguồn E và hai tụ điện để tăng dần hiệu điện thế trên tụ thứ hai trong bài Ф98](public/kvant/1972-02/figures/scan-0052.jpg)
+![Hình 19: Sơ đồ mạch dùng nguồn E và hai tụ điện để tăng dần hiệu điện thế trên tụ thứ hai trong bài Ф98](/public/kvant/1972-02/figures/scan-0052.jpg)
 
 Như vậy, rõ ràng từ hai tụ điện ta có thể tạo ra bộ nguồn có suất điện động xấp xỉ $$4E$$; tụ thứ ba có thể nạp đến hiệu điện thế $$4E$$, rồi mắc nối tiếp tất cả các tụ và nguồn để có hiệu điện thế $$8E$$. Đến hiệu điện thế này ta nạp tụ thứ tư, v.v. Nghĩa là với $$n$$ tụ điện, ta có thể nạp tụ thứ nhất đến $$E$$, tụ thứ hai đến $$2E$$, tụ thứ ba đến $$4E$$, ..., tụ thứ $$n$$ đến $$2^{n-1}E$$. Cuối cùng mắc nối tiếp tất cả các tụ với nguồn, ta thu được hiệu điện thế:
 
@@ -1333,7 +1333,7 @@ $$E + (E + 2E + 4E + \dots + 2^{n-1}E) = 2^n E.$$
 
 *Lời giải.* Ta vẽ lại giản đồ của hai chu trình trên hệ tọa độ $$P$$–$$V$$.
 
-![Hình 20: Giản đồ V-T và giản đồ P-V của hai chu trình khí trong bài Ф99](public/kvant/1972-02/figures/scan-0052.jpg)
+![Hình 20: Giản đồ V-T và giản đồ P-V của hai chu trình khí trong bài Ф99](/public/kvant/1972-02/figures/scan-0052.jpg)
 
 Các điểm 1 và 3 nằm trên cùng một đường đẳng nhiệt, trong đó điểm 1 ứng với thể tích nhỏ hơn điểm 3. Do đó ta vẽ một đường đẳng nhiệt rồi chọn hai điểm 1 và 3 như trên hình 18, b. Sau đó dựng hai chu trình rất dễ dàng. Đoạn 1–2 là đẳng áp, thể tích tại 2 lớn hơn tại 1. Đoạn 2–3 là đẳng tích nên trên giản đồ $$P$$–$$V$$ là đoạn thẳng đứng. Tương tự ta vẽ được chu trình thứ hai.
 
@@ -1389,7 +1389,7 @@ Rõ ràng điện trở của mạch không đổi nếu ta nối chung các nú
 
 Làm như vậy, ta thu được mạch tương đương với mạch đã cho (hình 1, b). Điện trở của mạch này rất dễ tính: điện trở đoạn $$AN$$ bằng $$\dfrac{1}{3}r$$ $$\left(\dfrac{1}{R_{AN}} = \dfrac{1}{r} + \dfrac{1}{r} + \dfrac{1}{r}\right)$$, điện trở đoạn $$NM$$ bằng $$\dfrac{1}{6}r$$, và điện trở đoạn $$MB$$ bằng $$\dfrac{1}{3}r$$. Do đó $$R_{AB} = \dfrac{5}{6}r$$.
 
-![Hình 21: Sơ đồ mạch hình lập phương và các bước gộp nút đẳng thế trong bài toán 1](public/kvant/1972-02/figures/scan-0055.jpg)
+![Hình 21: Sơ đồ mạch hình lập phương và các bước gộp nút đẳng thế trong bài toán 1](/public/kvant/1972-02/figures/scan-0055.jpg)
 
 Làm thế nào để tìm được các nút đẳng thế? Trong nhiều trường hợp, tính «đối xứng» trong cách mắc các nhánh mạch sẽ giúp ích rất nhiều. «Đối xứng» theo nghĩa những phần mạch này hay những nút kia hoàn toàn bình đẳng nhau.
 
@@ -1399,7 +1399,7 @@ Ta giải thêm một bài toán.
 
 *Lời giải.* Nhận thấy các nút 1 và 2, cũng như các nút 3 và 4 tạo thành các cặp nút đẳng thế; nối các nút đẳng thế tương ứng lại với nhau, ta thu được sơ đồ tương đương (hình 2, b). Điện trở của nó dễ dàng tính được bằng quy tắc mạch nối tiếp và song song: kết quả bằng $$\dfrac{7}{12}r$$ (hình 2, c, d, e).
 
-![Hình 22: Sơ đồ mạch không gian và các bước biến đổi tương đương cho bài toán 2](public/kvant/1972-02/figures/scan-0055.jpg)
+![Hình 22: Sơ đồ mạch không gian và các bước biến đổi tương đương cho bài toán 2](/public/kvant/1972-02/figures/scan-0055.jpg)
 
 ### 2. Phương pháp loại bỏ nhánh mạch
 
@@ -1409,7 +1409,7 @@ Phương pháp này gắn bó chặt chẽ với phương pháp trên. Nếu m�
 
 *Lời giải.* Từ tính đối xứng hiển nhiên dòng điện trong các nhánh $$AM$$ và $$AN$$ bằng nhau. Do đó các nút $$M$$ và $$N$$ đẳng thế. Loại bỏ đoạn $$MN$$, ta thu được mạch tương đương (hình 3, b) có điện trở dễ tính: $$R = \dfrac{3}{2}r$$.
 
-![Hình 23: Sơ đồ mạch cầu và mạch tương đương sau khi bỏ nhánh MN trong bài toán 3](public/kvant/1972-02/figures/scan-0056.jpg)
+![Hình 23: Sơ đồ mạch cầu và mạch tương đương sau khi bỏ nhánh MN trong bài toán 3](/public/kvant/1972-02/figures/scan-0056.jpg)
 
 Bây giờ ta giải một bài phức tạp hơn.
 
@@ -1417,7 +1417,7 @@ Bây giờ ta giải một bài phức tạp hơn.
 
 *Lời giải.* Nhận thấy hai điểm $$F$$ và $$F'$$ đẳng thế, do đó không có dòng điện chạy qua đoạn $$FF'$$. Vì vậy có thể bỏ đoạn $$FF'$$ và thu được sơ đồ tương đương biểu diễn trên hình 4, b. Sau vài phép biến đổi đơn giản (hình 4, c), dễ dàng tính được điện trở $$R = \dfrac{7}{6}r$$.
 
-![Hình 24: Mạch điện hình ngôi sao năm cánh và các bước biến đổi sau khi bỏ nhánh FF' trong bài toán 4](public/kvant/1972-02/figures/scan-0056.jpg)
+![Hình 24: Mạch điện hình ngôi sao năm cánh và các bước biến đổi sau khi bỏ nhánh FF' trong bài toán 4](/public/kvant/1972-02/figures/scan-0056.jpg)
 
 ### 3. Phương pháp «nhân đôi» (tách) nút
 
@@ -1429,19 +1429,19 @@ Ta nêu các ví dụ mạch thích hợp để dùng phép biến đổi này.
 
 *Lời giải.* Thay nút $$O$$ bằng ba nút $$O_1, O_2$$ và $$O_3$$ (hình 5, b). Tuy nhiên ta vẫn phải chứng minh rằng hai mạch này tương đương nhau. Muốn vậy cần chứng minh $$O_1, O_2$$ và $$O_3$$ đẳng thế. Điều này hiển nhiên vì hiệu điện thế $$\varphi_{O_2} - \varphi_A$$ bằng một nửa hiệu điện thế giữa hai điểm $$A$$ và $$B$$: $$\varphi_{O_2} - \varphi_A = \dfrac{1}{2}u_{AB}$$. Tương tự, từ tính đối xứng của cách mắc các điện trở, ta dễ thấy $$\varphi_{O_1} - \varphi_A = \dfrac{1}{2}u_{AB}$$ và $$\varphi_{O_3} - \varphi_A = \dfrac{1}{2}u_{AB}$$. Suy ra $$\varphi_{O_1} = \varphi_{O_2} = \varphi_{O_3}$$, tức là ba nút $$O_1, O_2, O_3$$ đẳng thế. Giờ thì tìm điện trở mạch không còn khó nữa: nó bằng $$0{,}8r$$ (hình 5, c).
 
-![Hình 25: Sơ đồ mạch lục giác tâm O và phép tách nút O thành O1, O2, O3 trong bài toán 5](public/kvant/1972-02/figures/scan-0057.jpg)
+![Hình 25: Sơ đồ mạch lục giác tâm O và phép tách nút O thành O1, O2, O3 trong bài toán 5](/public/kvant/1972-02/figures/scan-0057.jpg)
 
 **Bài toán 6.** Xác định điện trở đoạn mạch $$AB$$ biểu diễn trên hình 6, a. Tất cả các điện trở đều bằng $$r$$.
 
 *Lời giải.* Thực hiện phép «tách đôi» các nút $$P$$ và $$Q$$ thành các cặp nút đẳng thế $$P_1, P_2$$ và $$Q_1, Q_2$$. Bây giờ mạch của ta trở thành đoạn mạch gồm hai mạch giống hệt nhau mắc song song, nên chỉ cần xét một nửa mạch (hình 6, b). Không khó để nhận ra nút $$P_1$$ đẳng thế với nút $$P_1'$$, và nút $$Q_1$$ đẳng thế với nút $$Q_1'$$. Vì vậy có thể nối chúng lại từng cặp một. Ta thu được mạch trên hình 6, c có điện trở bằng $$\dfrac{11}{3}r$$. Do đó điện trở mạch ban đầu trên hình 6, a bằng $$\dfrac{11}{6}r$$.
 
-![Hình 26: Lưới điện trở hình thoi và phép nhân đôi nút P, Q trong bài toán 6](public/kvant/1972-02/figures/scan-0057.jpg)
+![Hình 26: Lưới điện trở hình thoi và phép nhân đôi nút P, Q trong bài toán 6](/public/kvant/1972-02/figures/scan-0057.jpg)
 
 ### 4. Phương pháp «chẻ nhánh»
 
 Ta biết có thể thay nhiều nhánh song song hoặc nối tiếp bằng một nhánh tương đương. Ví dụ dưới đây cho thấy đôi khi việc áp dụng các quy tắc này theo chiều ngược lại — không phải để «gộp» nhánh mà để «chẻ» nhánh — lại rất hữu ích.
 
-![Hình 27: Mạch hình vuông có đường chéo nối tâm O và phép chẻ nhánh OC trong bài toán 7](public/kvant/1972-02/figures/scan-0058.jpg)
+![Hình 27: Mạch hình vuông có đường chéo nối tâm O và phép chẻ nhánh OC trong bài toán 7](/public/kvant/1972-02/figures/scan-0058.jpg)
 
 **Bài toán 7.** Tìm điện trở $$R$$ của mạch biểu diễn trên hình 7, a.
 
@@ -1459,7 +1459,7 @@ Ta xét một ví dụ đơn giản.
 
 $$\dfrac{R_1 r_4}{R_1 + r_4} = \dfrac{r}{2}.$$
 
-![Hình 28: Sơ đồ mạch bậc thang hữu hạn và các bước thu gọn truy hồi trong bài toán 8](public/kvant/1972-02/figures/scan-0058.jpg)
+![Hình 28: Sơ đồ mạch bậc thang hữu hạn và các bước thu gọn truy hồi trong bài toán 8](/public/kvant/1972-02/figures/scan-0058.jpg)
 
 ### 6. Phương pháp Ion Tichy
 
@@ -1469,7 +1469,7 @@ Trong chuyến du hành đó, Ion gặp bài toán sau: cần xếp thêm một 
 
 Có thể áp dụng cách làm này khi giải các bài toán tính mạch điện có vô hạn phần tử. Lưu ý rằng tuy trong các mạch vật lý cụ thể số phần tử luôn hữu hạn, nhưng nó có thể lớn đến mức xem như gần đúng vô hạn.
 
-![Hình 29: Sơ đồ mạch điện vô hạn tuần hoàn và mạch tương đương cho bài toán 9](public/kvant/1972-02/figures/scan-0059.jpg)
+![Hình 29: Sơ đồ mạch điện vô hạn tuần hoàn và mạch tương đương cho bài toán 9](/public/kvant/1972-02/figures/scan-0059.jpg)
 
 Để minh họa, xét bài toán sau.
 
@@ -1521,9 +1521,9 @@ $$x = \dfrac{r\sqrt{6}}{1 + \sqrt{6}} = \dfrac{a}{2(1 + \sqrt{6})}.$$
 
 $$KN = \dfrac{a}{2}, \qquad MN = KM = \dfrac{a\sqrt{3}}{4}.$$
 
-![Hình 30: Tứ diện đều ABCD với mặt phẳng cắt qua trung điểm AB, AD, BC trong bài toán 2](public/kvant/1972-02/figures/scan-0061.jpg)
+![Hình 30: Tứ diện đều ABCD với mặt phẳng cắt qua trung điểm AB, AD, BC trong bài toán 2](/public/kvant/1972-02/figures/scan-0061.jpg)
 
-![Hình 31: Hình chóp tam giác đều SABC và mặt cầu tiếp xúc mọi cạnh trong bài toán 3](public/kvant/1972-02/figures/scan-0061.jpg)
+![Hình 31: Hình chóp tam giác đều SABC và mặt cầu tiếp xúc mọi cạnh trong bài toán 3](/public/kvant/1972-02/figures/scan-0061.jpg)
 
 Dùng công thức tính bán kính đường tròn nội tiếp tam giác qua diện tích và nửa chu vi, ta tìm được:
 
@@ -1551,9 +1551,9 @@ từ đó:
 
 $$b^2 - \dfrac{1}{4}(x - y)^2 = \dfrac{1}{12}(x + y)^2. \qquad (2)$$
 
-![Hình 32: Hình chóp cụt tam giác đều có hai mặt cầu nội tiếp và tiếp xúc cạnh trong bài toán 4](public/kvant/1972-02/figures/scan-0062.jpg)
+![Hình 32: Hình chóp cụt tam giác đều có hai mặt cầu nội tiếp và tiếp xúc cạnh trong bài toán 4](/public/kvant/1972-02/figures/scan-0062.jpg)
 
-![Hình 33: Hình chóp tứ giác đều SABCD và mặt cầu ngoại tiếp trong bài toán 5](public/kvant/1972-02/figures/scan-0062.jpg)
+![Hình 33: Hình chóp tứ giác đều SABCD và mặt cầu ngoại tiếp trong bài toán 5](/public/kvant/1972-02/figures/scan-0062.jpg)
 
 Thiết diện của mặt cầu *tiếp xúc với mọi cạnh* với mặt bên $$BB_1C_1C$$ là một đường tròn nội tiếp hình thang $$BB_1C_1C$$. Do đó $$BC + B_1C_1 = BB_1 + CC_1$$, hay:
 
@@ -1599,9 +1599,9 @@ Cuối cùng, diện tích tam giác cân $$ABM$$ là:
 
 $$S = \dfrac{1}{2}AB \times \sqrt{AM^2 - \dfrac{1}{4}AB^2} = \dfrac{\sqrt{219}}{36}b^2.$$
 
-![Hình 34: Hình chóp tam giác đều ABCD và thiết diện ABM qua điểm tiếp xúc K trong bài toán 6](public/kvant/1972-02/figures/scan-0063.jpg)
+![Hình 34: Hình chóp tam giác đều ABCD và thiết diện ABM qua điểm tiếp xúc K trong bài toán 6](/public/kvant/1972-02/figures/scan-0063.jpg)
 
-![Hình 35: Tứ diện đều ABCD nội tiếp mặt cầu và đường thẳng EF cắt mặt cầu tại M, N trong bài toán 7](public/kvant/1972-02/figures/scan-0063.jpg)
+![Hình 35: Tứ diện đều ABCD nội tiếp mặt cầu và đường thẳng EF cắt mặt cầu tại M, N trong bài toán 7](/public/kvant/1972-02/figures/scan-0063.jpg)
 
 **Bài toán 7** *(MFTI, 1971).* *Cạnh của tứ diện đều $$ABCD$$ bằng $$a$$. Trên các cạnh $$AB$$ và $$CD$$ lần lượt lấy các điểm $$E$$ và $$F$$. Đường thẳng $$EF$$ cắt mặt cầu ngoại tiếp tứ diện tại $$M$$ và $$N$$ sao cho $$ME : EF : FN = 3 : 12 : 4$$. Tìm độ dài $$EF$$.*
 
@@ -1659,7 +1659,7 @@ $$x^2 = a^2 - \dfrac{5}{12}x^2 - \dfrac{1}{3}x^2, \qquad x = \dfrac{2a}{\sqrt{7}
 
 Khẳng định trở thành sai. Ở hình bên trái có bốn viên gạch hình góc, còn ở hình bên phải có năm viên.
 
-![Hình 36: Hai cách lát đáy hộp bằng gạch 1x3 và hình góc cho bài mở rộng M86](public/kvant/1972-02/figures/scan-0064.jpg)
+![Hình 36: Hai cách lát đáy hộp bằng gạch 1x3 và hình góc cho bài mở rộng M86](/public/kvant/1972-02/figures/scan-0064.jpg)
 
 ## Các đề thi tuyển sinh đại học môn toán năm 1971 {#bai-18}
 
@@ -1797,9 +1797,9 @@ Trên hình 1 vẽ bốn đường tròn $$k, l, m, e$$ và bốn giao điểm c
 
 Ta đang làm việc với các đường tròn. Một đường tròn là gì? Mỗi đường tròn được xác định bởi vị trí tâm và độ lớn bán kính của nó: mọi điểm trên đường tròn đều cách tâm một khoảng bằng nhau (bằng bán kính). Thế nhưng ta lại quên chưa đưa bán kính chung $$r$$ của cả bốn đường tròn vào hình vẽ; như vậy ta đã bỏ sót một phần quan trọng của giả thiết. Vì vậy trước hết ta ký hiệu tâm các đường tròn: $$K$$ cho đường tròn $$k$$, $$L$$ cho đường tròn $$l$$ và $$M$$ cho đường tròn $$m$$. Bây giờ nên vẽ bán kính $$r$$ ở chỗ nào là tốt nhất? Có vẻ chẳng có lý do gì để ưu tiên một trong ba đường tròn $$k, l, m$$ hay một trong ba điểm giao $$A, B, C$$.
 
-![Hình 37: Bốn đường tròn k, l, m, e cùng bán kính đi qua các điểm O, A, B, C](public/kvant/1972-02/figures/scan-0068.jpg)
+![Hình 37: Bốn đường tròn k, l, m, e cùng bán kính đi qua các điểm O, A, B, C](/public/kvant/1972-02/figures/scan-0068.jpg)
 
-![Hình 38: Ba tâm K, L, M nối với các giao điểm O, A, B, C tạo thành hình rối](public/kvant/1972-02/figures/scan-0068.jpg)
+![Hình 38: Ba tâm K, L, M nối với các giao điểm O, A, B, C tạo thành hình rối](/public/kvant/1972-02/figures/scan-0068.jpg)
 
 Do đó, có lẽ ta nên nối mỗi tâm với cả ba giao điểm thuộc đường tròn tương ứng: $$K$$ với $$B, C, O$$, và cứ thế.
 
@@ -1821,9 +1821,9 @@ $$EA, \; EB, \; EC$$
 
 Phát biểu vừa rồi hướng sự chú ý của ta vào hình 3. Hình này có điều gì đó đáng chú ý; nó gợi nhắc một cái gì đó quen thuộc. *(Cái gì vậy?)*
 
-![Hình 39: Phần thẳng gồm 9 đoạn thẳng bằng r ghép thành ba hình thoi](public/kvant/1972-02/figures/scan-0069.jpg)
+![Hình 39: Phần thẳng gồm 9 đoạn thẳng bằng r ghép thành ba hình thoi](/public/kvant/1972-02/figures/scan-0069.jpg)
 
-![Hình 40: Hình chiếu song song của một hình hộp xiên gồm 12 cạnh bằng nhau](public/kvant/1972-02/figures/scan-0069.jpg)
+![Hình 40: Hình chiếu song song của một hình hộp xiên gồm 12 cạnh bằng nhau](/public/kvant/1972-02/figures/scan-0069.jpg)
 
 Tất nhiên, mọi tứ giác trên hình 3 — ví dụ tứ giác $$OLAM$$ — đều có bốn cạnh bằng nhau theo giả thiết, nghĩa là tất cả chúng đều là *hình thoi*.
 
@@ -1855,7 +1855,7 @@ Nhiệm vụ mới mẻ và khó khăn nhất trong thời gian đó là việc 
 
 Ở Liên Xô đã phát hành ba bộ tem kỷ niệm Năm Địa vật lý Quốc tế.
 
-![Hình 41: Ba bộ tem bưu chính Liên Xô kỷ niệm Năm Địa vật lý Quốc tế 1957-1958](public/kvant/1972-02/figures/scan-0070.jpg)
+![Hình 41: Ba bộ tem bưu chính Liên Xô kỷ niệm Năm Địa vật lý Quốc tế 1957-1958](/public/kvant/1972-02/figures/scan-0070.jpg)
 
 Những con tem đó phản ánh các nghiên cứu quan trọng nhất mà Liên Xô thực hiện trong chương trình quốc tế. Trên một con tem của bộ thứ nhất (phát hành năm 1957) vẽ kính thiên văn sắc cầu – quang cầu dùng để nghiên cứu hoạt động Mặt Trời; trên con tem khác vẽ đài thiên văn và thiết bị radar theo dõi sao băng; trên con tem thứ ba là cảnh phóng tên lửa nghiên cứu các tầng trên của khí quyển.
 
@@ -1999,7 +1999,7 @@ Nếu $$L$$ là điểm ở vô cực của đường thẳng $$l$$ thì không 
 
 Tính tổng năm số đã khoanh tròn. Hóa ra dù ta chọn cách nào thì tổng này vẫn luôn bằng $$56$$. Hãy thử giải mã tính chất bí ẩn của bảng vuông nói trên.
 
-![Hình 42: Hình minh họa bốn vật đựng, bia bắn mục tiêu, số 42x4y chia hết cho 72 và bảng số 5x5](public/kvant/1972-02/figures/scan-0072_a.jpg)
+![Hình 42: Hình minh họa bốn vật đựng, bia bắn mục tiêu, số 42x4y chia hết cho 72 và bảng số 5x5](/public/kvant/1972-02/figures/scan-0072_a.jpg)
 
 *A. P. Savin, V. M. Rozentuller*
 
@@ -2033,6 +2033,6 @@ Bạn thấy rằng khi $$x$$ tăng chúng vọt lên rất nhanh, còn khi $$x$
 
 Tuy nhiên, có một cách tuyệt vời để vẽ đồ thị hàm số mũ trên giấy bán logarit (loại giấy này có bán tại các cửa hàng). Biểu diễn kiểu đó của hai hàm số trên được cho ở hình dưới. Đồ thị của hàm số mũ trên giấy bán logarit hóa ra là những đường thẳng. Có thể hiểu cấu tạo loại giấy này từ chính hình vẽ. Một bài viết chi tiết về hàm số mũ cùng mô tả chính xác về lưới tọa độ bán logarit sẽ được đăng trong một trong các số sắp tới của tạp chí chúng tôi.
 
-![Hình 43: Đồ thị hai hàm số mũ y=e^x và y=100^x trên hệ tọa độ thường và trên giấy bán logarit](public/kvant/1972-02/figures/scan-0072_b.jpg)
+![Hình 43: Đồ thị hai hàm số mũ y=e^x và y=100^x trên hệ tọa độ thường và trên giấy bán logarit](/public/kvant/1972-02/figures/scan-0072_b.jpg)
 
 *(Giá bán 30 kô-pếch · Mã đặt mua 70465 · Tạp chí «Kvant» số 2, 1972)*

@@ -126,9 +126,9 @@ Giai đoạn đầu tiên và quan trọng nhất là đo khoảng cách từ Tr
 
 Những nỗ lực nhằm biết khoảng cách này đã được thực hiện từ rất lâu, thậm chí trước khi Kepler phát hiện ra các định luật vào đầu thế kỷ XVII. Một phương pháp khéo léo đã được nhà thiên văn học Hy Lạp Aristarchus xứ Samos đề xuất vào thế kỷ III trước Công nguyên — tuy nhiên không phải để xác định khoảng cách từ Trái Đất đến Mặt Trời, mà để biết Mặt Trời xa Trái Đất gấp bao nhiêu lần so với Mặt Trăng, thiên thể mà nhờ chuyển động nhanh trên bầu trời sao đã được coi đúng là thiên thể gần chúng ta nhất. Phương pháp đó như sau. Vào tuần trăng đầu tiên và cuối cùng, đĩa Mặt Trăng trông được chiếu sáng đúng một nửa, và đường phân cách giữa phần sáng và phần tối hiện ra như một đường kính của đĩa Mặt Trăng (hình 1). Góc giữa hai hướng Mặt Trăng – Mặt Trời và Mặt Trăng – Trái Đất (góc $$ABC$$) là góc vuông, như thấy trên hình 1. Nếu tại thời điểm này ta đo góc giữa hai hướng Trái Đất – Mặt Trăng và Trái Đất – Mặt Trời (góc $$BAC$$), thì có thể tìm được tỉ số khoảng cách Trái Đất – Mặt Trời và Trái Đất – Mặt Trăng (tức tỉ số $$\frac{AC}{AB}$$). Vào thời Aristarchus xứ Samos, người ta thu được giá trị góc $$BAC$$ là $$87^{\circ}$$. Do đó, $$\frac{AC}{AB} = \sec 87^{\circ} \approx 19$$. Vậy Mặt Trời xa gấp 19 lần Mặt Trăng. Ngày nay ta biết kết quả đó sai số rất lớn và Mặt Trời thực ra xa gấp gần 400 lần Mặt Trăng, vì góc $$BAC$$ chỉ khác góc vuông $$9'$$, mà $$\sec 89^{\circ}51' = 382$$. Các phép đo thời đó không thể đạt đủ độ chính xác, hơn nữa do bề mặt Mặt Trăng gồ ghề nên không thể xác định chính xác khoảnh khắc đúng một nửa đĩa Mặt Trăng được chiếu sáng.
 
-![Hình 1: Phương pháp Aristarchus xác định tỉ số khoảng cách Trái Đất đến Mặt Trời và Mặt Trăng](public/kvant/1972-06/figures/scan-0004.jpg)
+![Hình 1: Phương pháp Aristarchus xác định tỉ số khoảng cách Trái Đất đến Mặt Trời và Mặt Trăng](/public/kvant/1972-06/figures/scan-0004.jpg)
 
-![Hình 2: Phương pháp giao hội tam giác đo khoảng cách qua sông từ điểm A tới điểm C dựa vào đáy AB](public/kvant/1972-06/figures/scan-0004.jpg)
+![Hình 2: Phương pháp giao hội tam giác đo khoảng cách qua sông từ điểm A tới điểm C dựa vào đáy AB](/public/kvant/1972-06/figures/scan-0004.jpg)
 
 Chỉ khi các dụng cụ đo góc được hoàn thiện và ống kính quang học được áp dụng, người ta mới có thể cố gắng đo khoảng cách tới các hành tinh gần nhất, rồi dùng định luật III Kepler để tính khoảng cách tới Mặt Trời.
 
@@ -150,7 +150,7 @@ $$CO = 6\,400 \cdot \operatorname{cosec} 8{,}8'' \approx 150\,000\,000\text{ km}
 
 Ta nêu lập luận này chỉ nhằm chỉ ra nguyên lý xác định khoảng cách trung bình giữa tâm Trái Đất và tâm Mặt Trời. Khoảng cách này được gọi là đơn vị thiên văn đo độ dài, viết tắt là đvtv (a.e.). Đơn vị thiên văn là thước đo cơ bản để xác định mọi khoảng cách trong hệ Mặt Trời và hệ sao.
 
-![Hình 3: Sơ đồ xác định thị sai Mặt Trời p từ bán kính Trái Đất R](public/kvant/1972-06/figures/scan-0005.jpg)
+![Hình 3: Sơ đồ xác định thị sai Mặt Trời p từ bán kính Trái Đất R](/public/kvant/1972-06/figures/scan-0005.jpg)
 
 Khó khăn khi thực hiện thực tế các phép đo đã mô tả nằm ở việc xác định các hướng $$AC$$ và $$BC$$. Thật vậy, ta có thể xác định các hướng này dựa vào cái gì? Nếu ban ngày quanh Mặt Trời trên bầu trời có thể thấy các ngôi sao, chúng sẽ tạo thành phông nền ở xa để dựa vào đó xác định các hướng này. Nhưng điều đó không xảy ra, hơn nữa tâm Mặt Trời không có dấu hiệu nào để ngắm trực tiếp. Chính vì vậy, việc xác định khoảng cách tới một hành tinh — vốn có thể nhìn thấy vào ban đêm trên nền các ngôi sao — thuận tiện hơn nhiều. (Có những hành tinh ở gần Trái Đất hơn Mặt Trời rất nhiều, điều đó giúp việc đo đạc dễ dàng hơn.)
 
@@ -186,7 +186,7 @@ Khi đó
 
 $$D \approx \frac{206\,265}{p''}\text{ đvtv.}$$
 
-![Hình 4: Sơ đồ thị sai năm p của ngôi sao A đối với bán kính quỹ đạo Trái Đất R](public/kvant/1972-06/figures/scan-0007.jpg)
+![Hình 4: Sơ đồ thị sai năm p của ngôi sao A đối với bán kính quỹ đạo Trái Đất R](/public/kvant/1972-06/figures/scan-0007.jpg)
 
 Đó chính là nguồn gốc của con số $$206\,265\text{ đvtv}$$ thoạt nhìn có vẻ kỳ lạ, và nó chính là đơn vị độ dài mới để đo khoảng cách sao. Rõ ràng, đó là khoảng cách tới một ngôi sao tưởng tượng có thị sai bằng một giây cung, từ đó xuất hiện tên gọi parsec (viết tắt là pc), ghép từ những âm tiết đầu của hai từ “parallax” (thị sai) và “second” (giây). Khoảng cách tới ngôi sao có thị sai $$p''$$ giờ đây được biểu diễn rất đơn giản:
 
@@ -260,11 +260,11 @@ $$V(F) = \lambda V(F_{1}).$$
 
 Ở đây từ “thể tích” lần đầu tiên xuất hiện không phải trong những lập luận “dẫn dắt” mà trong thành phần của một mệnh đề được phát biểu chặt chẽ; vì vậy ta có thể hiểu tiên đề này đồng thời như một định nghĩa của thể tích — dĩ nhiên chỉ đối với những vật thể $$F$$ nào tìm được vật thể $$F_{1}$$ tương ứng mà khái niệm thể tích đã được xác định từ trước (xem dưới đây).
 
-![Hình 5: Nguyên lý Cavalieri minh họa bằng hai vật thể F và F1 có các thiết diện S và S1 (ký hiệu Рис. 1 trên bản gốc)](public/kvant/1972-06/figures/scan-0010.jpg)
+![Hình 5: Nguyên lý Cavalieri minh họa bằng hai vật thể F và F1 có các thiết diện S và S1 (ký hiệu Рис. 1 trên bản gốc)](/public/kvant/1972-06/figures/scan-0010.jpg)
 
 Bây giờ hãy áp dụng nguyên lý Cavalieri để suy ra công thức thể tích của một số vật thể. Tuy nhiên, trước hết ta phải nhắc lại rằng *thể tích của hình lập phương có cạnh bằng đơn vị độ dài được quy ước bằng một* (hình lập phương như vậy gọi là *hình lập phương đơn vị*). (Chú thích: Đây là điều kiện bổ sung thứ nhất đã nhắc tới ở trên, có thể hiểu như tiên đề về thể tích của hình lập phương đơn vị hoặc như định nghĩa thể tích đó.)
 
-![Hình 6: Hình lập phương đơn vị MP1 và hình hộp chữ nhật AC1 có kích thước 1, 1, h (ký hiệu Рис. 2 trên bản gốc)](public/kvant/1972-06/figures/scan-0010.jpg)
+![Hình 6: Hình lập phương đơn vị MP1 và hình hộp chữ nhật AC1 có kích thước 1, 1, h (ký hiệu Рис. 2 trên bản gốc)](/public/kvant/1972-06/figures/scan-0010.jpg)
 
 **a) Hình lăng trụ và hình trụ bất kỳ.** Trước hết hãy xét *hình hộp chữ nhật* có các kích thước bằng $$1$$, $$1$$ và $$h$$ ($$h$$ có thể là số hữu tỉ hoặc vô tỉ). Giả sử trong hình hộp $$AC_{1}$$ (hình 6) có $$AB = AA_{1} = 1$$, $$AD = h$$. Xét hình lập phương đơn vị $$MP_{1}$$ có đáy nằm trên cùng mặt phẳng $$\alpha$$ với đáy $$ABCD$$ của hình hộp. Dễ thấy rằng diện tích thiết diện $$S_{1}$$ và $$S$$ của hình hộp và hình lập phương cắt bởi bất kỳ mặt phẳng nào song song với $$\alpha$$ luôn có tỉ số không đổi $$h$$, tức là $$S_{1} = h \cdot S$$. Do đó, theo nguyên lý Cavalieri,
 
@@ -288,9 +288,9 @@ $$V(A_{1}ABCD) = \frac{1}{3} h^{3}.$$
 
 (Chú thích: Ở đây ta dùng định nghĩa hay tiên đề bổ sung cuối cùng: *thể tích của tập hợp hợp thành từ nhiều vật thể (trong trường hợp này là hình lập phương) bằng tổng thể tích của các vật thể đó (các hình chóp)*. Còn sự bằng nhau về thể tích của các vật thể bằng nhau suy ra dễ dàng từ nguyên lý Cavalieri.)
 
-![Hình 7: Hình lập phương AC1 chia thành ba hình chóp tứ giác bằng nhau (ký hiệu Рис. 3 trên bản gốc)](public/kvant/1972-06/figures/scan-0011.jpg)
+![Hình 7: Hình lập phương AC1 chia thành ba hình chóp tứ giác bằng nhau (ký hiệu Рис. 3 trên bản gốc)](/public/kvant/1972-06/figures/scan-0011.jpg)
 
-![Hình 8: Hình lăng trụ xiên và hình hộp chữ nhật cùng chiều cao h đặt trên mặt phẳng α (ký hiệu Рис. 4 trên bản gốc)](public/kvant/1972-06/figures/scan-0011.jpg)
+![Hình 8: Hình lăng trụ xiên và hình hộp chữ nhật cùng chiều cao h đặt trên mặt phẳng α (ký hiệu Рис. 4 trên bản gốc)](/public/kvant/1972-06/figures/scan-0011.jpg)
 
 Bây giờ giả sử cho hình chóp (hoặc hình nón) bất kỳ $$F$$ có diện tích đáy $$S$$ và chiều cao $$h$$. Đặt hình chóp này sao cho đáy của nó nằm trên cùng mặt phẳng $$\alpha$$ chứa đáy của hình chóp tứ giác $$A_{1}ABCD$$ vừa xét (ta ký hiệu gọn nó là $$F_{1}$$). Có thể coi đỉnh của hai hình chóp nằm về cùng một phía đối với mặt phẳng $$\alpha$$. Khi đó, dùng định lý về thiết diện của hình chóp cắt bởi mặt phẳng song song với đáy, dễ dàng thu được rằng diện tích các thiết diện của hai vật thể cắt bởi mặt phẳng song song với $$\alpha$$ tỉ lệ với diện tích đáy của chúng. Do đó có thể áp dụng nguyên lý Cavalieri:
 
@@ -310,7 +310,7 @@ suy ra
 
 $$V_{\text{chỏm cầu}} = \pi h^{2}\left(R - \frac{1}{3} h\right).$$
 
-![Hình 9: Nửa hình cầu và hình lập phương khuyết hình chóp dùng chứng minh thể tích hình cầu và chỏm cầu (ký hiệu Рис. 5)](public/kvant/1972-06/figures/scan-0012.jpg)
+![Hình 9: Nửa hình cầu và hình lập phương khuyết hình chóp dùng chứng minh thể tích hình cầu và chỏm cầu (ký hiệu Рис. 5)](/public/kvant/1972-06/figures/scan-0012.jpg)
 
 **d) Hình xuyến (torus).** Như đã biết, hình xuyến là vật thể tạo thành khi quay một hình tròn quanh một trục nằm trong mặt phẳng hình tròn và không cắt hình tròn đó. (Chẳng hạn, ruột xe ô tô bơm căng có dạng hình xuyến; trong lời nói thường ngày, hình xuyến hay được gọi là “bánh vòng”.)
 
@@ -318,7 +318,7 @@ $$V_{\text{chỏm cầu}} = \pi h^{2}\left(R - \frac{1}{3} h\right).$$
 
 $$V(F) = 2\pi V(F_{1}) = 2\pi^{2} a R^{2}.$$
 
-![Hình 10: Hình xuyến F và hình trụ F' cùng nằm trên mặt phẳng α (ký hiệu Рис. 6)](public/kvant/1972-06/figures/scan-0012.jpg)
+![Hình 10: Hình xuyến F và hình trụ F' cùng nằm trên mặt phẳng α (ký hiệu Рис. 6)](/public/kvant/1972-06/figures/scan-0012.jpg)
 
 **đ) Bây giờ ta dễ dàng bước ra khỏi phạm vi gọi là “hình học sơ cấp”**; hãy xét chẳng hạn *khối paraboloid tròn xoay*. Parabol $$y = kx^{2}$$ quay quanh trục $$Oy$$ (xem hình 11) tạo thành một mặt tròn xoay nào đó. Hãy xác định thể tích vật thể $$F$$ giới hạn bởi mặt này và mặt phẳng vuông góc với trục $$Oy$$, cắt trên trục này đoạn $$OK = h$$ (chóa đèn ô tô có dạng như vậy). Ta coi đã biết thêm bán kính đáy của phần bị cắt là $$KZ = a$$.
 
@@ -326,7 +326,7 @@ Xét hình lăng trụ tam giác đứng $$F_{1}$$ chiều cao $$1$$, đáy là 
 
 $$V(F) = \frac{\pi}{k} V(F_{1}) = \frac{\pi a^{2}}{h} \cdot \frac{1}{2} h^{2} \cdot 1 = \frac{1}{2} \pi a^{2} h.$$
 
-![Hình 11: Khối paraboloid tròn xoay F và hình lăng trụ tam giác F1 (ký hiệu Рис. 7)](public/kvant/1972-06/figures/scan-0013.jpg)
+![Hình 11: Khối paraboloid tròn xoay F và hình lăng trụ tam giác F1 (ký hiệu Рис. 7)](/public/kvant/1972-06/figures/scan-0013.jpg)
 
 **e) Cuối cùng, hãy áp dụng nguyên lý Cavalieri để suy ra công thức hữu ích trong ứng dụng**, liên hệ diện tích của một hình phẳng với diện tích hình chiếu vuông góc của nó:
 
@@ -352,7 +352,7 @@ $$S_{A_{1}D_{1}B_{1}C_{1}} = S_{ADBC} \cdot \frac{B_{2}E}{BB_{2}} = S_{ADBC} \cd
 
 đó chính là điều cần suy ra.
 
-![Hình 12: Hai hình trụ xiên và đứng dùng chứng minh công thức diện tích hình chiếu vuông góc (ký hiệu Рис. 8)](public/kvant/1972-06/figures/scan-0013.jpg)
+![Hình 12: Hai hình trụ xiên và đứng dùng chứng minh công thức diện tích hình chiếu vuông góc (ký hiệu Рис. 8)](/public/kvant/1972-06/figures/scan-0013.jpg)
 
 **Bài tập**
 
@@ -361,7 +361,7 @@ $$S_{A_{1}D_{1}B_{1}C_{1}} = S_{ADBC} \cdot \frac{B_{2}E}{BB_{2}} = S_{ADBC} \cd
 3. Chứng minh rằng thể tích của *tứ diện* (hình chóp tam giác) bằng $$\frac{2}{3} S_{\text{tb}} \cdot h$$, trong đó $$h$$ là khoảng cách giữa hai đường thẳng chéo nhau chứa hai cạnh đối diện của tứ diện, còn $$S_{\text{tb}}$$ là diện tích thiết diện của tứ diện cắt bởi mặt phẳng cách đều hai đường thẳng đó.
 4. *Hình nêm* là khối đa diện thu được nếu nối hai đầu của một đoạn thẳng song song với hai đáy của một hình thang với các đỉnh của hình thang đó, như chỉ ra trên hình 13. Chứng minh rằng thể tích của hình nêm bằng $$\frac{1}{3}(a + b + c) S_{\perp}$$, trong đó $$a, b$$ là hai đáy hình thang, $$c$$ là độ dài đoạn thẳng đã cho, và $$S_{\perp}$$ là diện tích tam giác thu được khi cắt bởi mặt phẳng vuông góc với các cạnh $$a, b, c$$ của hình nêm (hoặc phần kéo dài của chúng dọc theo các cạnh ấy).
 
-![Hình 13: Hình nêm với các cạnh song song a, b, c (ký hiệu Рис. 9)](public/kvant/1972-06/figures/scan-0014.jpg)
+![Hình 13: Hình nêm với các cạnh song song a, b, c (ký hiệu Рис. 9)](/public/kvant/1972-06/figures/scan-0014.jpg)
 
 ## Các nhà vật lý và âm nhạc {#bai-5}
 *Tạp lục · Trang 14*
@@ -374,7 +374,7 @@ Thuở trẻ, Max Planck rất say mê lý thuyết âm nhạc. Khi đó ông đ
 
 Ernest Rutherford không có năng khiếu âm nhạc, mặc dù ông sở hữu giọng nói khá vang. Tiết mục của ông chỉ gồm hai bài, nhưng chúng cho phép xác định không sai lệch tâm trạng của nhà khoa học. Nếu ông đi dọc hành lang, vui vẻ ngâm nga bài hát “Tiến lên, những chiến binh của Chúa Kitô” (bài hát được nhận ra qua lời chứ không phải qua giai điệu), điều đó có nghĩa là công việc trong phòng thí nghiệm đang suôn sẻ. Còn nếu Rutherford ngân nga lời ca lễ cầu hồn, điều đó có nghĩa là lần này ông đang bực bội.
 
-![Hình 14: Tranh minh họa vui: bốn cây đàn vĩ cầm bằng một cây đàn đại hồ cầm](public/kvant/1972-06/figures/scan-0014.jpg)
+![Hình 14: Tranh minh họa vui: bốn cây đàn vĩ cầm bằng một cây đàn đại hồ cầm](/public/kvant/1972-06/figures/scan-0014.jpg)
 
 ## Nghịch lý của các vệ tinh {#bai-6}
 *L. Blitzer · Vật lý · Trang 15–19*
@@ -414,7 +414,7 @@ $$K = \frac{\mu m}{2a}, \qquad (3)$$
 
 $$E = -\frac{\mu m}{2a}. \qquad (4)$$
 
-![Hình 15: Elip Kepler với F là lực nhiễu loạn tác dụng lên vệ tinh (ký hiệu Рис. 1)](public/kvant/1972-06/figures/scan-0016.jpg)
+![Hình 15: Elip Kepler với F là lực nhiễu loạn tác dụng lên vệ tinh (ký hiệu Рис. 1)](/public/kvant/1972-06/figures/scan-0016.jpg)
 
 Từ đó thấy rằng các đại lượng này liên hệ với nhau bằng hệ thức
 
@@ -488,7 +488,7 @@ Khảo sát sự phụ thuộc của tất cả các đại lượng này vào d
 
 Hãy xét điều gì xảy ra khi vệ tinh bị hãm trong khí quyển Trái Đất. Trong trường hợp này, lực nhiễu loạn (lực hãm) hướng ngược chiều chuyển động, tức là $$\Delta E$$ luôn mang dấu âm. Phù hợp với Bảng 1, bán trục lớn và chu kỳ quay sẽ giảm dần, do đó tốc độ trung bình phải tăng lên. Thế năng mất đi chuyển hóa một phần thành động năng, phần còn lại biến thành nhiệt. Tại cận điểm quỹ đạo, lực hãm là cực đại vì ở điểm đó tốc độ và mật độ khí quyển đạt giá trị lớn nhất. Tại viễn điểm, lực hãm là nhỏ nhất. Do mỗi lần đi qua cận điểm vệ tinh đều nhận được một xung lực âm, quỹ đạo của nó sẽ dần dần thu hẹp lại và ngày càng gần với đường tròn (hình 16). Sự thu hẹp quỹ đạo như vậy dưới tác dụng của lực hãm khí quyển là điều không tránh khỏi đối với mọi vệ tinh nhân tạo của Trái Đất và thường đi kèm với sự tăng dần của tốc độ. Hình dạng quỹ đạo tiến dần về đường tròn.
 
-![Hình 16: Sự co lại của quỹ đạo vệ tinh nhân tạo khi bị hãm trong khí quyển (ký hiệu Рис. 2)](public/kvant/1972-06/figures/scan-0018.jpg)
+![Hình 16: Sự co lại của quỹ đạo vệ tinh nhân tạo khi bị hãm trong khí quyển (ký hiệu Рис. 2)](/public/kvant/1972-06/figures/scan-0018.jpg)
 
 **V. Chuyển động của các vệ tinh xích đạo có chu kỳ 24 giờ**
 
@@ -502,7 +502,7 @@ Hãy xem chuyển động của vệ tinh diễn ra như thế nào trong hệ q
 
 Trong quá trình này không xảy ra hao hụt năng lượng. Quỹ đạo của vệ tinh có chu kỳ quay 24 giờ được vẽ bằng đường nét đứt trên hình 17. Chu kỳ dao động phụ thuộc vào biên độ, mà biên độ lại do các điều kiện ban đầu quyết định.
 
-![Hình 17: Mặt cắt xích đạo Trái Đất và dao động của vệ tinh 24 giờ quanh vị trí cân bằng bền A (ký hiệu Рис. 3)](public/kvant/1972-06/figures/scan-0018.jpg)
+![Hình 17: Mặt cắt xích đạo Trái Đất và dao động của vệ tinh 24 giờ quanh vị trí cân bằng bền A (ký hiệu Рис. 3)](/public/kvant/1972-06/figures/scan-0018.jpg)
 
 **VI. Sự tăng độ dài của tháng trên Trái Đất**
 
@@ -514,7 +514,7 @@ Khi đó năng lượng quỹ đạo của Mặt Trăng tăng lên vì $$F_{\tex
 
 Tổng mômen động lượng của hệ phải được bảo toàn vì không có nguồn năng lượng bổ sung từ bên ngoài. Một khi mômen động lượng của Mặt Trăng đối với tâm Trái Đất tăng lên, mômen động lượng của Trái Đất đối với trục tự quay của nó phải giảm đi mãi mãi và ngày phải trở nên dài hơn.
 
-![Hình 18: Các bướu thủy triều trên Trái Đất (kích thước được phóng đại để dễ quan sát) (ký hiệu Рис. 4)](public/kvant/1972-06/figures/scan-0019.jpg)
+![Hình 18: Các bướu thủy triều trên Trái Đất (kích thước được phóng đại để dễ quan sát) (ký hiệu Рис. 4)](/public/kvant/1972-06/figures/scan-0019.jpg)
 
 ## Thế năng của các vật trong trường hấp dẫn {#bai-7}
 *N. M. Speranskiy · Vật lý · Trang 20–21*
@@ -557,7 +557,7 @@ Hãy tính giá trị thế năng của vật bắt đầu từ bề mặt Trái
 
 $$U = -\frac{\gamma M}{R} m + \frac{\gamma M}{R_{\text{TĐ}}} m = \gamma M m \frac{R - R_{\text{TĐ}}}{R R_{\text{TĐ}}}.$$
 
-![Hình 19: Đồ thị thế năng U của vật trong trường hấp dẫn Trái Đất theo khoảng cách R](public/kvant/1972-06/figures/scan-0021.jpg)
+![Hình 19: Đồ thị thế năng U của vật trong trường hấp dẫn Trái Đất theo khoảng cách R](/public/kvant/1972-06/figures/scan-0021.jpg)
 
 Nếu độ biến thiên khoảng cách từ vật tới tâm Trái Đất $$h = R - R_{\text{TĐ}}$$ là nhỏ so với $$R_{\text{TĐ}}$$, thì $$R \approx R_{\text{TĐ}}$$ và $$R R_{\text{TĐ}} \approx R_{\text{TĐ}}^{2}$$. Vì vậy
 
@@ -574,7 +574,7 @@ Trong số 1 năm 1972 của tạp chí, chúng tôi đã đăng một ô chữ 
 
 Chúng tôi mời các bạn thử lại “năng lực hài hước” của mình một lần nữa. Chúng tôi tin rằng các bạn sẽ giải được ô chữ dưới đây. Nếu muốn (để phòng hờ) kiểm tra xem mình đã trả lời đúng toàn bộ câu hỏi chưa, hãy xem trang 58 của số tạp chí này.
 
-![Hình 20: Lưới ô chữ hài hước của Viện Vật lý Kỹ thuật Moskva (MFTI)](public/kvant/1972-06/figures/scan-0021.jpg)
+![Hình 20: Lưới ô chữ hài hước của Viện Vật lý Kỹ thuật Moskva (MFTI)](/public/kvant/1972-06/figures/scan-0021.jpg)
 
 **Hàng dọc:**
 1. Thiết bị để nuôi dưỡng thanh niên.
@@ -627,9 +627,9 @@ $$d^{2} = \frac{1}{3}(a^{2} + b^{2} + c^{2}) - \frac{1}{9}(a_{1}^{2} + b_{1}^{2}
 
 Ta sẽ chứng minh hệ thức này sau một chút. Còn bây giờ, hãy chỉ ra làm thế nào suy ra tính chất phân phối $$(2)$$ của tích vô hướng hai vectơ từ hệ thức đó. Đặt $$\overrightarrow{OA} = \mathbf{a}$$, $$\overrightarrow{OB} = \mathbf{b}$$, $$\overrightarrow{OC} = \mathbf{c}$$.
 
-![Hình 21: Tứ diện OABC với trọng tâm G của mặt đáy ABC (ký hiệu Рис. 1)](public/kvant/1972-06/figures/scan-0022.jpg)
+![Hình 21: Tứ diện OABC với trọng tâm G của mặt đáy ABC (ký hiệu Рис. 1)](/public/kvant/1972-06/figures/scan-0022.jpg)
 
-![Hình 22: Chân dung Gottfried Wilhelm Leibniz (bản khắc của M. Bernigeroth, năm 1703)](public/kvant/1972-06/figures/scan-0023.jpg)
+![Hình 22: Chân dung Gottfried Wilhelm Leibniz (bản khắc của M. Bernigeroth, năm 1703)](/public/kvant/1972-06/figures/scan-0023.jpg)
 
 *Chú thích dưới chân dung Leibniz:* Gottfried Wilhelm Leibniz (từ bản khắc của M. Bernigeroth, năm 1703). Hai câu thơ tiếng Latin viết: “Nếu sự thông thái (tối cao) đã giấu điều gì trước lý trí từng thấu hiểu tận cùng mọi sự, thì đó là vì chính nó chưa biết điều ấy.”
 
@@ -671,9 +671,9 @@ $$\frac{1}{9}(\mathbf{a}^{2} + \mathbf{b}^{2} + \mathbf{c}^{2}) + \frac{2}{9}\le
 
 Từ đó suy ra tính chất phân phối của tích vô hướng hai vectơ $$(2)$$.
 
-![Hình 23: Hiệu hai vectơ a - b (ký hiệu Рис. 2а)](public/kvant/1972-06/figures/scan-0023.jpg)
+![Hình 23: Hiệu hai vectơ a - b (ký hiệu Рис. 2а)](/public/kvant/1972-06/figures/scan-0023.jpg)
 
-![Hình 24: Tổng hai vectơ a + b (ký hiệu Рис. 2б)](public/kvant/1972-06/figures/scan-0023.jpg)
+![Hình 24: Tổng hai vectơ a + b (ký hiệu Рис. 2б)](/public/kvant/1972-06/figures/scan-0023.jpg)
 
 **2.** Bây giờ còn lại việc chứng minh hệ thức $$(3)$$ mà không nhờ đến các định lý hình học không gian.
 
@@ -723,7 +723,7 @@ $$R = \frac{1}{3} \sqrt{3k^{2} - (a_{1}^{2} + b_{1}^{2} + c_{1}^{2})}.$$
 
 Từ $$(3')$$ suy ra rằng $$a^{2} + b^{2} + c^{2} = GA^{2} + GB^{2} + GC^{2} + 3OG^{2}$$. Vế trái đạt cực tiểu khi $$OG = 0$$, tức là khi điểm $$O$$ trùng với điểm $$G$$.
 
-![Hình 25: Minh họa công thức đường trung tuyến của tam giác (ký hiệu Рис. 3)](public/kvant/1972-06/figures/scan-0024.jpg)
+![Hình 25: Minh họa công thức đường trung tuyến của tam giác (ký hiệu Рис. 3)](/public/kvant/1972-06/figures/scan-0024.jpg)
 
 **c)** *Nếu nội tiếp trong một đường tròn hai tam giác đều, thì tổng bình phương khoảng cách từ một điểm bất kỳ trong không gian tới các đỉnh của tam giác này bằng tổng bình phương khoảng cách từ điểm đó tới các đỉnh của tam giác kia.*
 
@@ -751,9 +751,9 @@ $$\mathbf{C'D'} = \mathbf{CE}.$$
 
 Bây giờ khẳng định của bổ đề là hiển nhiên (nếu $$\mathbf{C_{1}D_{1}} = \mathbf{CD}$$, thì các tam giác vuông tương ứng $$CDE$$ và $$C_{1}D_{1}E_{1}$$ bằng nhau theo góc nhọn $$\varphi = \widehat{ECD} = \widehat{E_{1}C_{1}D_{1}}$$ và cạnh huyền $$CD = C_{1}D_{1}$$).
 
-![Hình 26: Hình chiếu của tổng hai vectơ b + c lên trục OA (ký hiệu Рис. 4)](public/kvant/1972-06/figures/scan-0025.jpg)
+![Hình 26: Hình chiếu của tổng hai vectơ b + c lên trục OA (ký hiệu Рис. 4)](/public/kvant/1972-06/figures/scan-0025.jpg)
 
-![Hình 27: Chứng minh bổ đề về tính bất biến của hình chiếu vectơ lên trục l (ký hiệu Рис. 5)](public/kvant/1972-06/figures/scan-0025.jpg)
+![Hình 27: Chứng minh bổ đề về tính bất biến của hình chiếu vectơ lên trục l (ký hiệu Рис. 5)](/public/kvant/1972-06/figures/scan-0025.jpg)
 
 Đồng thời ta thấy rằng tọa độ hình chiếu của vectơ $$\mathbf{c} = \mathbf{CD}$$ lên trục $$l$$ bằng
 
@@ -800,9 +800,9 @@ trong đó $$a$$ là một số thực (hình 29). Nếu $$a > 0$$, đường co
 
 Khi $$a < 0$$, đồ thị hàm số $$(3)$$ đối xứng với đường cong $$y = \lvert a \rvert x^{3}$$ qua trục tung — nó đi qua góc phần tư thứ hai và thứ tư.
 
-![Hình 28: Đồ thị hàm số y = x³ (parabol bậc ba) (ký hiệu Рис. 1)](public/kvant/1972-06/figures/scan-0026.jpg)
+![Hình 28: Đồ thị hàm số y = x³ (parabol bậc ba) (ký hiệu Рис. 1)](/public/kvant/1972-06/figures/scan-0026.jpg)
 
-![Hình 29: Các đồ thị hàm số y = ax³ ứng với những giá trị khác nhau của a (ký hiệu Рис. 2)](public/kvant/1972-06/figures/scan-0026.jpg)
+![Hình 29: Các đồ thị hàm số y = ax³ ứng với những giá trị khác nhau của a (ký hiệu Рис. 2)](/public/kvant/1972-06/figures/scan-0026.jpg)
 
 Cuối cùng, xét đồ thị hàm số
 
@@ -812,7 +812,7 @@ Có thể dễ dàng vẽ nó bằng phương pháp cộng hai đồ thị — �
 
 Rõ ràng hình dạng đồ thị hàm số $$(4)$$ phụ thuộc vào dấu của các số $$a$$ và $$m$$. Cụ thể, nếu $$a > 0$$ và $$m < 0$$ thì đường cong $$(4)$$ có dạng như trên hình 30a; nếu $$a > 0$$ và $$m > 0$$ thì có dạng như trên hình 30b. Đồ thị hàm số $$(4)$$ trong trường hợp $$a < 0$$ và $$m > 0$$ (hình 30c) thu được bằng cách lấy đối xứng qua trục tung đường cong trên hình 30a; còn trong trường hợp $$a < 0$$ và $$m < 0$$ (hình 30d) — bằng cách lấy đối xứng qua trục tung đường cong trên hình 30b (tuy nhiên ở hình 30d ta đã tăng $$a$$ nên parabol dốc hơn, song vẫn giữ nguyên dạng chung).
 
-![Hình 30: Đồ thị hàm số y = ax³ + mx theo bốn trường hợp dấu của a và m (ký hiệu Рис. 3а, 3б, 3в, 3г)](public/kvant/1972-06/figures/scan-0027.jpg)
+![Hình 30: Đồ thị hàm số y = ax³ + mx theo bốn trường hợp dấu của a và m (ký hiệu Рис. 3а, 3б, 3в, 3г)](/public/kvant/1972-06/figures/scan-0027.jpg)
 
 Các tính chất cơ bản của đường cong $$(4)$$ gồm:
 1. Nó cắt (tại gốc tọa độ) đường thẳng $$y = mx$$ và đồng thời tiếp xúc với đường thẳng đó.
@@ -846,7 +846,7 @@ $$y = x^{3} - \frac{28}{3} x$$
 
 (hình 31a), sau đó tịnh tiến nó sang phải $$\frac{4}{3}$$ theo trục hoành và lên trên $$\frac{160}{27}$$ theo trục tung (hình 31b).
 
-![Hình 31: Đồ thị hàm số y = x³ - (28/3)x (Рис. 4а) và đồ thị sau tịnh tiến y = x³ - 4x² - 4x + 16 (Рис. 4б)](public/kvant/1972-06/figures/scan-0028.jpg)
+![Hình 31: Đồ thị hàm số y = x³ - (28/3)x (Рис. 4а) và đồ thị sau tịnh tiến y = x³ - 4x² - 4x + 16 (Рис. 4б)](/public/kvant/1972-06/figures/scan-0028.jpg)
 
 ## Những bài toán dân gian Armenia {#bai-11}
 *Robert Edzhananskiy · Tạp lục (Thư độc giả) · Trang 28*
@@ -890,11 +890,11 @@ Mỗi cạnh của một tam giác bất kỳ (được tô màu xanh lá) đư�
 
 Để chứng minh, ta thực hiện một phép dựng phụ: nối các đỉnh kề nhau của các tam giác đều bằng các đoạn thẳng. Ta thu được các tam giác tô màu cam (vàng cam). Mỗi góc được đánh dấu bằng cung tròn trên hình 32 đều bằng $$120^{\circ}$$. Hơn nữa, ta nhận thấy các tam giác tạo thành từ hai phần màu cam và một phần màu đỏ là các tam giác cân, và tổng các góc “ngoài” tại đỉnh của ba tam giác có đáy là các đoạn xanh dương bằng $$360^{\circ}$$. Tiếp đó, ta cắt ra khỏi mặt phẳng hình vẽ và xoay như bản lề quanh hai điểm $$E$$ và $$C$$ hai tam giác như chỉ ra trên hình 33. Kết quả ta thu được hai tam giác có chung cạnh $$EC$$ như trên hình 34. Hai tam giác này bằng nhau theo trường hợp cạnh – cạnh – cạnh. Tổng các cặp góc được đánh dấu bằng cung tròn tại các đỉnh $$E$$ và $$C$$ đều bằng $$120^{\circ}$$. Do đó, mỗi góc kề cạnh đáy chung của hai tam giác ấy bằng $$60^{\circ}$$. Tam giác có các cạnh màu xanh dương quả thực là tam giác đều.
 
-![Hình 32: Ba tam giác đều màu đỏ dựng ra ngoài trên đoạn giữa các cạnh tam giác xanh lá (ký hiệu Рис. 1)](public/kvant/1972-06/figures/scan-0029.jpg)
+![Hình 32: Ba tam giác đều màu đỏ dựng ra ngoài trên đoạn giữa các cạnh tam giác xanh lá (ký hiệu Рис. 1)](/public/kvant/1972-06/figures/scan-0029.jpg)
 
-![Hình 33: Cắt và xoay hai tam giác quanh hai điểm E và C (ký hiệu Рис. 2)](public/kvant/1972-06/figures/scan-0029.jpg)
+![Hình 33: Cắt và xoay hai tam giác quanh hai điểm E và C (ký hiệu Рис. 2)](/public/kvant/1972-06/figures/scan-0029.jpg)
 
-![Hình 34: Hai tam giác bằng nhau có chung cạnh EC tạo thành tam giác đều xanh dương (ký hiệu Рис. 3)](public/kvant/1972-06/figures/scan-0029.jpg)
+![Hình 34: Hai tam giác bằng nhau có chung cạnh EC tạo thành tam giác đều xanh dương (ký hiệu Рис. 3)](/public/kvant/1972-06/figures/scan-0029.jpg)
 
 Thế còn hình vẽ thứ hai trên trang bìa là gì? Hóa ra nếu dựng các tam giác đều hướng *vào phía trong* trên các đoạn ở giữa của tam giác ban đầu, thì các đỉnh “tự do” của chúng cũng tạo thành một tam giác đều. Hãy tự chứng minh điều đó. Và hãy thử tìm một cách tổng quát hóa bài toán Napoléon.
 
@@ -950,7 +950,7 @@ Về điều này có thể phát biểu mệnh đề sau (xem hình 35):
 
 > *Nếu $$a$$ và $$b$$ là các số nguyên trong đó $$b$$ lớn hơn không, thì tồn tại số nguyên $$q$$ sao cho $$a = bq + r$$, trong đó “số dư” $$r$$ là số nguyên thỏa mãn bất đẳng thức $$0 \leqslant r < b$$.*
 
-![Hình 35: Minh họa hình học phép chia có dư a = bq + r trên đoạn thẳng (ký hiệu Рис. 1)](public/kvant/1972-06/figures/scan-0031.jpg)
+![Hình 35: Minh họa hình học phép chia có dư a = bq + r trên đoạn thẳng (ký hiệu Рис. 1)](/public/kvant/1972-06/figures/scan-0031.jpg)
 
 **Bài tập 5.** Ở một cầu thang của một tòa nhà 8 tầng, tầng một có các căn hộ từ số 97 đến số 102. Hỏi căn hộ số 211 nằm ở tầng mấy và ở cầu thang số mấy? (Mỗi tầng đều có cùng số căn hộ và các cầu thang được bố trí giống hệt nhau.)
 
@@ -975,7 +975,7 @@ Giả sử $$a$$ và $$b$$ là các số nguyên không đồng thời bằng kh
 **Bài tập 12.** a) Trên một tờ giấy kẻ ô vuông vẽ hình chữ nhật kích thước $$10 \times 15$$; trên đường chéo của nó nằm 6 nút lưới (hình 36). Giả sử có một hình chữ nhật $$m \times n$$ có các cạnh nằm trên đường kẻ lưới. Hỏi có bao nhiêu nút lưới nằm trên đường chéo của nó?
 b) Phương trình $$mx + ny = mn$$ có bao nhiêu nghiệm nguyên dương $$(x, y)$$, trong đó $$m$$ và $$n$$ là các số tự nhiên cho trước? (Nhắc lại số tự nhiên là số nguyên dương.)
 
-![Hình 36: Đường chéo hình chữ nhật lưới ô vuông 10 × 15 đi qua 6 nút lưới (ký hiệu Рис. 2)](public/kvant/1972-06/figures/scan-0031.jpg)
+![Hình 36: Đường chéo hình chữ nhật lưới ô vuông 10 × 15 đi qua 6 nút lưới (ký hiệu Рис. 2)](/public/kvant/1972-06/figures/scan-0031.jpg)
 
 **4. Thuật toán Euclid**
 
@@ -1023,7 +1023,7 @@ b) $$7\,777\,777\,777$$ và $$777\,777$$.
 
 **Bài tập 14.** Từ một hình chữ nhật kích thước $$324\text{ cm} \times 141\text{ cm}$$, người ta cắt bỏ một số hình vuông cạnh $$141\text{ cm}$$ cho tới khi còn lại một hình chữ nhật có một cạnh nhỏ hơn $$141\text{ cm}$$. Từ hình chữ nhật còn lại đó, lại cắt bỏ các hình vuông có cạnh bằng cạnh nhỏ hơn của nó cho tới khi không thể cắt được nữa, cứ tiếp tục như vậy (hình 37). Hỏi hình chữ nhật sẽ được cắt thành những hình vuông nào? (Chỉ rõ kích thước và số lượng.)
 
-![Hình 37: Minh họa cắt hình chữ nhật 324 × 141 thành các hình vuông theo thuật toán Euclid (ký hiệu Рис. 3)](public/kvant/1972-06/figures/scan-0032.jpg)
+![Hình 37: Minh họa cắt hình chữ nhật 324 × 141 thành các hình vuông theo thuật toán Euclid (ký hiệu Рис. 3)](/public/kvant/1972-06/figures/scan-0032.jpg)
 
 Như vậy, thuật toán Euclid là một phương pháp đơn giản để tìm ước chung lớn nhất của hai số. Nếu ta có hai số $$a$$ và $$b$$ với $$a > b > 0$$, thì trước hết chia $$a$$ cho $$b$$ được số dư $$r_{1} < b$$. Sau đó chia $$b$$ cho $$r_{1}$$ được số dư $$r_{2} < r_{1}$$. Tiếp theo chia $$r_{1}$$ cho $$r_{2}$$ được số dư $$r_{3} < r_{2}$$, và cứ như vậy cho đến khi một số dư $$r_{n-1}$$ nào đó chia hết cho số dư $$r_{n}$$ (tức là $$r_{n+1} = 0$$).
 
@@ -1033,7 +1033,7 @@ $$r_{n} = \gcd(r_{n}, r_{n-1}) = \gcd(r_{n-1}, r_{n-2}) = \dots = \gcd(r_{2}, r_
 
 Ta đã gặp một minh họa hình học của thuật toán Euclid trong bài tập 14. Một biến thể hình học nổi tiếng và quan trọng hơn của thuật toán Euclid là thuật toán tìm thước đo chung lớn nhất của hai đoạn thẳng (hình 38).
 
-![Hình 38: Minh họa hình học thuật toán Euclid tìm thước đo chung lớn nhất của hai đoạn thẳng a và b (ký hiệu Рис. 4)](public/kvant/1972-06/figures/scan-0033.jpg)
+![Hình 38: Minh họa hình học thuật toán Euclid tìm thước đo chung lớn nhất của hai đoạn thẳng a và b (ký hiệu Рис. 4)](/public/kvant/1972-06/figures/scan-0033.jpg)
 
 *Chú thích hình 38:* Cho hai đoạn thẳng $$a$$ và $$b$$, $$a > b$$. Đặt đoạn $$b$$ lên $$a$$ càng nhiều lần càng tốt; còn dư đoạn $$r_{1}$$. Đặt $$r_{1}$$ lên $$b$$ càng nhiều lần càng tốt; còn dư đoạn $$r_{2}$$. Đặt $$r_{2}$$ lên $$r_{1}$$ càng nhiều lần càng tốt; còn dư đoạn $$r_{3}$$, v.v. Nếu khi đặt một đoạn $$r_{n}$$ nào đó lên $$r_{n-1}$$ mà không còn phần dư (tức $$r_{n+1} = 0$$), thì đoạn $$r_{n}$$ chính là thước đo chung lớn nhất của hai đoạn thẳng $$a$$ và $$b$$. Nếu độ dài $$a$$ và $$b$$ là số nguyên, thì mọi phần dư $$r_{1}, r_{2}, \ldots$$ đều có độ dài nguyên, quá trình đặt đoạn sẽ dừng lại và đoạn $$r_{n}$$ cuối cùng chính là $$\gcd(a, b)$$. Nếu quá trình đặt đoạn không bao giờ dừng lại thì hai đoạn $$a$$ và $$b$$ không thông ước (tỉ số $$a/b$$ là số vô tỉ).
 
@@ -1155,9 +1155,9 @@ b) Chứng minh rằng nếu $$m$$ và $$n$$ nguyên tố cùng nhau và $$x^{m}
 Một nhóm học sinh dùng xẻng dọn tuyết trên một sân băng phủ một lớp tuyết đều. Làm việc theo cách tối ưu nhất, họ dọn sạch một sân băng hình tròn bán kính $$10\text{ m}$$ (hình 39) trong $$1\text{ giờ}$$. Hỏi họ có thể dọn sạch một sân băng bán kính $$20\text{ m}$$ trong bao lâu? Các học sinh sẽ dọn nhanh hơn sân băng đó hay một sân khúc côn cầu hình chữ nhật kích thước $$20\text{ m} \times 64\text{ m}$$ (hình 40) được phủ cùng một lớp tuyết như vậy? Coi rằng thời gian tiêu tốn cho công việc chống lại lực ma sát.
 *(Xem đáp án ở trang 50.)*
 
-![Hình 39: Các học sinh dọn tuyết trên sân băng hình tròn bán kính 10 m (ký hiệu Рис. 1)](public/kvant/1972-06/figures/scan-0035.jpg)
+![Hình 39: Các học sinh dọn tuyết trên sân băng hình tròn bán kính 10 m (ký hiệu Рис. 1)](/public/kvant/1972-06/figures/scan-0035.jpg)
 
-![Hình 40: Các học sinh dọn tuyết trên sân khúc côn cầu hình chữ nhật 20 m × 64 m (ký hiệu Рис. 2)](public/kvant/1972-06/figures/scan-0035.jpg)
+![Hình 40: Các học sinh dọn tuyết trên sân khúc côn cầu hình chữ nhật 20 m × 64 m (ký hiệu Рис. 2)](/public/kvant/1972-06/figures/scan-0035.jpg)
 
 ## Kho bài tập của “Kvant” — M146–M150; Ф158–Ф162 {#bai-15}
 *Ban biên tập Kvant · Kho bài tập · Trang 36–37*
@@ -1197,7 +1197,7 @@ Hãy thử tìm thêm các ràng buộc khác về số phần tử của hai t�
 **Ф158.** Một quả tạ đôi nằm ngang rơi từ độ cao $$h$$ và đập một đầu vào cạnh bàn (hình 41). Hỏi quả tạ bay được quãng đường bao xa sau va chạm cho tới khi nó lại trở về vị trí nằm ngang? Quả tạ gồm hai quả cầu nặng giống hệt nhau gắn trên một thanh nhẹ không khối lượng chiều dài $$l$$. Va chạm giữa quả tạ và bàn là hoàn toàn đàn hồi. Ngay sau va chạm, người ta rút phắt chiếc bàn đi.
 *Olympic MFTI, năm 1971*
 
-![Hình 41: Quả tạ nằm ngang rơi từ độ cao h xuống cạnh bàn (Ф158, ký hiệu Рис. 1)](public/kvant/1972-06/figures/scan-0037.jpg)
+![Hình 41: Quả tạ nằm ngang rơi từ độ cao h xuống cạnh bàn (Ф158, ký hiệu Рис. 1)](/public/kvant/1972-06/figures/scan-0037.jpg)
 
 **Ф159.** Hiệu áp suất giữa bên trong và bên ngoài một quả bóng cao su tăng lên $$\alpha_{1}\%$$, và khi đó bán kính của nó tăng lên $$q_{1}\%$$. Hỏi bán kính quả bóng tăng lên bao nhiêu phần trăm nếu hiệu áp suất giữa bên trong và bên ngoài quả bóng tăng lên $$\alpha_{2}\%$$?
 *I. F. Ginzburg*
@@ -1205,16 +1205,16 @@ Hãy thử tìm thêm các ràng buộc khác về số phần tử của hai t�
 **Ф160.** Một đĩa tròn bán kính $$R$$ được quay quanh trục thẳng đứng nhờ một sợi dây dài $$l$$ được kéo với lực không đổi $$F$$ (hình 42). Sau đó đĩa tuột khỏi trục và rơi xuống một mặt phẳng nằm ngang. Hỏi đĩa quay được bao nhiêu vòng trên mặt phẳng cho tới khi dừng hẳn, nếu khối lượng đĩa là $$m$$ và hệ số ma sát giữa đĩa và mặt phẳng là $$k$$?
 *S. A. Belyaev*
 
-![Hình 42: Đĩa tròn quay quanh trục thẳng đứng nhờ lực kéo F trên sợi dây (Ф160, ký hiệu Рис. 2)](public/kvant/1972-06/figures/scan-0037.jpg)
+![Hình 42: Đĩa tròn quay quanh trục thẳng đứng nhờ lực kéo F trên sợi dây (Ф160, ký hiệu Рис. 2)](/public/kvant/1972-06/figures/scan-0037.jpg)
 
 **Ф161.** Đặc tuyến vôn–ampe của hai phần tử $$C$$ và $$B$$ được vẽ trên hình 43a và 43b (đó là đặc tuyến vôn–ampe lý tưởng hóa của điốt ổn áp và ống baretơ). Hỏi dòng điện chạy qua phần tử $$C$$ trong các mạch điện ở hình 44 bằng bao nhiêu? Độ sụt thế trên phần tử $$B$$ trong các mạch điện ở hình 45 bằng bao nhiêu?
 *A. R. Zilberman*
 
-![Hình 43: Đặc tuyến vôn–ampe lý tưởng hóa của phần tử C (a) và phần tử B (b) (Ф161, ký hiệu Рис. 3)](public/kvant/1972-06/figures/scan-0037.jpg)
+![Hình 43: Đặc tuyến vôn–ampe lý tưởng hóa của phần tử C (a) và phần tử B (b) (Ф161, ký hiệu Рис. 3)](/public/kvant/1972-06/figures/scan-0037.jpg)
 
-![Hình 44: Hai sơ đồ mạch điện chứa phần tử C để tìm cường độ dòng điện qua C (Ф161, ký hiệu Рис. 4)](public/kvant/1972-06/figures/scan-0037.jpg)
+![Hình 44: Hai sơ đồ mạch điện chứa phần tử C để tìm cường độ dòng điện qua C (Ф161, ký hiệu Рис. 4)](/public/kvant/1972-06/figures/scan-0037.jpg)
 
-![Hình 45: Hai sơ đồ mạch điện chứa phần tử B để tìm độ sụt thế trên B (Ф161, ký hiệu Рис. 5)](public/kvant/1972-06/figures/scan-0037.jpg)
+![Hình 45: Hai sơ đồ mạch điện chứa phần tử B để tìm độ sụt thế trên B (Ф161, ký hiệu Рис. 5)](/public/kvant/1972-06/figures/scan-0037.jpg)
 
 **Ф162.** *Xung đối* của sao Hỏa là thời điểm sao Hỏa, Mặt Trời và Trái Đất nằm trên cùng một đường thẳng. *Đại xung đối* là thời điểm khoảng cách Trái Đất – sao Hỏa đạt giá trị nhỏ nhất. Coi quỹ đạo Trái Đất là đường tròn và quỹ đạo sao Hỏa là đường ellipse, hãy tìm xem cứ sau bao nhiêu năm thì các đại xung đối lặp lại. Biết sao Hỏa quay hết một vòng quanh Mặt Trời trong $$687$$ ngày.
 
@@ -1244,7 +1244,7 @@ Các tính chất này hiển nhiên nếu nhìn vào đồ thị (hình 1), nh�
 
 2. Vì $$f(c)f(d) < 0$$, nên một trong hai số $$f(c)$$ hoặc $$f(d)$$ âm. Theo tính chất (1), phương trình $$f(x) = 0$$ có hai nghiệm. Ký hiệu chúng là $$\alpha$$ và $$\beta$$. Khi đó $$f(x) = x^2 + px + q = (x - \alpha)(x - \beta)$$. Số $$x$$ nằm giữa hai nghiệm khi và chỉ khi $$(x - \alpha)(x - \beta) < 0$$ hay $$f(x) < 0$$. Vì một trong hai số $$f(c), f(d)$$ âm còn số kia dương, nên có đúng một trong hai số $$c$$ và $$d$$ nằm giữa hai nghiệm.
 
-![Hình 1: Đồ thị hàm số bậc hai minh họa tính chất các nghiệm khi f(c) < 0 và f(d) > 0](public/kvant/1972-06/figures/scan-0038.jpg)
+![Hình 1: Đồ thị hàm số bậc hai minh họa tính chất các nghiệm khi f(c) < 0 và f(d) > 0](/public/kvant/1972-06/figures/scan-0038.jpg)
 
 Bây giờ ta chuyển trực tiếp sang lời giải bài toán. Đặt ký hiệu:
 
@@ -1292,7 +1292,7 @@ từ đó suy ra (theo tính chất (2)) rằng các nghiệm của hai phương
 
 Dùng đồ thị, kết quả bài toán và hệ thức cơ bản (5) trong lời giải của chúng ta có thể được giải thích chỉ bằng vài lời (hình 2). Nền tảng đại số của lời giải này còn sâu sắc hơn nữa.
 
-![Hình 2: Giao điểm P của hai parabol f1 và f2 nằm dưới trục hoành khi các nghiệm xen kẽ nhau](public/kvant/1972-06/figures/scan-0039.jpg)
+![Hình 2: Giao điểm P của hai parabol f1 và f2 nằm dưới trục hoành khi các nghiệm xen kẽ nhau](/public/kvant/1972-06/figures/scan-0039.jpg)
 
 Từ lời giải của chúng ta, cũng như từ hình 2, thấy rõ rằng $$R = 0$$ *khi và chỉ khi các tam thức bậc hai $$f_1$$ và $$f_2$$ có nghiệm chung* (hoặc trùng nhau). Điều kiện này có thể dùng trong các bài toán kiểu như: hai số $$\lambda$$ và $$\mu$$ phải thỏa mãn điều kiện gì để hai phương trình $$x^2 + \lambda x - 1 = 0$$ và $$x^2 + \mu x - \lambda x + \mu = 0$$ có nghiệm chung? Chỉ cần thay các giá trị $$p_1 = \lambda$$, $$q_1 = -1$$, $$p_2 = \mu - \lambda$$, $$q_2 = \mu$$ vào biểu thức $$R$$, và ta có ngay điều kiện cần tìm:
 
@@ -1328,11 +1328,11 @@ $$A_1 B_1 \cdot A_2 B_2 \cdot \dots \cdot A_n B_n = A_1 D_1 \cdot A_2 D_2 \cdot 
 
 *b) Chứng minh rằng đối với tam giác thì khẳng định ngược lại cũng đúng: giả sử trên cạnh $$A_1 A_2$$ chọn các điểm $$B_1$$ và $$D_2$$, trên cạnh $$A_2 A_3$$ chọn các điểm $$B_2$$ và $$D_3$$, trên cạnh $$A_3 A_1$$ chọn các điểm $$B_3$$ và $$D_1$$ sao cho $$A_1 B_1 \cdot A_2 B_2 \cdot A_3 B_3 = A_1 D_1 \cdot A_2 D_2 \cdot A_3 D_3$$; khi đó, nếu dựng các hình bình hành $$A_1 B_1 C_1 D_1, A_2 B_2 C_2 D_2, A_3 B_3 C_3 D_3$$ thì các đường thẳng $$A_1 C_1, A_2 C_2$$ và $$A_3 C_3$$ đồng quy tại một điểm.*
 
-![Hình 3: Đa giác lồi với các hình bình hành dựng ở mỗi đỉnh và các đường chéo đồng quy tại O](public/kvant/1972-06/figures/scan-0040.jpg)
+![Hình 3: Đa giác lồi với các hình bình hành dựng ở mỗi đỉnh và các đường chéo đồng quy tại O](/public/kvant/1972-06/figures/scan-0040.jpg)
 
-![Hình 4: Hai tam giác AiBiO và AiDiO có chung cạnh AiO và chiều cao bằng nhau](public/kvant/1972-06/figures/scan-0040.jpg)
+![Hình 4: Hai tam giác AiBiO và AiDiO có chung cạnh AiO và chiều cao bằng nhau](/public/kvant/1972-06/figures/scan-0040.jpg)
 
-![Hình 5: Chứng minh mệnh đề đảo cho tam giác trong bài toán M107](public/kvant/1972-06/figures/scan-0040.jpg)
+![Hình 5: Chứng minh mệnh đề đảo cho tam giác trong bài toán M107](/public/kvant/1972-06/figures/scan-0040.jpg)
 
 a) Gọi $$O$$ là giao điểm. Viết đẳng thức cần chứng minh dưới dạng (chuyển dịch tất cả các thừa số ở mẫu, đưa $$A_1 D_1$$ xuống cuối):
 
@@ -1363,7 +1363,7 @@ b) Định lý đảo có thể suy ra từ định lý thuận. Gọi $$P$$ là
 
 Cần mắc các dụng cụ đo như chỉ ra trên hình 10, b. Khi mắc như vậy, các điểm $$O, A$$ và $$B$$ sẽ có cùng điện thế (điện trở của ampe kế nhỏ nên có thể bỏ qua độ giảm điện thế trên nó). Do đó sẽ không có dòng điện chạy qua các điện trở mắc giữa các điểm $$O, A$$ và $$B$$. Điều này có nghĩa là ampe kế sẽ chỉ dòng điện đi qua điện trở mắc giữa các điểm $$O$$ và $$C$$. Vôn kế sẽ chỉ độ giảm điện thế trên điện trở này. Chia số chỉ của vôn kế cho số chỉ của ampe kế, ta sẽ tìm được giá trị của điện trở cần đo.
 
-![Hình 6: Sơ đồ mạch điện gốc và hai cách mắc dụng cụ đo trong bài toán F123](public/kvant/1972-06/figures/scan-0041.jpg)
+![Hình 6: Sơ đồ mạch điện gốc và hai cách mắc dụng cụ đo trong bài toán F123](/public/kvant/1972-06/figures/scan-0041.jpg)
 
 Chúng tôi đã nhận được một số bức thư trong đó bạn đọc đề xuất một cách tiếp cận khác cho bài toán này. Toàn bộ phần còn lại của mạch không vẽ trên hình có thể thay bằng ba "điện trở tương đương" mắc giữa các điểm $$A$$ và $$B$$, $$B$$ và $$C$$, $$A$$ và $$C$$. Giá trị của các điện trở này chưa biết. Như vậy, mạch của chúng ta tương đương với sơ đồ gồm sáu điện trở chưa biết: $$r_1, r_2, r_3, R_1, R_2$$ và $$R_3$$ (hình 10, c). Mắc nối tiếp nguồn và ampe kế rồi nối vào giữa hai điểm $$A$$ và $$B$$. Dòng điện $$I$$ do ampe kế chỉ khi mắc như vậy sẽ tách ra tại điểm $$A$$ thành các dòng đi qua các điện trở $$r_1, R_1$$ và $$R_3$$. Dùng vôn kế đo độ giảm điện thế trên các điện trở này, ta có thể lập phương trình:
 
@@ -1383,7 +1383,7 @@ Vận tốc ánh sáng trong thủy tinh bằng $$c' = \frac{c}{n}$$. Ánh sáng
 
 $$\Delta t = \frac{x}{c} = \frac{vln}{c^2}.$$
 
-![Hình 7: Ánh sáng từ nguồn S đi qua khối lập phương thủy tinh đang chuyển động tới màn](public/kvant/1972-06/figures/scan-0042.jpg)
+![Hình 7: Ánh sáng từ nguồn S đi qua khối lập phương thủy tinh đang chuyển động tới màn](/public/kvant/1972-06/figures/scan-0042.jpg)
 
 Một số bạn đọc đã gửi lời giải chặt chẽ hơn có tính đến các hiệu ứng liên quan đến thuyết tương đối. Chúng tôi sẽ không phân tích chi tiết lời giải này. Chỉ xin lưu ý rằng khi tính đến các "hiệu ứng tương đối tính", vận tốc ánh sáng trong khối lập phương thủy tinh đang chuyển động không được coi là $$c' = \frac{c}{n}$$ mà là
 
@@ -1405,7 +1405,7 @@ Mỗi mặt phẳng nằm cân bằng nhờ tác dụng của ba lực: lực $$
 
 $$T_{\max} = F_0 = pS = p_0 \pi R^2 \approx 12{,}6 \cdot 10^3\text{ N}.$$
 
-![Hình 8: Lực kế nối vào các mặt phẳng đậy kín hai bán cầu Magdeburg](public/kvant/1972-06/figures/scan-0043.jpg)
+![Hình 8: Lực kế nối vào các mặt phẳng đậy kín hai bán cầu Magdeburg](/public/kvant/1972-06/figures/scan-0043.jpg)
 
 **F127.** *Thả một quả cầu nổi trên mặt nước vào một chiếc cốc chứa nước đang quay quanh trục của nó. Quả cầu sẽ nằm ở vị trí nào trên mặt nước?*
 
@@ -1417,7 +1417,7 @@ Lên quả cầu có khối lượng riêng $$\rho_{\text{q}}$$ đặt tại đ�
 
 **F128.** *Đặt một thanh mảnh đồng chất tựa lên hai mặt phẳng nghiêng góc $$\alpha$$ và $$\beta$$ so với phương ngang, góc giữa hai mặt phẳng bằng $$90^\circ$$ (hình 13). Điều gì sẽ xảy ra với thanh? Vị trí cuối cùng của nó sẽ như thế nào nếu ma sát giữa thanh và các mặt phẳng rất nhỏ?*
 
-![Hình 9: Thanh mảnh đồng chất tựa lên hai mặt phẳng vuông góc nhau trong bài toán F128](public/kvant/1972-06/figures/scan-0043.jpg)
+![Hình 9: Thanh mảnh đồng chất tựa lên hai mặt phẳng vuông góc nhau trong bài toán F128](/public/kvant/1972-06/figures/scan-0043.jpg)
 
 Gọi góc giữa thanh và một trong hai mặt phẳng là $$\gamma$$. Nối trọng tâm $$C$$ của thanh với đỉnh góc $$O$$ và ta sẽ chứng minh rằng độ dài đoạn thẳng $$CO$$ không phụ thuộc vào giá trị của $$\gamma$$. Hạ $$CD \perp OB$$. Tam giác $$CDB$$ đồng dạng với tam giác $$OAB$$. Do đó $$\frac{DB}{OB} = \frac{CB}{AB} = \frac{1}{2}$$. Điều đó có nghĩa là $$DB = OD$$, và tam giác $$OCD$$ bằng tam giác $$CDB$$ theo hai cạnh góc vuông. Từ đó suy ra đoạn thẳng $$OC$$ bằng nửa chiều dài thanh với mọi góc $$\gamma$$, tức là trọng tâm $$C$$ của thanh khi thanh chuyển động luôn vạch ra một đường tròn.
 
@@ -1541,7 +1541,7 @@ b) các đường cao nằm trên một đường thẳng hay không?
 
 3. *Đáp số:* $$2R$$. *Chỉ dẫn:* xem hình 1.
 
-![Hình 10: Hai đường tròn nhỏ tiếp xúc nhau và tiếp xúc trong với đường tròn bán kính R](public/kvant/1972-06/figures/scan-0046.jpg)
+![Hình 10: Hai đường tròn nhỏ tiếp xúc nhau và tiếp xúc trong với đường tròn bán kính R](/public/kvant/1972-06/figures/scan-0046.jpg)
 
 4. Không, không thể. Khẳng định này thường được chứng minh bằng các biến đổi lượng giác. Nhưng ta sẽ có câu trả lời ngay nếu nhận xét rằng các cạnh $$a, b, c$$ của tam giác tỉ lệ với sin các góc đối diện, và từ đẳng thức $$\sin A + \sin B = \sin C$$ suy ra $$a + b = c$$.
 
@@ -1549,15 +1549,15 @@ b) các đường cao nằm trên một đường thẳng hay không?
 
 6. Nếu trong $$\triangle ABC$$ (xem hình 2) hai trung tuyến $$AD$$ và $$CE$$ bằng nhau, thì $$\triangle AOC$$ cân, vì $$AO = \frac{2}{3} AD$$ và $$CO = \frac{2}{3} CE$$. Nhưng khi đó đoạn $$OF$$ của trung tuyến $$BF$$ là đường cao trong $$\triangle AOC$$. Do đó trung tuyến $$BF$$ trong $$\triangle ABC$$ cũng là đường cao, tức là $$\triangle ABC$$ cân.
 
-![Hình 11: Tam giác ABC với các trung tuyến AD, CE và BF](public/kvant/1972-06/figures/scan-0046.jpg)
+![Hình 11: Tam giác ABC với các trung tuyến AD, CE và BF](/public/kvant/1972-06/figures/scan-0046.jpg)
 
 7. Từ sự đồng dạng của $$\triangle AOD$$ và $$\triangle BOC$$ (xem hình 3) thấy rõ $$\frac{AO}{CO} = \frac{DO}{BO}$$, suy ra $$AO \cdot BO = CO \cdot DO$$.
 
-![Hình 12: Hình thang ABCD với hai đường chéo cắt nhau tại O](public/kvant/1972-06/figures/scan-0046.jpg)
+![Hình 12: Hình thang ABCD với hai đường chéo cắt nhau tại O](/public/kvant/1972-06/figures/scan-0046.jpg)
 
 8. Hiển nhiên diện tích hình cần tìm bằng tổng diện tích tam giác $$ABC$$ và phần hình viên phân chắn bởi dây cung $$BC$$ (hình 4). Nhưng diện tích hai tam giác $$ABC$$ và $$BOC$$ bằng nhau, vì chúng có chung đáy $$BC$$ và các chiều cao hạ xuống đáy này bằng nhau. Do đó diện tích hình cần tìm trùng với diện tích hình quạt $$BOC$$, tức là bằng $$\frac{\pi R^2}{6}$$.
 
-![Hình 13: Nửa đường tròn chia làm ba phần bằng nhau với hình quạt BOC và tam giác ABC](public/kvant/1972-06/figures/scan-0047.jpg)
+![Hình 13: Nửa đường tròn chia làm ba phần bằng nhau với hình quạt BOC và tam giác ABC](/public/kvant/1972-06/figures/scan-0047.jpg)
 
 9. Xét một mặt bên $$SAB$$ (hình 5). Gọi $$SO$$ là đường cao hình chóp, $$SD \perp AB$$, $$OD \perp AB$$ và $$\angle SDO = \alpha$$. Vì hai tam giác $$SAB$$ và $$OAB$$ có chung đáy $$AB$$, nên tỉ số diện tích của chúng là
 
@@ -1569,7 +1569,7 @@ $$S_{\triangle SAB} = \frac{S_{\triangle OAB}}{\cos \alpha}.$$
 
 Nếu ta viết các đẳng thức tương tự cho từng mặt bên rồi cộng lại, ta được diện tích xung quanh bằng $$\frac{S}{\cos \alpha}$$.
 
-![Hình 14: Hình chóp với góc nhị diện ở đáy bằng alpha](public/kvant/1972-06/figures/scan-0047.jpg)
+![Hình 14: Hình chóp với góc nhị diện ở đáy bằng alpha](/public/kvant/1972-06/figures/scan-0047.jpg)
 
 #### Các câu hỏi mức độ thứ hai
 
@@ -1589,7 +1589,7 @@ trong đó $$n, m = 0, 1, 2, \dots$$
 
 Xét đủ cả bốn trường hợp, ta thu được tập hợp điểm vẽ trên hình 6.
 
-![Hình 15: Tập hợp các điểm thỏa mãn phương trình lượng giác có giá trị tuyệt đối ở câu 1*](public/kvant/1972-06/figures/scan-0047.jpg)
+![Hình 15: Tập hợp các điểm thỏa mãn phương trình lượng giác có giá trị tuyệt đối ở câu 1*](/public/kvant/1972-06/figures/scan-0047.jpg)
 
 2*. Từ bất đẳng thức quen thuộc $$a + \frac{1}{a} \ge 2$$ ($$a > 0$$) dễ dàng suy ra bất đẳng thức $$a + \frac{1}{a} \le -2$$ ($$a < 0$$). Từ đó $$\lvert \operatorname{tg} x + \operatorname{ctg} x \rvert \ge 2$$. Phương trình của chúng ta mâu thuẫn với bất đẳng thức này nên vô nghiệm.
 
@@ -1605,7 +1605,7 @@ Xét đủ cả bốn trường hợp, ta thu được tập hợp điểm vẽ 
 
 $$\frac{S_{\triangle PQA}}{S_{\triangle ABC}} = \frac{\frac{1}{2} AP \cdot AQ \sin \alpha}{\frac{1}{2} AB \cdot AC \sin \alpha} = \cos^2 \alpha.$$
 
-![Hình 16: Nửa đường tròn đường kính BC cắt hai cạnh AB và AC của tam giác nhọn ABC](public/kvant/1972-06/figures/scan-0048.jpg)
+![Hình 16: Nửa đường tròn đường kính BC cắt hai cạnh AB và AC của tam giác nhọn ABC](/public/kvant/1972-06/figures/scan-0048.jpg)
 
 8*. Gọi $$O$$ là một điểm bất kỳ trong tứ giác $$ABCD$$. Cả bốn góc $$\angle BOA, \angle BOC, \angle COD, \angle DOA$$ không thể đều nhọn, vì tổng của chúng bằng $$2\pi$$. Do đó một trong các góc này, chẳng hạn $$\angle BOC \ge \frac{\pi}{2}$$. Nhưng khi đó đường tròn dựng trên đường kính $$BC$$ sẽ chứa điểm $$O$$.
 
@@ -1617,7 +1617,7 @@ $$0{,}999 < \sqrt[7]{0{,}999} < 1.$$
 
 11*. Gọi $$O$$ là giao điểm hai đường chéo, còn $$E$$ và $$F$$ lần lượt là giao điểm của $$BD$$ với $$AM$$ và $$AN$$ (hình 8). Dễ thấy $$E$$ là giao điểm các đường trung tuyến của tam giác $$ABC$$, nên $$BE = \frac{2}{3} BO$$ và $$EO = \frac{1}{3} BO$$. Tương tự, $$FD = \frac{2}{3} OD$$ và $$OF = \frac{1}{3} OD$$. Nhưng vì $$BO = OD$$, nên $$BE = FD$$, còn $$EF = EO + OF = \frac{2}{3} BO$$, suy ra $$EF = BE = FD$$.
 
-![Hình 17: Hình bình hành ABCD với các đoạn thẳng AM và AN chia đường chéo BD thành ba phần bằng nhau](public/kvant/1972-06/figures/scan-0048.jpg)
+![Hình 17: Hình bình hành ABCD với các đoạn thẳng AM và AN chia đường chéo BD thành ba phần bằng nhau](/public/kvant/1972-06/figures/scan-0048.jpg)
 
 12*. Đặt (hình 9) $$AC = x$$, $$CC_1 = y$$, $$B_1 C_1 = z$$. Theo định lý quen thuộc:
 
@@ -1629,15 +1629,15 @@ $$BB_1^2 = AB_1 \cdot B_1 C = (x + y + z)(y + z).$$
 
 Nhưng khi đó từ đẳng thức hiển nhiên $$AA_1^2 = BB_1^2$$ suy ra $$x + y = y + z$$, tức là $$x = z$$.
 
-![Hình 18: Hai đường tròn nội tiếp trong một góc và cát tuyến AB1](public/kvant/1972-06/figures/scan-0048.jpg)
+![Hình 18: Hai đường tròn nội tiếp trong một góc và cát tuyến AB1](/public/kvant/1972-06/figures/scan-0048.jpg)
 
 13*. Như vậy, cho đường thẳng $$l$$ và hai điểm $$D, E$$ (hình 10). Giả sử bài toán đã được giải. Vì $$\angle ADC = \angle AEC = 90^\circ$$, nên các điểm $$A, D, E$$ và $$C$$ nằm trên nửa đường tròn dựng trên đường kính $$AC$$. Từ đó suy ra cách dựng. Từ trung điểm đoạn thẳng $$DE$$ dựng đường trung trực, nó cắt $$l$$ tại $$O$$. Vẽ nửa đường tròn tâm $$O$$ bán kính $$OE = OD$$; nó cắt $$l$$ tại $$A$$ và $$C$$. Kẻ các đường thẳng $$AD$$ và $$CE$$, ta được điểm $$B$$.
 
-![Hình 19: Dựng tam giác khi biết đường thẳng chứa đáy và chân hai đường cao](public/kvant/1972-06/figures/scan-0049.jpg)
+![Hình 19: Dựng tam giác khi biết đường thẳng chứa đáy và chân hai đường cao](/public/kvant/1972-06/figures/scan-0049.jpg)
 
 14*. Hiển nhiên trung điểm các đường phân giác (cũng như các đường cao) nằm trên các cạnh (hoặc phần kéo dài) của tam giác $$A_1 B_1 C_1$$ tạo bởi ba đường trung bình của tam giác ban đầu $$ABC$$ (hình 11). Sự khác biệt giữa hai trường hợp a) và b) nằm ở chỗ trung điểm các đường phân giác nằm bên trong các cạnh của tam giác $$A_1 B_1 C_1$$, còn trung điểm các đường cao nói chung có thể nằm trên các cạnh hoặc thậm chí bên ngoài tam giác. Nếu giả sử trung điểm các đường phân giác nằm trên một đường thẳng, ta sẽ gặp mâu thuẫn vì khi đó sẽ tồn tại một đường thẳng cắt cả ba cạnh của tam giác $$A_1 B_1 C_1$$. Ví dụ đơn giản của tam giác vuông cho thấy trung điểm các đường cao có thể nằm trên cùng một đường thẳng.
 
-![Hình 20: Tam giác trung bình A1B1C1 dùng để xét vị trí trung điểm các phân giác và đường cao](public/kvant/1972-06/figures/scan-0049.jpg)
+![Hình 20: Tam giác trung bình A1B1C1 dùng để xét vị trí trung điểm các phân giác và đường cao](/public/kvant/1972-06/figures/scan-0049.jpg)
 
 15*. Từ đẳng thức
 
@@ -1655,7 +1655,7 @@ $$S_{\triangle ABC} < \frac{1}{2} \sin 60^\circ = \frac{\sqrt{3}}{4}.$$
 
 18*. Qua mỗi đường thẳng $$l_1$$ và $$l_2$$ có thể dựng duy nhất một mặt phẳng song song với đường thẳng kia (xem hình 12). Hiển nhiên bất kỳ điểm nào nằm trong một trong hai mặt phẳng này mà không nằm trên các đường thẳng đã cho đều thuộc quỹ tích cần tìm. Không có điểm nào khác nữa. Thật vậy, giả sử điểm $$M$$ không nằm trong mặt phẳng nào trong hai mặt phẳng đó. Qua điểm $$M$$ và các đường thẳng $$l_1, l_2$$ ta dựng hai mặt phẳng. Giao tuyến của hai mặt phẳng này — đường thẳng $$l$$ — đi qua điểm $$M$$ và không song song với cả $$l_1$$ lẫn $$l_2$$ (nếu không một trong hai mặt phẳng này sẽ song song với một trong hai đường thẳng $$l_1$$ hoặc $$l_2$$). Do đó đường thẳng $$l$$ cắt cả $$l_1$$ và $$l_2$$.
 
-![Hình 21: Hai mặt phẳng song song đi qua hai đường thẳng chéo nhau l1 và l2 cùng đường thẳng l đi qua M](public/kvant/1972-06/figures/scan-0050.jpg)
+![Hình 21: Hai mặt phẳng song song đi qua hai đường thẳng chéo nhau l1 và l2 cùng đường thẳng l đi qua M](/public/kvant/1972-06/figures/scan-0050.jpg)
 
 19*. *Nhận xét.* Nếu trong một tam giác có một góc tù kề với một cạnh nào đó, thì cạnh này không thể là cạnh lớn nhất.
 
@@ -1666,11 +1666,11 @@ $$S_{\triangle ABC} < \frac{1}{2} \sin 60^\circ = \frac{\sqrt{3}}{4}.$$
 
 Công được thực hiện để mang tuyết ra ngoài ranh giới sân trượt băng. Mỗi cục tuyết nên mang ra điểm gần nhất trên bờ sân trượt (theo bán kính). Do đó công mà học sinh phải bỏ ra tỉ lệ với khoảng cách từ cục tuyết đến mép sân trượt, nên nó tỉ lệ với thể tích cột tuyết dựng trên mảnh tuyết đó, với chiều cao cột bằng khoảng cách từ mảnh tuyết đến mép sân trượt. Dựng tất cả các cột như vậy; khi đó công dọn sân trượt bằng về trị số với tổng thể tích tất cả các cột. Với sân trượt hình tròn, các cột lấp đầy một hình nón tròn xoay có góc ở đỉnh là góc vuông (hình 1). Nếu $$h$$ (tức $$R$$) là bán kính sân trượt, thì thể tích hình nón được dựng bằng $$\frac{\pi}{3} R^3$$, tức là tỉ lệ với lập phương bán kính sân trượt. Do đó sân trượt có bán kính $$20\text{ m}$$ sẽ được học sinh dọn xong trong 8 giờ.
 
-![Hình 22: Hình nón tròn xoay biểu diễn công dọn tuyết trên sân trượt băng hình tròn](public/kvant/1972-06/figures/scan-0050.jpg)
+![Hình 22: Hình nón tròn xoay biểu diễn công dọn tuyết trên sân trượt băng hình tròn](/public/kvant/1972-06/figures/scan-0050.jpg)
 
 Sân khúc côn cầu có thể được học sinh dọn nhanh hơn đáng kể. Các cột dựng trên sân khúc côn cầu lấp đầy một vật thể có dạng "mái nhà kho" (hình 2).
 
-![Hình 23: Khối hình mái nhà kho biểu diễn công dọn tuyết trên sân khúc côn cầu](public/kvant/1972-06/figures/scan-0050.jpg)
+![Hình 23: Khối hình mái nhà kho biểu diễn công dọn tuyết trên sân khúc côn cầu](/public/kvant/1972-06/figures/scan-0050.jpg)
 
 Thể tích của "mái nhà kho" rất dễ tính, và nếu so sánh thể tích thu được với thể tích hình nón tròn, thì hóa ra học sinh sẽ dọn xong sân khúc côn cầu trong sáu giờ.
 
@@ -1908,7 +1908,7 @@ Thí sinh dự thi vào Viện Vật lý – Kỹ thuật Moskva phải tham gia
 2. Công di chuyển điện tích trong điện trường. Khái niệm điện thế. Điện thế của điện trường do điện tích điểm gây ra (không cần chứng minh).
 3. Trong một ống kín một đầu gắn nghiêng góc $$\alpha = 30^\circ$$ so với phương ngang có một pít-tông khối lượng $$m = 1\text{ kg}$$ (hình 1). Diện tích tiết diện ống $$S = 8\text{ cm}^2$$. Người ta kéo pít-tông để thể tích không khí bên dưới nó tăng gấp $$n = 2$$ lần. Tìm gia tốc ban đầu của pít-tông sau khi thả tay. Bỏ qua ma sát. Áp suất không khí bên ngoài $$p_0 = 760\text{ mmHg}$$.
 
-![Hình 24: Ống kín một đầu đặt nghiêng góc alpha có pít-tông ở phiếu 1](public/kvant/1972-06/figures/scan-0054.jpg)
+![Hình 24: Ống kín một đầu đặt nghiêng góc alpha có pít-tông ở phiếu 1](/public/kvant/1972-06/figures/scan-0054.jpg)
 
 ### Phiếu 2
 
@@ -1922,7 +1922,7 @@ Thí sinh dự thi vào Viện Vật lý – Kỹ thuật Moskva phải tham gia
 2. Tán sắc ánh sáng. Quang phổ. Quang phổ phát xạ và quang phổ hấp thụ.
 3. Một nửa vòng dây bán kính $$r = 10\text{ cm}$$ đặt trong từ trường đều có cảm ứng từ $$B = 0{,}1\text{ T}$$. Véc-tơ $$\vec{B}$$ vuông góc với mặt phẳng nửa vòng dây. Tâm của nửa vòng dây được nối với nó bằng hai dây dẫn (hình 2), trong đó một dây $$AO$$ đứng yên, dây kia $$OC$$ quay quanh điểm $$O$$ với vận tốc góc $$\omega = 10\text{ rad/s}$$. Điện trở trên một đơn vị chiều dài của tất cả các dây dẫn là $$\rho = 0{,}65\text{ }\Omega/\text{m}$$. Tìm dòng điện trong mạch kín $$AOC$$ tại thời điểm góc $$\varphi$$ giữa $$AO$$ và $$OC$$ bằng $$\pi$$.
 
-![Hình 25: Nửa vòng dây dẫn trong từ trường đều với thanh quay OC ở phiếu 3](public/kvant/1972-06/figures/scan-0054.jpg)
+![Hình 25: Nửa vòng dây dẫn trong từ trường đều với thanh quay OC ở phiếu 3](/public/kvant/1972-06/figures/scan-0054.jpg)
 
 ### Phiếu 4
 
@@ -1930,7 +1930,7 @@ Thí sinh dự thi vào Viện Vật lý – Kỹ thuật Moskva phải tham gia
 2. Công cơ học. Công thức tính công. Công suất. Năng lượng. Đơn vị đo của chúng.
 3. Một bình hình trụ bịt kín cả hai đầu được đặt trên mặt phẳng nghiêng hợp góc $$\theta = 30^\circ$$ so với phương ngang (hình 3). Trong hình trụ có một thấu kính hội tụ $$L$$ với tiêu cự $$f = 10\text{ cm}$$; tiêu diện của thấu kính trùng với mặt đáy trên của hình trụ. Trong bình có chất lỏng với chiết suất $$n = \sqrt{3}$$ (xem hình 3). Từ điểm $$S$$ ở đáy bình có một tia sáng đi thẳng đứng lên trên. Vết của tia sáng này sẽ dịch chuyển một đoạn bao nhiêu khi hình trụ trượt không ma sát trên mặt phẳng nghiêng?
 
-![Hình 26: Bình hình trụ chứa chất lỏng và thấu kính hội tụ đặt trên mặt phẳng nghiêng ở phiếu 4](public/kvant/1972-06/figures/scan-0054.jpg)
+![Hình 26: Bình hình trụ chứa chất lỏng và thấu kính hội tụ đặt trên mặt phẳng nghiêng ở phiếu 4](/public/kvant/1972-06/figures/scan-0054.jpg)
 
 ## Giải bài toán tĩnh điện học (Điện thế) {#bai-22}
 *G. Ya. Myakishev · Chuyên đề Vật lý · Trang 55–58*
@@ -1993,15 +1993,15 @@ nếu quả cầu nằm trong điện môi đồng nhất có hằng số điệ
 
 **Bài toán 1.** *Có thể tồn tại một trường tĩnh điện có cường độ không đổi theo hướng $$x$$ và tăng dần theo hướng $$y$$ hay không (hình 1)?*
 
-![Hình 27: Trường điện có đường sức theo phương x và tăng dần cường độ theo phương y](public/kvant/1972-06/figures/scan-0056.jpg)
+![Hình 27: Trường điện có đường sức theo phương x và tăng dần cường độ theo phương y](/public/kvant/1972-06/figures/scan-0056.jpg)
 
 *Lời giải.* Không thể, vì trong trường như vậy công khi dịch chuyển một điện tích theo một đường cong kín (chẳng hạn hình chữ nhật có các cạnh song song với $$x$$ và $$y$$) khác không.
 
 **Bài toán 2.** *Vào thành trong của một điện nghiệm cách điện với đất có gắn một lá kim loại (hình 2). Nối thanh và vỏ điện nghiệm bằng một dây dẫn rồi truyền cho vỏ điện nghiệm một điện tích nào đó. Các lá điện nghiệm có xòe ra không? Điều gì sẽ xảy ra với các lá nếu bỏ dây nối rồi nối thanh với đất?*
 
-![Hình 28: Điện nghiệm có lá kim loại gắn ở thành trong](public/kvant/1972-06/figures/scan-0056.jpg)
+![Hình 28: Điện nghiệm có lá kim loại gắn ở thành trong](/public/kvant/1972-06/figures/scan-0056.jpg)
 
-![Hình 29: Điện nghiệm khi nối đất và đường cong kín ABCDEFA](public/kvant/1972-06/figures/scan-0056.jpg)
+![Hình 29: Điện nghiệm khi nối đất và đường cong kín ABCDEFA](/public/kvant/1972-06/figures/scan-0056.jpg)
 
 *Lời giải.* Vỏ và thanh được nối bằng dây dẫn sẽ có cùng điện thế. Trường bên trong điện nghiệm bằng không nên các lá sẽ không xòe ra. Sau khi bỏ dây nối và nối đất thanh, cả hai lá đều xòe ra, vì giữa thanh và vỏ xuất hiện hiệu điện thế và tương ứng là điện trường. Sự xuất hiện hiệu điện thế rõ ràng là do điều kiện công của trường tĩnh điện bằng không khi dịch chuyển điện tích theo đường cong kín $$ABCDEFA$$ vẽ trên hình 3. Công trên đoạn $$AC$$ phải bằng không, vì đoạn $$CDEFA$$ đi bên trong vật dẫn. Do đó hiệu điện thế giữa vỏ và thanh bằng về độ lớn hiệu điện thế giữa vỏ và đất, vốn khác không (do vỏ điện nghiệm được tích điện).
 
@@ -2037,7 +2037,7 @@ Khi dịch chuyển vật mang điện bên trong mặt cầu, các đường s�
 
 **Bài toán 7.** *Ở tâm một vòng dây bán kính $$R$$ có một hạt mang điện chuyển động với vận tốc $$v_0$$ (hình 4). Điện tích của vòng dây là $$+Q$$, điện tích của hạt là $$-q$$. Hạt sẽ có vận tốc $$v$$ bằng bao nhiêu khi ở rất xa vòng dây?*
 
-![Hình 30: Hạt mang điện -q chuyển động từ tâm vòng dây bán kính R tích điện +Q](public/kvant/1972-06/figures/scan-0058.jpg)
+![Hình 30: Hạt mang điện -q chuyển động từ tâm vòng dây bán kính R tích điện +Q](/public/kvant/1972-06/figures/scan-0058.jpg)
 
 *Lời giải.* Điện thế tại tâm vòng dây bằng tổng điện thế do các điện tích nguyên tố $$\Delta Q_i$$ trên vòng dây gây ra. Vì có thể coi $$\Delta Q_i$$ là điện tích điểm, nên
 
@@ -2065,7 +2065,7 @@ Như các bạn thấy, kết quả không phụ thuộc vào giá trị của h
 
 1. Trên hình 5 vẽ các mặt đẳng thế. Tìm hướng của điện trường tại điểm $$O$$.
 
-![Hình 31: Các mặt đẳng thế quanh điểm O trong bài tập 1](public/kvant/1972-06/figures/scan-0058.jpg)
+![Hình 31: Các mặt đẳng thế quanh điểm O trong bài tập 1](/public/kvant/1972-06/figures/scan-0058.jpg)
 
 2. Một quả cầu kim loại đường kính $$2\text{ m}$$ đặt ở giữa một căn phòng lớn và được tích điện tới điện thế $$10\text{ V}$$. Nhiệt lượng tỏa ra bằng bao nhiêu nếu nối quả cầu với đất bằng một dây dẫn?
 
@@ -2101,7 +2101,7 @@ Tuy nhiên, định luật viết dưới dạng như vậy không phải lúc n
 
 $$I_R = \frac{U_{AB}}{R} = \frac{\varphi_A - \varphi_B}{R}. \qquad (2)$$
 
-![Hình 32: Mạch điện kín đơn giản gồm nguồn E và điện trở R chia làm hai đoạn ARB và BEA](public/kvant/1972-06/figures/scan-0059.jpg)
+![Hình 32: Mạch điện kín đơn giản gồm nguồn E và điện trở R chia làm hai đoạn ARB và BEA](/public/kvant/1972-06/figures/scan-0059.jpg)
 
 Thử dùng cùng công thức (1) để tính cường độ dòng điện chạy qua đoạn $$BEA$$. Điểm đầu và điểm cuối của nó lần lượt là $$B$$ và $$A$$. Do đó
 
@@ -2157,7 +2157,7 @@ Bây giờ ta xét một vài bài toán dễ dàng giải được bằng công
 
 **Bài toán 1.** *Xác định dòng điện chạy qua đoạn mạch $$AB$$ vẽ trên hình 2. Suất điện động của nguồn $$E = 20\text{ V}$$, điện trở trong $$r = 1\text{ }\Omega$$; điện thế tại các điểm $$A$$ và $$B$$ lần lượt là $$\varphi_A = 15\text{ V}$$, $$\varphi_B = 5\text{ V}$$; điện trở dây nối $$R = 3\text{ }\Omega$$.*
 
-![Hình 33: Đoạn mạch AB chứa nguồn điện E](public/kvant/1972-06/figures/scan-0060.jpg)
+![Hình 33: Đoạn mạch AB chứa nguồn điện E](/public/kvant/1972-06/figures/scan-0060.jpg)
 
 *Lời giải.* Coi điểm đầu của đoạn mạch là $$A$$, điểm cuối là $$B$$, và do đó lấy suất điện động với dấu "trừ", theo công thức (7) ta nhận được:
 
@@ -2167,7 +2167,7 @@ Dấu trừ cho thấy dòng điện chạy theo chiều $$B \to A$$, tức là 
 
 **Bài toán 2.** *Hai nguồn điện được mắc "ngược chiều" nhau (hình 3). Xác định hiệu điện thế giữa hai điểm $$A$$ và $$B$$ (trên hai cực của bộ nguồn), nếu $$E_1 = 1{,}4\text{ V}$$, $$r_1 = 0{,}4\text{ }\Omega$$; $$E_2 = 1{,}8\text{ V}$$, $$r_2 = 0{,}6\text{ }\Omega$$.*
 
-![Hình 34: Hai nguồn điện E1 và E2 mắc đối đầu nhau giữa hai điểm A và B](public/kvant/1972-06/figures/scan-0060.jpg)
+![Hình 34: Hai nguồn điện E1 và E2 mắc đối đầu nhau giữa hai điểm A và B](/public/kvant/1972-06/figures/scan-0060.jpg)
 
 *Lời giải.* Áp dụng công thức (7) cho đoạn mạch $$AE_2B$$ ta được
 
@@ -2187,7 +2187,7 @@ Dấu "trừ" cho thấy điện thế điểm $$A$$ thấp hơn điện thế �
 
 1. Sáu nguồn điện giống hệt nhau được mắc như chỉ ra trên hình 4. Xác định hiệu điện thế giữa hai điểm lấy tùy ý trên mạch. Xét trường hợp có $$N$$ nguồn điện mắc tương tự.
 
-![Hình 35: Sáu nguồn điện giống nhau mắc thành vòng kín](public/kvant/1972-06/figures/scan-0061.jpg)
+![Hình 35: Sáu nguồn điện giống nhau mắc thành vòng kín](/public/kvant/1972-06/figures/scan-0061.jpg)
 
 2. Một vòng kim loại đồng chất đặt trong từ trường biến thiên đều theo thời gian. Mặt phẳng vòng vuông góc với đường sức véc-tơ cảm ứng từ (dù sao điều kiện này cũng không quan trọng). Hiệu điện thế giữa hai điểm tùy ý trên vòng bằng bao nhiêu?
 
@@ -2393,17 +2393,17 @@ Có thể kéo dài rất lâu danh sách buồn bã những điều vô lý đ�
 
 5. Cho một bàn bi-a kích thước $$a \times b$$. Đặt một viên bi bên trong bàn. Truyền cho viên bi một vận tốc nào đó theo hướng sao cho sau khi nảy liên tiếp từ ba thành bàn, viên bi quay trở về đúng điểm xuất phát (hình 1). Tìm góc mà véc-tơ vận tốc ban đầu của viên bi hợp với thành bàn bi-a (bằng cách dựng hình).
 
-![Hình 36: Đường đi của viên bi trên bàn bi-a phản xạ ba lần rồi quay về vị trí cũ M](public/kvant/1972-06/figures/scan-0069.jpg)
+![Hình 36: Đường đi của viên bi trên bàn bi-a phản xạ ba lần rồi quay về vị trí cũ M](/public/kvant/1972-06/figures/scan-0069.jpg)
 
 6. Cho ba bàn bi-a có chiều dài khác nhau nhưng cùng chiều rộng (hình 2). Từ các thành dài người ta đồng thời bắn ra các viên bi có vận tốc cùng độ lớn và cùng hướng. Các viên bi có thể quay lại đúng thành đó không cùng một lúc hay không?
 
-![Hình 37: Ba bàn bi-a có cùng chiều rộng nhưng chiều dài khác nhau](public/kvant/1972-06/figures/scan-0069.jpg)
+![Hình 37: Ba bàn bi-a có cùng chiều rộng nhưng chiều dài khác nhau](/public/kvant/1972-06/figures/scan-0069.jpg)
 
 7a. Cho hình lập phương cạnh $$1\text{ m}$$ (hình 3). Trên cạnh $$AA'$$ lấy điểm $$N$$ sao cho $$AN = AN'$$ (tức $$AN = A'N$$). Qua điểm $$K$$ trên cạnh $$B'C'$$ cách đỉnh $$C'$$ một đoạn $$25\text{ cm}$$, kẻ đường vuông góc xuống đáy. Các thành trong của hình lập phương hoàn toàn đàn hồi. Từ điểm $$N$$ người ta ném một viên bi hoàn toàn đàn hồi về phía đường thẳng $$KS$$ sao cho sau khi va vào mặt $$BB'C'C$$, nó nảy sang mặt $$DD'C'C$$, từ đó sang mặt $$AA'D'D$$, rồi rơi xuống cạnh $$AB$$. Tìm vận tốc nằm ngang $$v$$ để có thể xảy ra hiện tượng nêu trên.
 
 7b. Điều kiện giống câu a), nhưng không cho vị trí đường thẳng $$KS$$. Phải ném viên bi dưới góc nào so với mặt $$AA'D'D$$ và với vận tốc nằm ngang bằng bao nhiêu để sau khi phản xạ từ ba mặt nó rơi đúng vào điểm $$B$$?
 
-![Hình 38: Đường đi của viên bi phản xạ đàn hồi bên trong hình lập phương trong bài toán 7](public/kvant/1972-06/figures/scan-0069.jpg)
+![Hình 38: Đường đi của viên bi phản xạ đàn hồi bên trong hình lập phương trong bài toán 7](/public/kvant/1972-06/figures/scan-0069.jpg)
 
 *O. Berezin, E. Orlyuk*
 
@@ -2412,7 +2412,7 @@ Có thể kéo dài rất lâu danh sách buồn bã những điều vô lý đ�
 
 Rất nhiều độc giả của tạp chí chúng tôi đề nghị kể về Viện Vật lý – Kỹ thuật Moskva (MFTI). Ngày 25 tháng 11 năm 1971, MFTI đã kỷ niệm 25 năm thành lập. Nhân dịp này chúng tôi đăng bài viết dựa trên tài liệu của tờ báo MFTI *Za nauku* (*Vì khoa học*). Bài viết do A. P. Savin và N. A. Mints chuẩn bị.
 
-![Hình 39: Tòa nhà học tập của Viện Vật lý – Kỹ thuật Moskva](public/kvant/1972-06/figures/scan-0070.jpg)
+![Hình 39: Tòa nhà học tập của Viện Vật lý – Kỹ thuật Moskva](/public/kvant/1972-06/figures/scan-0070.jpg)
 
 Lịch sử của Viện Vật lý – Kỹ thuật Moskva mang Huân chương Lao động Cờ đỏ đã bắt đầu từ rất lâu trước ngày thành lập. Ngay từ trước chiến tranh, một loạt nhà khoa học lỗi lạc nhất của đất nước chúng tôi — các viện sĩ I. V. Kurchatov, A. F. Ioffe, M. A. Lavrentyev, P. L. Kapitsa, N. N. Semenov, S. A. Khristianovich — đã trình lên chính phủ đề nghị mở tại Liên Xô một trường đại học kiểu mới để đào tạo cán bộ trong các lĩnh vực mới nhất của vật lý và kỹ thuật.
 
@@ -2430,7 +2430,7 @@ Tại viện cơ sở, sinh viên nghe giảng chuyên ngành, tham gia các xê
 
 Trong số các viện cơ sở của MFTI có các trung tâm khoa học hàng đầu của Moskva: Viện Vật lý thuộc Viện Hàn lâm Khoa học Liên Xô mang tên P. N. Lebedev, Viện Các vấn đề Vật lý thuộc Viện HLKH Liên Xô mang tên S. I. Vavilov, Viện Năng lượng Nguyên tử mang tên I. V. Kurchatov, Viện Vật lý Lý thuyết và Thực nghiệm thuộc Viện HLKH Liên Xô, Viện Vật lý Hóa học thuộc Viện HLKH Liên Xô và nhiều viện khác.
 
-![Hình 40: Viện sĩ B. M. Pontecorvo đang giảng bài](public/kvant/1972-06/figures/scan-0070.jpg)
+![Hình 40: Viện sĩ B. M. Pontecorvo đang giảng bài](/public/kvant/1972-06/figures/scan-0070.jpg)
 
 Trong những năm hoạt động, viện đã đào tạo 5200 kỹ sư, 1280 người tốt nghiệp nghiên cứu sinh. Trong số cựu sinh viên của viện có 5 viện sĩ và viện sĩ thông tấn Viện HLKH Liên Xô, 78 tiến sĩ khoa học, 12 người đoạt giải thưởng Lenin, 17 người đoạt giải thưởng Quốc gia và giải thưởng của các nhà khoa học xuất sắc. Hơn 1000 cựu sinh viên của viện có học vị và học hàm.
 
@@ -2438,7 +2438,7 @@ Thành công của viện phần lớn nhờ việc viện thực hiện công t
 
 Việc tìm kiếm thanh niên tài năng và chăm chỉ bắt đầu từ rất lâu trước kỳ thi tuyển sinh vào viện. 120 nghiên cứu sinh và hơn 300 sinh viên giảng dạy tại trường vật lý – kỹ thuật hàm thụ của viện. Tại đó có vài nghìn học sinh từ khắp các vùng miền trong nước theo học. Giảng viên và sinh viên của viện tích cực tham gia tổ chức các kỳ thi Olympic vật lý và toán học khác nhau.
 
-![Hình 41: Một giờ giảng tại giảng đường vật lý lớn](public/kvant/1972-06/figures/scan-0071.jpg)
+![Hình 41: Một giờ giảng tại giảng đường vật lý lớn](/public/kvant/1972-06/figures/scan-0071.jpg)
 
 Hiện nay viện đào tạo chuyên gia ở bảy khoa.
 
@@ -2466,7 +2466,7 @@ Trong lĩnh vực lý sinh phân tử, khoa đào tạo chuyên gia nghiên cứ
 
 Những người học vật lý hóa học làm quen với hóa học polyme, động học hóa học, hóa học bức xạ, các phương pháp vật lý nghiên cứu quá trình hóa lý và các quá trình hóa lý ở nhiệt độ và áp suất cao.
 
-![Hình 42: Trong phòng thí nghiệm điện tử lượng tử](public/kvant/1972-06/figures/scan-0072.jpg)
+![Hình 42: Trong phòng thí nghiệm điện tử lượng tử](/public/kvant/1972-06/figures/scan-0072.jpg)
 
 ### Khoa Điện tử Vật lý và Lượng tử
 
@@ -2634,7 +2634,7 @@ b) Giả sử trong phân tích của $$x$$ ra thừa số nguyên tố có số
 1. $$a = -4, b = 3; x_1 = 2, x_{2,3} = 1 \pm \sqrt{2}$$. *Chỉ dẫn.* Thay số $$1 + \sqrt{2}$$ vào phương trình đã cho và chứng minh hai đẳng thức $$3a + b + 9 = 0, 2a + b + 5 = 0$$ phải đồng thời thỏa mãn.
 2. *Lời giải.* Gọi $$OC$$ là trung tuyến tam giác $$OAB_1$$ (hình 1). Trên phần kéo dài của đoạn $$OC$$ qua điểm $$C$$ lấy điểm $$D$$ sao cho $$OC = CD$$; khi đó $$OB_1 DA$$ là hình bình hành. Vì $$OA = OA_1, AD = OB_1 = OB$$ và $$\angle OAD = \angle A_1 OB$$ (là các góc có các cạnh tương ứng vuông góc), nên $$\triangle AOD = \triangle A_1 OB$$. Tiếp theo, $$\angle OPA = \angle OQA_1$$, mà $$\angle APO = 90^\circ$$ (vì $$AD \parallel OB_1$$ và $$OB_1 \perp OB$$); do đó $$OC \perp A_1 B$$. Khẳng định thứ hai của bài toán được chứng minh tương tự.
 
-![Hình 43: Tam giác OAB quay 90 độ và hình bình hành OB1DA](public/kvant/1972-06/figures/scan-0075.jpg)
+![Hình 43: Tam giác OAB quay 90 độ và hình bình hành OB1DA](/public/kvant/1972-06/figures/scan-0075.jpg)
 
 3. $$x_1 = 3, y_1 = (2k + 1)\pi$$, với $$k = 0, \pm 1, \pm 2, \dots$$; $$0 < x_2 < 1, y_2$$ là số thực bất kỳ. *Chỉ dẫn.* Đặt $$z = \log_3 x$$; khi đó bất phương trình đề bài viết thành:
 
@@ -2685,7 +2685,7 @@ Giải hệ, ta được: $$x_1 = 2, y_1 = 3$$; $$x_2 = \frac{1}{2}, y_2 = 0$$. 
 
 2. $$\frac{2ab}{a + b}$$. *Lời giải.* Theo giả thiết (xem hình 2) $$MN \parallel AD \parallel BC$$; đặt $$AD = a, BC = b$$. Theo bổ đề về tam giác đồng dạng, $$\triangle OCN \sim \triangle ACD$$, $$\triangle MBO \sim \triangle ABD$$.
 
-![Hình 44: Hình thang ABCD với đoạn thẳng MN đi qua giao điểm hai đường chéo O](public/kvant/1972-06/figures/scan-0076.jpg)
+![Hình 44: Hình thang ABCD với đoạn thẳng MN đi qua giao điểm hai đường chéo O](/public/kvant/1972-06/figures/scan-0076.jpg)
 
 Từ định lý về tỉ số chiều cao hai tam giác đồng dạng suy ra:
 
@@ -2827,7 +2827,7 @@ $$T_B = mg\left(\frac{4\pi^2 n^2 R}{g} + 1\right) \approx 7{,}1\text{ N}.$$
 
 Vì $$T_A < 0$$, nên trên thực tế thanh bị nén khi vật ở điểm $$A$$. Khi $$n > \frac{1}{2\pi}\sqrt{\frac{g}{R}}$$ thì thanh mới bị kéo căng cả ở điểm $$A$$.
 
-![Hình 45: Phân tích lực tác dụng lên vật quay tròn trên thanh ở điểm cao nhất A và thấp nhất B](public/kvant/1972-06/figures/scan-0078.jpg)
+![Hình 45: Phân tích lực tác dụng lên vật quay tròn trên thanh ở điểm cao nhất A và thấp nhất B](/public/kvant/1972-06/figures/scan-0078.jpg)
 
 3. Khi dây dẫn $$OC$$ quay, trong nó xuất hiện suất điện động cảm ứng (hình 2):
 
@@ -2837,7 +2837,7 @@ trong đó $$\Phi = B \cdot S = B\frac{r^2 \varphi}{2}$$ là từ thông qua m�
 
 $$E_{\text{cư}} = \frac{\Delta\Phi}{\Delta t} = \frac{Br^2}{2}\frac{\Delta\varphi}{\Delta t} = \frac{Br^2}{2}\omega.$$
 
-![Hình 46: Diện tích hình quạt S thay đổi khi thanh OC quay trong từ trường đều](public/kvant/1972-06/figures/scan-0078.jpg)
+![Hình 46: Diện tích hình quạt S thay đổi khi thanh OC quay trong từ trường đều](/public/kvant/1972-06/figures/scan-0078.jpg)
 
 Điện trở của mạch kín bằng tổng điện trở của hai đoạn thẳng và cung tròn:
 
@@ -2851,7 +2851,7 @@ Theo định luật Lenz cũng dễ dàng xác định chiều của dòng đi�
 
 4. Khi chuyển động đã ổn định, gia tốc của bình và chất lỏng bên trong bằng $$a = g\sin\theta$$. Mặt thoáng chất lỏng trong bình đang chuyển động song song với mặt phẳng nghiêng. Ta xác định đường đi của tia sáng trong bình (hình 3).
 
-![Hình 47: Đường đi của tia sáng qua mặt thoáng chất lỏng nghiêng và thấu kính hội tụ](public/kvant/1972-06/figures/scan-0078.jpg)
+![Hình 47: Đường đi của tia sáng qua mặt thoáng chất lỏng nghiêng và thấu kính hội tụ](/public/kvant/1972-06/figures/scan-0078.jpg)
 
 Theo định luật khúc xạ ánh sáng $$n\sin\theta = \sin\varphi$$, ta thu được $$\varphi = 60^\circ$$ và $$\varphi - \theta = 30^\circ$$. Kẻ tia $$OH$$ song song với tia $$AB$$. Các tia $$OH$$ và $$BH$$ hội tụ tại một điểm trên tiêu diện. Độ dịch chuyển $$HF$$ của tia $$AB$$ bằng $$f\operatorname{tg}(\varphi - \theta) = 5{,}8\text{ cm}$$.
 
@@ -2877,9 +2877,9 @@ Theo định luật bảo toàn năng lượng: $$4\pi R^2 f\Delta x = \frac{Q^2
 2. $$0$$.
 3. Điện thế của các điểm đối xứng qua tâm vòng (xem hình 1) không bằng nhau. Mối quan hệ giữa chúng phụ thuộc vào tỉ lệ giữa $$R$$ và $$r$$ cũng như chiều của suất điện động cảm ứng xuất hiện trong vòng. Trong trường hợp $$\varphi_A > \varphi_B$$, đồ thị phân bố điện thế dọc theo vòng có dạng như vẽ trên hình 2 ($$l_0$$ là chu vi vòng dây).
 
-![Hình 48: Vòng kim loại gồm hai nửa có điện trở R và r khác nhau](public/kvant/1972-06/figures/scan-0079.jpg)
+![Hình 48: Vòng kim loại gồm hai nửa có điện trở R và r khác nhau](/public/kvant/1972-06/figures/scan-0079.jpg)
 
-![Hình 49: Đồ thị phân bố điện thế dọc theo chu vi vòng dây](public/kvant/1972-06/figures/scan-0079.jpg)
+![Hình 49: Đồ thị phân bố điện thế dọc theo chu vi vòng dây](/public/kvant/1972-06/figures/scan-0079.jpg)
 
 ### Cho «Các bài toán về đối xứng trục» (xem trang 69)
 
@@ -2887,7 +2887,7 @@ Theo định luật bảo toàn năng lượng: $$4\pi R^2 f\Delta x = \frac{Q^2
 2. Lấy đối xứng hình vuông qua cạnh $$AB$$ và sử dụng giao điểm của nó với đường tròn.
 5. Hãy xem hình vẽ dưới đây, biểu diễn dãy các lần phản xạ của viên bi vào các thành bàn bi-a.
 
-![Hình 50: Sơ đồ khai triển các lần phản xạ của viên bi trên bàn bi-a](public/kvant/1972-06/figures/scan-0079.jpg)
+![Hình 50: Sơ đồ khai triển các lần phản xạ của viên bi trên bàn bi-a](/public/kvant/1972-06/figures/scan-0079.jpg)
 
 6. Không. Hãy xét thành phần thẳng đứng (trên hình trong bài) của véc-tơ vận tốc viên bi.
 7. So sánh chuyển động của viên bi bên trong hình lập phương với chuyển động của vật bị ném ngang:
@@ -2902,12 +2902,12 @@ Theo định luật bảo toàn năng lượng: $$4\pi R^2 f\Delta x = \frac{Q^2
 
 3. Xem hình vẽ cách chia 11 hình thành hai phần bằng nhau trên trang 80.
 
-![Hình 51: Cách chia 11 hình phẳng thành hai phần bằng nhau](public/kvant/1972-06/figures/scan-0080.jpg)
+![Hình 51: Cách chia 11 hình phẳng thành hai phần bằng nhau](/public/kvant/1972-06/figures/scan-0080.jpg)
 
 ## Kvant dành cho học sinh nhỏ tuổi [Các bài toán] {#bai-31}
 *V. M. Rozentuller, G. I. Kurlykin · Bìa 3 · Trang 80a*
 
-![Hình 52: Bảng số có ô trống và hình tam giác dùng cho bài toán 1 và 2](public/kvant/1972-06/figures/scan-0080_a.jpg)
+![Hình 52: Bảng số có ô trống và hình tam giác dùng cho bài toán 1 và 2](/public/kvant/1972-06/figures/scan-0080_a.jpg)
 
 1. Điền các số còn thiếu vào các ô trống trên hình vẽ: hàng 1: 7, 10, 13; hàng 2: 22, [ô trống], 30; hàng 3: 4, 9, [ô trống].
 

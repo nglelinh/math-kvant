@@ -90,11 +90,11 @@ $$F_{\text{cư}} \sim \frac{p \alpha}{r^7}.$$
 
 Các lực hút này được gọi là lực cảm ứng hay lực phân cực, vì chúng xuất hiện nhờ sự phân cực của các phân tử do cảm ứng tĩnh điện gây ra.
 
-![Hình 1: Mô hình lưỡng cực điện gồm hai điện tích +q và -q cách nhau một đoạn l](public/kvant/1971-11/figures/scan-0002.jpg)
+![Hình 1: Mô hình lưỡng cực điện gồm hai điện tích +q và -q cách nhau một đoạn l](/public/kvant/1971-11/figures/scan-0002.jpg)
 
-![Hình 2: Hai lưỡng cực điện sắp xếp dọc theo một đường thẳng để lực hút đạt cực đại](public/kvant/1971-11/figures/scan-0002.jpg)
+![Hình 2: Hai lưỡng cực điện sắp xếp dọc theo một đường thẳng để lực hút đạt cực đại](/public/kvant/1971-11/figures/scan-0002.jpg)
 
-![Hình 3: Phân tử phân cực làm phân cực phân tử không phân cực lân cận](public/kvant/1971-11/figures/scan-0002.jpg)
+![Hình 3: Phân tử phân cực làm phân cực phân tử không phân cực lân cận](/public/kvant/1971-11/figures/scan-0002.jpg)
 
 ### Lực phân tán
 
@@ -128,9 +128,9 @@ dẫn đến những kết quả khá tốt.
 
 Khi tính đến việc lực hút tăng tỉ lệ với $$\frac{1}{r^7}$$ lúc giảm khoảng cách, còn lực đẩy tăng như $$\frac{1}{r^{13}}$$, ta có thể vẽ gần đúng sự phụ thuộc của lực vào khoảng cách. Trên hình 4, lực đẩy được coi là dương, còn lực hút là âm. Ở khoảng cách $$r_0$$, xấp xỉ bằng tổng bán kính hai phân tử, lực bằng không.
 
-![Hình 4: Đồ thị sự phụ thuộc của lực tương tác phân tử F vào khoảng cách r](public/kvant/1971-11/figures/scan-0004.jpg)
+![Hình 4: Đồ thị sự phụ thuộc của lực tương tác phân tử F vào khoảng cách r](/public/kvant/1971-11/figures/scan-0004.jpg)
 
-![Hình 5: Đồ thị thế năng tương tác U của hai phân tử theo khoảng cách r](public/kvant/1971-11/figures/scan-0004.jpg)
+![Hình 5: Đồ thị thế năng tương tác U của hai phân tử theo khoảng cách r](/public/kvant/1971-11/figures/scan-0004.jpg)
 
 ### Thế năng tương tác giữa các phân tử
 
@@ -170,13 +170,13 @@ Tại điểm $$r = r_1$$ hạt dừng lại và bắt đầu chuyển động n
 
 Một bức tranh hoàn toàn khác sẽ xuất hiện khi $$E = E_2 < 0$$ (xem hình 9). Trong trường hợp này phân tử nằm trong giếng thế và không thể thoát ra khỏi nó. Tại các điểm quay $$r_2$$ và $$r_3$$, động năng bằng không. Xuất hiện cái gọi là trạng thái liên kết. Các phân tử dao động gần nhau. Không thể tách hệ thành hai hạt độc lập nếu không tăng năng lượng toàn phần lên $$E > 0$$.
 
-![Hình 6: Mặt thế năng tương tác và các mặt phẳng cắt A, B, C](public/kvant/1971-11/figures/scan-0005.jpg)
+![Hình 6: Mặt thế năng tương tác và các mặt phẳng cắt A, B, C](/public/kvant/1971-11/figures/scan-0005.jpg)
 
-![Hình 7: Đường cong thế năng khi hai phân tử tiến lại gần nhau trong mặt phẳng B](public/kvant/1971-11/figures/scan-0006.jpg)
+![Hình 7: Đường cong thế năng khi hai phân tử tiến lại gần nhau trong mặt phẳng B](/public/kvant/1971-11/figures/scan-0006.jpg)
 
-![Hình 8: Đường cong thế năng khi hai phân tử tiến lại gần nhau trong mặt phẳng C](public/kvant/1971-11/figures/scan-0006.jpg)
+![Hình 8: Đường cong thế năng khi hai phân tử tiến lại gần nhau trong mặt phẳng C](/public/kvant/1971-11/figures/scan-0006.jpg)
 
-![Hình 9: Các mức năng lượng toàn phần E1 > 0 và E2 < 0 trên đồ thị thế năng](public/kvant/1971-11/figures/scan-0006.jpg)
+![Hình 9: Các mức năng lượng toàn phần E1 > 0 và E2 < 0 trên đồ thị thế năng](/public/kvant/1971-11/figures/scan-0006.jpg)
 
 ### Năng lượng tương tác của các phân tử trong chất khí, chất lỏng và chất rắn
 
@@ -202,11 +202,11 @@ Trong chất lỏng và chất rắn, các phân tử nằm cách nhau những k
 
 Đường cong thế năng cần tìm có thể thu được bằng cách chồng chất đường cong vẽ trên hình 7 (tương tác cặp) lên chính một đường cong như thế nhưng dịch đi so với đường đầu một khoảng lớn hơn $$2r_0$$ một chút. Các thế năng được cộng lại với nhau, do đó độ sâu của giếng thế tăng gần gấp đôi, còn các cực đại thế năng thì giảm xuống (hình 11). Dáng điệu đường cong thế năng có tính đến tương tác với các phân tử khác được chỉ ra trên hình 12.
 
-![Hình 10: Đồ thị thế năng của một phân tử khí thực khi di chuyển giữa hai phân tử lân cận 1 và 2](public/kvant/1971-11/figures/scan-0007.jpg)
+![Hình 10: Đồ thị thế năng của một phân tử khí thực khi di chuyển giữa hai phân tử lân cận 1 và 2](/public/kvant/1971-11/figures/scan-0007.jpg)
 
-![Hình 11: Sự chồng chất hai đường cong thế năng từ hai phân tử lân cận I và II](public/kvant/1971-11/figures/scan-0007.jpg)
+![Hình 11: Sự chồng chất hai đường cong thế năng từ hai phân tử lân cận I và II](/public/kvant/1971-11/figures/scan-0007.jpg)
 
-![Hình 12: Đường cong thế năng và mức năng lượng trung bình trong chất lỏng và chất rắn](public/kvant/1971-11/figures/scan-0007.jpg)
+![Hình 12: Đường cong thế năng và mức năng lượng trung bình trong chất lỏng và chất rắn](/public/kvant/1971-11/figures/scan-0007.jpg)
 
 Để phân tử không thể thoát khỏi chất lỏng, năng lượng trung bình của nó phải âm ($$\overline{E} < 0$$). Chỉ trong trường hợp đó phân tử mới ở lại trong giếng thế do các láng giềng tạo ra. Nếu $$\overline{E} > 0$$ thì phân tử sẽ không bị giữ lại trong chất lỏng và sẽ rời khỏi nó.
 
@@ -236,7 +236,7 @@ Trước khi đọc bài viết này, cần xem lại bài trước (ta sẽ g�
 
 Trong phần I đã sử dụng một cấu trúc hình học dựa trên khái niệm mạng lưới (lưới điểm). Để tiện lợi, ta đặt toàn bộ thông tin cần thiết về mạng lưới này trên hình 1. Các điểm (nút) của lưới tương ứng 1–1 với các xấp xỉ hữu tỉ của số vô tỉ $$\alpha$$. Diện tích hình chữ nhật tô màu bằng $$q^2\lvert \alpha - p/q \rvert$$ — hệ số chất lượng của xấp xỉ. Bài toán tìm các xấp xỉ có hệ số chất lượng nhỏ hơn số $$\mu$$ cho trước chính là bài toán tìm các nút lưới có giá trị tuyệt đối của tích hai tọa độ nhỏ hơn $$\mu$$, tức là tìm các nút lưới nằm trong miền $$\lvert xy \rvert < \mu$$ (hình 2), gọi là chữ thập hypebol (ta chỉ quan tâm đến phần chữ thập nằm phía trên trục hoành, tương ứng với các xấp xỉ có mẫu số dương). Rõ ràng bài toán hình học này khó hơn bài toán tương tự ở phần I: ở đó ta tìm nút lưới trong một dải giữa hai đường thẳng song song, còn ở đây ta tìm chúng trong một chữ thập hypebol hẹp dần vô hạn về phía trên.
 
-![Hình 13: Lưới điểm biểu diễn các xấp xỉ hữu tỉ p/q của số vô tỉ α và hình chữ nhật có diện tích q² nhân trị tuyệt đối của α − p/q](public/kvant/1971-11/figures/scan-0008.jpg)
+![Hình 13: Lưới điểm biểu diễn các xấp xỉ hữu tỉ p/q của số vô tỉ α và hình chữ nhật có diện tích q² nhân trị tuyệt đối của α − p/q](/public/kvant/1971-11/figures/scan-0008.jpg)
 
 Các lập luận tiếp theo của chúng tôi sẽ dựa trên thực tế là khi tìm kiếm các xấp xỉ hữu tỉ có hệ số chất lượng nhỏ hơn một số cho trước, người ta chỉ cần giới hạn ở việc xét các phân số hội tụ (liên phân số gần đúng) của số được xấp xỉ. Ta sẽ kiểm chứng điều này ở mục sau nhờ một thể hiện hình học mới của thuật toán Euclid — «thuật toán kéo dài mũi». Tên gọi dí dỏm này thuộc về nhà toán học nổi tiếng người Liên Xô Boris Nikolaevich Delaunay.
 
@@ -251,9 +251,9 @@ Giả sử ta được cho:
 
 Từ điểm $$A_1$$ ta dựng vectơ $$a_2$$ (tức là dựng một đoạn thẳng bằng và song song với đoạn $$OA_2$$, cùng hướng). Từ đầu mút của vectơ đó ta lại dựng tiếp vectơ $$a_2$$, và cứ tiếp tục như vậy, nhiều lần nhất có thể mà không cắt đường thẳng $$l$$. Giả sử ta dựng được $$m_1$$ lần. Ký hiệu đầu mút của vectơ cuối cùng vừa dựng là $$A_3$$, và vectơ $$\overrightarrow{OA_3}$$ là $$a_3$$. Từ điểm $$A_2$$ ta dựng vectơ $$a_3$$ nhiều lần nhất có thể mà không cắt trục $$l$$ (giả sử $$m_2$$ lần). Ta thu được điểm $$A_4$$. Ký hiệu vectơ $$\overrightarrow{OA_4}$$ là $$a_4$$, từ điểm $$A_3$$ ta lại dựng $$a_4$$, v.v.
 
-![Hình 14: Miền chữ thập hypebol với trị tuyệt đối của xy nhỏ hơn μ phía trên trục hoành](public/kvant/1971-11/figures/scan-0009.jpg)
+![Hình 14: Miền chữ thập hypebol với trị tuyệt đối của xy nhỏ hơn μ phía trên trục hoành](/public/kvant/1971-11/figures/scan-0009.jpg)
 
-![Hình 15: Minh họa thuật toán kéo dài mũi (ABH) với hai đường gấp khúc A1A3A5... và A2A4A6...](public/kvant/1971-11/figures/scan-0009.jpg)
+![Hình 15: Minh họa thuật toán kéo dài mũi (ABH) với hai đường gấp khúc A1A3A5... và A2A4A6...](/public/kvant/1971-11/figures/scan-0009.jpg)
 
 Ta thu được hai đường gấp khúc $$A_1A_3A_5\ldots$$ và $$A_2A_4A_6\ldots$$ ôm lấy trục $$l$$ (hình 3). Có thể xảy ra trường hợp một điểm $$A_k$$ nào đó rơi đúng vào $$l$$ — khi đó quá trình dừng lại. Cũng có thể điều đó không xảy ra — khi đó quá trình là vô hạn.
 
@@ -271,7 +271,7 @@ Bây giờ ta chỉ ra cách sử dụng thuật toán ABH để giải bài to�
 
 Áp dụng ABH cho hai vectơ $$a_1 = \overrightarrow{OA_1}$$ và $$a_2 = \overrightarrow{OA_2}$$ sinh ra lưới của chúng ta và trục $$l = OY$$. Ta thu được hai đường gấp khúc $$A_1A_3A_5\ldots$$ và $$A_2A_4A_6\ldots$$ ôm lấy trục $$OY$$ (hình 4).
 
-![Hình 16: Hai đường gấp khúc A1A3A5... và A2A4A6... ôm lấy trục OY trong lưới xấp xỉ số α](public/kvant/1971-11/figures/scan-0010.jpg)
+![Hình 16: Hai đường gấp khúc A1A3A5... và A2A4A6... ôm lấy trục OY trong lưới xấp xỉ số α](/public/kvant/1971-11/figures/scan-0010.jpg)
 
 Các số $$m_1, m_2, \ldots$$ xuất hiện trong ABH không gì khác chính là các thương số riêng phần của số $$\alpha$$. Chính xác hơn, khai triển liên phân số của số $$\alpha$$ có dạng:
 
@@ -295,11 +295,11 @@ Các hình bình hành này phủ kín toàn bộ miền giữa hai đường g�
 
 (Định lý về việc bên trong hình bình hành cơ sở và trên các cạnh của nó không có điểm lưới đã được nêu trong phần I như một bài tập — đừng quên chứng minh nó!)
 
-![Hình 17: Phủ kín miền giữa hai đường gấp khúc bằng các hình bình hành cơ sở](public/kvant/1971-11/figures/scan-0011.jpg)
+![Hình 17: Phủ kín miền giữa hai đường gấp khúc bằng các hình bình hành cơ sở](/public/kvant/1971-11/figures/scan-0011.jpg)
 
-![Hình 18: Hai hình bình hành kề nhau có diện tích bằng nhau](public/kvant/1971-11/figures/scan-0011.jpg)
+![Hình 18: Hai hình bình hành kề nhau có diện tích bằng nhau](/public/kvant/1971-11/figures/scan-0011.jpg)
 
-![Hình 19: Khi chỉ hữu hạn điểm Ak nằm trong chữ thập hypebol thì phía trên một đường thẳng ngang không còn điểm lưới nào trong chữ thập](public/kvant/1971-11/figures/scan-0011.jpg)
+![Hình 19: Khi chỉ hữu hạn điểm Ak nằm trong chữ thập hypebol thì phía trên một đường thẳng ngang không còn điểm lưới nào trong chữ thập](/public/kvant/1971-11/figures/scan-0011.jpg)
 
 **Hệ quả.** *Để chữ thập hypebol chứa vô số điểm của lưới nằm phía trên trục $$OX$$, điều kiện cần và đủ là nó chứa vô số điểm của dãy $$A_1, A_2, A_3, \ldots$$*
 
@@ -307,9 +307,9 @@ Thật vậy, nếu chữ thập chứa vô số điểm thuộc dãy đã nêu,
 
 Hệ quả vừa chứng minh làm sáng tỏ vai trò đặc biệt của các điểm $$A_k$$. Nảy sinh câu hỏi: các điểm đó tương ứng với những xấp xỉ nào của số $$\alpha$$?
 
-![Hình 20: Xác định tọa độ các điểm A1(-1, 0), A2(α, 1) và A3 ứng với phân số hội tụ α1 = 1/m1](public/kvant/1971-11/figures/scan-0012.jpg)
+![Hình 20: Xác định tọa độ các điểm A1(-1, 0), A2(α, 1) và A3 ứng với phân số hội tụ α1 = 1/m1](/public/kvant/1971-11/figures/scan-0012.jpg)
 
-![Hình 21: Chứng minh quy nạp rằng điểm Ak ứng với phân số hội tụ α_{k-2} bằng các tam giác đồng dạng](public/kvant/1971-11/figures/scan-0012.jpg)
+![Hình 21: Chứng minh quy nạp rằng điểm Ak ứng với phân số hội tụ α_{k-2} bằng các tam giác đồng dạng](/public/kvant/1971-11/figures/scan-0012.jpg)
 
 **Định lý 3.** *Điểm $$A_k$$ (với $$k \ge 2$$) tương ứng với phân số hội tụ thứ $$(k-2)$$ là $$\alpha_{k-2}$$ của số $$\alpha$$.*
 
@@ -349,11 +349,11 @@ $$r_k / r_{k-1} = [0; m_{k+1}, m_{k+2}, \ldots] \qquad (4)$$
 
 $$\frac{q_k}{q_{k-1}} = [m_k; m_{k-1}, m_{k-2}, \ldots, m_1]. \qquad (5)$$
 
-![Hình 22: Các khoảng cách qk, rk và q_{k-1}, r_{k-1} của các điểm A_{k+2} và A_{k+1} tới các trục tọa độ](public/kvant/1971-11/figures/scan-0013.jpg)
+![Hình 22: Các khoảng cách qk, rk và q_{k-1}, r_{k-1} của các điểm A_{k+2} và A_{k+1} tới các trục tọa độ](/public/kvant/1971-11/figures/scan-0013.jpg)
 
-![Hình 23: Chia hình bình hành OA_{k+1}BA_{k+2} thành các tam giác và hình chữ nhật để tính diện tích](public/kvant/1971-11/figures/scan-0013.jpg)
+![Hình 23: Chia hình bình hành OA_{k+1}BA_{k+2} thành các tam giác và hình chữ nhật để tính diện tích](/public/kvant/1971-11/figures/scan-0013.jpg)
 
-![Hình 24: Đường gấp khúc đối xứng A'_{k+2}...A'_2 qua gốc tọa độ O dùng để chứng minh công thức (5)](public/kvant/1971-11/figures/scan-0013.jpg)
+![Hình 24: Đường gấp khúc đối xứng A'_{k+2}...A'_2 qua gốc tọa độ O dùng để chứng minh công thức (5)](/public/kvant/1971-11/figures/scan-0013.jpg)
 
 Công thức (3) được chứng minh như sau. Chia hình bình hành $$OA_{k+1}BA_{k+2}$$ bằng các đường thẳng song song với các trục tọa độ thành các tam giác $$A_{k+1}QO$$, $$OPA_{k+2}$$, $$A_{k+2}MB$$, $$BRA_{k+1}$$ và hình chữ nhật $$MPQR$$ (xem hình 11). Diện tích hình bình hành $$OA_{k+1}BA_{k+2}$$ bằng 1, vì đó là hình bình hành cơ sở của lưới. Ta tính diện tích các phần:
 
@@ -469,9 +469,9 @@ $$\frac{\overline{l}}{l} = \frac{\overline{d}}{R} = \frac{R}{d}. \qquad (4)$$
 
 *) Trong «Kvant» số 8 năm nay đã đăng bài viết của A. P. Savin «Phép nghịch đảo và bài toán Apollonius». Trong bài đó đã trình bày một số tính chất của phép nghịch đảo.
 
-![Hình 25: Phép nghịch đảo đối với đường tròn tâm O bán kính R với hai điểm nghịch đảo Q và Q̄](public/kvant/1971-11/figures/scan-0017.jpg)
+![Hình 25: Phép nghịch đảo đối với đường tròn tâm O bán kính R với hai điểm nghịch đảo Q và Q̄](/public/kvant/1971-11/figures/scan-0017.jpg)
 
-![Hình 26: Hai tam giác đồng dạng OPQ và OQ̄P](public/kvant/1971-11/figures/scan-0017.jpg)
+![Hình 26: Hai tam giác đồng dạng OPQ và OQ̄P](/public/kvant/1971-11/figures/scan-0017.jpg)
 
 Nói cách khác, mặc dù bản thân độ dài các đoạn $$l$$ và $$\overline{l}$$ phụ thuộc vào vị trí điểm $$P$$ trên đường tròn, tỉ số $$\overline{l}/l$$ là không đổi và không phụ thuộc vào cách chọn điểm $$P$$ trên đường tròn.
 
@@ -485,7 +485,7 @@ Ta cần cộng các lực hút từ tất cả các phần tử $$\Delta S$$ c�
 
 $$\Delta F_{OQ} = \gamma \frac{m\rho \Delta S \cos\alpha}{l^2}. \qquad (6)$$
 
-![Hình 27: Góc khối Δω dưới đó ta nhìn phần tử diện tích ΔS từ điểm nghịch đảo Q̄](public/kvant/1971-11/figures/scan-0018.jpg)
+![Hình 27: Góc khối Δω dưới đó ta nhìn phần tử diện tích ΔS từ điểm nghịch đảo Q̄](/public/kvant/1971-11/figures/scan-0018.jpg)
 
 Bây giờ ta vận dụng phép nghịch đảo và thay $$l$$ trong (6) bằng $$\overline{l}\frac{d}{R}$$ theo (4):
 
@@ -533,7 +533,7 @@ $$F = 0 \qquad (11)$$
 
 *) Giống như trường hợp điểm ở ngoài mặt cầu, khi tính lực tại điểm ở trong mặt cầu ta thấy xuất hiện góc khối, lần này là đối với điểm nghịch đảo nằm bên ngoài mặt cầu.
 
-![Hình 28: Chia mặt cầu S thành hai phần S_П (phải) và S_Л (trái) bởi mặt phẳng qua Q̄ vuông góc với OQ̄](public/kvant/1971-11/figures/scan-0019.jpg)
+![Hình 28: Chia mặt cầu S thành hai phần S_П (phải) và S_Л (trái) bởi mặt phẳng qua Q̄ vuông góc với OQ̄](/public/kvant/1971-11/figures/scan-0019.jpg)
 
 Rất đáng chú ý là Newton đã rất coi trọng hai khẳng định vừa chứng minh về tính chất hấp dẫn của các vật thể và mặt cầu đối xứng cầu có kích thước. Chỉ sau khi chứng minh xong các khẳng định này, Newton mới công bố kết quả mà ông đã tìm ra từ nhiều năm trước đó về việc suy ra các định luật Kepler về chuyển động hành tinh từ công thức (1) cho các chất điểm (xem J. Orear, «Vật lý đại chúng», Moskva, 1964, tr. 87–98).
 
@@ -674,9 +674,9 @@ Cho đến nay chưa từng có nỗ lực nào nhằm trình diễn trong đi�
 
 Thiết bị trình diễn rất đơn giản. Nó gồm một đĩa kính đường kính khoảng $$40\text{ cm}$$, ở tâm có một lỗ nhỏ. Đầu hình nón của một nam châm điện lớn được luồn qua lỗ này. Bề mặt đĩa được phủ một lớp muội than (hình 1). Cần cố gắng đặt tấm kính nằm ngang càng chính xác càng tốt, còn trục nam châm thẳng đứng.
 
-![Hình 29: Thiết bị thí nghiệm của R. Wood gồm đĩa kính phủ muội than và nam châm điện đặt thẳng đứng](public/kvant/1971-11/figures/scan-0023.jpg)
+![Hình 29: Thiết bị thí nghiệm của R. Wood gồm đĩa kính phủ muội than và nam châm điện đặt thẳng đứng](/public/kvant/1971-11/figures/scan-0023.jpg)
 
-![Hình 30: Ảnh chụp tấm kính phủ muội than với các quỹ đạo elip (1), parabol (2) và hypebol (3, 4)](public/kvant/1971-11/figures/scan-0023.jpg)
+![Hình 30: Ảnh chụp tấm kính phủ muội than với các quỹ đạo elip (1), parabol (2) và hypebol (3, 4)](/public/kvant/1971-11/figures/scan-0023.jpg)
 
 Một viên bi thép nhỏ đã đánh bóng có đường kính khoảng $$5\text{ mm}$$ (chẳng hạn bi lấy từ ổ bi xe đạp) khi thả lên đĩa sẽ vạch ra một quãng đường trên bề mặt phủ muội than và để lại một vệt rõ nét.
 
@@ -728,13 +728,13 @@ Hãy thử tìm đánh giá chính xác hơn và chứng minh định lý tươn
 
 **Ф118.** Trên hình 1 vẽ một phần của mạch điện gồm các điện trở chưa biết. Chỉ với ampe kế, vôn kế, nguồn điện và các dây nối, làm thế nào đo được giá trị của một trong các điện trở đó mà không cắt bất kỳ mối nối nào trong mạch?
 
-![Hình 31: Phần mạch điện gồm các điện trở chưa biết trong bài Ф118](public/kvant/1971-11/figures/scan-0024.jpg)
+![Hình 31: Phần mạch điện gồm các điện trở chưa biết trong bài Ф118](/public/kvant/1971-11/figures/scan-0024.jpg)
 
 *A. R. Zilberman*
 
 **Ф119.** Ánh sáng từ nguồn $$S$$ trên đường tới màn đi qua một khối lập phương thủy tinh đứng yên có cạnh $$l$$ (hình 2). Ánh sáng sẽ tới màn nhanh hơn bao nhiêu nếu ta cho khối lập phương chuyển động với vận tốc $$v$$? Vận tốc ánh sáng trong không khí là $$c$$, chiết suất của thủy tinh là $$n$$ ($$v \ll c$$, $$n \gg 1$$).
 
-![Hình 32: Tia sáng truyền qua khối lập phương thủy tinh cạnh l trong bài Ф119](public/kvant/1971-11/figures/scan-0024.jpg)
+![Hình 32: Tia sáng truyền qua khối lập phương thủy tinh cạnh l trong bài Ф119](/public/kvant/1971-11/figures/scan-0024.jpg)
 
 *G. V. Meledin*
 
@@ -744,7 +744,7 @@ Hãy thử tìm đánh giá chính xác hơn và chứng minh định lý tươn
 
 **Ф121.** Hãy ước tính lực cực đại mà lực kế sẽ chỉ khi được gắn vào hai mặt phẳng đậy kín «hai bán cầu Magdeburg» có bán kính $$R = 20\text{ cm}$$ (hình 3). Hai bán cầu bị kéo sang hai phía ngược nhau bởi hai lực $$F$$. Áp suất khí quyển bằng $$1\text{ atm}$$.
 
-![Hình 33: Hai bán cầu Magdeburg bán kính R = 20 cm được gắn lực kế bên trong và kéo bởi hai lực F](public/kvant/1971-11/figures/scan-0025.jpg)
+![Hình 33: Hai bán cầu Magdeburg bán kính R = 20 cm được gắn lực kế bên trong và kéo bởi hai lực F](/public/kvant/1971-11/figures/scan-0025.jpg)
 
 **Ф122.** Người ta thả một quả cầu nhỏ nổi được trên mặt nước vào một cốc nước đang quay quanh trục của nó. Quả cầu sẽ nằm ở vị trí nào trên mặt nước?
 
@@ -758,13 +758,13 @@ Trong «Kvant» số 8 năm 1971 ở trang 3, do lỗi của ban biên tập đ�
 
 Như đã biết, điểm mà tổng khoảng cách từ nó đến các đỉnh của một tứ giác cho trước đạt giá trị nhỏ nhất chính là giao điểm của hai đường chéo của tứ giác đó (hình 1).
 
-![Hình 34: Tứ giác lồi ABCD với giao điểm hai đường chéo O](public/kvant/1971-11/figures/scan-0025.jpg)
+![Hình 34: Tứ giác lồi ABCD với giao điểm hai đường chéo O](/public/kvant/1971-11/figures/scan-0025.jpg)
 
 Ta hãy thu nhỏ một trong các cạnh của tứ giác, chẳng hạn cạnh $$BC$$ (hình 2), cho đến khi cạnh $$BC$$ co lại thành một điểm. Khi đó điểm $$O$$ sẽ tiến dần lại gần $$BC$$ và trên hình 3 sẽ chập vào với nó.
 
-![Hình 35: Thu nhỏ cạnh BC của tứ giác ABCD](public/kvant/1971-11/figures/scan-0025.jpg)
+![Hình 35: Thu nhỏ cạnh BC của tứ giác ABCD](/public/kvant/1971-11/figures/scan-0025.jpg)
 
-![Hình 36: Cạnh BC co lại thành một điểm trùng với đỉnh và điểm O](public/kvant/1971-11/figures/scan-0025.jpg)
+![Hình 36: Cạnh BC co lại thành một điểm trùng với đỉnh và điểm O](/public/kvant/1971-11/figures/scan-0025.jpg)
 
 Như vậy, điểm mà tổng khoảng cách từ nó đến ba đỉnh của một tam giác cho trước đạt giá trị nhỏ nhất phải là một trong ba đỉnh của tam giác đó. Nhưng lại có một định lý khẳng định rằng điểm như thế là điểm mà từ đó người ta nhìn thấy cả ba cạnh của tam giác dưới góc $$120^\circ$$, chứ không phải một trong các đỉnh.
 
@@ -792,7 +792,7 @@ $$f = p_1 \circ p_2 \circ \ldots \circ p_n.$$
 
 Trên mỗi đường thẳng $$l_i$$ ta chọn một gốc tọa độ và một chiều dương, tức là biến mỗi đường thẳng thành một trục số (ta chọn cùng một đơn vị tỉ lệ trên tất cả các đường thẳng). (Ta đồng nhất điểm trên đường thẳng với số tương ứng là tọa độ của nó — nhờ vậy các phép chiếu $$p_1, p_2, \ldots, p_n$$ và $$f$$ có thể xem là các hàm số biến mỗi số thành một số mới.)
 
-![Hình 37: Phép biến hình f là hợp của các phép chiếu p4, p3, p2, p1](public/kvant/1971-11/figures/scan-0026.jpg)
+![Hình 37: Phép biến hình f là hợp của các phép chiếu p4, p3, p2, p1](/public/kvant/1971-11/figures/scan-0026.jpg)
 
 Ta chứng minh rằng $$f$$ là một hàm số tuyến tính: $$f(x) = ax + b$$.
 
@@ -807,9 +807,9 @@ $$p(x) = x\cos\alpha + c,$$
 
 trong đó $$\alpha$$ là góc giữa hai chiều dương của hai trục $$Ox$$ và $$O'x'$$, còn $$c$$ là tọa độ điểm $$p(O)$$ trong hệ trục $$O'x'$$ (hình 2; hãy xét cả trường hợp hai đường thẳng $$l$$ và $$l'$$ song song).
 
-![Hình 38: Phép chiếu p từ đường thẳng l lên đường thẳng l' là một hàm tuyến tính](public/kvant/1971-11/figures/scan-0027.jpg)
+![Hình 38: Phép chiếu p từ đường thẳng l lên đường thẳng l' là một hàm tuyến tính](/public/kvant/1971-11/figures/scan-0027.jpg)
 
-![Hình 39: Tìm điểm bất động X1 bằng phương pháp xấp xỉ liên tiếp](public/kvant/1971-11/figures/scan-0027.jpg)
+![Hình 39: Tìm điểm bất động X1 bằng phương pháp xấp xỉ liên tiếp](/public/kvant/1971-11/figures/scan-0027.jpg)
 
 Bây giờ để giải bài toán, chỉ cần chứng minh rằng phương trình tuyến tính $$x = ax + b$$ có duy nhất một nghiệm. Nếu không phải như vậy (tức là phương trình vô nghiệm hoặc có nhiều hơn một nghiệm), thì $$a = 1$$. Ta chứng minh điều này không thể xảy ra. Chú ý rằng sau mỗi phép chiếu $$p_k : l_{k+1} \to l_k$$, khoảng cách giữa hai điểm bất kỳ không tăng:
 
@@ -841,11 +841,11 @@ Các lời giải đầy đủ nhất đã được gửi về từ F. Shmidel (
 
 Xét một bảng mà trong mỗi hàng các số đứng theo thứ tự tăng dần, và ta chứng minh rằng nếu $$l < r$$ thì số lớn nhất ở cột thứ $$r$$ (ký hiệu là $$b$$) không nhỏ hơn số lớn nhất ở cột thứ $$l$$ (ký hiệu là $$a$$). Thật vậy, số nằm ở giao của hàng chứa $$a$$ và cột thứ $$r$$ không nhỏ hơn $$a$$ (vì trong mỗi hàng các số tăng dần).
 
-![Hình 40: Nếu các số trong các ô xanh ở cột l không nhỏ hơn a thì các số tương ứng trong các ô hồng ở cột r cũng không nhỏ hơn a](public/kvant/1971-11/figures/scan-0028.jpg)
+![Hình 40: Nếu các số trong các ô xanh ở cột l không nhỏ hơn a thì các số tương ứng trong các ô hồng ở cột r cũng không nhỏ hơn a](/public/kvant/1971-11/figures/scan-0028.jpg)
 
 Tương tự có thể chứng minh rằng số lớn thứ $$k$$ (tính từ lớn nhất trở xuống) trong cột thứ $$r$$ (ký hiệu $$b_k$$) không nhỏ hơn số lớn thứ $$k$$ trong cột thứ $$l$$ (ký hiệu $$a_k$$). Thật vậy (hình 4), trong cột thứ $$l$$ có $$k$$ số không nhỏ hơn $$a_k$$, do đó ngay trên các hàng đó trong cột thứ $$r$$ cũng có $$k$$ số không nhỏ hơn $$a_k$$, vì vậy $$b_k \ge a_k$$. Từ đó suy ra rằng nếu sắp xếp lại các số trong từng cột theo thứ tự tăng dần, thì số thứ $$k$$ ở cột thứ $$r$$ sẽ không nhỏ hơn số thứ $$k$$ ở cột thứ $$l$$ với mọi $$l < r$$, tức là trong hàng thứ $$k$$ các số vẫn đi theo thứ tự tăng dần. Khẳng định của bài toán được chứng minh.
 
-![Hình 41: Ví dụ bảng 2x2 cho hai kết quả khác nhau khi sắp xếp theo hàng trước rồi theo cột và ngược lại](public/kvant/1971-11/figures/scan-0028.jpg)
+![Hình 41: Ví dụ bảng 2x2 cho hai kết quả khác nhau khi sắp xếp theo hàng trước rồi theo cột và ngược lại](/public/kvant/1971-11/figures/scan-0028.jpg)
 
 Tùy thuộc vào thứ tự sắp xếp (theo cột trước hay theo hàng trước), ta có thể thu được những bảng khác nhau. Để kiểm chứng điều này, chỉ cần đưa ra ví dụ trên hình 5.
 
@@ -944,11 +944,11 @@ Tổng chín số này, dĩ nhiên, bằng 1.
 
 *) Xem chẳng hạn bài viết của N. Ya. Vilenkin «Tổ hợp» trong «Kvant» số 1, 1971.
 
-![Hình 42: Lưới 8x8 minh họa 8 ô trúng thưởng (màu đỏ) và 8 ô đã chọn (đánh dấu chéo), ở đây k = 2](public/kvant/1971-11/figures/scan-0030.jpg)
+![Hình 42: Lưới 8x8 minh họa 8 ô trúng thưởng (màu đỏ) và 8 ô đã chọn (đánh dấu chéo), ở đây k = 2](/public/kvant/1971-11/figures/scan-0030.jpg)
 
 Về mặt hình thức bài toán đã giải xong, nhưng dưới góc độ thực tế đây vẫn chưa phải là câu trả lời. Người ta muốn hình dung cơ hội đoán trúng một số lượng ô nhất định lớn đến mức nào nếu mua và điền, chẳng hạn, mười tấm vé số. Để làm điều đó cần biểu diễn gần đúng các số này dưới dạng số thập phân. Có thể làm bằng thước loga trực tiếp từ công thức (1), như bạn A. Zlotnik ở thành phố Zhukovsky đã làm. Chúng tôi sẽ mô tả một cách khác, theo chúng tôi là đơn giản hơn.
 
-![Hình 43: Biểu đồ cột biểu diễn xác suất fk đoán trúng đúng k ô (k = 0, 1, ..., 8)](public/kvant/1971-11/figures/scan-0031.jpg)
+![Hình 43: Biểu đồ cột biểu diễn xác suất fk đoán trúng đúng k ô (k = 0, 1, ..., 8)](/public/kvant/1971-11/figures/scan-0031.jpg)
 
 Trước hết ta tính tỉ số giữa số thứ $$(k + 1)$$ và số thứ $$k$$:
 
@@ -1010,9 +1010,9 @@ Ta xét các thành phần lực dọc theo mặt phẳng nghiêng. Hướng xu�
 
 Như vậy, bài toán quy về xét chuyển động của khối lập phương dưới tác dụng của hai lực có độ lớn bằng nhau. Một lực luôn hướng ngược chiều vận tốc của khối lập phương, còn lực kia hướng dọc theo trục $$y$$.
 
-![Hình 44: Các lực tác dụng lên khối lập phương trượt trên mặt phẳng nghiêng trong bài Ф80](public/kvant/1971-11/figures/scan-0032.jpg)
+![Hình 44: Các lực tác dụng lên khối lập phương trượt trên mặt phẳng nghiêng trong bài Ф80](/public/kvant/1971-11/figures/scan-0032.jpg)
 
-![Hình 45: Hình chiếu các lực F và F_ms lên phương vận tốc và trục y](public/kvant/1971-11/figures/scan-0032.jpg)
+![Hình 45: Hình chiếu các lực F và F_ms lên phương vận tốc và trục y](/public/kvant/1971-11/figures/scan-0032.jpg)
 
 Giả sử ở một thời điểm nào đó vận tốc $$\mathbf{v}$$ hợp với trục $$y$$ góc $$\varphi$$ (hình 9). Gia tốc tiếp tuyến (dọc theo tiếp tuyến với quỹ đạo) $$a$$ của khối lập phương được xác định bởi lực $$F_{\text{ms}} = F$$ và hình chiếu $$F\cos\varphi$$ của lực $$F$$ lên cùng phương đó:
 
@@ -1050,9 +1050,9 @@ Từ đó:
 
 $$v = v_0 \frac{1 - \cos\beta}{2} = v_0 \sin^2\frac{\beta}{2}.$$
 
-![Hình 46: Dựng hình học sự thay đổi của vectơ vận tốc v sau khoảng thời gian Δt](public/kvant/1971-11/figures/scan-0033.jpg)
+![Hình 46: Dựng hình học sự thay đổi của vectơ vận tốc v sau khoảng thời gian Δt](/public/kvant/1971-11/figures/scan-0033.jpg)
 
-![Hình 47: Quỹ tích giới hạn của đầu mút vectơ vận tốc v](public/kvant/1971-11/figures/scan-0033.jpg)
+![Hình 47: Quỹ tích giới hạn của đầu mút vectơ vận tốc v](/public/kvant/1971-11/figures/scan-0033.jpg)
 
 Khi đã biết $$a = a_y$$, bài toán cũng có thể giải bằng phương pháp đồ thị. Thật vậy, nếu độ biến thiên $$\Delta v$$ của độ lớn vận tốc toàn phần bằng độ biến thiên $$\Delta v_y$$, thì ta dễ dàng tìm được độ lớn và hướng của vectơ $$\mathbf{v}$$ ở mọi thời điểm.
 
@@ -1086,7 +1086,7 @@ Các bạn đã gửi lời giải đúng: S. Chernikov (Semipalatinsk), N. Efim
 
 *Tìm điều kiện để không có dòng điện chạy qua điện trở $$r$$ mắc giữa hai điểm $$A$$ và $$B$$ của mạch điện vẽ trên hình 12.*
 
-![Hình 48: Mạch điện cầu gồm hai nguồn E1, E2 và các điện trở r1, r2, r3, r4, r trong bài Ф82](public/kvant/1971-11/figures/scan-0034.jpg)
+![Hình 48: Mạch điện cầu gồm hai nguồn E1, E2 và các điện trở r1, r2, r3, r4, r trong bài Ф82](/public/kvant/1971-11/figures/scan-0034.jpg)
 
 Dòng điện sẽ không chạy qua điện trở $$r$$ nếu hiệu điện thế giữa hai điểm $$A$$ và $$B$$ bằng không. Chọn điện thế tại điểm $$F$$ bằng không. Khi đó điện thế tại điểm $$C$$ là $$E_1$$, và điện thế tại điểm $$D$$ là $$E_2$$. Dòng điện chạy qua điện trở $$r_1$$ là $$I = \frac{E_1}{r_1 + r_3}$$, và do đó độ giảm thế trên điện trở $$r_1$$ bằng $$U_1 = Ir_1 = E_1\frac{r_1}{r_1 + r_3}$$, còn điện thế tại điểm $$A$$ bằng
 
@@ -1208,7 +1208,7 @@ $$f_a(x, y) = x^2 + axy + y^2 \quad (a \ge 0).$$
 
 Hãy tìm một số $$C$$ nào đó (phụ thuộc vào $$a$$) sao cho với mọi $$(x, y)$$ đều thỏa mãn bất đẳng thức $$\lvert \bar{f}_a(x, y) \rvert \le C$$. Hãy cố gắng tìm đánh giá chính xác nhất.
 
-![Hình 1: Công tắc hai đầu vào và hai đầu ra ở hai trạng thái nối thẳng và nối chéo](public/kvant/1971-11/figures/scan-0037.jpg)
+![Hình 1: Công tắc hai đầu vào và hai đầu ra ở hai trạng thái nối thẳng và nối chéo](/public/kvant/1971-11/figures/scan-0037.jpg)
 
 **8.** Một công tắc (hình 1) có hai đầu vào và hai đầu ra có thể ở hai trạng thái khác nhau. Trên hình 2 là sơ đồ mạch điện thoại có ba đầu vào và ba đầu ra mang tính chất «phổ dụng»: bằng cách thay đổi trạng thái của các công tắc, có thể thực hiện bất kỳ cách nối nào trong 6 cách nối ba đầu vào với ba đầu ra khác nhau, tức là:
 
@@ -1224,13 +1224,13 @@ $$\begin{matrix} 1 & 2 & 3 \\ \downarrow & \downarrow & \downarrow \\ 1 & 2 & 3 
 
 Hãy đánh giá chặn trên và chặn dưới cho số công tắc trong sơ đồ $$n$$-phổ dụng nhỏ nhất.
 
-![Hình 2: Sơ đồ mạng điện thoại 3-phổ dụng gồm ba công tắc](public/kvant/1971-11/figures/scan-0037.jpg)
+![Hình 2: Sơ đồ mạng điện thoại 3-phổ dụng gồm ba công tắc](/public/kvant/1971-11/figures/scan-0037.jpg)
 
-![Hình 3: Sơ đồ mạng 8-phổ dụng ghép từ hai sơ đồ 4-phổ dụng A và B](public/kvant/1971-11/figures/scan-0037.jpg)
+![Hình 3: Sơ đồ mạng 8-phổ dụng ghép từ hai sơ đồ 4-phổ dụng A và B](/public/kvant/1971-11/figures/scan-0037.jpg)
 
 Vào ngày thứ nhất, đúng như dự đoán, các bài toán dễ nhất là bài 1–3 ở lớp 8, bài 1 và 2 ở lớp 9, và bài 1–3 ở lớp 10. Học sinh đã giải chúng rất thành công, hơn nữa còn tìm ra những cách chứng minh khác nhau và đôi khi cả những cách mà ban giám khảo chưa hề biết tới.
 
-![Hình 4: Ảnh ghép các thí sinh đang tập trung làm bài tại Olympic Toán học toàn Liên bang lần thứ V](public/kvant/1971-11/figures/scan-0038.jpg)
+![Hình 4: Ảnh ghép các thí sinh đang tập trung làm bài tại Olympic Toán học toàn Liên bang lần thứ V](/public/kvant/1971-11/figures/scan-0038.jpg)
 
 Trở ngại lớn nhất hóa ra là bài toán số 4, được ra cho tất cả các khối lớp. Nhiều em đã thử giải bài toán này, nhưng lại bỏ qua một điều là cách bố trí các hình tròn có thể khá kỳ lạ: các hình tròn có thể chồng lấn lên nhau, tâm của chúng có thể nằm sát nhau, v.v. Về bản chất, trong bài toán này hình được phủ bởi các hình tròn có thể mang hình dạng gần như tùy ý, và cần phải nghĩ ra một lập luận dùng được cho mọi hình như vậy. Bài toán này có một lời giải rất ngắn và đẹp. Ở mỗi khối lớp, chỉ có đúng một học sinh giải được nó (trong bảng ở trang 39 có ghi rõ số người giải được từng bài toán một cách trọn vẹn hoặc chỉ có sai sót nhỏ).
 
@@ -1334,7 +1334,7 @@ Thử nghiệm của vòng II được thực hiện triệt để nhất ở l�
 
 Các thành viên ban giám khảo đã chấm bài của hơn 500 thí sinh Olympic ít nhất hai lần mỗi bài, còn những bài gây tranh cãi nhất thì có tới 10 người hoặc nhiều hơn cùng xem xét. Cuối cùng, ban giám khảo đã giảng lời giải các bài toán cho toàn thể học sinh và tổ chức trao đổi, phân tích riêng từng bài làm của các em.
 
-![Hình 5: Ảnh ghép các buổi lễ trao giải, chấm bài và thảo luận giữa ban giám khảo và thí sinh](public/kvant/1971-11/figures/scan-0041.jpg)
+![Hình 5: Ảnh ghép các buổi lễ trao giải, chấm bài và thảo luận giữa ban giám khảo và thí sinh](/public/kvant/1971-11/figures/scan-0041.jpg)
 
 Tại những buổi gặp mặt đó, các em học sinh có thể xem lại bài làm của mình và trò chuyện với các thành viên ban giám khảo, giải đáp mọi thắc mắc về các bài toán. Chẳng hạn, thành viên ban giám khảo N. Konstantinov đã tổ chức một buổi sinh hoạt câu lạc bộ kéo dài hai giờ, trong đó các học sinh đưa ra những bài toán do chính mình nghĩ ra và cùng nhau giải chúng. Chỉ có duy nhất một bài toán do thí sinh N. Romanov đề xuất là không giải được.
 
@@ -1397,11 +1397,11 @@ Ta đánh số các vật như trên hình 2. Chọn hệ quy chiếu gắn vớ
 
 Giả sử thay vì hai vật 3 và 4, trên bàn có một cột trụ cố định để buộc sợi dây vào. Trong trường hợp này lực căng dây sẽ lớn nhất. Nhưng ngay cả trong trường hợp này vật 2 cũng không thể có gia tốc hướng sang trái. Do đó nó hoàn toàn không bao giờ có gia tốc âm. Gia tốc của vật 3 bằng gia tốc của vật 2, còn gia tốc của vật 4 hướng sang phải, vì chỉ có một lực duy nhất tác dụng lên nó là lực ma sát từ vật 3 hướng sang phải.
 
-![Hình 6: Hai proton và hai positron ở bốn đỉnh hình vuông cạnh a](public/kvant/1971-11/figures/scan-0044.jpg)
+![Hình 6: Hai proton và hai positron ở bốn đỉnh hình vuông cạnh a](/public/kvant/1971-11/figures/scan-0044.jpg)
 
-![Hình 7: Hệ bốn vật khối lượng M và m nối bằng sợi dây trên mặt bàn nhẵn chịu lực F](public/kvant/1971-11/figures/scan-0044.jpg)
+![Hình 7: Hệ bốn vật khối lượng M và m nối bằng sợi dây trên mặt bàn nhẵn chịu lực F](/public/kvant/1971-11/figures/scan-0044.jpg)
 
-![Hình 8: Mạch điện gồm hộp đen, ampe kế, điện trở r và nguồn điện áp V](public/kvant/1971-11/figures/scan-0044.jpg)
+![Hình 8: Mạch điện gồm hộp đen, ampe kế, điện trở r và nguồn điện áp V](/public/kvant/1971-11/figures/scan-0044.jpg)
 
 Ta chứng minh rằng lực ma sát giữa vật 3 và vật 4 luôn là ma sát nghỉ. Giả sử ngược lại: vật 3 trượt trên vật 4. Khi đó lực ma sát giữa chúng là $$F_{\text{ms}} = kmg$$, còn lực căng dây $$T > kmg$$, do đó gia tốc của vật 2 hướng sang trái, điều này không thể xảy ra. Vì vậy gia tốc của các vật 2, 3 và 4 bằng nhau. Ký hiệu nó là $$a_2$$, và gia tốc của vật 1 là $$a_1$$. Bây giờ xét hai trường hợp.
 
@@ -1470,11 +1470,11 @@ Trong bài toán này cần chỉ ra rằng, tuy khi leo lên cao vận động 
 
 35 học sinh lớp 8 tham gia Olympic không giải được bài nào, 32 em chỉ giải được một bài, 26 em giải được hai bài, 18 em giải được ba bài. Năm em giải được cả bốn bài, tuy vẫn còn một vài chỗ chưa chính xác và sai sót nhỏ.
 
-![Hình 9: Mặt cắt cong của đường đua xe đạp lòng chảo](public/kvant/1971-11/figures/scan-0045.jpg)
+![Hình 9: Mặt cắt cong của đường đua xe đạp lòng chảo](/public/kvant/1971-11/figures/scan-0045.jpg)
 
-![Hình 10: Hai bán cầu bán kính R bị kéo bởi lực F với lực kế ở giữa](public/kvant/1971-11/figures/scan-0045.jpg)
+![Hình 10: Hai bán cầu bán kính R bị kéo bởi lực F với lực kế ở giữa](/public/kvant/1971-11/figures/scan-0045.jpg)
 
-![Hình 11: Ánh sáng từ nguồn S đi theo hai đường qua hai khối thủy tinh A và B tới màn chắn](public/kvant/1971-11/figures/scan-0045.jpg)
+![Hình 11: Ánh sáng từ nguồn S đi theo hai đường qua hai khối thủy tinh A và B tới màn chắn](/public/kvant/1971-11/figures/scan-0045.jpg)
 
 ##### Lớp 9 (171 thí sinh)
 
@@ -1494,11 +1494,11 @@ Không nên giải bài toán này «một cách máy móc» bằng cách lập 
 
 30 học sinh lớp 9 tham gia Olympic không giải được bài nào, 45 em giải được một bài, 51 em giải được hai bài, 29 em giải được ba bài, 13 em giải được bốn bài. Chỉ có hai em giải được tất cả các bài toán.
 
-![Hình 12: Ba vật khối lượng m1, m2, m3 trên đường thẳng nằm ngang không ma sát](public/kvant/1971-11/figures/scan-0046.jpg)
+![Hình 12: Ba vật khối lượng m1, m2, m3 trên đường thẳng nằm ngang không ma sát](/public/kvant/1971-11/figures/scan-0046.jpg)
 
-![Hình 13: Quả cầu bán kính R trượt xuống cầu thang có bậc a](public/kvant/1971-11/figures/scan-0046.jpg)
+![Hình 13: Quả cầu bán kính R trượt xuống cầu thang có bậc a](/public/kvant/1971-11/figures/scan-0046.jpg)
 
-![Hình 14: Xi lanh có pít-tông nén nước chứa hốc rỗng thể tích V](public/kvant/1971-11/figures/scan-0046.jpg)
+![Hình 14: Xi lanh có pít-tông nén nước chứa hốc rỗng thể tích V](/public/kvant/1971-11/figures/scan-0046.jpg)
 
 ##### Lớp 10 (249 thí sinh)
 
@@ -1520,11 +1520,11 @@ Xem ghi chú của bài toán 1 lớp 9.
 
 74 học sinh lớp 10 tham gia Olympic không giải được bài nào, 69 em chỉ làm được một bài, 52 em làm được hai bài, 25 em làm được ba bài, 13 em làm được bốn bài. Chỉ có duy nhất một thí sinh giải được tất cả các bài toán.
 
-![Hình 15: Một phần mạch điện gồm ba điện trở mắc hình sao](public/kvant/1971-11/figures/scan-0047.jpg)
+![Hình 15: Một phần mạch điện gồm ba điện trở mắc hình sao](/public/kvant/1971-11/figures/scan-0047.jpg)
 
-![Hình 16: Con lắc đôi AB và BC với điểm treo A dao động ngang](public/kvant/1971-11/figures/scan-0047.jpg)
+![Hình 16: Con lắc đôi AB và BC với điểm treo A dao động ngang](/public/kvant/1971-11/figures/scan-0047.jpg)
 
-![Hình 17: Ánh sáng từ nguồn S đi qua khối thủy tinh lập phương cạnh l đến màn](public/kvant/1971-11/figures/scan-0047.jpg)
+![Hình 17: Ánh sáng từ nguồn S đi qua khối thủy tinh lập phương cạnh l đến màn](/public/kvant/1971-11/figures/scan-0047.jpg)
 
 #### Các bài toán vòng thực nghiệm
 
@@ -1586,7 +1586,7 @@ Lưu ý rằng đường thẳng $$AD$$ trên hình 3 cũng có thể được x
 
 Thủ thuật này rất hữu ích khi vẽ trên cùng một hình đồ thị của các chuyển động ngược chiều hoặc các công việc «ngược chiều» (khi hai người cùng làm một công việc, hoặc một bể nước được hai vòi cùng bơm đầy).
 
-![Hình 18: Đồ thị quá trình đều là đường thẳng y = kx + b](public/kvant/1971-11/figures/scan-0048.jpg)
+![Hình 18: Đồ thị quá trình đều là đường thẳng y = kx + b](/public/kvant/1971-11/figures/scan-0048.jpg)
 
 *(\*) Nói chung, một đường thẳng có thể được cho bởi hệ thức $$x = c$$ ($$y$$ tùy ý), nhưng những phương trình như vậy thường không xuất hiện trong bài toán vì trong trường hợp đó $$y$$ không phụ thuộc vào $$x$$.*
 
@@ -1604,11 +1604,11 @@ Trên hình 4 trình bày mô hình hình học của bài toán sau đây (nộ
 
 Tất nhiên, bài toán này có thể giải bằng cách thông thường: đặt ẩn số rồi lập hệ hai phương trình và giải nó (\*). Nhưng việc sử dụng đồ thị giúp việc chọn ẩn hợp lý và tìm mối liên hệ giữa các đại lượng đã biết và cần tìm trở nên dễ dàng hơn nhiều. Khi đó lời giải ngắn gọn và trực quan hơn, vì ta hoàn toàn có quyền sử dụng các tính chất hình học, chẳng hạn như sự đồng dạng của các tam giác.
 
-![Hình 19: Đồ thị tiền cước đi taxi theo số kilômét](public/kvant/1971-11/figures/scan-0049.jpg)
+![Hình 19: Đồ thị tiền cước đi taxi theo số kilômét](/public/kvant/1971-11/figures/scan-0049.jpg)
 
-![Hình 20: Đồ thị độ dài phần còn lại của cây nến cháy đều theo thời gian](public/kvant/1971-11/figures/scan-0049.jpg)
+![Hình 20: Đồ thị độ dài phần còn lại của cây nến cháy đều theo thời gian](/public/kvant/1971-11/figures/scan-0049.jpg)
 
-![Hình 21: Đồ thị công việc của các cần trục bốc xếp hàng lên tàu](public/kvant/1971-11/figures/scan-0049.jpg)
+![Hình 21: Đồ thị công việc của các cần trục bốc xếp hàng lên tàu](/public/kvant/1971-11/figures/scan-0049.jpg)
 
 *Lời giải.* Hai cần trục công suất nhỏ hoàn thành toàn bộ công việc ($$OA$$) trong $$OF$$ giờ; ta sẽ tìm độ dài đoạn thẳng này. Để làm điều đó, xét hai cặp tam giác đồng dạng:
 
@@ -1630,7 +1630,7 @@ $$\frac{32}{80}, \qquad \frac{24}{80}, \qquad \frac{25}{80}.$$
 
 Giả sử ta đã lấy $$x\text{ kg}$$ hợp kim số 2 và $$8 - x\text{ kg}$$ hợp kim số 1. Rõ ràng khối lượng vàng trong hợp kim số 2 tỉ lệ thuận với khối lượng $$x$$ của hợp kim này, còn khối lượng vàng trong hợp kim số 1 tỉ lệ thuận với khối lượng $$8 - x$$ của nó, tức là phụ thuộc tuyến tính vào $$x$$. Do đó khối lượng vàng trong hợp kim số 3 được tạo thành từ hợp kim số 1 và số 2 cũng phụ thuộc tuyến tính vào $$x$$. Hãy dựng đồ thị của sự phụ thuộc này trong hệ tọa độ với trục $$Ox$$ là «khối lượng hợp kim số 2 trong $$8\text{ kg}$$ hợp kim số 3» và trục $$Oy$$ là «$$\frac{1}{80}$$ khối lượng vàng trong $$8\text{ kg}$$ hợp kim số 3»; ta sẽ được một đường thẳng (hình 5).
 
-![Hình 22: Đồ thị khối lượng vàng trong 8 kg hợp kim số 3](public/kvant/1971-11/figures/scan-0050.jpg)
+![Hình 22: Đồ thị khối lượng vàng trong 8 kg hợp kim số 3](/public/kvant/1971-11/figures/scan-0050.jpg)
 
 Ta có thể dựng đường thẳng này qua hai điểm của nó: $$(8, 24)$$ và $$(0, 32)$$. Chúng xuất hiện từ các giá trị biên của $$x$$: nếu hợp kim cần tìm gồm $$x_1 = 8\text{ kg}$$ hợp kim số 2 (và $$0\text{ kg}$$ hợp kim số 1), thì rõ ràng $$y_1 = 24$$; còn nếu hợp kim số 3 chỉ gồm $$8\text{ kg}$$ hợp kim số 1 (tức là $$x = 0$$), thì $$y_0 = 32$$. Bây giờ ta cần tìm hoành độ $$x$$ của điểm $$M$$ (trên đường màu đỏ) có tung độ $$y = 25$$; từ sự đồng dạng của các tam giác ta có:
 
@@ -1658,7 +1658,7 @@ $$9 : \frac{20}{3} = \frac{t_2 - \frac{24}{5}}{t_2 - \frac{20}{3}}, \qquad t_1 :
 
 Giải chúng, ta tìm được $$t_1 = 15\text{ giờ}$$, $$t_2 = 12\text{ giờ}$$.
 
-![Hình 23: Đồ thị công việc của hai người đóng sách (mang tính quy ước)](public/kvant/1971-11/figures/scan-0051.jpg)
+![Hình 23: Đồ thị công việc của hai người đóng sách (mang tính quy ước)](/public/kvant/1971-11/figures/scan-0051.jpg)
 
 **Bài toán 4** (ĐHQG Moskva, khoa Cơ – Toán, 1970). *Ba tay đua $$A, B, C$$ xuất phát đồng thời, chuyển động với vận tốc không đổi theo cùng một chiều trên một đường đua khép kín. Tại thời điểm xuất phát, tay đua $$B$$ ở phía trước tay đua $$A$$ một quãng bằng $$1/3$$ chu vi đường đua, còn tay đua $$C$$ ở phía trước tay đua $$B$$ một quãng cũng bằng như vậy. Tay đua $$A$$ đuổi kịp $$B$$ lần đầu đúng lúc $$B$$ hoàn thành vòng đua đầu tiên của mình, và 10 phút sau đó $$A$$ đuổi kịp $$C$$ lần đầu. Tay đua $$B$$ đi hết một vòng nhanh hơn $$C$$ là 2,5 phút. Hỏi tay đua $$A$$ đi hết một vòng trong bao lâu?*
 
@@ -1686,7 +1686,7 @@ $$\frac{4}{3x}(x + 10) - \frac{1}{x + 2,5}(x + 10) = \frac{2}{3}.$$
 
 Giải phương trình này, ta tìm được $$x = 20$$ (phút). Trong thời gian đó tay đua $$A$$ đi được $$4/3$$ vòng, do đó để đi hết một vòng người đó cần 15 (phút).
 
-![Hình 24: Đồ thị chuyển động của ba tay đua xuất phát đồng thời trên đường đua khép kín](public/kvant/1971-11/figures/scan-0052.jpg)
+![Hình 24: Đồ thị chuyển động của ba tay đua xuất phát đồng thời trên đường đua khép kín](/public/kvant/1971-11/figures/scan-0052.jpg)
 
 Để kết thúc, ta xét một bài toán tương tự trong đó các chuyển động vòng tròn còn rắc rối hơn:
 
@@ -1698,7 +1698,7 @@ Khi dựng đồ thị $$OA$$ chuyển động của tay đua $$A$$, ta chọn m
 
 Tương tự, từ giao điểm $$B_1$$ của hai đường thẳng $$1B$$ và IV ta tìm điểm $$C$$ trên đường III, xác định hoành độ của nó là $$2(3x - 1) + 1$$ và dựng đồ thị chuyển động của tay đua $$C$$ là đường thẳng $$2C$$.
 
-![Hình 25: Đồ thị chuyển động của ba tay đua xuất phát cách nhau 1 phút từ cùng một điểm](public/kvant/1971-11/figures/scan-0053.jpg)
+![Hình 25: Đồ thị chuyển động của ba tay đua xuất phát cách nhau 1 phút từ cùng một điểm](/public/kvant/1971-11/figures/scan-0053.jpg)
 
 Có thể lấy chu vi đường đua bằng đơn vị và tìm vận tốc các tay đua (tang của góc nghiêng đồ thị, xác định từ các tam giác vuông tương ứng):
 
@@ -1754,9 +1754,9 @@ Tưởng chừng như (vì phương chiếu lực và điểm tính mômen đề
 
 Dùng cụ thể những điều kiện cân bằng nào cho thuận tiện còn tùy thuộc vào từng bài toán cụ thể.
 
-![Hình 26: Hai lực bằng nhau ngược chiều không cùng giá làm vật quay](public/kvant/1971-11/figures/scan-0054.jpg)
+![Hình 26: Hai lực bằng nhau ngược chiều không cùng giá làm vật quay](/public/kvant/1971-11/figures/scan-0054.jpg)
 
-![Hình 27: Mômen của lực F đối với điểm O và điểm O1](public/kvant/1971-11/figures/scan-0054.jpg)
+![Hình 27: Mômen của lực F đối với điểm O và điểm O1](/public/kvant/1971-11/figures/scan-0054.jpg)
 
 **Bài toán 1.** *Một chiếc ống khối lượng $$m$$ nằm trên mặt đất. Cần đặt một lực thẳng đứng tối thiểu bằng bao nhiêu để nhấc một đầu của nó lên (hình 3)?*
 
@@ -1766,7 +1766,7 @@ $$mg \frac{l}{2} - Fl = 0 \quad (l\text{ là chiều dài ống}),$$
 
 từ đó $$F = \frac{mg}{2}$$. Việc chọn đúng điểm tựa đã cho phép loại ngay ra khỏi quá trình tính toán lực $$N$$ chưa biết mà ta không quan tâm trong trường hợp này.
 
-![Hình 28: Ống khối lượng m nằm trên mặt đất chịu lực nâng thẳng đứng F ở một đầu](public/kvant/1971-11/figures/scan-0055.jpg)
+![Hình 28: Ống khối lượng m nằm trên mặt đất chịu lực nâng thẳng đứng F ở một đầu](/public/kvant/1971-11/figures/scan-0055.jpg)
 
 **Bài toán 2.** *Vào điểm $$A$$ trên một bức tường thẳng đứng nhẵn, người ta treo một quả cầu khối lượng $$m$$ bằng sợi dây dài $$l$$ (hình 4). Lực căng dây $$T$$ và áp lực của quả cầu lên tường $$N$$ bằng bao nhiêu, nếu bán kính quả cầu là $$R$$?*
 
@@ -1780,7 +1780,7 @@ Từ hình vẽ ta tìm được $$\sin \alpha = \frac{R}{l + R}$$, còn $$\cos 
 
 Trong một số trường hợp, chỉ sử dụng các phương trình mômen lại rất thuận tiện.
 
-![Hình 29: Quả cầu khối lượng m bán kính R treo vào tường thẳng đứng nhẵn bằng dây dài l](public/kvant/1971-11/figures/scan-0055.jpg)
+![Hình 29: Quả cầu khối lượng m bán kính R treo vào tường thẳng đứng nhẵn bằng dây dài l](/public/kvant/1971-11/figures/scan-0055.jpg)
 
 **Bài toán 3.** *Một quả cầu khối lượng $$m$$ tựa lên hai mặt phẳng nhẵn tạo thành một góc nhị diện. Mặt phẳng dưới nghiêng với phương ngang góc $$\alpha$$, mặt phẳng trên nghiêng với mặt phẳng dưới góc $$\beta$$ (hình 5). Xác định các lực mà quả cầu nén lên hai mặt phẳng đó.*
 
@@ -1800,7 +1800,7 @@ Trong nhiều trường hợp, sự cân bằng chỉ có thể xảy ra nhờ c
 
 Ta xét một ví dụ điển hình về bài toán có ma sát.
 
-![Hình 30: Quả cầu khối lượng m tựa lên hai mặt phẳng nhẵn tạo góc nhị diện](public/kvant/1971-11/figures/scan-0056.jpg)
+![Hình 30: Quả cầu khối lượng m tựa lên hai mặt phẳng nhẵn tạo góc nhị diện](/public/kvant/1971-11/figures/scan-0056.jpg)
 
 **Bài toán 4.** *Một chiếc thang khối lượng $$m$$ tựa vào bức tường thẳng đứng hoàn toàn nhẵn và nghiêng một góc $$\alpha$$ so với phương ngang. Các lực tác dụng lên thang từ phía tường và sàn có hướng như thế nào và độ lớn bằng bao nhiêu?*
 
@@ -1830,7 +1830,7 @@ Khi $$k = \frac{\operatorname{ctg} \alpha}{2}$$, lực ma sát $$\frac{mg}{2} \o
 
 Lưu ý rằng giá trị $$k$$ cần thiết để cân bằng phụ thuộc vào góc: khi $$\alpha$$ gần bằng không (thang gần như nằm ngang), cần hệ số ma sát lớn, còn khi $$\alpha$$ tiến tới $$\frac{\pi}{2}$$ thì nó tiến về không.
 
-![Hình 31: Thang khối lượng m tựa vào tường thẳng đứng nhẵn và sàn có ma sát](public/kvant/1971-11/figures/scan-0056.jpg)
+![Hình 31: Thang khối lượng m tựa vào tường thẳng đứng nhẵn và sàn có ma sát](/public/kvant/1971-11/figures/scan-0056.jpg)
 
 **Bài toán 5.** *Với lực nằm ngang nhỏ nhất bằng bao nhiêu thì có thể lật đổ qua cạnh một hình lập phương đang nằm trên mặt phẳng ngang?*
 
@@ -1844,7 +1844,7 @@ $$\frac{mg}{2} \le F_{\text{ms}\max} = kmg, \quad \text{hay} \quad k \ge \frac{1
 
 Thú vị là có thể lật đổ hình lập phương ngay cả khi hệ số ma sát nhỏ hơn, bằng một lực nhỏ hơn $$\frac{mg}{2}$$. Bạn hãy nghĩ xem khi đó cần hướng lực như thế nào.
 
-![Hình 32: Hình lập phương nằm trên mặt phẳng ngang chịu lực đẩy ngang F ở cạnh trên](public/kvant/1971-11/figures/scan-0057.jpg)
+![Hình 32: Hình lập phương nằm trên mặt phẳng ngang chịu lực đẩy ngang F ở cạnh trên](/public/kvant/1971-11/figures/scan-0057.jpg)
 
 ### Bài tập
 
@@ -1889,11 +1889,11 @@ Chúc tất cả các thí sinh dự thi Olympic đạt được những thành 
 
 **2.** Một tứ giác được nội tiếp trong một đường tròn, sau đó vào mỗi viên phân trong bốn viên phân tạo thành người ta nội tiếp một đường tròn tiếp xúc với cạnh tương ứng của tứ giác tại trung điểm của nó (hình 1). Đối với tứ giác nào thì tổng chu vi của bốn đường tròn thu được là nhỏ nhất? (10)
 
-![Hình 33: Tứ giác nội tiếp đường tròn và bốn đường tròn nội tiếp trong bốn viên phân](public/kvant/1971-11/figures/scan-0059.jpg)
+![Hình 33: Tứ giác nội tiếp đường tròn và bốn đường tròn nội tiếp trong bốn viên phân](/public/kvant/1971-11/figures/scan-0059.jpg)
 
 **3.** Dễ dàng chứng minh rằng các hình vuông $$10 \times 10$$, $$20 \times 20$$, $$30 \times 30$$, v.v. có thể được lát phủ bởi các hình có dạng
 
-![Hình 34: Hình gồm năm ô vuông dạng pentomino dùng để lát hình vuông](public/kvant/1971-11/figures/scan-0059.jpg)
+![Hình 34: Hình gồm năm ô vuông dạng pentomino dùng để lát hình vuông](/public/kvant/1971-11/figures/scan-0059.jpg)
 
 gồm năm ô vuông, còn hình vuông $$5 \times 5$$ thì không (cạnh mỗi ô vuông lấy làm đơn vị).
 
@@ -1929,27 +1929,27 @@ Liệu có thể lát phủ bằng các hình như vậy những hình vuông $$
 
 **6.** Tại sao các nan hoa bánh xe đạp không được bố trí theo bán kính mà lại hơi xiên chéo? (hình 2) (9)
 
-![Hình 35: Các nan hoa bánh xe đạp được bố trí hơi xiên chéo](public/kvant/1971-11/figures/scan-0060.jpg)
+![Hình 35: Các nan hoa bánh xe đạp được bố trí hơi xiên chéo](/public/kvant/1971-11/figures/scan-0060.jpg)
 
 **7.** Hãy chỉ ra chiều của các lực ma sát tác dụng lên bánh trước và bánh sau của ô tô, nếu chỉ có hai bánh sau là bánh chủ động. (8)
 
 **8.** Ở đáy một bình kín hoàn toàn chứa đầy nước đến tận nắp có hai bọt khí giống nhau (hình 3). Áp suất ở đáy bình là $$p$$. Một trong hai bọt khí nổi lên. Áp suất ở đáy bình sẽ thay đổi như thế nào? (9–10)
 
-![Hình 36: Hai bọt khí giống nhau ở đáy bình kín chứa đầy nước](public/kvant/1971-11/figures/scan-0060.jpg)
+![Hình 36: Hai bọt khí giống nhau ở đáy bình kín chứa đầy nước](/public/kvant/1971-11/figures/scan-0060.jpg)
 
 **9.** Tại sao vận động viên trượt băng khi hãm phanh lại chụm hai mũi giày trượt vào nhau chứ không phải hai gót? (9–10)
 
 **10.** Trên một chiếc xe lăn khối lượng $$M$$ người ta gắn một chiếc hộp có khối lượng nhỏ không đáng kể. Vào mặt trên của hộp treo một con lắc (hình 4). Chiều dài con lắc là $$l$$, khối lượng vật nặng là $$m$$. Bỏ qua ma sát giữa xe lăn và mặt phẳng ngang, hãy tìm chu kỳ dao động nhỏ của con lắc. (9–10)
 
-![Hình 37: Con lắc treo trong hộp nhẹ đặt trên xe lăn khối lượng M](public/kvant/1971-11/figures/scan-0060.jpg)
+![Hình 37: Con lắc treo trong hộp nhẹ đặt trên xe lăn khối lượng M](/public/kvant/1971-11/figures/scan-0060.jpg)
 
 **11.** Hai mặt cầu đồng tâm có bán kính $$R_1$$ và $$R_2$$ được nối đất (hình 5). Giữa hai mặt cầu, ở khoảng cách $$r$$ tính từ tâm chung của chúng, đặt một điện tích $$q$$. Tìm điện tích toàn phần trên mỗi mặt cầu. (10)
 
-![Hình 38: Hai mặt cầu đồng tâm nối đất bán kính R1, R2 và điện tích q ở giữa](public/kvant/1971-11/figures/scan-0061.jpg)
+![Hình 38: Hai mặt cầu đồng tâm nối đất bán kính R1, R2 và điện tích q ở giữa](/public/kvant/1971-11/figures/scan-0061.jpg)
 
 **12.** Trên anốt của một đèn điện tử ba cực (triốt) có các điện cực phẳng, người ta duy trì điện áp $$u$$ (hình 6). Catốt của đèn được nối đất, còn lưới bị cách điện. Diện tích các bản là $$S$$, khoảng cách giữa anốt và catốt là $$L$$, giữa catốt và lưới là $$l$$. Với điện tích nào trên lưới thì dòng điện qua đèn sẽ ngừng? (10)
 
-![Hình 39: Đèn điện tử ba cực phẳng với anốt, lưới và catốt nối đất](public/kvant/1971-11/figures/scan-0061.jpg)
+![Hình 39: Đèn điện tử ba cực phẳng với anốt, lưới và catốt nối đất](/public/kvant/1971-11/figures/scan-0061.jpg)
 
 ### HÓA HỌC
 
@@ -1995,7 +1995,7 @@ Năm 1970, Nhà xuất bản «Atomizdat» đã phát hành cuốn sách thú v�
 
 Trong cuốn sách này trình bày một “mặt cắt” của Thế giới theo khối lượng. Khối lượng là một trong những đặc trưng cơ bản của vật chất, vì vậy đương nhiên câu chuyện về nó ở mức độ này hay mức độ khác sẽ chạm đến hàng loạt vấn đề khoa học và kỹ thuật quan trọng.»
 
-![Hình 40: Ảnh bìa cuốn sách Cân các thế giới, nguyên tử và hạt cơ bản của F. S. Zavelsky](public/kvant/1971-11/figures/scan-0063.jpg)
+![Hình 40: Ảnh bìa cuốn sách Cân các thế giới, nguyên tử và hạt cơ bản của F. S. Zavelsky](/public/kvant/1971-11/figures/scan-0063.jpg)
 
 Thật vậy, mọi vật thể, bắt đầu từ những hạt cơ bản nhỏ bé nhất cho đến toàn bộ Vũ trụ, đều có khối lượng — đó là đặc trưng phổ quát của vật chất. Tác giả bắt đầu câu chuyện bằng việc mô tả cấu tạo của những chiếc cân và đơn vị đo cổ xưa nhất, rồi kết thúc bằng những vấn đề mà các nhà vật lý ngày nay đang suy tư.
 
@@ -2093,7 +2093,7 @@ Những người chiến thắng kỳ Olympic được tặng các phần thư�
 
 Theo quyết định của Ban tổ chức Trung ương, bắt đầu từ Kỳ Olympic toàn Nga lần thứ IV (năm 1963), người ta phát hành các huy hiệu đặc biệt để trao tặng cho tất cả các thí sinh tham dự Olympic.
 
-![Hình 41: Bộ huy hiệu các kỳ Olympic toàn Nga và toàn Liên bang từ năm 1963 đến 1970](public/kvant/1971-11/figures/scan-0064_a.jpg)
+![Hình 41: Bộ huy hiệu các kỳ Olympic toàn Nga và toàn Liên bang từ năm 1963 đến 1970](/public/kvant/1971-11/figures/scan-0064_a.jpg)
 
 *Chú thích các huy hiệu (từ trên xuống dưới):*
 
@@ -2107,7 +2107,7 @@ Theo quyết định của Ban tổ chức Trung ương, bắt đầu từ Kỳ 
 
 *Ban biên tập · Giải trí · Bìa 4*
 
-![Hình 42: Lưới ô chữ của mục Đố ô chữ Kvant 1971 số 11](public/kvant/1971-11/figures/scan-0064_b.jpg)
+![Hình 42: Lưới ô chữ của mục Đố ô chữ Kvant 1971 số 11](/public/kvant/1971-11/figures/scan-0064_b.jpg)
 
 **Giá 30 kopeck · Chỉ số 70465 · Kvant 11**
 

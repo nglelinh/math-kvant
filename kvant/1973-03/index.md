@@ -117,9 +117,9 @@ từ (1) ta nhận được $$z = kt + b$$.
 
 Ta thấy rằng sự phụ thuộc của $$z$$ vào $$t$$ là tuyến tính. Đồ thị của nó là một đường thẳng. Sau khi vẽ đồ thị này theo cách thông thường, ta có thể đặt trên trục $$z$$ (hoặc trên một đường thẳng song song với nó) các vạch chia tương ứng với các giá trị $$y = 10^z$$. Khi đó, theo đồ thị đường thẳng của chúng ta, với bất kỳ giá trị $$t$$ cho trước nào ta đều có thể đọc trực tiếp giá trị $$y$$. Trên hình 1, cách biểu diễn đồ thị như vậy được áp dụng cho các hàm $$y = 100^t$$ và $$y = e^t$$ ($$e = 2{,}718\dots$$). Đồ thị của chúng trong hệ tọa độ Descartes được vẽ trên hình 2.
 
-![Hình 1: Đồ thị các hàm y = 100^t và y = e^t trên lưới bán logarit](public/kvant/1973-03/figures/scan-0003.jpg)
+![Hình 1: Đồ thị các hàm y = 100^t và y = e^t trên lưới bán logarit](/public/kvant/1973-03/figures/scan-0003.jpg)
 
-![Hình 2: Đồ thị các hàm y = 100^t và y = e^t trong hệ tọa độ Descartes](public/kvant/1973-03/figures/scan-0003.jpg)
+![Hình 2: Đồ thị các hàm y = 100^t và y = e^t trong hệ tọa độ Descartes](/public/kvant/1973-03/figures/scan-0003.jpg)
 
 Trong các cửa hàng có bán giấy bán logarit. Trên loại giấy này, các đường thẳng đứng được kẻ cách nhau $$1\text{ mm}$$, giống như trên giấy kẻ ly thông thường, còn các đường nằm ngang được kẻ sao cho khoảng cách từ mép dưới đến chúng bằng $$100\lg y$$, trong đó $$y$$ nhận các giá trị
 
@@ -130,7 +130,7 @@ Trong các cửa hàng có bán giấy bán logarit. Trên loại giấy này, c
 
 v.v. (hãy tự tìm hiểu theo hình 3 xem thang chia này được cấu tạo như thế nào!). Ở phần dưới của hình 3 chỉ ra cách dựng trên giấy bán logarit đồ thị các hàm có dạng (1) qua hai điểm $$(t = 0, y = y_0)$$ và $$(t = 1, y = y_0 a)$$.
 
-![Hình 3: Cách dựng đồ thị hàm số mũ trên giấy bán logarit và so sánh trong hệ tọa độ Descartes](public/kvant/1973-03/figures/scan-0004.jpg)
+![Hình 3: Cách dựng đồ thị hàm số mũ trên giấy bán logarit và so sánh trong hệ tọa độ Descartes](/public/kvant/1973-03/figures/scan-0004.jpg)
 
 Trên giấy bán logarit, số gia $$\Delta t = 1$$ tương ứng với $$10\text{ cm}$$. Ta cũng chọn cùng một tỷ lệ xích đó trên hình 3 theo trục $$y$$. Vì vậy, hệ số góc của các đồ thị của chúng ta bằng $$k = \lg a$$. Đó không gì khác chính là tốc độ biến thiên tương đối của $$y$$ khi $$t$$ biến thiên:
 
@@ -144,7 +144,7 @@ Người ta vẽ đồ thị trên giấy bán logarit khi cần làm rõ liệu
 |---|---|---|---|---|---|---|---|---|
 | Sản lượng (%) | 77 | 100 | 92 | 173 | 320 | 524 | 791 | 1190 |
 
-![Hình 4: Đồ thị bán logarit khối lượng sản lượng công nghiệp Liên Xô tính theo % so với năm 1940](public/kvant/1973-03/figures/scan-0005.jpg)
+![Hình 4: Đồ thị bán logarit khối lượng sản lượng công nghiệp Liên Xô tính theo % so với năm 1940](/public/kvant/1973-03/figures/scan-0005.jpg)
 
 Đồ thị bán logarit được cho trên hình 4 (để so sánh, các em có thể tự vẽ đồ thị theo tỷ lệ xích tự nhiên theo trục tung). Từ đồ thị thấy rõ rằng, ngoại trừ giai đoạn năm năm thời chiến 1940–1945, sự tăng trưởng sản lượng công nghiệp gần đúng tuân theo quy luật mũ. Các em hãy tự tìm xem độ dốc trung bình của đồ thị tương ứng với tốc độ tăng trưởng bao nhiêu phần trăm mỗi năm. Trên đồ thị thấy rằng tốc độ tăng trưởng trong các năm 1945–1955 có phần cao hơn so với các năm 1960–1970. Điều thú vị là nếu loại bỏ khỏi việc xem xét các điểm tương ứng với các năm 1945 và 1950, ta sẽ thu được một đường gần như thẳng: trong các năm 1945–1955, nền công nghiệp của chúng ta đã bù đắp lại những gì bị mất trong thời chiến. Hãy xác định mức tăng trưởng trung bình hàng năm của sản lượng trong giai đoạn 1937–1970 (tính bằng phần trăm mỗi năm).
 
@@ -158,9 +158,9 @@ cũng được biểu diễn bằng một đồ thị đường thẳng, nếu t
 
 $$\frac{u}{u_\tau} = 5{,}5 + 5{,}75 \lg y/\delta. \qquad (2)$$
 
-![Hình 5: Đồ thị sự phụ thuộc của vận tốc chảy rối vào khoảng cách tới thành phẳng với ba thang tỷ lệ khác nhau](public/kvant/1973-03/figures/scan-0006.jpg)
+![Hình 5: Đồ thị sự phụ thuộc của vận tốc chảy rối vào khoảng cách tới thành phẳng với ba thang tỷ lệ khác nhau](/public/kvant/1973-03/figures/scan-0006.jpg)
 
-![Hình 6: Cùng dữ liệu hình 5 được biểu diễn trên thang bán logarit](public/kvant/1973-03/figures/scan-0006.jpg)
+![Hình 6: Cùng dữ liệu hình 5 được biểu diễn trên thang bán logarit](/public/kvant/1973-03/figures/scan-0006.jpg)
 
 Ta thấy rằng quy luật này được tuân thủ rất chính xác bắt đầu từ $$y/\delta = 100$$. Với các giá trị $$y/\delta$$ nhỏ hơn, có thể nhận thấy các độ lệch có hệ thống, còn khi $$y/\delta < 15$$ thì các độ lệch này trở nên lớn đến mức ở đây phải coi hệ thức (2) là hoàn toàn không dùng được.
 
@@ -180,7 +180,7 @@ $$z = \alpha s + b, \qquad (4)$$
 
 trong đó $$b = \lg c$$. Để biểu diễn các sự phụ thuộc dạng (3) bằng đồ thị đường thẳng, người ta dùng lưới logarit. Giấy logarit cũng được bán trong các cửa hàng. Trên hình 7 cho các ví dụ đồ thị trên giấy logarit. Dễ hiểu rằng hệ số góc của các đồ thị ở đây bằng $$\alpha$$.
 
-![Hình 7: Các đồ thị hàm lũy thừa dạng đường thẳng trên giấy logarit](public/kvant/1973-03/figures/scan-0008.jpg)
+![Hình 7: Các đồ thị hàm lũy thừa dạng đường thẳng trên giấy logarit](/public/kvant/1973-03/figures/scan-0008.jpg)
 
 Người ta vẽ đồ thị trên lưới logarit khi có cơ sở để nghĩ rằng một sự phụ thuộc thực nghiệm nào đó gần đúng tuân theo quy luật dạng (3). Trên hình 8, người ta chấm lên lưới logarit các dữ liệu thực nghiệm về sự phân bố năng lượng của các dao động trong dòng chảy rối. Ở đây $$E(k)$$ là mật độ phổ năng lượng của các dao động ứng với tần số $$k$$; $$E_0$$ và $$k_0$$ là các đơn vị quy ước cho $$E$$ và $$k$$. Ta thấy rằng khi
 
@@ -194,7 +194,7 @@ mà từ các suy luận lý thuyết đã được A. M. Obukhov đề xuất.
 
 Ở đây các tỷ lệ xích cho $$\lg k$$ và $$\lg E$$ là khác nhau. Vì vậy hệ số góc của đồ thị ứng với một giá trị $$\alpha$$ cho trước không bằng $$\alpha$$. Trên hình có chỉ ra cách dựng bằng đồ thị một đường thẳng có độ dốc ứng với $$\alpha = 5/3$$.
 
-![Hình 8: Phân bố năng lượng dao động trong dòng chảy rối trên lưới logarit](public/kvant/1973-03/figures/scan-0008.jpg)
+![Hình 8: Phân bố năng lượng dao động trong dòng chảy rối trên lưới logarit](/public/kvant/1973-03/figures/scan-0008.jpg)
 
 ### Bài toán
 
@@ -239,7 +239,7 @@ Trong trường hợp đơn giản nhất mà ta quan sát trên mặt nước, 
 
 Khoảng cách giữa hai đỉnh sóng liên tiếp (hoặc hai hõm sóng, hoặc hai điểm bất kỳ ở cùng trạng thái) gọi là *bước sóng* và ký hiệu là $$\lambda$$ (hình 9). Bước sóng là một đặc trưng rất quan trọng.
 
-![Hình 9: Minh họa sóng và bước sóng lambda](public/kvant/1973-03/figures/scan-0009.jpg)
+![Hình 9: Minh họa sóng và bước sóng lambda](/public/kvant/1973-03/figures/scan-0009.jpg)
 
 Nếu tập trung chú ý vào một điểm nào đó trong không gian nơi có sóng tồn tại, ta sẽ phát hiện thấy sự biến thiên tuần hoàn của đại lượng vật lý tương ứng chỉ theo thời gian, gọi là *dao động*. Giữa dao động và sóng có mối liên hệ chặt chẽ nhất. Hóa ra, sóng — vốn là tập hợp các dao động tại tất cả các điểm của nó — không tự sinh ra. Có những điểm đặc biệt mà dao động tại đó là nguồn phát sóng. Liên quan đến điều này, thật thích hợp khi nêu thêm một định nghĩa nữa về sóng.
 
@@ -259,7 +259,7 @@ Về nhiều mặt, nguồn phát sơ cấp và thứ cấp giống nhau. Trư�
 
 Dạng chung của sự phụ thuộc đó (xem hình 10) giống nhau đối với các sóng có bước sóng khác nhau và thuộc bất kỳ bản chất vật lý nào. Hãy chú ý đến đặc điểm có vẻ nghịch lý của đồ thị: khi kích thước nguồn phát trở nên lớn hơn $$\lambda/2$$, nó bức xạ kém hơn so với khi $$d \approx \lambda/2$$.
 
-![Hình 10: Sự phụ thuộc của hiệu suất nguồn phát I vào kích thước tuyến tính d](public/kvant/1973-03/figures/scan-0010.jpg)
+![Hình 10: Sự phụ thuộc của hiệu suất nguồn phát I vào kích thước tuyến tính d](/public/kvant/1973-03/figures/scan-0010.jpg)
 
 Làm thế nào để giải thích sự phụ thuộc được chỉ ra trên hình 10?
 
@@ -275,7 +275,7 @@ Cũng chính giản đồ đó đúng cho các dao động được kích thích
 
 Giản đồ phương hướng là đường cong phân bố cường độ bức xạ theo các hướng khác nhau. Trên hình 11 lấy ví dụ giản đồ phương hướng của một nguồn phát điện từ nửa bước sóng (chấn tử): a) trong mặt phẳng kinh tuyến (tức là mặt phẳng chứa nguồn phát) và b) trong mặt phẳng xích đạo (tức là mặt phẳng vuông góc với chấn tử, và do đó vuông góc với phương dao động điện trong đó).
 
-![Hình 11: Giản đồ phương hướng của chấn tử nửa bước sóng trong mặt phẳng kinh tuyến (a) và xích đạo (b)](public/kvant/1973-03/figures/scan-0010.jpg)
+![Hình 11: Giản đồ phương hướng của chấn tử nửa bước sóng trong mặt phẳng kinh tuyến (a) và xích đạo (b)](/public/kvant/1973-03/figures/scan-0010.jpg)
 
 Từ hình vẽ thấy rằng chấn tử điện từ nửa bước sóng không bức xạ dọc theo phương dao động trong nó và ngược lại, bức xạ mạnh nhất theo phương vuông góc. Trong mặt phẳng xích đạo, bức xạ của chấn tử là đồng đều theo mọi hướng.
 
@@ -287,17 +287,17 @@ Khó có thể nghĩ ra câu trả lời nào đơn giản hơn thế này: cầ
 
 Từ đó nảy sinh đặc điểm cơ bản của đại đa số các máy định vị: hoạt động ở *chế độ xung*. Điều này có nghĩa là nguồn phát sơ cấp phát ra một cách tuần hoàn một nhóm sóng (một xung có độ dài thời gian $$\tau$$, chiều dài không gian $$c\tau$$, hình 12), rồi sau đó ngừng hoạt động trong một thời gian dài (so với độ dài xung). Chính trong khoảng thời gian «im lặng» này sẽ có các xung phản xạ từ các mục tiêu khác nhau đi tới.
 
-![Hình 12: Các xung sóng tuần hoàn có độ dài c*tau và chu kỳ lặp cT lớn hơn nhiều so với c*tau](public/kvant/1973-03/figures/scan-0011.jpg)
+![Hình 12: Các xung sóng tuần hoàn có độ dài c*tau và chu kỳ lặp cT lớn hơn nhiều so với c*tau](/public/kvant/1973-03/figures/scan-0011.jpg)
 
 Xung do ăng-ten máy định vị phát ra (*xung thăm dò*) càng ngắn thì càng có thể phát hiện riêng biệt nhiều mục tiêu hơn trong cùng một vùng không gian. Thật vậy, nếu khoảng cách tới hai mục tiêu chênh lệch nhau một lượng đủ để các đoàn sóng thứ cấp (phản xạ) từ chúng không chồng lấp lên nhau, các mục tiêu sẽ được máy định vị quan sát riêng biệt (hình 13).
 
-![Hình 13: Các đoàn sóng phản xạ từ hai mục tiêu ở các khoảng cách khác nhau](public/kvant/1973-03/figures/scan-0011.jpg)
+![Hình 13: Các đoàn sóng phản xạ từ hai mục tiêu ở các khoảng cách khác nhau](/public/kvant/1973-03/figures/scan-0011.jpg)
 
 Như vậy, độ dài xung quyết định cái gọi là *độ phân giải theo cự ly* $$\delta D \sim \tau$$.
 
 Ngoài ra, việc quan sát riêng biệt một số mục tiêu ở các hướng khác nhau được đảm bảo nhờ sử dụng các nguồn phát có giản đồ phương hướng hẹp (hình 14). Ở đây người ta nói về *độ phân giải theo góc*. Thật vậy, nếu hướng tới các mục tiêu chênh lệch nhau một góc lớn hơn bề rộng giản đồ phương hướng (góc $$\alpha$$), thì chúng, ngay cả khi ở cùng cự ly, cũng sẽ không bị thấy như một mục tiêu duy nhất. Các xung phản xạ từ chúng sẽ đi tới không đồng thời, mà chỉ sau khi ăng-ten quay đi một góc tương ứng.
 
-![Hình 14: Độ phân giải theo góc: mục tiêu 1 nằm trong búp sóng nên nhìn thấy, mục tiêu 2 không quan sát được](public/kvant/1973-03/figures/scan-0011.jpg)
+![Hình 14: Độ phân giải theo góc: mục tiêu 1 nằm trong búp sóng nên nhìn thấy, mục tiêu 2 không quan sát được](/public/kvant/1973-03/figures/scan-0011.jpg)
 
 ### Lựa chọn dải sóng cho định vị
 
@@ -315,7 +315,7 @@ Hãy xét một vài lý do.
 
 Việc xác định đầy đủ vị trí mục tiêu trong không gian đòi hỏi biết ba tọa độ trong một hệ tọa độ nào đó. Đối với máy định vị, hệ tọa độ «tự nhiên» như vậy — tức là phù hợp nhất với bản chất các hiện tượng vật lý được sử dụng — là hệ tọa độ cầu (hình 15). Trong đó vị trí một điểm được xác định bởi các tọa độ sau: bán kính vectơ $$D$$ (trong định vị vô tuyến gọi là *cự ly nghiêng*); *phương vị* $$\varphi$$ (góc trong mặt phẳng nằm ngang); *góc tà* $$\varepsilon$$ (góc trong mặt phẳng thẳng đứng).
 
-![Hình 15: Hệ tọa độ cầu với cự ly D, phương vị phi và góc tà epsilon](public/kvant/1973-03/figures/scan-0012.jpg)
+![Hình 15: Hệ tọa độ cầu với cự ly D, phương vị phi và góc tà epsilon](/public/kvant/1973-03/figures/scan-0012.jpg)
 
 Như vậy, để định vị cần biết cách đo cự ly và các tọa độ góc.
 
@@ -329,7 +329,7 @@ Công thức trên càng chính xác khi độ dời của mục tiêu trong th�
 
 Các biểu đồ thời gian trên hình 16 giải thích nguyên lý đo cự ly.
 
-![Hình 16: Biểu đồ thời gian của xung máy phát và xung phản xạ từ hai mục tiêu ở đầu vào máy thu](public/kvant/1973-03/figures/scan-0013.jpg)
+![Hình 16: Biểu đồ thời gian của xung máy phát và xung phản xạ từ hai mục tiêu ở đầu vào máy thu](/public/kvant/1973-03/figures/scan-0013.jpg)
 
 Cần phải đo những khoảng thời gian nào và với độ chính xác ra sao trong định vị vô tuyến?
 
@@ -339,7 +339,7 @@ Thông thường phải đo các cự ly cỡ hàng chục kilômét với sai s
 
 Phương pháp đơn giản nhất dựa trên nguyên lý chung này là ghi nhận bằng một thước đo góc nào đó vị trí của ăng-ten đang quay vào thời điểm mà xung phản xạ từ mục tiêu đạt cực đại (hình 17).
 
-![Hình 17: Xác định hướng mục tiêu khi cực đại giản đồ phương hướng quét qua mục tiêu](public/kvant/1973-03/figures/scan-0013.jpg)
+![Hình 17: Xác định hướng mục tiêu khi cực đại giản đồ phương hướng quét qua mục tiêu](/public/kvant/1973-03/figures/scan-0013.jpg)
 
 ### Các màn chỉ thị
 
@@ -355,11 +355,11 @@ Hướng mà đường bán kính được vạch ra được xác định bởi
 
 Khi không có vật phản xạ, chùm tia điện tử bị «tắt». Tín hiệu phản xạ từ vật thể sẽ «mở» chùm tia, và tại vị trí tương ứng trên màn hình xuất hiện một đốm sáng (hình ảnh điển hình trên màn hình được trình bày ở hình 18). Để thấy toàn bộ bức tranh cùng một lúc, trong các màn chỉ thị này người ta dùng màn phát quang đặc biệt sao cho sự phát sáng được kích thích tại bất kỳ điểm nào cũng kéo dài trong suốt thời gian «tia» ăng-ten quay hết một vòng.
 
-![Hình 18: Màn chỉ thị nhìn vòng của máy định vị với hai mục tiêu và tín hiệu phản xạ từ vật gần](public/kvant/1973-03/figures/scan-0014.jpg)
+![Hình 18: Màn chỉ thị nhìn vòng của máy định vị với hai mục tiêu và tín hiệu phản xạ từ vật gần](/public/kvant/1973-03/figures/scan-0014.jpg)
 
 2. Màn chỉ thị đơn giản nhất là loại trên màn hình của nó thực hiện việc quét theo cự ly dọc theo đường kính nằm ngang, còn độ lệch của đốm sáng theo phương thẳng đứng (biên độ xung) được xác định bởi độ lớn tín hiệu từ mục tiêu (hình 19).
 
-![Hình 19: Màn chỉ thị biên độ theo cự ly](public/kvant/1973-03/figures/scan-0014.jpg)
+![Hình 19: Màn chỉ thị biên độ theo cự ly](/public/kvant/1973-03/figures/scan-0014.jpg)
 
 Trong màn chỉ thị này người ta dùng màn không có dư ảnh, và hình ảnh thay đổi khi «tia» ăng-ten quay trong không gian, vì vậy góc của «tia» phải đọc trên thang chia của ăng-ten vào đúng thời điểm biên độ của xung tương ứng trên màn hình đạt cực đại.
 
@@ -413,13 +413,13 @@ Nếu thay đổi điều kiện như vậy, ta sẽ đến với bài toán đu
 
 Thoạt nhìn, có vẻ như con cáo không thể thoát nếu con chó chọn chiến thuật sau. Trước hết, nó chiếm lấy tâm $$O$$ của hình tròn, rồi sau đó chạy sao cho lúc nào cũng nằm trên bán kính $$OL$$ (ký hiệu $$L$$ là vị trí của cáo), đồng thời cố gắng lại gần cáo tối đa (trong khả năng vận tốc cho phép). Con cáo dường như chẳng còn cách nào khác ngoài việc chạy dọc theo đường tròn (chẳng lẽ nó lại tự lao vào gần con chó!). Chuyện gì sẽ xảy ra trong trường hợp này, có thể thấy trên hình 20.
 
-![Hình 20: Chiến thuật của chó luôn giữ vị trí trên bán kính OL khi cáo chạy theo đường tròn S](public/kvant/1973-03/figures/scan-0016.jpg)
+![Hình 20: Chiến thuật của chó luôn giữ vị trí trên bán kính OL khi cáo chạy theo đường tròn S](/public/kvant/1973-03/figures/scan-0016.jpg)
 
 Khi chó đã chiếm tâm $$O$$, cáo đang ở điểm $$L_0$$. Ký hiệu $$L_1$$ là điểm trên đường tròn sao cho góc $$L_0 O L_1 = \pi/2$$. Lấy đoạn $$OL_1$$ làm đường kính, dựng đường tròn phụ $$s$$. Ký hiệu đường tròn ban đầu (lớn gấp đôi) là $$S$$. Giả sử cáo chạy từ $$L_0$$ đến $$L_1$$ dọc theo đường tròn $$S$$, và gọi $$L$$ là một điểm tùy ý trên cung $$L_0 L_1$$, còn $$C$$ là giao điểm của bán kính $$OL$$ với đường tròn $$s$$. Khi đó các cung $$L_0 L$$ và $$OC$$ có cùng độ dài (hãy tự kiểm tra điều này!). Như vậy, chó (theo chiến thuật đã chọn) sẽ chạy từ $$O$$ đến $$L_1$$ dọc theo đường tròn $$s$$; tại điểm $$L_1$$ nó sẽ tóm được cáo.
 
 Việc đột ngột đổi chiều sang hướng ngược lại cũng chẳng giúp được gì cho cáo: nếu cáo chạy đến điểm $$L$$ (hình 21) rồi quay ngược lại về điểm $$L_2$$, thì chó (phù hợp với chiến thuật của mình) sẽ chạy từ $$C$$ đến $$L_2$$ dọc theo cung đối xứng với cung $$CL_1$$ qua bán kính $$OL$$.
 
-![Hình 21: Trường hợp cáo đột ngột đổi hướng chạy ngược lại](public/kvant/1973-03/figures/scan-0016.jpg)
+![Hình 21: Trường hợp cáo đột ngột đổi hướng chạy ngược lại](/public/kvant/1973-03/figures/scan-0016.jpg)
 
 Như vậy, cơ hội sống sót duy nhất của cáo là rời khỏi đường tròn $$S$$. Chạy ngược lại về phía chó ư? Điều đó nghe thật vô lý, và trong một thời gian dài người ta tưởng rằng cáo không thể tránh khỏi bị bắt.
 
@@ -461,7 +461,7 @@ $$K_n = \frac{1}{2^2} + \dots + \frac{1}{n^2} < 1.$$
 
 **Hệ quả.** Cho $$O$$ là tâm của hình tròn bán kính $$r$$. $$L_0$$ là một điểm cách tâm một khoảng $$r_0$$, với $$r_0 < r$$. Đặt $$a = \sqrt{r^2 - r_0^2}$$ và dựng đường gấp khúc $$L$$ như sau (hình 22): $$L_0 L_1 = \frac{a}{2}$$, $$L_0 L_1 \perp OL_0$$; $$L_1 L_2 = \frac{a}{3}$$, $$L_1 L_2 \perp OL_1$$; nói chung $$L_{n-1} L_n = \frac{a}{n+1}$$, $$L_{n-1} L_n \perp OL_{n-1}$$. Khi đó đường gấp khúc $$L$$ có ba tính chất sau:
 
-![Hình 22: Đường gấp khúc xoắn ốc L nằm trọn trong hình tròn bán kính r](public/kvant/1973-03/figures/scan-0017.jpg)
+![Hình 22: Đường gấp khúc xoắn ốc L nằm trọn trong hình tròn bán kính r](/public/kvant/1973-03/figures/scan-0017.jpg)
 
 1) Nó không vượt ra ngoài hình tròn. Thật vậy,
 
@@ -497,7 +497,7 @@ Trước hết, cáo «dựng» đường gấp khúc $$L$$ đã mô tả ở tr
 
 **Chọn điểm $$L_{n+1}'$$.** Từ điểm $$L_0$$, cáo chạy đến $$L_1'$$. Vì $$L_0 L_1' \perp C_0 L_0$$ nên trong khi cáo đang trên $$L_0 L_1'$$, chó không thể bắt được nó. Ký hiệu $$C_1$$ là điểm mà chó chạy tới khi cáo đến $$L_1'$$. Từ $$L_1'$$, cáo phải chạy đến $$L_2'$$. Ta mô tả cách chọn điểm này ngay trong trường hợp tổng quát: giả sử chó và cáo đang ở các điểm $$C_n$$ và $$L_n'$$; hãy giải thích cách chọn $$L_{n+1}'$$ (xem hình 23).
 
-![Hình 23: Cách chọn đỉnh tiếp theo của đường gấp khúc L' khi chó hành động tùy ý](public/kvant/1973-03/figures/scan-0019.jpg)
+![Hình 23: Cách chọn đỉnh tiếp theo của đường gấp khúc L' khi chó hành động tùy ý](/public/kvant/1973-03/figures/scan-0019.jpg)
 
 Kẻ qua $$L_n'$$ đường thẳng $$l_n$$ vuông góc với $$C_n L_n'$$. Gọi $$M_n$$ là chân đường vuông góc hạ từ $$O$$ xuống $$l_n$$. Ta chọn điểm $$L_{n+1}'$$ trên phần kéo dài của $$L_n' M_n$$ cách điểm $$M_n$$ một khoảng bằng $$L_n L_{n+1}$$ (trong đó $$L_n L_{n+1}$$ là cạnh thứ $$(n+1)$$ của đường gấp khúc $$L$$). Như vậy, $$L_n' L_{n+1}' \geqslant M_n L_{n+1}' = L_n L_{n+1}$$. Bây giờ ta đánh giá $$OL_{n+1}'$$. Giả sử ta đã chọn được điểm $$L_n'$$ sao cho $$OL_n' \leqslant OL_n$$. Khi đó vì $$OM_n \leqslant OL_n'$$ nên ta có bất đẳng thức
 
@@ -551,7 +551,7 @@ $$F \sim Erx.$$
 
 (Ở đây đại lượng $$Er$$ đóng vai trò hệ số cứng $$k$$). Dấu $$\sim$$ có nghĩa là bằng nhau về bậc độ lớn, tức là có thể sai khác vài lần.
 
-![Hình 24: Mô hình hình trụ biểu diễn vùng biến dạng mạnh gần mặt tiếp xúc của hai quả cầu](public/kvant/1973-03/figures/scan-0020.jpg)
+![Hình 24: Mô hình hình trụ biểu diễn vùng biến dạng mạnh gần mặt tiếp xúc của hai quả cầu](/public/kvant/1973-03/figures/scan-0020.jpg)
 
 Bây giờ hãy biểu diễn $$r$$ qua $$x$$. Để làm điều đó, giả sử (một lần nữa là gần đúng) rằng quả cầu bị «lún phẳng» chỉ ở đoạn $$ABC$$ (hình 25). Từ sự đồng dạng của các tam giác $$ABD$$ và $$ADC$$ suy ra hệ thức
 
@@ -565,7 +565,7 @@ Thay (1) vào biểu thức của lực $$F$$, ta tìm được
 
 $$F \sim E R^{1/2} x^{3/2}. \qquad (2)$$
 
-![Hình 25: Quan hệ hình học giữa bán kính quả cầu R, độ lún x và bán kính mặt tiếp xúc r](public/kvant/1973-03/figures/scan-0020.jpg)
+![Hình 25: Quan hệ hình học giữa bán kính quả cầu R, độ lún x và bán kính mặt tiếp xúc r](/public/kvant/1973-03/figures/scan-0020.jpg)
 
 Hãy biểu diễn đại lượng $$x$$ qua các hằng số đã biết và vận tốc $$v$$.
 
@@ -673,11 +673,11 @@ Mỗi số phức $$z$$ tương ứng trên mặt phẳng Descartes $$xOy$$ vớ
 
 Bây giờ hãy lấy trên mặt phẳng tọa độ (hình 26) vectơ (đoạn thẳng có hướng) $$OZ$$ với điểm đầu ở gốc tọa độ và điểm cuối ở điểm $$Z$$ có tọa độ $$(a, b)$$. Ta cũng gọi số phức $$z = a + bi$$ là *tọa độ phức của vectơ $$OZ$$*.
 
-![Hình 26: Hệ tọa độ phức với điểm Z(a, b), các điểm O, P, Q, M và vectơ AB](public/kvant/1973-03/figures/scan-0023.jpg)
+![Hình 26: Hệ tọa độ phức với điểm Z(a, b), các điểm O, P, Q, M và vectơ AB](/public/kvant/1973-03/figures/scan-0023.jpg)
 
 Tiếp theo, xét một vectơ $$AB$$ bất kỳ bằng vectơ $$OZ$$ (tức là các vectơ $$AB$$ và $$OZ$$ có cùng độ dài, nằm trên cùng một đường thẳng hoặc trên hai đường thẳng song song và cùng hướng). Ta gán cho vectơ $$AB$$ cũng chính số phức $$z$$ đó và gọi số này là *tọa độ phức của vectơ $$AB$$*. Ví dụ, trên hình 27 các vectơ $$AB$$, $$CD$$ và $$OZ$$ có cùng tọa độ phức là $$2 - 3i$$. Nói chung có thể nói như sau: nếu hình chiếu của một vectơ nào đó lên trục $$Ox$$ bằng $$a$$, còn hình chiếu của nó lên trục $$Oy$$ bằng $$b$$, thì tọa độ phức của vectơ đó là số $$z = a + bi$$.
 
-![Hình 27: Các vectơ có cùng tọa độ phức AB, CD, OZ và các vectơ KL, MN, PQ, ST](public/kvant/1973-03/figures/scan-0024.jpg)
+![Hình 27: Các vectơ có cùng tọa độ phức AB, CD, OZ và các vectơ KL, MN, PQ, ST](/public/kvant/1973-03/figures/scan-0024.jpg)
 
 **Bài tập 2.** Các vectơ $$KL, MN, PQ, ST$$ vẽ trên hình 27 có tọa độ phức là gì?
 
@@ -691,11 +691,11 @@ $$z = z_1 + z_2.$$
 
 Như vậy, khi cộng các vectơ thì tọa độ phức của chúng được cộng lại với nhau.
 
-![Hình 28: Cộng hai vectơ bằng tọa độ phức](public/kvant/1973-03/figures/scan-0024.jpg)
+![Hình 28: Cộng hai vectơ bằng tọa độ phức](/public/kvant/1973-03/figures/scan-0024.jpg)
 
-![Hình 29: Tọa độ phức của vectơ Z1Z2](public/kvant/1973-03/figures/scan-0024.jpg)
+![Hình 29: Tọa độ phức của vectơ Z1Z2](/public/kvant/1973-03/figures/scan-0024.jpg)
 
-![Hình 30: Tọa độ phức của trung điểm Z đoạn Z1Z2](public/kvant/1973-03/figures/scan-0024.jpg)
+![Hình 30: Tọa độ phức của trung điểm Z đoạn Z1Z2](/public/kvant/1973-03/figures/scan-0024.jpg)
 
 **Bài tập 5.** Hai điểm $$Z_1$$ và $$Z_2$$ của mặt phẳng tọa độ $$xOy$$ (hình 29) có tọa độ phức là $$z_1$$ và $$z_2$$. Vectơ $$Z_1 Z_2$$ có tọa độ phức là gì?
 
@@ -829,11 +829,11 @@ Từ (8) và (9) suy ra (7).
 
 Công thức (7) sẽ được chúng ta sử dụng về sau.
 
-![Hình 31: Hai điểm z1, z2 trên đường tròn bán kính R tâm O](public/kvant/1973-03/figures/scan-0027.jpg)
+![Hình 31: Hai điểm z1, z2 trên đường tròn bán kính R tâm O](/public/kvant/1973-03/figures/scan-0027.jpg)
 
-![Hình 32: Đa giác đều n cạnh nội tiếp đường tròn tâm O và đường thẳng MN đi qua O](public/kvant/1973-03/figures/scan-0027.jpg)
+![Hình 32: Đa giác đều n cạnh nội tiếp đường tròn tâm O và đường thẳng MN đi qua O](/public/kvant/1973-03/figures/scan-0027.jpg)
 
-![Hình 33: Tứ giác lồi A1A2A3A4 nội tiếp đường tròn tâm O bán kính R](public/kvant/1973-03/figures/scan-0027.jpg)
+![Hình 33: Tứ giác lồi A1A2A3A4 nội tiếp đường tròn tâm O bán kính R](/public/kvant/1973-03/figures/scan-0027.jpg)
 
 ### Một bài toán hình học
 
@@ -897,7 +897,7 @@ Hãy dừng lại ở thêm một cách giải thích hình học quan trọng c
 
 Giả sử trên mặt phẳng có vectơ $$OZ$$ (hình 34), và gọi $$z$$ là tọa độ phức của nó. Ta quay vectơ $$OZ$$ quanh gốc $$O$$ của nó một góc $$\alpha$$ (ngược chiều kim đồng hồ nếu $$\alpha > 0$$, và cùng chiều kim đồng hồ nếu $$\alpha < 0$$) và kéo giãn vectơ này (giữ nguyên điểm đầu) với hệ số giãn $$\rho$$. Kết quả ta thu được vectơ mới $$OW$$; ký hiệu tọa độ phức của nó là $$w$$. Số $$w$$ được biểu diễn qua $$z, \alpha, \rho$$ như thế nào?
 
-![Hình 34: Phép quay một góc alpha và phép vị tự hệ số rho biến vectơ OZ thành OW](public/kvant/1973-03/figures/scan-0028.jpg)
+![Hình 34: Phép quay một góc alpha và phép vị tự hệ số rho biến vectơ OZ thành OW](/public/kvant/1973-03/figures/scan-0028.jpg)
 
 Giả sử $$z = r e^{i\varphi}$$. Rõ ràng $$\lvert w \rvert = \rho r$$, $$\operatorname{Arg} w = \alpha + \varphi$$. Do đó $$w = (\rho r) e^{i(\alpha + \varphi)} = (\rho e^{i\alpha})(r e^{i\varphi})$$. Ký hiệu $$c$$ là số phức $$\rho e^{i\alpha}$$. Khi đó $$w = c \cdot z$$.
 
@@ -911,11 +911,11 @@ Lưu ý đặc biệt trường hợp khi $$\lvert c \rvert = 1$$. Số phức $
 
 **Bài tập 13.** Cho hình vuông $$OABC$$ (hình 35). Vectơ $$OA$$ có tọa độ phức $$z = 3 - i$$. Hãy tính tọa độ phức của các vectơ $$OB$$ (ký hiệu là $$w_1$$) và $$AC$$ (ký hiệu là $$w_2$$).
 
-![Hình 35: Hình vuông OABC trên mặt phẳng phức](public/kvant/1973-03/figures/scan-0029.jpg)
+![Hình 35: Hình vuông OABC trên mặt phẳng phức](/public/kvant/1973-03/figures/scan-0029.jpg)
 
-![Hình 36: Tam giác vuông cân Z1ZZ2 vuông tại Z](public/kvant/1973-03/figures/scan-0029.jpg)
+![Hình 36: Tam giác vuông cân Z1ZZ2 vuông tại Z](/public/kvant/1973-03/figures/scan-0029.jpg)
 
-![Hình 37: Dựng hai hình vuông ABB1A1 và ACC1A2 trên hai cạnh tam giác ABC](public/kvant/1973-03/figures/scan-0029.jpg)
+![Hình 37: Dựng hai hình vuông ABB1A1 và ACC1A2 trên hai cạnh tam giác ABC](/public/kvant/1973-03/figures/scan-0029.jpg)
 
 *Lời giải.* Vectơ $$OB$$ thu được từ $$OA$$ bằng phép quay một góc $$+\frac{\pi}{4}$$ rađian và kéo giãn với hệ số $$\sqrt{2}$$. Do đó
 
@@ -939,7 +939,7 @@ Khi đó $$m = \frac{1}{2}(b + c)$$. Vectơ $$AA_1$$ thu được từ vectơ $$
 
 **Bài toán 5.** Trên các cạnh của tam giác $$A_1 A_2 A_3$$ (hình 38) người ta dựng ra phía ngoài các hình vuông không có điểm trong chung với tam giác; trong các hình vuông đó đánh dấu các tâm $$B_1, B_2, B_3$$. Hãy kiểm chứng tính đúng đắn của các hệ thức gợi ý từ hình vẽ: $$B_1 B_2 = A_3 B_3$$, $$B_1 B_2 \perp A_3 B_3$$.
 
-![Hình 38: Dựng ra ngoài tam giác A1A2A3 các hình vuông có tâm B1, B2, B3](public/kvant/1973-03/figures/scan-0030.jpg)
+![Hình 38: Dựng ra ngoài tam giác A1A2A3 các hình vuông có tâm B1, B2, B3](/public/kvant/1973-03/figures/scan-0030.jpg)
 
 *Lời giải.* Chọn trong mặt phẳng tam giác một hệ tọa độ Descartes $$xOy$$. Ký hiệu tọa độ phức của các điểm $$A_1, A_2, A_3, B_1, B_2, B_3$$ và các vectơ $$B_1 B_2$$ và $$A_3 B_3$$ lần lượt là $$a_1, a_2, a_3, b_1, b_2, b_3, z$$ và $$w$$. Ta biểu diễn $$z$$ và $$w$$ qua $$a_1, a_2, a_3$$. Ta có $$z = b_2 - b_1$$, $$w = b_3 - a_3$$. Ta tìm $$b_2$$ (như trong bài tập 14):
 
@@ -1156,7 +1156,7 @@ Những bài toán có dấu sao là các bài toán khó.
 
 *N. B. Vasiliev*
 
-![Hình 1: Ngũ giác lồi với năm tam giác tạo bởi các cạnh và đường chéo](public/kvant/1973-03/figures/scan-0036.jpg)
+![Hình 1: Ngũ giác lồi với năm tam giác tạo bởi các cạnh và đường chéo](/public/kvant/1973-03/figures/scan-0036.jpg)
 
 **M194.** Cho hai số tự nhiên nguyên tố cùng nhau $$a$$ và $$b$$. Biết rằng mọi số nguyên đều có thể biểu diễn dưới dạng $$ax + by$$, trong đó $$x$$ và $$y$$ là các số nguyên. Xét tập hợp $$M$$ các số nguyên biểu diễn được dưới dạng $$ax + by$$ với $$x$$ và $$y$$ là các số nguyên không âm.
 
@@ -1166,7 +1166,7 @@ Những bài toán có dấu sao là các bài toán khó.
 
 (Trên hình 2, với $$a = 3$$ và $$b = 7$$, các điểm nguyên thuộc tập hợp $$M$$ được tô màu đỏ, các điểm không thuộc được tô màu xanh lam.)
 
-![Hình 2: Trục số biểu diễn tập hợp M với a = 3 và b = 7](public/kvant/1973-03/figures/scan-0037.jpg)
+![Hình 2: Trục số biểu diễn tập hợp M với a = 3 và b = 7](/public/kvant/1973-03/figures/scan-0037.jpg)
 
 **M195\*.** Cho tam giác $$ABC$$. Có bao nhiêu điểm $$D$$ sao cho chu vi của ba tứ giác $$ADBC$$, $$ABDC$$ và $$ABCD$$ bằng nhau?
 
@@ -1184,7 +1184,7 @@ Những bài toán có dấu sao là các bài toán khó.
 
 Các tia $$SA$$, $$AB$$ và $$AC$$ nằm trong cùng một mặt phẳng thẳng đứng, tia $$AB$$ nằm ngang, $$\angle SAB = \angle BAC = 45^\circ$$.
 
-![Hình 3: Đường đi của tia sáng từ Mặt Trời tới mảnh kính A rồi phản xạ đến B và C trên tường thẳng đứng](public/kvant/1973-03/figures/scan-0037.jpg)
+![Hình 3: Đường đi của tia sáng từ Mặt Trời tới mảnh kính A rồi phản xạ đến B và C trên tường thẳng đứng](/public/kvant/1973-03/figures/scan-0037.jpg)
 
 **F206\*.** Hãy ước lượng nhiệt độ lớn nhất mà bề mặt của một máy bay bay với vận tốc xấp xỉ vận tốc âm thanh có thể bị nóng lên do ma sát với không khí. Để ước lượng, coi không khí gồm các phân tử nitơ lưỡng nguyên tử, có năng lượng trung bình bằng $$\frac{5}{2} kT$$, trong đó $$k$$ là hằng số Boltzmann và $$T$$ là nhiệt độ tuyệt đối. Nhiệt độ không khí xung quanh coi là $$-10^\circ\text{C}$$.
 
@@ -1211,9 +1211,9 @@ Lưu ý rằng nếu hai cạnh của đa giác không song song, thì các đư
 
 *B. M. Ivlev*
 
-![Hình 4: Hình vuông bị chia thành hai hình thang có tỉ số diện tích 2:3](public/kvant/1973-03/figures/scan-0038.jpg)
+![Hình 4: Hình vuông bị chia thành hai hình thang có tỉ số diện tích 2:3](/public/kvant/1973-03/figures/scan-0038.jpg)
 
-![Hình 5: Hai đường trung bình của hình vuông và bốn điểm chia tỉ số 2:3](public/kvant/1973-03/figures/scan-0038.jpg)
+![Hình 5: Hai đường trung bình của hình vuông và bốn điểm chia tỉ số 2:3](/public/kvant/1973-03/figures/scan-0038.jpg)
 
 **M152.** *Cho $$a, b, m, n$$ là các số tự nhiên, trong đó $$a$$ nguyên tố cùng nhau với $$b$$ và $$a > 1$$. Chứng minh rằng nếu $$a^m + b^m$$ chia hết cho $$a^n + b^n$$ thì $$m$$ chia hết cho $$n$$.*
 
@@ -1361,11 +1361,11 @@ và
 
 $$E_{SS} = \frac{enxs}{\varepsilon_0 s} = \frac{enx}{\varepsilon_0}.$$
 
-![Hình 6: Plasma đồng nhất với hai lớp mỏng bề dày delta x ở hai bên mặt cắt SS](public/kvant/1973-03/figures/scan-0041.jpg)
+![Hình 6: Plasma đồng nhất với hai lớp mỏng bề dày delta x ở hai bên mặt cắt SS](/public/kvant/1973-03/figures/scan-0041.jpg)
 
 **F171.** *Trên một mặt bàn ngang nhẵn đặt thẳng đứng một quả tạ gồm một thanh nhẹ không khối lượng với hai quả cầu nhỏ giống hệt nhau ở hai đầu (hình 4). Người ta truyền cho quả cầu trên một vận tốc $$v$$ theo phương ngang. Với chiều dài cực đại $$l$$ nào của thanh thì quả cầu dưới sẽ rời khỏi mặt bàn ngay lập tức?*
 
-![Hình 7: Quả tạ đặt thẳng đứng trên bàn nhẵn ngang, quả cầu trên nhận vận tốc ngang v](public/kvant/1973-03/figures/scan-0041.jpg)
+![Hình 7: Quả tạ đặt thẳng đứng trên bàn nhẵn ngang, quả cầu trên nhận vận tốc ngang v](/public/kvant/1973-03/figures/scan-0041.jpg)
 
 Khi truyền cho quả cầu trên vận tốc ngang $$v$$, hai quả cầu bắt đầu quay quanh khối tâm của hệ, còn khối tâm có vận tốc ngang là $$\frac{v}{2}$$. Nếu quả cầu dưới rời khỏi mặt bàn ngay lập tức, thì tác dụng lên toàn hệ chỉ có duy nhất một lực là trọng lực. Trọng lực truyền cho hệ, và do đó cho quả cầu dưới, gia tốc $$g$$. Do vậy, để quả cầu rời khỏi mặt bàn thì gia tốc hướng tâm của nó phải lớn hơn $$g$$.
 
@@ -1393,7 +1393,7 @@ $$l_{\max} = \frac{v^2}{2g}.$$
 
 *б) Xác định điện dung $$C_1$$ của tụ điện mà khi phóng điện qua thanh sẽ làm hệ lệch một góc $$\alpha_1 = 3^\circ$$, nếu khi phóng một tụ điện khác tích điện tới cùng hiệu điện thế có điện dung $$C_0 = 10 \ \mu\text{F}$$ thì góc lệch là $$\alpha_0 = 2^\circ$$.*
 
-![Hình 8: Thanh dẫn treo ngang trên hai dây nhẹ trong từ trường thẳng đứng B, nối với tụ điện C](public/kvant/1973-03/figures/scan-0042.jpg)
+![Hình 8: Thanh dẫn treo ngang trên hai dây nhẹ trong từ trường thẳng đứng B, nối với tụ điện C](/public/kvant/1973-03/figures/scan-0042.jpg)
 
 а) Khi mắc tụ điện, trong thanh có dòng điện $$i$$ chạy qua, do đó thanh chịu tác dụng của lực từ
 
@@ -1451,7 +1451,7 @@ Xét một điểm $$A$$ tùy ý bên trong khoang. Ký hiệu khoảng cách t�
 
 $$E_0 = \frac{4}{3}\pi x \sigma.$$
 
-![Hình 9: Quả cầu tích điện đều bán kính R có khoang cầu bán kính r, tâm cách nhau đoạn a và các vectơ cường độ điện trường](public/kvant/1973-03/figures/scan-0043.jpg)
+![Hình 9: Quả cầu tích điện đều bán kính R có khoang cầu bán kính r, tâm cách nhau đoạn a và các vectơ cường độ điện trường](/public/kvant/1973-03/figures/scan-0043.jpg)
 
 *(Xem bài viết của L. P. Bakanina và S. M. Kozel "Nguyên lý chồng chất trong tĩnh điện học", tr. 50).*
 
@@ -1513,7 +1513,7 @@ Mối quan hệ giữa $$P$$ và $$V$$ là tuyến tính (hình 7). Điều đó
 
 $$A = P_{\text{tb}} \Delta V = \frac{P_1 + P_2}{2}(V_2 - V_1) = \frac{\alpha R}{2}(V_2 + V_1)(V_2 - V_1) = \frac{1}{2}R(T_2 - T_1) = \frac{1}{2}R\Delta T.$$
 
-![Hình 10: Đồ thị tuyến tính của P theo V trong trường hợp a](public/kvant/1973-03/figures/scan-0043.jpg)
+![Hình 10: Đồ thị tuyến tính của P theo V trong trường hợp a](/public/kvant/1973-03/figures/scan-0043.jpg)
 
 Thay biểu thức $$\Delta U$$ và $$A$$ vào công thức $$(\ast)$$, ta được:
 
@@ -1535,7 +1535,7 @@ $$A = \sum \frac{\beta R}{V_i^2} \Delta V_i,$$
 
 và các đoạn $$\Delta V_i$$ càng nhỏ thì tổng trên càng chính xác.
 
-![Hình 11: Đồ thị P theo V trong trường hợp b chia thành các hình chữ nhật nhỏ delta Vi](public/kvant/1973-03/figures/scan-0044.jpg)
+![Hình 11: Đồ thị P theo V trong trường hợp b chia thành các hình chữ nhật nhỏ delta Vi](/public/kvant/1973-03/figures/scan-0044.jpg)
 
 Vì $$\Delta V_i$$ nhỏ và $$V_i \approx V_{i+1}$$, có thể coi $$V_i^2 \approx V_i V_{i+1}$$. Khi đó:
 
@@ -1590,7 +1590,7 @@ Với cách tiếp cận này, ngay cả học sinh lớp 4–5 cũng có thể 
 
 **Ví dụ 2.** *Một chiếc thang đặt trên đường phố có thể tựa đầu trên vào tòa nhà bên trái ở độ cao $$9 \text{ m}$$ hoặc vào tòa nhà bên phải ở độ cao $$12 \text{ m}$$. Xác định chiều dài chiếc thang và chiều rộng con đường, biết rằng hai vị trí đó của thang vuông góc với nhau (hình 1).*
 
-![Hình 12: Chiếc thang tựa vào hai tòa nhà ở độ cao 9 m và 12 m tại hai vị trí vuông góc nhau](public/kvant/1973-03/figures/scan-0045.jpg)
+![Hình 12: Chiếc thang tựa vào hai tòa nhà ở độ cao 9 m và 12 m tại hai vị trí vuông góc nhau](/public/kvant/1973-03/figures/scan-0045.jpg)
 
 Bài toán này, theo tạp chí Ba Lan *Matematyka*, đã được đưa ra trong kỳ thi tốt nghiệp viết tại một trường trung học ở Toruń. Vì đó là kỳ thi đại số nên học sinh đã quy bài toán về giải phương trình vô tỉ
 
@@ -1610,7 +1610,7 @@ Một biểu hiện khác của xu hướng giải toán theo khuôn mẫu là t
 
 **Ví dụ 3.** *Các cạnh đáy của một hình chóp tam giác lần lượt bằng $$15 \text{ cm}$$, $$16 \text{ cm}$$ và $$17 \text{ cm}$$. Các cạnh bên nghiêng với mặt phẳng đáy những góc bằng nhau và đều bằng $$45^\circ$$. Tìm thể tích hình chóp.*
 
-![Hình 13: Hình chóp tam giác MABC có đáy nội tiếp đường tròn tâm O](public/kvant/1973-03/figures/scan-0046.jpg)
+![Hình 13: Hình chóp tam giác MABC có đáy nội tiếp đường tròn tâm O](/public/kvant/1973-03/figures/scan-0046.jpg)
 
 Thông thường, học sinh nêu công thức tính thể tích hình chóp rồi đi tính diện tích đáy:
 
@@ -1712,7 +1712,7 @@ Nếu quay tam giác $$ABO$$ quanh điểm $$O$$ một góc $$90^\circ$$, tam gi
 
 $$AO = \frac{m}{\sqrt{2}}.$$
 
-![Hình 14: Tam giác vuông ABC với hình vuông BCDE dựng trên cạnh huyền, quay tam giác ABO thành MCO](public/kvant/1973-03/figures/scan-0049.jpg)
+![Hình 14: Tam giác vuông ABC với hình vuông BCDE dựng trên cạnh huyền, quay tam giác ABO thành MCO](/public/kvant/1973-03/figures/scan-0049.jpg)
 
 *б) Nếu không thể liên hệ trực tiếp các đại lượng cần tìm và đã cho bằng phép biến đổi hình học, hãy đưa vào các đại lượng phụ đóng vai trò trung gian.*
 
@@ -1724,7 +1724,7 @@ $$a = 2r\operatorname{ctg}\frac{\varphi}{2}; \quad H = r\operatorname{ctg}\frac{
 
 $$V = \frac{1}{3} \cdot 4r^2\operatorname{ctg}^2\frac{\varphi}{2} \cdot r\operatorname{ctg}\frac{\varphi}{2}\operatorname{tg}\varphi = \frac{4}{3}r^3\operatorname{ctg}^3\frac{\varphi}{2}\operatorname{tg}\varphi = \frac{8r^3}{3\operatorname{tg}^2\frac{\varphi}{2}\left(1 - \operatorname{tg}^2\frac{\varphi}{2}\right)}.$$
 
-![Hình 15: Hình chóp tứ giác đều MABCD ngoại tiếp hình cầu bán kính r](public/kvant/1973-03/figures/scan-0049.jpg)
+![Hình 15: Hình chóp tứ giác đều MABCD ngoại tiếp hình cầu bán kính r](/public/kvant/1973-03/figures/scan-0049.jpg)
 
 Còn lại tìm mối liên hệ giữa hàm của $$\varphi$$ và $$\alpha$$. Nếu $$MO$$ là đường cao hình chóp và $$ME$$ là trung đoạn, thì $$\cos\varphi = \frac{OE}{ME} = \frac{AE}{ME} = \operatorname{tg}\frac{\alpha}{2}$$. Do đó:
 
@@ -1787,9 +1787,9 @@ Trước hết xét các bài toán có hình học phẳng (hệ các mặt ph�
 
 **Bài toán 1.** *Tìm cường độ điện trường do hai mặt phẳng song song tích điện tạo ra. Mật độ điện tích mặt trên một mặt phẳng là $$\sigma_1$$, trên mặt phẳng kia là $$\sigma_2$$.*
 
-![Hình 16: Hai mặt phẳng song song tích điện với mật độ sigma 1 và sigma 2, các vectơ cường độ điện trường tại a, b, c](public/kvant/1973-03/figures/scan-0052.jpg)
+![Hình 16: Hai mặt phẳng song song tích điện với mật độ sigma 1 và sigma 2, các vectơ cường độ điện trường tại a, b, c](/public/kvant/1973-03/figures/scan-0052.jpg)
 
-![Hình 17: Hai mặt phẳng song song tích điện cùng mật độ sigma](public/kvant/1973-03/figures/scan-0052.jpg)
+![Hình 17: Hai mặt phẳng song song tích điện cùng mật độ sigma](/public/kvant/1973-03/figures/scan-0052.jpg)
 
 Điện trường trong toàn không gian là sự chồng chất của điện trường do từng mặt phẳng tạo ra riêng rẽ. Do đó tại điểm bất kỳ bên trái mặt phẳng 1 (hình 1), ví dụ tại điểm $$a$$, cường độ điện trường bằng $$E_1 + E_2$$ và các đường sức hướng sang trái (nếu cả hai mặt phẳng đều tích điện dương). Giữa hai mặt phẳng (ví dụ tại điểm $$b$$), cường độ điện trường bằng hiệu $$E_1 - E_2$$. Chiều của điện trường phụ thuộc vào độ lớn của $$\sigma_1$$ và $$\sigma_2$$. Nếu $$\sigma_2 > \sigma_1$$ thì $$E_2 > E_1$$ và điện trường tổng hợp $$E_b = \frac{\sigma_2 - \sigma_1}{2\varepsilon_0}$$ hướng sang trái. Bên phải mặt phẳng 2, cường độ điện trường cũng bằng $$E_1 + E_2$$ như ở $$a$$, nhưng các đường sức hướng sang phải.
 
@@ -1799,9 +1799,9 @@ Xét vài trường hợp riêng:
 
 2. Mật độ điện tích trên hai mặt phẳng bằng nhau về độ lớn nhưng trái dấu: $$\sigma_1 = -\sigma_2 = \sigma$$. Hệ như vậy gọi là tụ điện phẳng. Cường độ điện trường giữa hai bản tụ bằng $$E = E_1 + E_2 = \frac{\sigma}{\varepsilon_0}$$, còn bên ngoài điện trường bằng không (với tụ điện thực, điều này chỉ đúng gần đúng). Khi đó điện trường tập trung trong khoảng không gian giữa hai mặt phẳng (hình 3).
 
-![Hình 18: Tụ điện phẳng với mật độ điện tích sigma và âm sigma](public/kvant/1973-03/figures/scan-0053.jpg)
+![Hình 18: Tụ điện phẳng với mật độ điện tích sigma và âm sigma](/public/kvant/1973-03/figures/scan-0053.jpg)
 
-![Hình 19: Hai mặt phẳng song song với mật độ sigma và 0](public/kvant/1973-03/figures/scan-0053.jpg)
+![Hình 19: Hai mặt phẳng song song với mật độ sigma và 0](/public/kvant/1973-03/figures/scan-0053.jpg)
 
 Lưu ý rằng từ biểu thức điện trường của tụ điện phẳng dễ dàng suy ra công thức tính điện dung của tụ điện. Gọi $$S$$ là diện tích mỗi bản, $$d$$ là khoảng cách giữa chúng, $$q$$ là điện tích tụ và $$U$$ là hiệu điện thế giữa hai bản. Khi đó:
 
@@ -1837,9 +1837,9 @@ Giải đồng thời hệ các phương trình (1), (2), (3), (4), ta tìm đư
 
 $$\sigma'_1 = \sigma''_1 = \frac{Q}{2S}, \qquad \sigma'_2 = -\sigma''_2 = -\frac{Q}{2S}.$$
 
-![Hình 20: Hai bản kim loại song song, bản 1 mang điện tích Q, bản 2 không tích điện](public/kvant/1973-03/figures/scan-0053.jpg)
+![Hình 20: Hai bản kim loại song song, bản 1 mang điện tích Q, bản 2 không tích điện](/public/kvant/1973-03/figures/scan-0053.jpg)
 
-![Hình 21: Bản kim loại mang điện tích Q đặt giữa hai bản tụ không tích điện](public/kvant/1973-03/figures/scan-0053.jpg)
+![Hình 21: Bản kim loại mang điện tích Q đặt giữa hai bản tụ không tích điện](/public/kvant/1973-03/figures/scan-0053.jpg)
 
 Như vậy, bản 2 không tích điện giống như một tụ điện phẳng: toàn bộ điện trường do các điện tích cảm ứng trái dấu $$\sigma'_2$$ và $$\sigma''_2$$ tạo ra tập trung hoàn toàn bên trong bản. Ở mọi nơi bên ngoài bản 2, điện trường vẫn y như khi không có nó, tức chỉ do bản 1 mang điện tạo ra.
 
@@ -1857,7 +1857,7 @@ Bây giờ hãy xét một vài bài toán với điện trường không có h�
 
 **Bài toán 4.** *Thí nghiệm Cavendish được nhắc đến ở đầu bài báo nhằm đo điện trường bên trong một mặt cầu kim loại tích điện. Dùng định luật Coulomb và nguyên lý chồng chất, hãy chứng minh rằng cường độ điện trường bên trong mặt cầu kim loại tích điện bằng không.*
 
-![Hình 22: Chia mặt cầu quanh điểm A bằng các góc khối Omega bằng nhau](public/kvant/1973-03/figures/scan-0054.jpg)
+![Hình 22: Chia mặt cầu quanh điểm A bằng các góc khối Omega bằng nhau](/public/kvant/1973-03/figures/scan-0054.jpg)
 
 Lấy một điểm $$A$$ bất kỳ bên trong mặt cầu và chia bề mặt mặt cầu thành những phần tử nhỏ bằng các góc khối bằng nhau có đỉnh tại $$A$$ (hình 7). Xét một cặp phần tử như vậy nằm cách $$A$$ những khoảng $$r_1$$ và $$r_2$$. Nếu các phần tử đủ nhỏ, có thể coi điện trường của chúng là điện trường của điện tích điểm và tính theo định luật Coulomb. Giả sử mật độ điện tích mặt trên mặt cầu không đổi và bằng $$\sigma$$. Khi đó điện tích $$q_1 = \sigma S_1$$ gây ra tại $$A$$ điện trường:
 
@@ -1885,9 +1885,9 @@ Vì toàn bộ mặt cầu có thể được chia từ điểm $$A$$ thành nh�
 
 Nếu ngắt nối đất và truyền thêm cho vỏ cầu một điện tích $$Q$$ (khi đó điện tích tổng cộng của nó trở về không), thì điện tích này phải phân bố sao cho điện trường bên trong phần kim loại vẫn bằng không. Điều này chỉ đạt được khi điện tích $$Q$$ phân bố đều trên mặt ngoài vỏ cầu. Từ đây suy ra điện trường bên ngoài trong trường hợp vỏ cầu không tích điện luôn có tính đối xứng (dạng Coulomb) không phụ thuộc vào vị trí đặt điện tích bên trong vỏ (hình 9).
 
-![Hình 23: Điện tích điểm Q đặt tại tâm vỏ cầu kim loại không tích điện](public/kvant/1973-03/figures/scan-0055.jpg)
+![Hình 23: Điện tích điểm Q đặt tại tâm vỏ cầu kim loại không tích điện](/public/kvant/1973-03/figures/scan-0055.jpg)
 
-![Hình 24: Điện tích điểm Q đặt lệch tâm trong vỏ cầu kim loại không tích điện](public/kvant/1973-03/figures/scan-0055.jpg)
+![Hình 24: Điện tích điểm Q đặt lệch tâm trong vỏ cầu kim loại không tích điện](/public/kvant/1973-03/figures/scan-0055.jpg)
 
 Các ví dụ đã xét minh họa việc áp dụng nguyên lý chồng chất để giải các bài toán tĩnh điện học. Chúng ta chưa xét điện trường trong điện môi. Cần nhớ rằng trong trường hợp điện môi, điện trường cũng là sự chồng chất điện trường của tất cả các điện tích, bao gồm cả các điện tích liên kết (điện tích phân cực) trong điện môi.
 
@@ -1980,13 +1980,13 @@ $$\frac{4x^2 + 8x - 5}{x + 1} < 0.$$
 
 1. Bốn tụ điện và nguồn điện được mắc thành mạch điện như trên hình 1. Xác định hiệu điện thế giữa hai điểm $$A$$ và $$B$$, nếu $$C_1 = C_4 = 4,0 \ \mu\text{F}$$; $$C_2 = C_3 = 2,0 \ \mu\text{F}$$; $$E = 9,0 \text{ V}$$.
 
-![Hình 25: Mạch cầu gồm bốn tụ điện C1, C2, C3, C4 và nguồn E](public/kvant/1973-03/figures/scan-0058.jpg)
+![Hình 25: Mạch cầu gồm bốn tụ điện C1, C2, C3, C4 và nguồn E](/public/kvant/1973-03/figures/scan-0058.jpg)
 
 2. Một quả cầu khối lượng $$m = 1,0 \text{ g}$$ mang điện tích $$q = +1,0 \cdot 10^{-6} \text{ C}$$ treo vào sợi dây nhẹ không giãn, đặt trong một điện trường đều. Điện trường hướng từ trái sang phải, các đường sức nằm ngang. Người ta kéo quả cầu sang trái sao cho sợi dây lệch góc $$\alpha = 45^\circ$$ so với phương thẳng đứng rồi thả nhẹ. Tìm cường độ điện trường nếu lực căng dây khi quả cầu đi qua vị trí thẳng đứng bằng $$T = 8,0 \cdot 10^{-2} \text{ N}$$.
 
 3. Một tụ điện điện dung $$C = 10 \ \mu\text{F}$$ được mắc vào mạch điện một chiều (hình 2). Xác định độ biến thiên điện tích trên tụ điện sau khi đóng khóa $$K$$, nếu $$R_1 = 2,0 \ \Omega$$; $$R_4 = R_2 = 1,0 \ \Omega$$; $$R_3 = 5,0 \ \Omega$$; $$E = 10 \text{ V}$$.
 
-![Hình 26: Mạch cầu điện trở R1, R2, R3, R4, tụ điện C, khóa K và nguồn E](public/kvant/1973-03/figures/scan-0058.jpg)
+![Hình 26: Mạch cầu điện trở R1, R2, R3, R4, tụ điện C, khóa K và nguồn E](/public/kvant/1973-03/figures/scan-0058.jpg)
 
 4. Một cần cẩu bắt đầu nâng một vật nặng khối lượng $$m = 1500 \text{ kg}$$ chuyển động nhanh dần đều với gia tốc $$a = 0,30 \text{ m/s}^2$$. Động cơ điện của cần cẩu dùng điện áp lưới $$U = 380 \text{ V}$$ và có hiệu suất $$\eta = 60\%$$. Xác định vận tốc của vật ở thời điểm cường độ dòng điện chạy qua cuộn dây động cơ là $$I = 120 \text{ A}$$.
 
@@ -2073,7 +2073,7 @@ Dành cho học sinh khá giỏi có thêm các bài khó đánh dấu sao. Dung
 ## Kvant dành cho học sinh nhỏ tuổi: Các bài toán {#bai-19}
 *Ban biên tập · Kvant dành cho học sinh nhỏ tuổi · Trang 60*
 
-![Hình 27: Minh họa bốn bài toán gồm đoàn tàu điện, người bán táo, chó sói và thỏ, con tàu đi từ sông ra biển](public/kvant/1973-03/figures/scan-0061.jpg)
+![Hình 27: Minh họa bốn bài toán gồm đoàn tàu điện, người bán táo, chó sói và thỏ, con tàu đi từ sông ra biển](/public/kvant/1973-03/figures/scan-0061.jpg)
 
 1. Một đoàn tàu điện dài $$18 \text{ m}$$ chạy qua một cột mốc hết 9 giây. Hỏi đoàn tàu cần bao nhiêu thời gian để đi qua hết một cây cầu dài $$36 \text{ m}$$?
 
@@ -2098,9 +2098,9 @@ Chẳng hạn, để nạp ắc quy đôi khi cần pha chất điện phân ch�
 
 Để giải những bài toán tương tự, rất tiện lợi khi sử dụng "hình vuông Pearson". Cách làm như sau. Vẽ một hình vuông và kẻ hai đường chéo (hình 1). Ở góc trên bên trái ghi chỉ số nồng độ lớn hơn của hai chất ban đầu ($$a$$), ở góc dưới bên trái ghi chỉ số nồng độ thứ hai ($$b$$), còn tại giao điểm hai đường chéo ghi chỉ số nồng độ mong muốn của hỗn hợp ($$c$$). Sau đó thực hiện phép trừ dọc theo đường chéo thứ nhất ($$a - c$$) để tìm lượng phần thứ hai của hỗn hợp ($$y$$). Từ tâm thực hiện phép trừ dọc theo đường chéo thứ hai ($$c - b$$) để tìm lượng phần thứ nhất của hỗn hợp ($$x$$). Ghi các giá trị $$x$$ và $$y$$ cùng dòng với chỉ số tương ứng của chúng. Cứ lấy $$x$$ phần chất thứ nhất trộn với $$y$$ phần chất thứ hai thì sẽ thu được hỗn hợp có nồng độ $$c$$.
 
-![Hình 28: Sơ đồ hình vuông Pearson tổng quát với các đại lượng a, b, c, x, y](public/kvant/1973-03/figures/scan-0062.jpg)
+![Hình 28: Sơ đồ hình vuông Pearson tổng quát với các đại lượng a, b, c, x, y](/public/kvant/1973-03/figures/scan-0062.jpg)
 
-![Hình 29: Hình vuông Pearson cho ví dụ pha kem 36% và 18% thành kem 30%](public/kvant/1973-03/figures/scan-0062.jpg)
+![Hình 29: Hình vuông Pearson cho ví dụ pha kem 36% và 18% thành kem 30%](/public/kvant/1973-03/figures/scan-0062.jpg)
 
 Giả sử có hai lô kem: một lô chứa $$36\%$$ chất béo, lô kia chứa $$18\%$$. Cần xác định phải lấy mỗi loại bao nhiêu để thu được hỗn hợp có độ béo $$30\%$$. Giải theo cách nêu trên (hình 2), ta được:
 
@@ -2149,7 +2149,7 @@ $$v_1 = -\frac{1}{3}v_0, \qquad v_2 = \frac{2}{3}v_0.$$
 9. Không. Thật vậy, giả sử $$OZ_1$$ và $$Z_1 Z_2$$ có tọa độ phức là $$z_1$$ và $$z_2$$. Từ tam giác $$OZ_1 Z_2$$ rõ ràng $$OZ_2 \le OZ_1 + Z_1 Z_2$$, tức là $$\lvert z_1 + z_2 \rvert \le \lvert z_1 \rvert + \lvert z_2 \rvert$$.
 10. $$1; i; \frac{1}{2} + \frac{\sqrt{3}}{2}i; \frac{1}{\sqrt{2}} - \frac{1}{\sqrt{2}}i$$.
 
-![Hình 30: Biểu diễn các số phức trên mặt phẳng tọa độ](public/kvant/1973-03/figures/scan-0063.jpg)
+![Hình 30: Biểu diễn các số phức trên mặt phẳng tọa độ](/public/kvant/1973-03/figures/scan-0063.jpg)
 
 **Cho bài viết "Nguyên lý chồng chất trong tĩnh điện học"**
 
@@ -2186,7 +2186,7 @@ $$\varphi_{\text{vỏ}} = \frac{Q}{4\pi\varepsilon_0 R_2}, \qquad \varphi_{\text
 
 2. Một vòng dây mảnh bán kính $$R$$ tích điện đều với mật độ dài $$q = +10^{-7} \text{ C/cm}$$ có thể coi gần đúng gồm rất nhiều điện tích nguyên tố $$+q_i$$ phân bố đều trên đường tròn bán kính $$R$$. Khi đó bài toán quy về tìm hợp lực tác dụng lên điện tích $$q_1$$ từ các điện tích $$+q_i$$. Hãy xem hướng lực tác dụng của hai điện tích $$q_i$$ đối xứng qua tâm (hình 2).
 
-![Hình 31: Phân tích lực Coulomb tác dụng từ vòng dây mảnh tích điện dương lên điện tích âm q1](public/kvant/1973-03/figures/scan-0064.jpg)
+![Hình 31: Phân tích lực Coulomb tác dụng từ vòng dây mảnh tích điện dương lên điện tích âm q1](/public/kvant/1973-03/figures/scan-0064.jpg)
 
 Nếu điện tích $$q_1$$ âm, các lực Coulomb $$F_{ki}$$ sẽ hướng như trên hình vẽ, và hợp lực của hai lực Coulomb $$F_i$$ hướng ngược chiều trọng lực $$mg$$ và có độ lớn:
 
@@ -2225,7 +2225,7 @@ Thay số vào, ở trường hợp đầu được $$a \approx 8,4 \text{ m/s}^
 9. $$\frac{2a - 2}{a - 2}$$. *Hướng dẫn.* Chuyển đẳng thức $$a = \log_{14} 28$$ sang cơ số 7, ta được $$\log_7 2 = \frac{a - 1}{2 - a}$$. Từ đó $$\log_{49} 16 = \log_7 4 = \frac{2a - 2}{2 - a}$$.
 10. Đồ thị hàm số $$y = \sqrt{\frac{x}{x^2 + 1}}$$ vẽ trên hình 3. Khi vẽ lưu ý $$x \ge 0$$, $$\frac{x}{x^2 + 1} \le \frac{1}{2}$$ (nên $$\frac{\sqrt{2}}{2}$$ là giá trị lớn nhất của hàm số), và $$y \to 0$$ khi $$x \to \infty$$.
 
-![Hình 32: Đồ thị hàm số y bằng căn bậc hai của x chia cho x bình phương cộng 1](public/kvant/1973-03/figures/scan-0065.jpg)
+![Hình 32: Đồ thị hàm số y bằng căn bậc hai của x chia cho x bình phương cộng 1](/public/kvant/1973-03/figures/scan-0065.jpg)
 
 **Cho các bài toán mục "Kvant dành cho học sinh nhỏ tuổi"** *(xem Kvant số 2, tr. 68)*
 
@@ -2238,12 +2238,12 @@ Thay số vào, ở trường hợp đầu được $$a \approx 8,4 \text{ m/s}^
 
 **Cho bài toán "Các hình đồng cấu tạo"** *(xem Kvant số 1 năm 1973, bìa 4)*
 
-![Hình 33: Lời giải hình học cắt ghép của bài toán Các hình đồng cấu tạo](public/kvant/1973-03/figures/scan-0065.jpg)
+![Hình 33: Lời giải hình học cắt ghép của bài toán Các hình đồng cấu tạo](/public/kvant/1973-03/figures/scan-0065.jpg)
 
 ## Những con tem tưởng niệm Röntgen {#bai-22}
 *A. V. Altykis · Góc nhà sưu tập · Bìa 3*
 
-![Hình 34: Bộ tem bưu chính chân dung Wilhelm Conrad Röntgen của Tây Ban Nha 1967, CHDC Đức 1965, Thụy Điển và Thành phố tự do Danzig 1939](public/kvant/1973-03/figures/scan-0066.jpg)
+![Hình 34: Bộ tem bưu chính chân dung Wilhelm Conrad Röntgen của Tây Ban Nha 1967, CHDC Đức 1965, Thụy Điển và Thành phố tự do Danzig 1939](/public/kvant/1973-03/figures/scan-0066.jpg)
 
 Ngày 10 tháng 2 năm 1973 đánh dấu tròn 50 năm ngày mất của nhà vật lý Đức kiệt xuất Wilhelm Conrad Röntgen (1845–1923). Ông là một trong những nhà thực nghiệm xuất sắc nhất thời đại mình. Cho tới tận ngày nay, nhiều phép đo có độ chính xác kỷ lục do ông thực hiện về các đặc tính vật lý khác nhau của vật chất vẫn giữ nguyên giá trị.
 
@@ -2256,7 +2256,7 @@ Con tem đầu tiên có chân dung Röntgen do Thành phố tự do Danzig phá
 ## Bìa 4: Tạp chí Toán – Lý Kvant số 3 năm 1973 {#bai-23}
 *Ban biên tập · Bìa 4 · Bìa 4*
 
-![Hình 35: Đồ họa hình học ba chiều dạng lưới trắng trên nền đen ở bìa 4 tạp chí Kvant số 3 năm 1973](public/kvant/1973-03/figures/scan-0067.jpg)
+![Hình 35: Đồ họa hình học ba chiều dạng lưới trắng trên nền đen ở bìa 4 tạp chí Kvant số 3 năm 1973](/public/kvant/1973-03/figures/scan-0067.jpg)
 
 Số **3**
 

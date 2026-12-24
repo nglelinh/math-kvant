@@ -86,7 +86,7 @@ Trên trang bìa thứ nhất in hình vỏ loài động vật thân mềm châ
 ## Mikhail Dmitrievich Millionshchikov {#bai-2}
 *Ban biên tập Kvant · Cáo phó · Trang 2–3*
 
-![Hình 1: Chân dung viện sĩ Mikhail Dmitrievich Millionshchikov](public/kvant/1973-08/figures/scan-0003.jpg)
+![Hình 1: Chân dung viện sĩ Mikhail Dmitrievich Millionshchikov](/public/kvant/1973-08/figures/scan-0003.jpg)
 
 Ngày 27 tháng 5 năm 1973, thành viên hội đồng biên tập tạp chí «Kvant», một trong những nhà khoa học Liên Xô lớn nhất, nhà tổ chức khoa học và hoạt động xã hội xuất sắc, Chủ tịch Xô viết Tối cao CHXHCN Xô viết Liên bang Nga (RSFSR), Phó Chủ tịch Viện Hàn lâm Khoa học Liên Xô, Phó Giám đốc Viện Năng lượng Nguyên tử mang tên I. V. Kurchatov, Phó Chủ tịch Hội đồng điều phối hoạt động của các viện hàn lâm khoa học các nước cộng hòa liên bang, Tổng biên tập tạp chí «Tập san Viện Hàn lâm Khoa học Liên Xô», Chủ tịch Hội đồng khoa học về vấn đề tổng hợp «Các phương pháp biến đổi trực tiếp nhiệt năng thành điện năng», Anh hùng Lao động Xã hội chủ nghĩa, người được tặng Giải thưởng Lenin và Giải thưởng Nhà nước, Viện sĩ Mikhail Dmitrievich Millionshchikov đã qua đời.
 
@@ -111,7 +111,7 @@ Ký ức sáng ngời về Mikhail Dmitrievich Millionshchikov sẽ mãi mãi đ
 ## Blaise Pascal (Nhân dịp 350 năm ngày sinh) {#bai-3}
 *S. G. Gindikin · Lịch sử khoa học · Trang 4–18*
 
-![Hình 2: Chân dung Blaise Pascal (1623–1662)](public/kvant/1973-08/figures/scan-0005.jpg)
+![Hình 2: Chân dung Blaise Pascal (1623–1662)](/public/kvant/1973-08/figures/scan-0005.jpg)
 
 *Pascal mang trong tâm hồn một vực xoáy không đáy.*
 Ch. Baudelaire, «Vực thẳm» (bản dịch tiếng Nga của K. Balmont).
@@ -126,7 +126,7 @@ Hãy nhắc đến một khía cạnh khác trong di sản của Pascal — nh�
 
 Khi học vẽ đồ thị, trong kính vạn hoa của những đường cong không tên đôi khi xuất hiện những đường cong có tên gọi hoặc mang tên ai đó: đường xoắn ốc Archimedes, cây đinh ba Newton, đường conchoid của Nicomedes, lá Descartes, đường xoăn Maria Agnesi, đường ốc sên Pascal (hình 1)... Hiếm ai nghi ngờ rằng đó chính là vị Pascal của «định luật Pascal». Tuy nhiên, tên gọi của đường cong bậc 4 kỳ diệu ấy lại lưu danh Étienne Pascal (1588–1651) — thân phụ của Blaise Pascal. É. Pascal, theo truyền thống của gia tộc Pascal, làm việc tại nghị viện (tòa án) thành phố Clermont-Ferrand. Việc kết hợp hoạt động pháp lý với các bộ môn khoa học xa rời luật học khi ấy không phải là chuyện hiếm. Vào khoảng cùng thời gian đó, ủy viên nghị viện Toulouse là Pierre de Fermat (1601–1665) cũng dành thời gian rảnh rỗi cho toán học. Dù thành tựu riêng của É. Pascal khá khiêm tốn, kiến thức nền tảng vững chắc của ông cho phép ông duy trì liên hệ chuyên môn với phần lớn các nhà toán học Pháp.
 
-![Hình 3: Đường ốc sên Pascal trên hệ trục tọa độ Oxy](public/kvant/1973-08/figures/scan-0006.jpg)
+![Hình 3: Đường ốc sên Pascal trên hệ trục tọa độ Oxy](/public/kvant/1973-08/figures/scan-0006.jpg)
 
 Ông trao đổi với đại danh nhân Fermat những bài toán khó về dựng tam giác; trong cuộc tranh luận giữa Fermat và René Descartes (1596–1650) về các bài toán cực đại và cực tiểu, Pascal đứng về phía Fermat. B. Pascal thừa hưởng mối quan hệ tốt đẹp của cha với nhiều nhà toán học, nhưng đồng thời cũng thừa hưởng mối quan hệ căng thẳng với Descartes.
 
@@ -146,21 +146,21 @@ Vào khoảng 10 tuổi, B. Pascal thực hiện công trình vật lý đầu t
 
 Tu sĩ dòng Phanxicô Marin Mersenne (1588–1648) đóng vai trò lớn và độc đáo trong lịch sử khoa học như một nhà khoa học – nhà tổ chức. (Khi đánh giá hoạt động của Mersenne, cần lưu ý rằng tạp chí khoa học đầu tiên — *Journal des savants* — được thành lập năm 1665.) Công lao chính của ông là duy trì thư từ rộng lớn với phần lớn các nhà khoa học hàng đầu thế giới (ông có hàng trăm người trao đổi thư). Mersenne khéo léo tập hợp thông tin và truyền đạt cho các nhà khoa học quan tâm. Hoạt động này đòi hỏi một tài năng đặc biệt: khả năng nhanh chóng nắm bắt cái mới và đặt bài toán tốt. Có phẩm chất đạo đức cao quý, Mersenne được các bạn thư hoàn toàn tin tưởng. Bên cạnh nhóm trao đổi thư từ xa còn có nhóm gặp mặt trực tiếp — «những ngày thứ Năm của Mersenne», nơi Blaise Pascal bước vào. Tại đây cậu đã tìm thấy một người thầy xứng đáng: Gérard Desargues (1593–1662), kỹ sư và kiến trúc sư, người sáng tạo lý thuyết phối cảnh độc đáo. Tác phẩm chính của ông, «Phác thảo sơ bộ về sự xâm nhập vào lĩnh vực những gì xảy ra khi hình nón gặp mặt phẳng» (năm 1639), chỉ tìm được vài độc giả, và trong số đó B. Pascal chiếm vị trí đặc biệt khi tiến lên xa hơn hẳn.
 
-![Hình 4: Chân dung Blaise Pascal thời trẻ, tranh vẽ của Jean Doc](public/kvant/1973-08/figures/scan-0008.jpg)
+![Hình 4: Chân dung Blaise Pascal thời trẻ, tranh vẽ của Jean Doc](/public/kvant/1973-08/figures/scan-0008.jpg)
 
 Mặc dù thời bấy giờ Descartes đang mở ra những con đường hoàn toàn mới trong hình học khi sáng lập hình học giải tích, phần lớn hình học hầu như chỉ dừng ở trình độ của Hy Lạp cổ đại. Nhiều phần trong di sản của các nhà hình học Hy Lạp vẫn chưa rõ ràng. Điều này trước hết liên quan đến lý thuyết các đường conic. Tác phẩm xuất sắc nhất về chủ đề này — 8 quyển *Conica* của Apollonius — mới chỉ được biết một phần. Người ta đã thử hiện đại hóa cách trình bày lý thuyết, trong đó nổi tiếng nhất là của Claude Mydorge (1585–1647), thành viên nhóm Mersenne, nhưng tác phẩm này hầu như không chứa ý tưởng mới. Desargues nhận ra rằng việc áp dụng có hệ thống phương pháp phối cảnh cho phép xây dựng lý thuyết đường conic trên những quan điểm hoàn toàn mới.
 
 Xét phép chiếu xuyên tâm từ một điểm $$O$$ nào đó của các hình trên mặt phẳng $$\alpha$$ lên mặt phẳng $$\beta$$ (hình 2). Việc dùng phép biến đổi này trong lý thuyết đường conic hết sức tự nhiên, vì bản thân định nghĩa chúng — là tiết diện của hình nón tròn xoay — có thể phát biểu lại như sau (hình 3): tất cả chúng đều thu được khi chiếu xuyên tâm một trong số chúng (chẳng hạn, đường tròn) từ đỉnh hình nón lên các mặt phẳng khác nhau. Tiếp theo, nhận thấy rằng dưới phép chiếu xuyên tâm, các đường thẳng cắt nhau có thể biến thành các đường thẳng cắt nhau hoặc song song, ta hợp nhất hai tính chất cuối thành một, coi rằng mọi đường thẳng song song với nhau đều cắt nhau tại một «điểm vô cực»; các chùm tia đường thẳng song song khác nhau cho các điểm vô cực khác nhau; tất cả các điểm vô cực của mặt phẳng tạo nên «đường thẳng vô cực». Nếu chấp nhận các quy ước này thì hai đường thẳng phân biệt bất kỳ (không còn loại trừ song song) sẽ cắt nhau tại đúng một điểm. Khẳng định rằng qua điểm $$A$$ ngoài đường thẳng $$m$$ chỉ kẻ được duy nhất một đường thẳng song song với $$m$$ có thể phát biểu lại thành: qua điểm thông thường $$A$$ và điểm vô cực (tương ứng với họ các đường thẳng song song với $$m$$) chỉ đi qua duy nhất một đường thẳng — kết quả là trong điều kiện mới, không còn bất kỳ hạn chế nào, ta có khẳng định đúng rằng qua hai điểm phân biệt đi qua duy nhất một đường thẳng (là đường thẳng vô cực nếu cả hai điểm đều ở vô cực). Ta thấy một lý thuyết rất tao nhã được hình thành, nhưng điều quan trọng với chúng ta là dưới phép chiếu xuyên tâm, giao điểm của các đường thẳng (theo nghĩa tổng quát) biến thành giao điểm. Cần suy nghĩ xem việc đưa các phần tử vô cực vào đóng vai trò gì trong khẳng định này (trong điều kiện nào giao điểm biến thành điểm vô cực, khi nào đường thẳng biến thành đường thẳng vô cực và ngược lại). Không dừng lại ở cách sử dụng đơn giản này của Desargues, chúng ta sẽ kể xem Pascal đã áp dụng nó tuyệt vời đến mức nào.
 
-![Hình 5: Phép chiếu xuyên tâm từ điểm O của hình trên mặt phẳng alpha lên mặt phẳng beta](public/kvant/1973-08/figures/scan-0009.jpg)
+![Hình 5: Phép chiếu xuyên tâm từ điểm O của hình trên mặt phẳng alpha lên mặt phẳng beta](/public/kvant/1973-08/figures/scan-0009.jpg)
 
-![Hình 6: Các đường conic thu được bằng phép chiếu xuyên tâm từ đỉnh nón O lên các mặt phẳng khác nhau](public/kvant/1973-08/figures/scan-0009.jpg)
+![Hình 6: Các đường conic thu được bằng phép chiếu xuyên tâm từ đỉnh nón O lên các mặt phẳng khác nhau](/public/kvant/1973-08/figures/scan-0009.jpg)
 
 Năm 1640, B. Pascal cho in tác phẩm «Thử nghiệm về các đường conic». Có những chi tiết thú vị về ấn bản này: số lượng phát hành — 50 bản, 53 dòng văn bản được in trên một tờ áp phích dán ở các góc phố (về áp phích của Pascal thì không rõ chắc chắn, nhưng Desargues chắc chắn từng quảng bá kết quả của mình theo cách này). Trên tờ áp phích có ký tên tắt của tác giả (B. P.), không kèm chứng minh, nêu định lý sau đây mà ngày nay gọi là **định lý Pascal**. *Giả sử trên đường conic $$L$$ (trên hình 4, $$L$$ là parabol; trên hình 5, $$L$$ là elip) chọn tùy ý và đánh số 6 điểm. Ký hiệu $$P, Q, R$$ là giao điểm của ba cặp đường thẳng $$(1, 2)$$ và $$(4, 5)$$; $$(2, 3)$$ và $$(5, 6)$$; $$(3, 4)$$ và $$(6, 1)$$. Với cách đánh số đơn giản nhất («theo thứ tự» — hình 5), đây là các giao điểm của các cạnh đối diện của lục giác. Khi đó các điểm $$P, Q, R$$ nằm trên cùng một đường thẳng.* (Ghi chú: Hãy tự phát biểu các hệ quả thu được từ định lý này khi một số điểm đang xét ở vô cực.)
 
-![Hình 7: Định lý Pascal trên đường parabol L với các điểm P, Q, R thẳng hàng](public/kvant/1973-08/figures/scan-0010.jpg)
+![Hình 7: Định lý Pascal trên đường parabol L với các điểm P, Q, R thẳng hàng](/public/kvant/1973-08/figures/scan-0010.jpg)
 
-![Hình 8: Định lý Pascal trên đường elip L với các điểm P, Q, R thẳng hàng](public/kvant/1973-08/figures/scan-0010.jpg)
+![Hình 8: Định lý Pascal trên đường elip L với các điểm P, Q, R thẳng hàng](/public/kvant/1973-08/figures/scan-0010.jpg)
 
 Thoạt đầu Pascal phát biểu định lý cho đường tròn và giới hạn ở cách đánh số điểm đơn giản nhất. Trong trường hợp đó, đây là một bài toán sơ cấp tuy không hề dễ. (Có thể tìm lời giải trong bài báo của L. M. Lopovok, «Lục giác nội tiếp», *Kvant* số 1, 1973, tr. 18.) Còn việc chuyển từ đường tròn sang một đường conic bất kỳ thì hết sức đơn giản. Cần dùng phép chiếu xuyên tâm biến đường conic đó thành đường tròn và sử dụng tính chất: dưới phép chiếu xuyên tâm, đường thẳng biến thành đường thẳng, giao điểm (theo nghĩa tổng quát) biến thành giao điểm. Khi đó, như đã chứng minh, ảnh của các điểm $$P, Q, R$$ qua phép chiếu sẽ nằm trên một đường thẳng, và từ đó suy ra chính các điểm $$P, Q, R$$ cũng có tính chất đó.
 
@@ -170,7 +170,7 @@ Pascal bắt đầu viết «Công trình đầy đủ về các đường conic
 
 Làm ví dụ, hãy nêu một trong những hệ quả đơn giản nhất nhưng quan trọng nhất từ định lý Pascal. *Một đường conic được xác định duy nhất bởi năm điểm bất kỳ của nó.* Thật vậy, giả sử $$\{1, 2, 3, 4, 5\}$$ là năm điểm của đường conic (hình 6) và $$m$$ là một đường thẳng tùy ý đi qua điểm $$(5)$$. Khi đó trên $$m$$ tồn tại duy nhất một điểm $$(6)$$ của đường conic khác điểm $$(5)$$. Theo ký hiệu của định lý Pascal, điểm $$P$$ là giao điểm của $$(1, 2)$$ và $$(4, 5)$$; $$Q$$ — giao điểm của $$(2, 3)$$ và $$m$$; $$R$$ — giao điểm của $$(3, 4)$$ và $$PQ$$; và khi đó điểm $$(6)$$ được xác định là giao điểm của $$(1, R)$$ và $$m$$.
 
-![Hình 9: Dựng điểm thứ 6 của đường conic đi qua 5 điểm cho trước bằng định lý Pascal](public/kvant/1973-08/figures/scan-0011.jpg)
+![Hình 9: Dựng điểm thứ 6 của đường conic đi qua 5 điểm cho trước bằng định lý Pascal](/public/kvant/1973-08/figures/scan-0011.jpg)
 
 ### 3. «Bánh xe của Pascal»
 
@@ -232,11 +232,11 @@ Rồi tháng 6 năm 1658, theo thông lệ thời đó, Pascal tổ chức một
 
 Bây giờ hãy nói vài lời về công trình ấy. Trước hết trích dẫn lời Pascal về đường cong gọi là cycloid hay roulette: «Roulette là đường cong quen thuộc đến mức sau đường thẳng và đường tròn không có đường nào gặp thường xuyên hơn; ... vì nó chẳng qua là đường vạch ra trong không khí bởi một chiếc đinh trên vành bánh xe khi bánh xe tự lăn đi, kể từ lúc chiếc đinh bắt đầu rời mặt đất cho đến khi chuyển động lăn liên tục đưa nó chạm đất trở lại sau một vòng quay trọn vẹn, coi bánh xe là đường tròn lý tưởng, chiếc đinh là một điểm trên vành, còn mặt đất phẳng tuyệt đối» (xem hình 7). Pascal tưởng rằng Mersenne phát hiện ra cycloid, thực ra người làm điều đó là Galileo. Hứng thú ban đầu với đường cong này bắt nguồn từ việc một số bài toán thú vị về nó giải được bằng phương pháp sơ cấp. Ví dụ, theo định lý Torricelli, để dựng tiếp tuyến với cycloid tại điểm $$A$$ (hình 8), chỉ cần lấy vị trí tương ứng của đường tròn sinh (đường tròn lăn) rồi nối điểm cao nhất $$B$$ của nó với $$A$$ (bạn hãy thử chứng minh!). Đây là một định lý khác mà Torricelli và Viviani quy cho Galileo: diện tích hình phẳng giới hạn bởi một cung cycloid (phần tô màu trên hình 9) bằng ba lần diện tích đường tròn sinh.
 
-![Hình 10: Đường cycloid tạo thành khi bánh xe lăn không trượt](public/kvant/1973-08/figures/scan-0018.jpg)
+![Hình 10: Đường cycloid tạo thành khi bánh xe lăn không trượt](/public/kvant/1973-08/figures/scan-0018.jpg)
 
-![Hình 11: Dựng tiếp tuyến tại điểm A của đường cycloid bằng cách nối đỉnh B với A](public/kvant/1973-08/figures/scan-0018.jpg)
+![Hình 11: Dựng tiếp tuyến tại điểm A của đường cycloid bằng cách nối đỉnh B với A](/public/kvant/1973-08/figures/scan-0018.jpg)
 
-![Hình 12: Diện tích hình phẳng dưới một cung cycloid bằng ba lần diện tích đường tròn sinh](public/kvant/1973-08/figures/scan-0018.jpg)
+![Hình 12: Diện tích hình phẳng dưới một cung cycloid bằng ba lần diện tích đường tròn sinh](/public/kvant/1973-08/figures/scan-0018.jpg)
 
 Những bài toán do Pascal xét không còn chấp nhận lời giải sơ cấp nữa (diện tích và trọng tâm của một phân đoạn cycloid bất kỳ, thể tích các vật thể tròn xoay tương ứng, v.v.). Trên những bài toán này, Pascal thực chất đã xây dựng hầu như mọi thứ cần thiết để dựng nên phép tính vi phân và tích phân ở dạng tổng quát. Leibniz — người chia sẻ vinh quang sáng tạo lý thuyết này với Newton — viết rằng khi theo lời khuyên của Huygens ông đọc công trình của Pascal, ông «như được soi sáng bởi ánh sáng mới», ông ngạc nhiên thấy Pascal đã đến gần việc xây dựng lý thuyết tổng quát đến mức nào, rồi đột nhiên dừng lại như thể «trước mắt ông có một tấm màn che».
 
@@ -260,7 +260,7 @@ Klyaus E. M., Pogrebyssky I. B., Frankfurt U. I. *Pascal*. M., «Nauka», 1971.
 
 Trong bài toán này bạn sẽ phải giải thích kết quả của một thí nghiệm do chính mình thực hiện. Hình 1 cho thấy một lưới gồm các đường thẳng đứng và nằm ngang. Hãy lấy một mảnh bìa cứng, dùng lưỡi dao cạo rạch qua rồi ghé một mắt nhìn hình vẽ qua khe hẹp vừa tạo ra trên bìa. Giữ khe sát mắt và đặt nó nằm ngang. Khoảng cách từ mắt đến hình vẽ khoảng 30–40 cm. Bạn sẽ nhận thấy trong lưới chỉ còn lại các đường thẳng đứng, còn các đường nằm ngang đã biến mất. Chúng biến đi đâu rồi?
 
-![Hình 13: Lưới gồm các đường thẳng dọc và ngang để thí nghiệm nhìn qua khe hẹp](public/kvant/1973-08/figures/scan-0019.jpg)
+![Hình 13: Lưới gồm các đường thẳng dọc và ngang để thí nghiệm nhìn qua khe hẹp](/public/kvant/1973-08/figures/scan-0019.jpg)
 
 Thí nghiệm không thành công à? Bạn vẫn thấy cả lưới? Hay ngược lại, chẳng thấy gì? Trường hợp đầu là khe của bạn quá rộng, trường hợp sau — quá hẹp. Cần loay hoay một chút: hãy thử uốn nhẹ mảnh bìa để thay đổi độ rộng của khe (tối ưu là khoảng 1–10 micron). Thí nghiệm đạt kết quả tốt hơn nếu lưới được chiếu sáng mạnh, còn mặt bìa quay về phía mắt hoàn toàn không bị chiếu sáng.
 
@@ -272,7 +272,7 @@ Nào, cuối cùng bạn đã làm được. Chẳng phải là một cảnh tư
 
 Bây giờ hãy xoay khe một góc $$90^\circ$$ và bạn sẽ thấy các đường dọc của lưới biến mất còn các đường ngang hiện ra. Để hiểu rõ điều vừa thấy, chúng tôi khuyên bạn nhìn thêm một chiếc vòng tròn. Khi khe thẳng đứng bạn thấy mờ hai bên trái và phải của vòng tròn, khi khe nằm ngang — phía trên và phía dưới (hình 2). Lặp lại thí nghiệm ở các góc nghiêng khác nhau của khe. Hóa ra luôn bị mờ những đoạn của vòng tròn chạy dọc theo khe, và giữ nguyên những đoạn chạy vuông góc.
 
-![Hình 17: Ba vòng tròn minh họa hiện tượng mờ các cung chạy song song với khe hẹp](public/kvant/1973-08/figures/scan-0022.jpg)
+![Hình 17: Ba vòng tròn minh họa hiện tượng mờ các cung chạy song song với khe hẹp](/public/kvant/1973-08/figures/scan-0022.jpg)
 
 Tuy nhiên, nếu ở chỗ bạn mọi thứ lại ngược lại (còn lại các đường song song với khe và biến mất các đường vuông góc), thì nghĩa là bạn đã không tuân thủ điều kiện (khe quá rộng và bạn đứng quá sát lưới). Bây giờ hãy uốn bìa cho khe mở rộng đến 0,5–1 mm (hoặc rạch một khe mới đúng độ rộng đó), lại gần lưới khoảng 5–7 cm. Và bạn sẽ thấy điều ngược lại với bài toán trước: khi khe nằm ngang sẽ thấy rõ các đường ngang, khi thẳng đứng — các đường dọc!
 
@@ -285,14 +285,14 @@ Chúng tôi đăng tải tại đây chương đầu tiên trích từ chuyên l
 
 Bằng tiếng Nga, chuyên luận này theo bản dịch của A. N. Dolgov được xuất bản trong sách *Những nguyên lý thủy tĩnh học: Archimedes, Stevin, Galileo, Pascal* do Nhà xuất bản Kỹ thuật – Lý thuyết Nhà nước ấn hành năm 1933. Các hình minh họa trong bài được trích từ chính chuyên luận. Bài viết do V. A. Leshkovtsev biên soạn.
 
-![Hình 14: Trang bìa ấn bản năm 1698 của Chuyên luận về sự cân bằng chất lỏng và trọng lượng khối không khí](public/kvant/1973-08/figures/scan-0020.jpg)
+![Hình 14: Trang bìa ấn bản năm 1698 của Chuyên luận về sự cân bằng chất lỏng và trọng lượng khối không khí](/public/kvant/1973-08/figures/scan-0020.jpg)
 
 ### CHƯƠNG I
 **Về việc chất lỏng có trọng lượng tương ứng với độ cao mực nước của chúng**
 
 Nếu gắn lên tường nhiều bình: một bình hình dạng như hình thứ nhất, bình khác nghiêng như hình thứ hai, tiếp theo là bình rộng hơn như hình thứ ba, rồi bình hẹp như hình thứ tư, cuối cùng là một bình thực chất chỉ là một ống hẹp nối phía dưới với một bình rộng nhưng hầu như không có chiều cao như hình thứ năm; đổ đầy nước vào tất cả đến cùng một độ cao, khoét ở đáy tất cả các bình những lỗ bằng nhau rồi nút lại để giữ nước, thì thí nghiệm sẽ cho thấy cần cùng một lực để giữ các nút khỏi bật ra, dù lượng nước trong các bình khác nhau này chênh lệch rất lớn.
 
-![Hình 15: Năm bình chất lỏng I–V có hình dạng khác nhau nhưng cùng độ cao mực nước và cùng lỗ đáy](public/kvant/1973-08/figures/scan-0021.jpg)
+![Hình 15: Năm bình chất lỏng I–V có hình dạng khác nhau nhưng cùng độ cao mực nước và cùng lỗ đáy](/public/kvant/1973-08/figures/scan-0021.jpg)
 
 Điều đó xảy ra bởi vì nước có cùng độ cao trong tất cả các bình, và thước đo của lực nói trên chính là trọng lượng của nước chứa trong bình thứ nhất có hình dạng đồng đều. Và nếu lượng nước đó nặng một trăm bảng (ghi chú: 1 bảng = 453,6 g), thì cần lực một trăm bảng để giữ mỗi nút, kể cả ở bình thứ năm, dù nước chứa trong nó không nặng nổi một ounce (ghi chú: 1 ounce = 28,35 g).
 
@@ -302,7 +302,7 @@ Nếu gắn lên tường nhiều bình: một bình hình dạng như hình th�
 
 Cần lấy một bình kín mọi phía, khoét ở mặt trên hai lỗ — một rất hẹp và một rộng hơn — rồi gắn lên trên mỗi lỗ các ống cùng kích thước với lỗ (hình VI). Nếu bây giờ lắp vào ống rộng một pít-tông và đổ nước vào ống hẹp, dễ dàng nhận thấy phải đặt lên pít-tông một quả nặng lớn thì trọng lượng nước trong ống hẹp mới không đẩy pít-tông lên trên, tương tự như trong các thí nghiệm đầu cần lực một trăm bảng để ngăn pít-tông bị đẩy xuống khi lỗ nằm ở đáy. Nếu lỗ nằm ở thành bên, cũng cần cùng lực đó để trọng lượng nước không đẩy pít-tông sang ngang.
 
-![Hình 16: Hình VI — Bình kín có hai ống nối mặt trên gồm ống hẹp và ống rộng gắn pít-tông](public/kvant/1973-08/figures/scan-0022.jpg)
+![Hình 16: Hình VI — Bình kín có hai ống nối mặt trên gồm ống hẹp và ống rộng gắn pít-tông](/public/kvant/1973-08/figures/scan-0022.jpg)
 
 Và nếu ống chứa nước rộng hơn gấp trăm lần hay hẹp hơn gấp trăm lần, nhưng mực nước trong mọi trường hợp vẫn ở cùng một độ cao, thì luôn cần cùng một quả nặng để cân bằng nước. Chỉ cần giảm bớt quả nặng ấy, nước sẽ hạ xuống và nâng quả nặng bị giảm lên.
 
@@ -327,7 +327,7 @@ Như vậy, tỷ lệ vàng là phép chia một tổng thể thành hai phần 
 Nếu ký hiệu độ dài đoạn $$AB$$ là $$a$$ và độ dài đoạn $$AC$$ là $$x$$, thì độ dài đoạn $$CB$$ là $$a - x$$ (hình 1), và tỷ lệ thức (1) có dạng sau:
 $$x : a = (a - x) : x. \qquad (2)$$
 
-![Hình 18: Chia đoạn thẳng AB độ dài a tại điểm C thành hai phần x và a trừ x](public/kvant/1973-08/figures/scan-0023.jpg)
+![Hình 18: Chia đoạn thẳng AB độ dài a tại điểm C thành hai phần x và a trừ x](/public/kvant/1973-08/figures/scan-0023.jpg)
 
 Từ tỷ lệ thức này thấy rằng khi chia theo tỷ lệ vàng, độ dài phần lớn là trung bình nhân (hay trung bình tỷ lệ) giữa độ dài cả đoạn và phần nhỏ của nó:
 $$x = \sqrt{a(a - x)}.$$
@@ -354,17 +354,17 @@ Nhưng tỷ lệ vàng còn được biết trước cả Euclid. Đặc biệt,
 
 Nhà toán học và sử học toán học nổi tiếng van der Waerden viết trong cuốn sách tuyệt vời *Khoa học thức tỉnh*: «Hình này, biểu tượng của sức khỏe, đóng vai trò dấu hiệu nhận biết của các nhà Pythagoras. Khi một người trong số họ hấp hối nơi đất khách và không thể trả công cho người đã chăm sóc mình đến phút cuối, ông bảo người ấy hãy vẽ ngôi sao năm cánh trên nhà mình; nếu một ngày nào đó có người Pythagoras đi qua, hẳn sẽ hỏi thăm. Quả nhiên, vài năm sau một người Pythagoras nhìn thấy dấu hiệu này, và chủ nhà đã nhận được phần thưởng hậu hĩnh». (B. L. van der Waerden, *Khoa học thức tỉnh*, M., Fizmatgiz, 1959, tr. 139.)
 
-![Hình 19: Dựng hình học tỷ lệ vàng trên đoạn thẳng AB nhờ tam giác vuông ABD](public/kvant/1973-08/figures/scan-0024.jpg)
+![Hình 19: Dựng hình học tỷ lệ vàng trên đoạn thẳng AB nhờ tam giác vuông ABD](/public/kvant/1973-08/figures/scan-0024.jpg)
 
-![Hình 20: Ngôi sao năm cánh đều (ngũ giác sao) với các điểm A, B, C, D, E](public/kvant/1973-08/figures/scan-0024.jpg)
+![Hình 20: Ngôi sao năm cánh đều (ngũ giác sao) với các điểm A, B, C, D, E](/public/kvant/1973-08/figures/scan-0024.jpg)
 
 Ngôi sao năm cánh thú vị với chúng ta trước hết vì mỗi đường trong năm đường tạo nên hình này đều chia đường kia theo tỷ lệ vàng. Thật vậy, vì hai tam giác $$ACD$$ và $$ABE$$ đồng dạng (hình 3), nên $$AC : AB = AD : AE$$. Nhưng $$AD = BC$$ và $$AE = AC$$, do đó $$AC : AB = BC : AC$$ — chính là tỷ lệ thức vàng quen thuộc của chúng ta. Có thể người Pythagoras đã dùng chính tính chất này của ngôi sao năm cánh để dựng ngũ giác đều, vì họ chắc chắn biết dựng tỷ lệ vàng.
 
 Đầu thời Phục Hưng, sự quan tâm đến tỷ lệ vàng gia tăng mạnh mẽ. Điều này bắt nguồn trước hết từ vô số ứng dụng của tỷ lệ vàng trong cả hình học lẫn nghệ thuật, đặc biệt là kiến trúc. Hệ quả là sự ra đời của cuốn sách *Tỷ lệ thần thánh* do nhà toán học Ý lớn nhất thế kỷ XV Luca Pacioli viết. Trong tác phẩm của mình, Pacioli nêu mười ba tính chất của tỷ lệ vàng và gán cho nó những mỹ từ như «phi thường», «không thể diễn tả», «tuyệt vời nhất», «kỳ diệu nhất», «siêu nhiên», v.v. Dù sao thì bản thân tựa sách đã nói lên thái độ của tác giả đối với đối tượng mình mô tả. Thú vị hơn nữa, người minh họa cuốn sách — cũng là một trong những người khởi xướng việc viết nó, bạn của Pacioli — chính là Leonardo da Vinci vĩ đại. Nhân tiện, chính ông đã đưa ra thuật ngữ «tỷ lệ vàng».
 
-![Hình 21: Chân dung Luca Pacioli, nhà toán học Ý viết chuyên luận Tỷ lệ thần thánh](public/kvant/1973-08/figures/scan-0025.jpg)
+![Hình 21: Chân dung Luca Pacioli, nhà toán học Ý viết chuyên luận Tỷ lệ thần thánh](/public/kvant/1973-08/figures/scan-0025.jpg)
 
-![Hình 22: Chân dung Mona Lisa của Leonardo da Vinci với bố cục dựa trên các tam giác vàng](public/kvant/1973-08/figures/scan-0025.jpg)
+![Hình 22: Chân dung Mona Lisa của Leonardo da Vinci với bố cục dựa trên các tam giác vàng](/public/kvant/1973-08/figures/scan-0025.jpg)
 
 Các quan sát cho thấy xét về thẩm mỹ, tỷ lệ vàng có những ưu điểm nhất định. Điều này được xác nhận qua một thí nghiệm cuối thế kỷ trước: trong mười hình chữ nhật, trong đó có «hình chữ nhật vàng» (tỷ số hai cạnh là tỷ lệ vàng), người thử nghiệm phải chọn một. Kết quả khoảng $$22\%$$ tổng số người tham gia đã chọn đúng hình chữ nhật vàng. Cũng không thể không nhắc rằng sách, bưu thiếp, ví tiền, thanh sô-cô-la và rất nhiều đồ vật khác có hình dạng của hình chữ nhật vàng. Cũng lưu ý rằng nếu cắt một hình vuông ra khỏi hình chữ nhật vàng hoặc ghép thêm một hình vuông vào cạnh lớn của hình chữ nhật vàng, ta lại thu được một hình chữ nhật vàng mới.
 
@@ -374,9 +374,9 @@ Các nhà soạn nhạc và nhà thơ cũng bày tỏ sự trân trọng đối 
 
 Tỷ lệ vàng cũng gặp trong tự nhiên. Hình 4 lặp lại bức ảnh chiếc vỏ ốc trên trang bìa thứ nhất. Điểm $$C$$ chia đoạn $$AB$$ xấp xỉ theo «tỷ lệ vàng».
 
-![Hình 23: Tượng Apollo Belvedere của Leochares với các đường tỷ lệ liên quan tỷ lệ vàng](public/kvant/1973-08/figures/scan-0026.jpg)
+![Hình 23: Tượng Apollo Belvedere của Leochares với các đường tỷ lệ liên quan tỷ lệ vàng](/public/kvant/1973-08/figures/scan-0026.jpg)
 
-![Hình 24: Vỏ ốc ammonite hóa thạch với điểm C chia đoạn AB xấp xỉ theo tỷ lệ vàng](public/kvant/1973-08/figures/scan-0026.jpg)
+![Hình 24: Vỏ ốc ammonite hóa thạch với điểm C chia đoạn AB xấp xỉ theo tỷ lệ vàng](/public/kvant/1973-08/figures/scan-0026.jpg)
 
 ### Tỷ số của tỷ lệ vàng và các tính chất đáng chú ý của nó
 
@@ -484,7 +484,7 @@ Ta coi các hạt loại $$B$$ đứng yên, và vận tốc các hạt loại $
 Trong quá trình chuyển động, hạt loại $$A$$ sẽ va chạm với tất cả các hạt loại $$B$$ có tâm nằm cách quỹ đạo chuyển động tâm của nó một khoảng nhỏ hơn $$2r$$, tức là những hạt nằm trong hình trụ vẽ bằng nét đứt trên hình 1. Trong thời gian $$t$$, một hạt loại $$A$$ sẽ va chạm với tất cả các hạt loại $$B$$ nằm trong thể tích
 $$V = 4\pi r^2 s.$$
 
-![Hình 25: Mô hình va chạm giữa hạt loại A chuyển động và các hạt loại B đứng yên trong hình trụ bán kính 2r](public/kvant/1973-08/figures/scan-0030.jpg)
+![Hình 25: Mô hình va chạm giữa hạt loại A chuyển động và các hạt loại B đứng yên trong hình trụ bán kính 2r](/public/kvant/1973-08/figures/scan-0030.jpg)
 
 Tất nhiên hạt loại $$A$$ có thể gặp gỡ không chỉ các hạt loại $$B$$, mà còn gặp các hạt loại $$A$$ khác cũng như mọi hạt khác có trong môi trường. Nhưng những cuộc gặp gỡ đó không làm ta quan tâm, vì chúng không thể dẫn đến phản ứng hóa học giữa chất $$A$$ và chất $$B$$.
 
@@ -556,9 +556,9 @@ $$K = \frac{W}{[R]_0 [S]_0} = 0,1\,\frac{\text{l}}{\text{mol}\cdot\text{s}} = 1,
 
 Ta vừa tính giá trị hằng số $$K$$ tại nồng độ không đổi $$[R]_0$$ và $$[S]_0$$. Nếu tốc độ của quá trình không thay đổi thì các chất $$R$$ và $$S$$ phải bị tiêu thụ hết hoàn toàn sau $$10\text{ s}$$, vì như đã nói trong $$1\text{ s}$$ tiêu thụ $$10\%$$ toàn bộ lượng chất ban đầu. Tuy nhiên trong thực tế không phải vậy. Nồng độ các chất phản ứng theo thời gian giảm dần, kéo theo tốc độ tiêu thụ chúng — tức tốc độ phản ứng — cũng giảm tương ứng. Trong cùng một khoảng thời gian, ở các giai đoạn khác nhau của phản ứng lượng chất bị tiêu thụ khác nhau.
 
-![Hình 26: Hình 2a — Đồ thị nồng độ chất phản ứng theo thời gian ở các bước thời gian 6 s, 2 s, 1 s và đường chính xác màu đỏ](public/kvant/1973-08/figures/scan-0032.jpg)
+![Hình 26: Hình 2a — Đồ thị nồng độ chất phản ứng theo thời gian ở các bước thời gian 6 s, 2 s, 1 s và đường chính xác màu đỏ](/public/kvant/1973-08/figures/scan-0032.jpg)
 
-![Hình 27: Hình 2b — Đồ thị tốc độ phản ứng W theo thời gian ứng với các phép xấp xỉ ở hình 2a](public/kvant/1973-08/figures/scan-0032.jpg)
+![Hình 27: Hình 2b — Đồ thị tốc độ phản ứng W theo thời gian ứng với các phép xấp xỉ ở hình 2a](/public/kvant/1973-08/figures/scan-0032.jpg)
 
 **Bài toán 3.** *Biết giá trị hằng số tốc độ phản ứng giữa các chất $$R$$ và $$S$$ (xem bài toán 2), hãy tính sự thay đổi nồng độ các chất phản ứng theo thời gian.*
 
@@ -592,9 +592,9 @@ $$\text{HCHO} + \text{CH}_2=\text{C(CH}_3)_2 \xrightarrow{\text{H}_2\text{O}} \t
 
 *Hãy xác định phản ứng nào trong hai phản ứng này có thể mô tả bằng phương trình của phản ứng lưỡng phân tử.*
 
-![Hình 28: Hình 3a và 3b — Đồ thị nồng độ HCl trong phản ứng clo hóa cyclohexene và nồng độ CH2O trong phản ứng tạo dimethyldioxane](public/kvant/1973-08/figures/scan-0034.jpg)
+![Hình 28: Hình 3a và 3b — Đồ thị nồng độ HCl trong phản ứng clo hóa cyclohexene và nồng độ CH2O trong phản ứng tạo dimethyldioxane](/public/kvant/1973-08/figures/scan-0034.jpg)
 
-![Hình 29: Hình 4a và 4b — Đồ thị nghịch đảo nồng độ theo thời gian cho hai phản ứng hóa học ở hình 3](public/kvant/1973-08/figures/scan-0034.jpg)
+![Hình 29: Hình 4a và 4b — Đồ thị nghịch đảo nồng độ theo thời gian cho hai phản ứng hóa học ở hình 3](/public/kvant/1973-08/figures/scan-0034.jpg)
 
 Nếu phản ứng là lưỡng phân tử, sự thay đổi nồng độ chất phản ứng theo thời gian phải thỏa mãn phương trình (3).
 
@@ -644,7 +644,7 @@ trong đó $$C$$ là giao điểm của đường thẳng $$AB$$ với mặt ph�
 $$\pi(A_1 C_1^2 - B_1 C_1^2) = \pi(AC^2 - BC^2),$$
 tức là bằng diện tích hình vành khăn $$K$$.
 
-![Hình 30: Hai mặt phẳng vuông góc alpha và beta, giao tuyến l, hình phẳng F và hình chiếu F1 lên mặt phẳng alpha](public/kvant/1973-08/figures/scan-0036.jpg)
+![Hình 30: Hai mặt phẳng vuông góc alpha và beta, giao tuyến l, hình phẳng F và hình chiếu F1 lên mặt phẳng alpha](/public/kvant/1973-08/figures/scan-0036.jpg)
 
 Như vậy, thiết diện của hai vật thể $$V$$ và $$V_1$$ cắt bởi bất kỳ mặt phẳng nào vuông góc với trục $$l$$ đều có diện tích bằng nhau. Nguyên lý Cavalieri nổi tiếng (*xem «Kvant» số 6, 1972, tr. 9*) cho phép khẳng định hai vật thể $$V$$ và $$V_1$$ có thể tích bằng nhau.
 
@@ -656,7 +656,7 @@ Dành cho bạn đọc tự suy ra từ định lý vừa chứng minh mệnh đ
 
 **Chứng minh.** Hãy so sánh vị trí của hình $$F$$ đối với trục $$l^*$$ (hình 1) và vị trí của hình $$F_1$$ đối với trục $$l$$. Dễ thấy nếu $$P$$ là điểm tùy ý của hình $$F$$, và $$P_1$$ là điểm tương ứng của hình $$F_1$$ (tức hình chiếu của $$P$$ lên mặt phẳng $$\alpha$$), thì khoảng cách từ $$P$$ đến trục $$l^*$$ bằng khoảng cách từ $$P_1$$ đến trục $$l$$. Đồng thời, hình $$F_1$$ thu được từ $$F$$ bằng phép nén dọc theo trục $$l$$ (trên hình 2 hai hình được đặt cạnh nhau trong cùng một mặt phẳng để so sánh): nếu đoạn thẳng $$PQ$$ song song với trục $$l^*$$ có độ dài $$d$$ trong hình $$F$$, thì đoạn thẳng tương ứng $$P_1 Q_1$$ có độ dài $$d\cos\theta$$. Do đó rõ ràng nếu vật thể $$V^*$$ thu được khi quay hình $$F$$ quanh trục $$l^*$$ bị nén theo phương trục $$l^*$$ với hệ số $$\cos\theta$$, thì nó sẽ biến thành vật thể bằng đúng vật thể $$V_1$$. Từ đó suy ra thể tích của vật thể $$V_1$$ (và do đó cả vật thể $$V$$) bằng thể tích vật thể $$V^*$$ nhân với $$\cos\theta$$.
 
-![Hình 31: So sánh hình F đối với trục l sao và hình chiếu F1 đối với trục l đặt trong cùng mặt phẳng](public/kvant/1973-08/figures/scan-0037.jpg)
+![Hình 31: So sánh hình F đối với trục l sao và hình chiếu F1 đối với trục l đặt trong cùng mặt phẳng](/public/kvant/1973-08/figures/scan-0037.jpg)
 
 Dành cho bạn đọc tự suy ra từ định lý vừa chứng minh mệnh đề sau: *giả sử $$\alpha$$ và $$\beta$$ là hai mặt phẳng vuông góc, $$l$$ là giao tuyến của chúng và $$m$$ là đường thẳng tùy ý vuông góc với mặt phẳng $$\beta$$; giả sử thêm rằng $$F'$$ là hình nằm trong mặt phẳng $$\alpha$$, còn $$F$$ là hình thu được từ $$F'$$ bằng phép quay quanh trục $$m$$ một góc $$\theta$$; khi đó thể tích vật thể thu được khi quay hình $$F$$ quanh trục $$l$$ bằng $$v_0 \lvert \cos\theta \rvert$$, trong đó $$v_0$$ là thể tích vật thể thu được khi quay hình $$F'$$ quanh trục $$l$$.*
 
@@ -664,7 +664,7 @@ Sau đây là các ví dụ áp dụng định lý 1 và 2 để giải các bà
 
 **Bài toán 1.** *Tìm thể tích vật thể thu được khi quay hình lập phương cạnh $$a$$ quanh đường chéo của nó.*
 
-![Hình 32: Hình lập phương ABCDA1B1C1D1 quay quanh đường chéo BD1](public/kvant/1973-08/figures/scan-0037.jpg)
+![Hình 32: Hình lập phương ABCDA1B1C1D1 quay quanh đường chéo BD1](/public/kvant/1973-08/figures/scan-0037.jpg)
 
 **Lời giải.** Gọi $$ABCDA_1B_1C_1D_1$$ là hình lập phương đã cho, đường chéo $$BD_1$$ là trục quay (hình 3). Bản thân hình lập phương và hình phẳng tách ra từ nó gồm hai tam giác $$BB_1D_1$$ và $$A_1B_1D_1$$ là tương đương khi quay quanh đường chéo $$BD_1$$, tức là cho cùng một vật thể (bạn hãy kiểm tra điều đó!). Thể tích cần tìm $$v = v_1 + v_2$$, trong đó $$v_1$$ và $$v_2$$ là thể tích thu được khi quay các tam giác $$BB_1D_1$$ và $$A_1B_1D_1$$ quanh trục $$BD_1$$. Vì $$BD_1 = a\sqrt{3}$$ và $$B_1O_1 = \frac{a\sqrt{6}}{3}$$ (với $$B_1O_1 \perp BD_1$$), nên:
 $$v_1 = \frac{1}{3}\,\pi \cdot B_1O_1^2 \cdot BD_1 = \frac{2\pi a^3 \sqrt{3}}{9}.$$
@@ -677,7 +677,7 @@ $$v = v_1 + v_2 = \frac{\pi a^3 \sqrt{3}}{3}.$$
 
 **Bài toán 2.** *Một trong hai mặt phẳng vuông góc song song với hai đáy của lăng trụ lục giác đều và cách tâm lăng trụ một khoảng $$3a$$; mặt phẳng kia cách tâm lăng trụ một khoảng $$2a\sqrt{3}$$. Đường chéo lớn của đáy lăng trụ song song với giao tuyến $$l$$ của hai mặt phẳng nói trên, còn tất cả các cạnh của lăng trụ bằng $$a$$. Tìm thể tích vật thể thu được khi quay lăng trụ quanh đường thẳng $$l$$ (hình 4).*
 
-![Hình 33: Lăng trụ lục giác đều quay quanh giao tuyến l của hai mặt phẳng vuông góc alpha và gamma](public/kvant/1973-08/figures/scan-0038.jpg)
+![Hình 33: Lăng trụ lục giác đều quay quanh giao tuyến l của hai mặt phẳng vuông góc alpha và gamma](/public/kvant/1973-08/figures/scan-0038.jpg)
 
 **Lời giải.** Hình gồm đáy «xa» đối với trục $$l$$ là $$A_1B_1C_1D_1E_1F_1$$ và hợp của ba mặt bên $$D_1C_1CD$$, $$C_1B_1BC$$ và $$B_1A_1AB$$ tương đương với chính lăng trụ khi quay quanh trục $$l$$. Hai vật thể tạo thành khi quay đáy $$A_1B_1C_1D_1E_1F_1$$ và hình chiếu vuông góc của nó lên mặt phẳng $$\gamma$$ (là hình lục giác đều cạnh $$a$$ có tâm cách trục $$l$$ một khoảng $$2a\sqrt{3}$$) có thể tích bằng nhau (theo định lý 1). Tương tự, hai vật thể tạo thành khi quay hợp ba mặt bên của lăng trụ và hình chiếu vuông góc của chúng lên mặt phẳng $$\alpha$$ (là hình chữ nhật có hai cạnh $$a$$ và $$2a$$, có tâm cách trục $$l$$ một khoảng $$3a$$) có thể tích bằng nhau. Hai hình chiếu này có thể coi là các hình chiếu của chính lăng trụ. Nói cách khác, thể tích vật thể thu được khi quay lăng trụ bằng tổng thể tích các vật thể thu được khi quay các hình chiếu của nó lên các mặt phẳng $$\alpha$$ và $$\gamma$$. Trong các phép tính tiếp theo, ta dùng định lý Guldin về thể tích vật thể tròn xoay. Thể tích thu được khi quay hình chữ nhật quanh trục $$l$$ bằng:
 $$v_1 = (a \cdot 2a) \cdot 2\pi(3a) = 12\pi a^3.$$
@@ -724,7 +724,7 @@ Hãy cắt từ bìa cứng $$999$$ tấm thẻ giống hệt nhau. Trên $$111$
 
 Ta cần chứng minh khẳng định $$Y_n$$: *Trên cả $$n$$ tấm thẻ đã rút ($$1 \le n \le 100$$) sẽ xuất hiện cùng một chữ số.* Thực chất ở đây có $$100$$ khẳng định $$Y_1, \ldots, Y_{100}$$ (tùy theo giá trị của $$n$$).
 
-![Hình 34: Tranh minh họa nhóm các nhà thông thái và người soát vé](public/kvant/1973-08/figures/scan-0040.jpg)
+![Hình 34: Tranh minh họa nhóm các nhà thông thái và người soát vé](/public/kvant/1973-08/figures/scan-0040.jpg)
 
 Với $$n = 1$$, khẳng định của ta hiển nhiên đúng. (Thực ra chẳng có gì đáng ngạc nhiên: nếu trên bàn chỉ lật ngửa đúng một tấm thẻ thì dĩ nhiên trước mặt ta chỉ có một chữ số.)
 
@@ -753,7 +753,7 @@ Khẳng định sau có vẻ đáng để chúng ta dừng lại kỹ hơn. Như
 
 Với $$n = 1$$ khẳng định này hiển nhiên đúng (dù ít nội dung). Bước chuyển từ $$n = k$$ sang $$n = k + 1$$ ta sẽ giải thích đúng nghĩa «trên đầu ngón tay» (hình 1). Để làm thế, ta lấy $$k = 4$$, $$k + 1 = 5$$, đúng bằng số ngón trên một bàn tay.
 
-![Hình 35: Hình 1a, 1b, 1c — Minh họa bước quy nạp từ k bằng 4 sang k cộng 1 bằng 5 với năm cô gái A, B, C, D, E](public/kvant/1973-08/figures/scan-0041.jpg)
+![Hình 35: Hình 1a, 1b, 1c — Minh họa bước quy nạp từ k bằng 4 sang k cộng 1 bằng 5 với năm cô gái A, B, C, D, E](/public/kvant/1973-08/figures/scan-0041.jpg)
 
 Theo giả thiết quy nạp, bốn cô gái bất kỳ đều có màu mắt giống nhau. Hãy gom lại (hình 1, *a*) 5 cô gái hoàn toàn tùy ý ($$A, B, C, D$$ và $$E$$). Theo giả thiết quy nạp, bốn cô bất kỳ trong số họ đều có màu mắt giống nhau. Đặc biệt, tất cả trừ $$A$$ đều có cùng màu mắt với $$C$$ (hình 1, *b*), và tất cả trừ $$E$$ cũng có cùng màu mắt với $$C$$ (hình 1, *c*). Do đó cả năm cô gái đều có cùng màu mắt.
 
@@ -908,7 +908,7 @@ Tất cả $$n!$$ khẳng định này đều chứa $$n$$ vòng lồng nhau. C�
 
 6. Quý bà hay cười trong lời đề từ của § 4 đã đoán ra mặt mình bẩn dù chẳng có người soát vé nào thông báo cả. Vai trò của người soát vé do tiếng cười không kìm nén nổi của các bạn đồng hành đóng vai. Những nhà thông thái điềm đạm dĩ nhiên chẳng bao giờ cho phép mình làm như thế!
 
-![Hình 36: Tranh minh họa người soát vé và các nhà thông thái nhìn qua cửa sổ toa tàu](public/kvant/1973-08/figures/scan-0045.jpg)
+![Hình 36: Tranh minh họa người soát vé và các nhà thông thái nhìn qua cửa sổ toa tàu](/public/kvant/1973-08/figures/scan-0045.jpg)
 
 ## Về một quỹ tích điểm {#bai-11}
 *I. F. Sharygin · Hình học · Trang 45–48*
@@ -933,7 +933,7 @@ $$k_1 (A_1 M)^2 + k_2 (A_2 M)^2 = k$$
 *a) một đường tròn, hoặc một điểm, hoặc tập rỗng nếu $$k_1 + k_2 \ne 0$$;*
 *b) một đường thẳng vuông góc với đoạn thẳng $$A_1 A_2$$ nếu $$k_1 + k_2 = 0$$ (nhưng $$k_1 \ne 0$$).*
 
-![Hình 37: Tam giác ABC với ba tam giác cân AB1C, BA1C và AC1B dựng trên các cạnh](public/kvant/1973-08/figures/scan-0046.jpg)
+![Hình 37: Tam giác ABC với ba tam giác cân AB1C, BA1C và AC1B dựng trên các cạnh](/public/kvant/1973-08/figures/scan-0046.jpg)
 
 Khẳng định 1 còn đúng khi tổng quát hóa cho nhiều điểm hơn.
 
@@ -977,7 +977,7 @@ $$k_1 (A_1 M)^2 + k_2 (A_2 M)^2 = k_1 (A_1 D)^2 + k_2 (A_2 D)^2 + (k_1 + k_2)(MD
 từ đó:
 $$(MD)^2 = \frac{k - k_1 (A_1 D)^2 - k_2 (A_2 D)^2}{k_1 + k_2} = C. \qquad (2)$$
 
-![Hình 38: Hai tam giác MDA1 và MDA2 với điểm D nằm trong đoạn thẳng A1A2](public/kvant/1973-08/figures/scan-0047.jpg)
+![Hình 38: Hai tam giác MDA1 và MDA2 với điểm D nằm trong đoạn thẳng A1A2](/public/kvant/1973-08/figures/scan-0047.jpg)
 
 Ở vế phải của đẳng thức cuối ta thu được một đại lượng không đổi và ký hiệu là $$C$$. Do đó $$(MD)^2$$ không đổi, tức là điểm $$M$$ nằm trên đường tròn tâm $$D$$ bán kính $$\sqrt{C}$$ nếu $$C > 0$$; trùng với điểm $$D$$ nếu $$C = 0$$; không có điểm $$M$$ nào thỏa mãn bài toán nếu $$C < 0$$.
 
@@ -985,14 +985,14 @@ Dễ kiểm tra khẳng định đảo: mỗi điểm $$M$$ của tập hợp th
 
 Ta đã xét trường hợp $$k_1 > 0, k_2 > 0$$. Trường hợp $$k_1 < 0, k_2 < 0$$ quy về trường hợp vừa xét bằng cách đổi dấu $$k_1, k_2$$ và $$k$$; còn trong trường hợp $$k_1 > 0, k_2 < 0$$ (hoặc $$k_1 < 0, k_2 > 0$$) có thể làm hệt như trường hợp đầu tiên, chỉ khác là điểm $$D$$ sẽ nằm ngoài đoạn $$A_1 A_2$$ (hình 3; bạn hãy tự thực hiện mọi biến đổi). Công thức (2) vẫn còn hiệu lực trong mọi trường hợp, và ta sẽ dùng lại nó sau này.
 
-![Hình 39: Điểm D nằm ngoài đoạn thẳng A1A2 khi hai hệ số k1 và k2 trái dấu](public/kvant/1973-08/figures/scan-0048.jpg)
+![Hình 39: Điểm D nằm ngoài đoạn thẳng A1A2 khi hai hệ số k1 và k2 trái dấu](/public/kvant/1973-08/figures/scan-0048.jpg)
 
 **Khẳng định 1b.** Hệ thức
 $$k_1 (A_1 M)^2 - k_1 (A_2 M)^2 = k$$
 tương đương với hệ thức
 $$(A_1 M)^2 - (A_2 M)^2 = \frac{k}{k_1}.$$
 
-![Hình 40: Hình 4 và hình 5 — Hình chiếu vuông góc D của điểm M lên đường thẳng A1A2 nằm trong và ngoài đoạn A1A2](public/kvant/1973-08/figures/scan-0048.jpg)
+![Hình 40: Hình 4 và hình 5 — Hình chiếu vuông góc D của điểm M lên đường thẳng A1A2 nằm trong và ngoài đoạn A1A2](/public/kvant/1973-08/figures/scan-0048.jpg)
 
 Gọi $$D$$ là hình chiếu của điểm $$M$$ lên đường thẳng $$A_1 A_2$$. Khi đó theo định lý Pythagoras (xem hình 4, 5):
 $$(A_1 M)^2 = (A_1 D)^2 + (MD)^2,$$
@@ -1072,9 +1072,9 @@ Bài toán đã được giải xong hoàn toàn. Hơn nữa, trong quá trình 
 
 **Tính chất 2.** Trong bất kỳ đồ thị nào có sáu đỉnh trở lên và các cạnh hai màu đều tìm được ít nhất một tam giác có các cạnh cùng màu.
 
-![Hình 1: Hình 1a, 1b, 1c — ba cách biểu diễn khác nhau của cùng một đồ thị năm đỉnh với các cạnh hai màu đỏ và xanh](public/kvant/1973-08/figures/scan-0050.jpg)
+![Hình 1: Hình 1a, 1b, 1c — ba cách biểu diễn khác nhau của cùng một đồ thị năm đỉnh với các cạnh hai màu đỏ và xanh](/public/kvant/1973-08/figures/scan-0050.jpg)
 
-![Hình 2: Hình 2, 3, 4 — minh họa lời giải bài toán 1 với ba cạnh đỏ xuất phát từ đỉnh A và các trường hợp tô màu các cạnh giữa B, C, D](public/kvant/1973-08/figures/scan-0051.jpg)
+![Hình 2: Hình 2, 3, 4 — minh họa lời giải bài toán 1 với ba cạnh đỏ xuất phát từ đỉnh A và các trường hợp tô màu các cạnh giữa B, C, D](/public/kvant/1973-08/figures/scan-0051.jpg)
 
 **Bài toán 2.** Trên bản đồ địa lý người ta chọn năm thành phố. Biết rằng trong ba thành phố bất kỳ trong số đó luôn có hai thành phố được nối với nhau bởi đường hàng không, và hai thành phố không được nối. Hãy chứng minh rằng khi đó:
 1. Mỗi thành phố được nối bởi đường hàng không với đúng hai thành phố khác.
@@ -1100,7 +1100,7 @@ Cùng với lời giải bài toán, ta thu được thêm một tính chất n�
 
 Nếu hai tam giác có chung một đỉnh hoặc chung một cạnh, thì người ta gọi chúng là hai tam giác móc nối (ràng buộc) với nhau.
 
-![Hình 3: Hình 5, 6, 7 — minh họa cấu trúc ngũ giác trong bài toán 2, tam giác rời nhau trong bài toán 3 và đồ thị 8 đỉnh trong bài toán 4](public/kvant/1973-08/figures/scan-0052.jpg)
+![Hình 3: Hình 5, 6, 7 — minh họa cấu trúc ngũ giác trong bài toán 2, tam giác rời nhau trong bài toán 3 và đồ thị 8 đỉnh trong bài toán 4](/public/kvant/1973-08/figures/scan-0052.jpg)
 
 **Bài toán 4.** Ta gọi một nhóm người là «đồng nhất» nếu hai người bất kỳ trong nhóm này đều quen nhau, hoặc ngược lại đều không quen nhau. Hãy chứng minh rằng trong tám người tình cờ gặp nhau luôn tìm được hai nhóm đồng nhất, mỗi nhóm gồm ba người, sao cho không ai trong nhóm thứ nhất thuộc nhóm thứ hai.
 
@@ -1110,7 +1110,7 @@ Nói cách khác, cần chứng minh rằng trong một đồ thị có tám đ�
 
 Còn lại cần xét trường hợp khi mỗi đỉnh của tam giác $$KLM$$ được nối bằng các cạnh đỏ với ít nhất ba đỉnh liên tiếp của ngũ giác $$ABCDE$$. Giả sử chẳng hạn đỉnh $$K$$ được nối bằng các cạnh đỏ với các đỉnh $$A, B$$ và $$C$$. Khi đó các đỉnh $$L$$ và $$M$$ cũng được nối bằng các cạnh đỏ với $$A, B$$ và $$C$$. Nếu trái lại thì sẽ tìm được hai tam giác không móc nối nhau với các đỉnh tại $$K, L$$ hoặc $$M$$ và các đáy là các cạnh của ngũ giác $$ABCDE$$. Nhưng khi đó (xem hình 10) ta tìm được hai tam giác $$CLM$$ và $$ABK$$ có các cạnh màu đỏ. Như vậy, trong mọi trường hợp đều tìm được hai tam giác không móc nối nhau có các cạnh cùng màu.
 
-![Hình 4: Hình 8, 9, 10 — các trường hợp nối cạnh giữa tam giác KLM và ngũ giác ABCDE trong bài toán 4](public/kvant/1973-08/figures/scan-0053.jpg)
+![Hình 4: Hình 8, 9, 10 — các trường hợp nối cạnh giữa tam giác KLM và ngũ giác ABCDE trong bài toán 4](/public/kvant/1973-08/figures/scan-0053.jpg)
 
 Bây giờ ta giải một bài toán được đề xuất tại Olympic Toán học Quốc tế lần thứ sáu.
 
@@ -1170,7 +1170,7 @@ Khi nghiên cứu cấu trúc tác phẩm, viện sĩ G. V. Tsereteli đã quy�
 
 *Ban biên tập · Khách mời của chúng ta · Trang 54*
 
-![Hình 5: Bìa tạp chí toán học dành cho học sinh Alpha của Cộng hòa Dân chủ Đức minh họa tam giác Pascal từ lũy thừa 0 đến lũy thừa 4](public/kvant/1973-08/figures/scan-0055.jpg)
+![Hình 5: Bìa tạp chí toán học dành cho học sinh Alpha của Cộng hòa Dân chủ Đức minh họa tam giác Pascal từ lũy thừa 0 đến lũy thừa 4](/public/kvant/1973-08/figures/scan-0055.jpg)
 
 «Alpha» là tạp chí toán học dành cho học sinh được xuất bản tại Cộng hòa Dân chủ Đức đến nay đã sang năm thứ bảy.
 
@@ -1211,7 +1211,7 @@ Trên hình 1, mỗi đội $$M_i$$ được ký hiệu bởi điểm tương �
 
 **Ví dụ 2.** Trong tập bản đồ đường ô tô có một sơ đồ (xem hình 2). Các chữ cái trong vòng tròn ký hiệu các thành phố.
 
-![Hình 6: Hình 1 và hình 2 — đồ thị có hướng biểu diễn kết quả giải bóng chuyền sáu đội và sơ đồ mạng lưới đường ô tô nối sáu thành phố](public/kvant/1973-08/figures/scan-0056.jpg)
+![Hình 6: Hình 1 và hình 2 — đồ thị có hướng biểu diễn kết quả giải bóng chuyền sáu đội và sơ đồ mạng lưới đường ô tô nối sáu thành phố](/public/kvant/1973-08/figures/scan-0056.jpg)
 
 **Ví dụ 3.** Hợp chất hóa học $$\mathrm{C_2H_6}$$ (etan) tương ứng với công thức cấu tạo vẽ trên hình 3a. Nó có thể được biểu diễn bằng sơ đồ trên hình 3b, nếu ký hiệu các nguyên tử bằng các điểm, còn các liên kết bằng các đường nét nối những điểm này. Tương tự như vậy, công thức cấu tạo của benzen (hình 4a) có thể được biểu diễn bằng sơ đồ gồm các đường nét và điểm (hình 4b).
 
@@ -1233,7 +1233,7 @@ Các điểm $$a$$ và $$b$$ được gọi là các *đầu mút* của cạnh 
 
 Cần nhấn mạnh rằng những hình vẽ trông khác nhau có thể biểu diễn cùng một đồ thị, nếu cứ hai điểm tương ứng được nối bằng cùng một số cạnh (hoặc các cung cùng hướng). Trên hình 6 cho các cách vẽ khác nhau của cùng một đồ thị.
 
-![Hình 7: Hình 3, 4, 5, 6 — biểu diễn bằng đồ thị của phân tử etan, benzen, năm khối đa diện đều (tứ diện, lập phương, mười hai mặt, tám mặt, hai mươi mặt) và bốn cách vẽ tương đương của cùng một đồ thị](public/kvant/1973-08/figures/scan-0057.jpg)
+![Hình 7: Hình 3, 4, 5, 6 — biểu diễn bằng đồ thị của phân tử etan, benzen, năm khối đa diện đều (tứ diện, lập phương, mười hai mặt, tám mặt, hai mươi mặt) và bốn cách vẽ tương đương của cùng một đồ thị](/public/kvant/1973-08/figures/scan-0057.jpg)
 
 Tiếp theo cần định nghĩa thêm hai khái niệm quan trọng và nêu một số nhận xét chung. Sau đó có thể phát biểu và chứng minh một định lý đơn giản nhưng rất quan trọng (định lý 1).
 
@@ -1253,7 +1253,7 @@ Ta sẽ chỉ xét các đồ thị hữu hạn, chứa hữu hạn đỉnh và 
 
 **Định nghĩa 4.** Đồ thị $$G$$ được gọi là *đơn* nếu nó không chứa các cạnh bội (cạnh song song), tức là hai đỉnh bất kỳ trong $$G$$ được nối với nhau bởi không quá một cạnh (trên hình 7b có các cạnh bội).
 
-![Hình 8: Hình 7, 8, 9, 10 — khuyên và cạnh bội, chín đường tròn trên mặt phẳng, các đồ thị đầy đủ n=3, 4, 5 và hai cặp đồ thị cần kiểm tra đẳng cấu](public/kvant/1973-08/figures/scan-0058.jpg)
+![Hình 8: Hình 7, 8, 9, 10 — khuyên và cạnh bội, chín đường tròn trên mặt phẳng, các đồ thị đầy đủ n=3, 4, 5 và hai cặp đồ thị cần kiểm tra đẳng cấu](/public/kvant/1973-08/figures/scan-0058.jpg)
 
 Bây giờ bạn đọc hãy thử giải một số bài toán.
 
@@ -1277,7 +1277,7 @@ tức là tổng bậc của tất cả các đỉnh của đồ thị $$G$$ b�
 
 Giữa các đồ thị vẽ trên hình 2 và hình 3b, có thể thấy một sự khác biệt căn bản. Trong đồ thị trên hình 3b, mỗi đỉnh được nối (qua các cạnh) với mọi đỉnh khác; trong đồ thị trên hình 2, hai đỉnh $$E$$ và $$F$$ không nối với các đỉnh $$A, B, C, D$$. Để làm rõ sự khác biệt này cần đưa ra các định nghĩa 5–9.
 
-![Hình 9: Hình 11 và hình 12 — phép tách mỗi cạnh thành hai nửa cạnh và đồ thị 10 đỉnh dùng minh họa dãy cạnh, đường đi và chu trình](public/kvant/1973-08/figures/scan-0059.jpg)
+![Hình 9: Hình 11 và hình 12 — phép tách mỗi cạnh thành hai nửa cạnh và đồ thị 10 đỉnh dùng minh họa dãy cạnh, đường đi và chu trình](/public/kvant/1973-08/figures/scan-0059.jpg)
 
 **Định nghĩa 5.** $$(a_1, a_2)(a_2, a_3)(a_3, a_4) \dots (a_{n-1}, a_n)$$ được gọi là một *dãy cạnh* (hành trình). Ở đây $$a_i$$ ký hiệu các đỉnh, $$(a_i, a_j)$$ ký hiệu các cạnh. Dãy cạnh được gọi là *đóng* nếu $$a_n = a_1$$, trái lại được gọi là *mở*.
 
@@ -1305,7 +1305,7 @@ Một đồ thị không liên thông gồm ít nhất hai thành phần liên t
 
 Chẳng hạn, các đồ thị trên hình 13c, d, e, f là không liên thông và gồm tương ứng 2, 2, 4, 3 thành phần.
 
-![Hình 10: Hình 13a–13f — các ví dụ về đồ thị liên thông và không liên thông cùng số thành phần liên thông của chúng](public/kvant/1973-08/figures/scan-0060.jpg)
+![Hình 10: Hình 13a–13f — các ví dụ về đồ thị liên thông và không liên thông cùng số thành phần liên thông của chúng](/public/kvant/1973-08/figures/scan-0060.jpg)
 
 Có lẽ sự dồi dào của các định nghĩa và chú ý đã khiến bạn đọc thấy nhàm chán. Rất tiếc, chúng hoàn toàn cần thiết để hiểu những phần tiếp theo.
 
@@ -1378,23 +1378,23 @@ $$(x_1 + x_2 + x_3 + x_4 + x_5)^2 \ge 4(x_1 x_2 + x_2 x_3 + x_3 x_4 + x_4 x_5 + 
 
 **F228.** Ở đầu một tấm ván dài $$L$$ và khối lượng $$M$$ có một vật nhỏ khối lượng $$m$$ (hình 1). Tấm ván có thể trượt không ma sát trên mặt phẳng nằm ngang. Hệ số ma sát trượt giữa vật và bề mặt tấm ván là $$\mu$$. Cần truyền tức thời cho tấm ván vận tốc $$V_0$$ bằng bao nhiêu để nó trượt thoát khỏi bên dưới vật? *(Lớp 8)*
 
-![Hình 11: Hình 1 — vật nhỏ khối lượng m đặt ở đầu tấm ván khối lượng M đang được truyền vận tốc ban đầu V0](public/kvant/1973-08/figures/scan-0062.jpg)
+![Hình 11: Hình 1 — vật nhỏ khối lượng m đặt ở đầu tấm ván khối lượng M đang được truyền vận tốc ban đầu V0](/public/kvant/1973-08/figures/scan-0062.jpg)
 
 **F229.** Một đĩa mỏng đồng chất nằm trên mặt phẳng ngang nhám được truyền đồng thời chuyển động quay với vận tốc góc $$\omega_0$$ và chuyển động tịnh tiến với vận tốc $$V_0$$ (hình 2). Tâm đĩa chuyển động theo quỹ đạo nào? Trong trường hợp nào đĩa đi được quãng đường lớn hơn cho tới khi dừng lại: khi $$\omega_0 = 0$$ hay khi $$\omega_0 \ne 0$$ (với $$V_0$$ như nhau trong cả hai trường hợp)? *(Lớp 8, 9)*
 
-![Hình 12: Hình 2 — đĩa mỏng đồng chất trên mặt phẳng nhám có vận tốc góc omega0 và vận tốc tịnh tiến V0](public/kvant/1973-08/figures/scan-0062.jpg)
+![Hình 12: Hình 2 — đĩa mỏng đồng chất trên mặt phẳng nhám có vận tốc góc omega0 và vận tốc tịnh tiến V0](/public/kvant/1973-08/figures/scan-0062.jpg)
 
 **F230.** Một quả cầu khối lượng $$M$$ bay từ bên trái tới va chạm trực diện hoàn toàn đàn hồi với một hệ gồm hai quả cầu khối lượng $$m$$ nối với nhau bằng lò xo, đang đứng yên trên mặt phẳng ngang nhẵn (hình 3). Hãy tìm gần đúng tỷ số khối lượng $$\gamma = \frac{m}{M}$$ để va chạm xảy ra thêm một lần nữa. *(Lớp 10)*
 
-![Hình 13: Hình 3 — quả cầu khối lượng M va chạm trực diện với hệ hai quả cầu khối lượng m nối bằng lò xo](public/kvant/1973-08/figures/scan-0062.jpg)
+![Hình 13: Hình 3 — quả cầu khối lượng M va chạm trực diện với hệ hai quả cầu khối lượng m nối bằng lò xo](/public/kvant/1973-08/figures/scan-0062.jpg)
 
 **F231.** Một quả cầu kim loại tích điện bán kính $$R$$ được cắt thành hai phần bởi một mặt phẳng cách tâm một khoảng $$h$$ (hình 4). Hãy tìm lực đẩy giữa hai phần này. Điện tích toàn phần của quả cầu là $$Q$$. *(Lớp 9)*
 
-![Hình 14: Hình 4 — quả cầu kim loại tích điện bán kính R bị cắt bởi mặt phẳng cách tâm khoảng h](public/kvant/1973-08/figures/scan-0062.jpg)
+![Hình 14: Hình 4 — quả cầu kim loại tích điện bán kính R bị cắt bởi mặt phẳng cách tâm khoảng h](/public/kvant/1973-08/figures/scan-0062.jpg)
 
 **F232.** Một điôt được mắc vào mạch điện vẽ trên hình 5a. Đặc tuyến vôn-ampe lý tưởng hóa của điôt được cho trên hình 5b. Tụ điện ban đầu chưa tích điện. Đóng khóa $$K$$. Hỏi nhiệt lượng tỏa ra trên điện trở $$R$$ trong quá trình nạp điện cho tụ bằng bao nhiêu? Điện dung tụ điện là $$C$$, suất điện động của nguồn là $$E$$. Điện trở trong của nguồn không đáng kể. *(Lớp 9)*
 
-![Hình 15: Hình 5a và 5b — mạch điện gồm nguồn E, khóa K, điôt, tụ điện C, điện trở R và đặc tuyến vôn-ampe lý tưởng của điôt](public/kvant/1973-08/figures/scan-0062.jpg)
+![Hình 15: Hình 5a và 5b — mạch điện gồm nguồn E, khóa K, điôt, tụ điện C, điện trở R và đặc tuyến vôn-ampe lý tưởng của điôt](/public/kvant/1973-08/figures/scan-0062.jpg)
 
 ## Lời giải các bài toán M174–M178 {#bai-16}
 
@@ -1434,9 +1434,9 @@ Ta phát biểu lại bài toán:
 
 Cách phát biểu mới hiển nhiên tương đương với cách phát biểu ban đầu, nhưng giúp trình bày lời giải đơn giản và ngắn gọn hơn.
 
-![Hình 16: Hình 1, 2, 3 — lưới tam giác đều chia m phần, ba khoảng cách x1, x2, x3 từ điểm O đến các cạnh và ví dụ gán bộ ba số cho các đỉnh tam giác nhỏ](public/kvant/1973-08/figures/scan-0063.jpg)
+![Hình 16: Hình 1, 2, 3 — lưới tam giác đều chia m phần, ba khoảng cách x1, x2, x3 từ điểm O đến các cạnh và ví dụ gán bộ ba số cho các đỉnh tam giác nhỏ](/public/kvant/1973-08/figures/scan-0063.jpg)
 
-![Hình 17: Bảng 1, 2, 3, 4, 5 — các bảng xây dựng để đạt giá trị cực đại N trong lời giải bài toán M175](public/kvant/1973-08/figures/scan-0064.jpg)
+![Hình 17: Bảng 1, 2, 3, 4, 5 — các bảng xây dựng để đạt giá trị cực đại N trong lời giải bài toán M175](/public/kvant/1973-08/figures/scan-0064.jpg)
 
 Ta sẽ chứng minh rằng $$N \le \left[ \frac{2m}{k} \right] + 1$$, trong đó $$\left[ \frac{2m}{k} \right]$$ là phần nguyên của số $$\frac{2m}{k}$$ (số nguyên lớn nhất không vượt quá $$\frac{2m}{k}$$).
 
@@ -1622,7 +1622,7 @@ Sau đó Pavel trình diễn bộ thí nghiệm do chính em lắp ráp để x�
 
 Nữ sinh lớp 9 trường số 178 Galya Varskaya trình bày báo cáo «Nghiên cứu các dạng phát xạ điện tử phi nhiệt» (lưu ý rằng tên đề tài chưa hoàn toàn phản ánh công việc thực hiện). Galya đã chế tạo thiết bị cho phép xác định độ trong suốt của tế bào, có thể hỗ trợ các nhà sinh học trong nghiên cứu khối u ung thư.
 
-![Hình 18: Chùm ảnh 1–8 ghi lại các báo cáo và thí nghiệm tại Hội nghị khoa học thành phố lần thứ VII của học sinh Kiev](public/kvant/1973-08/figures/scan-0069.jpg)
+![Hình 18: Chùm ảnh 1–8 ghi lại các báo cáo và thí nghiệm tại Hội nghị khoa học thành phố lần thứ VII của học sinh Kiev](/public/kvant/1973-08/figures/scan-0069.jpg)
 
 *Chú thích ảnh:*
 1. Natasha Shvartsman kể về việc xác định diện tích lá phong.
@@ -1666,7 +1666,7 @@ Hội nghị cho thấy học sinh lớp 7–10 hết sức yêu thích toán v�
 
 *Khách mời của chúng ta: tạp chí «Alpha» · «Kvant» dành cho học sinh nhỏ tuổi · Trang 70*
 
-![Hình 19: Ba tranh minh họa cho chuyên mục Kvant dành cho học sinh nhỏ tuổi: chuyến bay Praha đi Cairo, chiếc bè gỗ trên sông và bánh sinh nhật lớn của thủy thủ đoàn](public/kvant/1973-08/figures/scan-0071.jpg)
+![Hình 19: Ba tranh minh họa cho chuyên mục Kvant dành cho học sinh nhỏ tuổi: chuyến bay Praha đi Cairo, chiếc bè gỗ trên sông và bánh sinh nhật lớn của thủy thủ đoàn](/public/kvant/1973-08/figures/scan-0071.jpg)
 
 **1.** Cho hai số tự nhiên liên tiếp $$a$$ và $$b$$, cùng tích $$c$$ của chúng. Chứng minh rằng số $$x = a^2 + b^2 + c^2$$ luôn là bình phương của một số lẻ nào đó.
 
@@ -1725,7 +1725,7 @@ Về lời giải bài thứ ba, thầy giáo phê: giải thích sai.
 
 Từ lời Klaus có thể rút ra kết luận sau:
 
-![Hình 20: Tranh minh họa cậu bé Klaus trước chiếc cân giữa từ VÀ và từ HOẶC](public/kvant/1973-08/figures/scan-0072.jpg)
+![Hình 20: Tranh minh họa cậu bé Klaus trước chiếc cân giữa từ VÀ và từ HOẶC](/public/kvant/1973-08/figures/scan-0072.jpg)
 
 Những từ nhỏ, tưởng như không đáng kể, ví dụ *VÀ, HOẶC, ĐÚNG*, có thể mang ý nghĩa rất lớn. Và không chỉ bản thân những từ nhỏ đó, mà vị trí của chúng trong câu cũng hết sức quan trọng (chẳng hạn vị trí của các từ *NẾU, THÌ, KHÔNG*).
 
@@ -1741,7 +1741,7 @@ Mệnh đề này đúng. Nó diễn đạt cùng một ý nghĩa như mệnh đ
 
 Những câu này không hề khẳng định rằng mỗi số tự nhiên chỉ tương ứng với duy nhất một điểm trên trục số. Có thể có nhiều điểm như vậy, nhưng không bao giờ ít hơn một.
 
-![Hình 21: Tranh minh họa cậu bé suy ngẫm về ý nghĩa của các từ chỉ số lượng trong toán học](public/kvant/1973-08/figures/scan-0073.jpg)
+![Hình 21: Tranh minh họa cậu bé suy ngẫm về ý nghĩa của các từ chỉ số lượng trong toán học](/public/kvant/1973-08/figures/scan-0073.jpg)
 
 Như thấy rõ, thông tin trong các mệnh đề này ít hơn hẳn so với câu:
 *Mỗi số tự nhiên tương ứng với một và chỉ một điểm trên trục số.*
@@ -1811,7 +1811,7 @@ d) Số 714 là số chẵn VÀ, NGOÀI RA, chia hết cho 7.
 
 Chúng ta thấy còn có những từ nối khác như: *CẢ... LẪN, VÀ, NGOÀI RA, KHÔNG CHỈ... MÀ CÒN*, v.v., khi dùng thay cho liên từ VÀ không làm thay đổi tính đúng sai của mệnh đề.
 
-![Hình 22: Tranh minh họa liên kết VÀ hoạt động như một lò xo ghép hai mệnh đề lại với nhau](public/kvant/1973-08/figures/scan-0074.jpg)
+![Hình 22: Tranh minh họa liên kết VÀ hoạt động như một lò xo ghép hai mệnh đề lại với nhau](/public/kvant/1973-08/figures/scan-0074.jpg)
 
 ### HOẶC hay HOẶC... HOẶC
 
@@ -1819,7 +1819,7 @@ Liên từ HOẶC và cấu trúc HOẶC... HOẶC có thể nối hai mệnh đ
 
 Phép nối hai mệnh đề tạo bằng HOẶC sẽ đúng nếu có ít nhất một phần của nó đúng. Nếu cả hai phần đều sai thì mệnh đề ghép cũng sai.
 
-![Hình 23: Tranh minh họa từ HOẶC và bốn hình tam giác do Dieter, Heiko, Peter và Rolf vẽ](public/kvant/1973-08/figures/scan-0075.jpg)
+![Hình 23: Tranh minh họa từ HOẶC và bốn hình tam giác do Dieter, Heiko, Peter và Rolf vẽ](/public/kvant/1973-08/figures/scan-0075.jpg)
 
 Phép nối tạo bằng cụm từ *HOẶC... HOẶC* (gọi là phép tuyển loại / *дизъюнкция* loại trừ) chỉ đúng khi và chỉ khi có *một và chỉ một* phần của mệnh đề đúng; trong trường hợp ngược lại nó sai.
 
@@ -1842,7 +1842,7 @@ a) vẽ hai đường tròn tiếp xúc nhau HOẶC một đường tròn nằm 
 b) vẽ hai đường tròn HOẶC tiếp xúc nhau HOẶC một đường tròn nằm bên trong đường tròn kia;
 c) vẽ hai đường tròn tiếp xúc nhau VÀ một đường tròn nằm bên trong đường tròn kia.
 
-![Hình 24: Bốn cặp đường tròn dùng cho bài tập phân biệt HOẶC, HOẶC... HOẶC và VÀ](public/kvant/1973-08/figures/scan-0075.jpg)
+![Hình 24: Bốn cặp đường tròn dùng cho bài tập phân biệt HOẶC, HOẶC... HOẶC và VÀ](/public/kvant/1973-08/figures/scan-0075.jpg)
 
 ### NẾU A, THÌ B và NẾU B, THÌ A
 
@@ -1865,7 +1865,7 @@ Câu: *«Nếu một số chia hết cho $$2^3$$, thì nó chia hết cho 2»* �
 Đổi chỗ giả thiết và kết luận, ta thu được *mệnh đề đảo*:
 *«NẾU một số chia hết cho 2, THÌ nó chia hết cho $$2^3$$»*, — và câu này sai.
 
-![Hình 25: Tranh minh họa phép kéo theo với ví dụ tổng chữ số chia hết cho 3](public/kvant/1973-08/figures/scan-0076.jpg)
+![Hình 25: Tranh minh họa phép kéo theo với ví dụ tổng chữ số chia hết cho 3](/public/kvant/1973-08/figures/scan-0076.jpg)
 
 Xem lại một lần nữa lời giải thích của Hans và Klaus:
 - *Hans:* «NẾU tổng các chữ số chia hết cho 3, THÌ bản thân số đó chia hết cho 3».
@@ -1917,7 +1917,7 @@ Trước hết nhận xét rằng:
 1. Phủ định lô-gic của một mệnh đề sai cho một mệnh đề đúng;
 2. Từ một mệnh đề đúng, nhờ phép phủ định lô-gic ta thu được một mệnh đề sai.
 
-![Hình 26: Tranh minh họa phép phủ định НЕ a lớn hơn 7 và các số nguyên tố 2, 3, 5, 7](public/kvant/1973-08/figures/scan-0077.jpg)
+![Hình 26: Tranh minh họa phép phủ định НЕ a lớn hơn 7 và các số nguyên tố 2, 3, 5, 7](/public/kvant/1973-08/figures/scan-0077.jpg)
 
 Hãy lập phủ định của các mệnh đề sau:
 (a) *«247 là số nguyên tố»*;
@@ -1976,7 +1976,7 @@ Hãy tự lập phủ định cho các mệnh đề (a)–(e). Mệnh đề nào
 (e) *«Ít nhất một tam giác đều là tam giác vuông»*;
 (f) *«Mọi hình thoi đều là hình bình hành»*.
 
-![Hình 27: Tranh biếm họa học sinh đo đạc và câu nói vui «Tôi nhắc lại đề bài: từ hai điểm A và B đi ngược chiều nhau đồng thời xuất phát...»](public/kvant/1973-08/figures/scan-0078.jpg)
+![Hình 27: Tranh biếm họa học sinh đo đạc và câu nói vui «Tôi nhắc lại đề bài: từ hai điểm A và B đi ngược chiều nhau đồng thời xuất phát...»](/public/kvant/1973-08/figures/scan-0078.jpg)
 
 ## Đáp án, chỉ dẫn, lời giải {#bai-20}
 
@@ -2013,11 +2013,11 @@ $$S_{\triangle PAB} + S_{\triangle PCD} = S_{\triangle OAB} + S_{\triangle OCD} 
 1. Giả sử cạnh đỏ nghĩa là hai đại biểu có thể giao tiếp với nhau bằng một ngôn ngữ, còn cạnh xanh — không thể. Nếu không có tam giác đỏ, theo tính chất 2 phải có tam giác với ba cạnh xanh. Điều này mâu thuẫn giả thiết.
 2. Ứng với đoạn thẳng đã kẻ ta đặt một cạnh đỏ, đoạn không kẻ đặt một cạnh xanh. Ta chứng minh trong đồ thị đầy đủ chín đỉnh mà mỗi đỉnh thuộc bốn cạnh đỏ và bốn cạnh xanh, luôn có một tam giác với ba cạnh đỏ.
 
-![Hình 28: Hình 1 — đồ thị chín đỉnh trong chứng minh bài 2 của bài viết Về đồ thị với các cạnh có màu](public/kvant/1973-08/figures/scan-0079.jpg)
+![Hình 28: Hình 1 — đồ thị chín đỉnh trong chứng minh bài 2 của bài viết Về đồ thị với các cạnh có màu](/public/kvant/1973-08/figures/scan-0079.jpg)
 
 Giả sử không có tam giác đỏ nào. Chọn một đỉnh $$A$$ bất kỳ nối bằng cạnh đỏ với $$B_1, B_2, B_3, B_4$$ và bằng cạnh xanh với $$C_1, C_2, C_3, C_4$$. Các cạnh dạng $$B_iB_j$$ đều màu xanh (hình 1). Mỗi đỉnh $$B_i$$ được nối bằng ba cạnh đỏ với các đỉnh $$C_j$$. Có hai cạnh đỏ nối các đỉnh dạng $$C$$ với nhau (vì số cạnh đỏ $$B_iC_j$$ là mười hai). Giả sử $$B_1$$ nối bằng cạnh đỏ với $$C_1, C_2, C_3$$. Giữa $$C_1, C_2, C_3$$ nối nhau bằng cạnh xanh, nếu không sẽ có tam giác ba cạnh đỏ (hình 2). Khi đó $$C_4$$ thuộc hai cạnh đỏ dạng $$C_4C_i$$, chẳng hạn $$C_4C_3$$ và $$C_4C_2$$. Nhưng $$C_4$$ còn thuộc hai cạnh đỏ nữa. Một trong số đó, chẳng hạn $$C_4B_2$$ (hình 3). Ít nhất một trong hai cạnh $$B_2C_2$$ và $$B_2C_3$$ cũng màu đỏ, tức ít nhất một trong hai tam giác $$B_2C_3C_4$$ và $$B_2C_2C_4$$ có ba cạnh đỏ.
 
-![Hình 29: Hình 2 và hình 3 — các bước tiếp theo trong phép chứng minh phản chứng bài 2](public/kvant/1973-08/figures/scan-0080.jpg)
+![Hình 29: Hình 2 và hình 3 — các bước tiếp theo trong phép chứng minh phản chứng bài 2](/public/kvant/1973-08/figures/scan-0080.jpg)
 
 3. Ta có đồ thị đầy đủ $$n$$ đỉnh với các cạnh hai màu (cạnh xanh — hai người có thể giao tiếp bằng một ngôn ngữ nào đó, cạnh đỏ — không thể). Theo đề bài, trong bốn đỉnh bất kỳ luôn có ít nhất một đỉnh có bậc xanh bằng ba.
 
@@ -2037,13 +2037,13 @@ Trong mọi đồ thị như vậy luôn có đỉnh có bậc đỏ lớn hơn 
 2. $$\frac{n(n - 1)}{2}$$ hoặc $$C_n^2$$.
 3. Không. Không. Bậc của cùng các đỉnh là khác nhau.
 
-![Hình 30: Hình 4 — đồ thị chín đỉnh tương ứng với chín đường tròn trên mặt phẳng](public/kvant/1973-08/figures/scan-0081.jpg)
+![Hình 30: Hình 4 — đồ thị chín đỉnh tương ứng với chín đường tròn trên mặt phẳng](/public/kvant/1973-08/figures/scan-0081.jpg)
 
 4. Bậc mỗi đỉnh của tứ diện, hình lập phương và khối mười hai mặt bằng ba; khối tám mặt bằng bốn; khối hai mươi mặt bằng năm.
 5. Không. Mâu thuẫn định lý 2. Trong đồ thị không thể có số lẻ các đỉnh bậc lẻ (7 đỉnh bậc ba).
 6. Có tồn tại (xem hình 5). 2 đỉnh — $$B$$ và $$D$$ — có bậc lẻ bằng ba.
 
-![Hình 31: Hình 5 — đồ thị sáu đỉnh với bậc tương ứng 2, 3, 3, 4, 4, 4](public/kvant/1973-08/figures/scan-0081.jpg)
+![Hình 31: Hình 5 — đồ thị sáu đỉnh với bậc tương ứng 2, 3, 3, 4, 4, 4](/public/kvant/1973-08/figures/scan-0081.jpg)
 
 7. Không. Thật vậy, giả sử đồ thị đó tồn tại và có $$n$$ đỉnh; mỗi đỉnh có không quá $$(n - 1)$$ liên kết tới các đỉnh còn lại. Nhưng không tồn tại $$n$$ số tự nhiên phân biệt mà mỗi số đều không quá $$(n - 1)$$.
 8. Chứng minh tương tự định lý 1. Thay mỗi cạnh bằng hai nửa cạnh; khi đó mỗi nửa cạnh liên thuộc đúng một đỉnh. Nhưng mỗi đỉnh có bậc $$g$$, tức liên thuộc đúng $$g$$ nửa cạnh. Suy ra trong đồ thị $$G$$ có tổng cộng $$g \lvert X \rvert$$ nửa cạnh. Điều đó nghĩa là $$g \lvert X \rvert$$ bằng hai lần số cạnh, tức $$g \lvert X \rvert = 2 \lvert U \rvert$$ (nhắc lại $$\lvert X \rvert$$ là số đỉnh, $$\lvert U \rvert$$ là số cạnh).
@@ -2054,11 +2054,11 @@ Trong mọi đồ thị như vậy luôn có đỉnh có bậc đỏ lớn hơn 
 2. Lá cờ sẽ rủ xuống, vì khinh khí cầu bay với vận tốc đúng bằng vận tốc gió.
 3. 10 cách (2 cách ghép vào cạnh dài nhất và mỗi cạnh còn lại 4 cách).
 
-![Hình 32: Hình 6 — cách nhận biết thanh nam châm xanh hay đỏ bị từ hóa](public/kvant/1973-08/figures/scan-0081.jpg)
+![Hình 32: Hình 6 — cách nhận biết thanh nam châm xanh hay đỏ bị từ hóa](/public/kvant/1973-08/figures/scan-0081.jpg)
 
 4. Giả sử thanh màu xanh bị từ hóa. Trong trường hợp đó, nếu đưa đầu thanh xanh lại gần giữa thanh đỏ (xem hình 6), hai thanh sẽ hút nhau; còn nếu đưa đầu thanh đỏ lại gần giữa thanh xanh thì hai thanh không hút nhau.
 
-![Hình 33: Hình 7 — một cách chia lưới ô vuông cho bài toán 5](public/kvant/1973-08/figures/scan-0081.jpg)
+![Hình 33: Hình 7 — một cách chia lưới ô vuông cho bài toán 5](/public/kvant/1973-08/figures/scan-0081.jpg)
 
 5. Chẳng hạn như trên hình 7.
 6. Khi tuyết ẩm, lực căng bề mặt lớn hơn và quả cầu tuyết nắm được chắc hơn.
@@ -2079,7 +2079,7 @@ Xí nghiệp in tổng hợp Chekhov thuộc Soyuzpoligrafprom, Ủy ban Nhà n�
 
 *Ban biên tập · Bìa 3 · Trang bìa 3*
 
-![Hình 34: Chùm ảnh và huy hiệu của Olympic Vật lý toàn Liên bang dành cho học sinh lần thứ VII tại Leningrad](public/kvant/1973-08/figures/scan-0082.jpg)
+![Hình 34: Chùm ảnh và huy hiệu của Olympic Vật lý toàn Liên bang dành cho học sinh lần thứ VII tại Leningrad](/public/kvant/1973-08/figures/scan-0082.jpg)
 
 **VII ВСЕСОЮЗНАЯ ОЛИМПИАДА ШКОЛЬНИКОВ ПО ФИЗИКЕ** (Olympic Vật lý toàn Liên bang dành cho học sinh lần thứ VII).
 
@@ -2093,6 +2093,6 @@ Giá 30 kopek · MÃ SỐ 70465 · Số 8
 
 Trong bài viết của A. Yu. Soifer «Bàn cờ kẻ ô và polymino» («Kvant», 1972 № 11) đã kể về polymino và nhiều bài toán liên quan đến chúng. Xin nhắc lại rằng polymino là một hình gồm một số hữu hạn ô vuông, trong đó các ô có thể tiếp giáp theo đỉnh hoặc theo cạnh, và từ một ô bất kỳ có thể đi tới mọi ô khác (từ một ô chỉ được chuyển sang ô có chung cạnh với nó). Hai polymino được gọi là giống nhau nếu có thể chồng khít lên nhau.
 
-![Hình 35: Hình minh họa bàn cờ 8 nhân 8 được lát kín bởi 12 miếng pentomino khác nhau và một hình vuông 2 nhân 2 ở chính giữa theo cách xếp của S. W. Golomb](public/kvant/1973-08/figures/scan-0083.jpg)
+![Hình 35: Hình minh họa bàn cờ 8 nhân 8 được lát kín bởi 12 miếng pentomino khác nhau và một hình vuông 2 nhân 2 ở chính giữa theo cách xếp của S. W. Golomb](/public/kvant/1973-08/figures/scan-0083.jpg)
 
 Pentomino là polymino gồm năm ô vuông. Có đúng một tá (12) pentomino khác nhau (hãy tự kiểm tra!). Nhà toán học người Mỹ Golomb (S. W. Golomb) đã xếp kín được bàn cờ vua bằng mười ba polymino, trong đó có đủ một tá pentomino khác nhau.

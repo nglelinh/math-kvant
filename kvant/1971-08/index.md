@@ -44,11 +44,11 @@ Có bao nhiêu số như vậy? Nicomachus, sống vào thế kỷ thứ nhất 
 
 Con số hoàn hảo tuyệt đẹp đầu tiên của toán học Hy Lạp cổ đại là số "6". Trong một bữa tiệc long trọng, vị khách được kính trọng nhất, nổi tiếng nhất và danh giá nhất sẽ ngồi ở vị trí thứ sáu. Số 6 mang những tính chất huyền bí đặc biệt trong học thuyết của các nhà Pythagoras, mà Nicomachus cũng là một thành viên.
 
-![Pythagoras (thế kỷ VI TCN). Chân dung trích từ bức bích họa của Raphael. Nhân cách của Pythagoras ngay từ thời cổ đại đã trở thành nửa huyền thoại. Ông thành lập trường phái toán học và triết học, và nhiều học giả lỗi lạc của Hy Lạp tự xưng là môn đồ của Pythagoras.](public/kvant/1971-08/figures/scan-0002.jpg)
+![Pythagoras (thế kỷ VI TCN). Chân dung trích từ bức bích họa của Raphael. Nhân cách của Pythagoras ngay từ thời cổ đại đã trở thành nửa huyền thoại. Ông thành lập trường phái toán học và triết học, và nhiều học giả lỗi lạc của Hy Lạp tự xưng là môn đồ của Pythagoras.](/public/kvant/1971-08/figures/scan-0002.jpg)
 
 Nhà triết học vĩ đại Plato dành nhiều sự chú ý cho con số này trong các đối thoại của mình. Chẳng phải ngẫu nhiên mà trong truyền thuyết Kinh Thánh khẳng định rằng thế giới được tạo ra trong sáu ngày, bởi vì không có con số hoàn hảo nào hoàn hảo hơn "6", do nó là số đầu tiên trong số chúng.
 
-![Plato (khoảng 429–348 TCN). Chân dung trích từ bức bích họa của Raphael. Plato đứng ở trung tâm đời sống khoa học thời đại của mình. Ông hướng dẫn công trình nghiên cứu khoa học của nhiều nhà toán học xuất sắc.](public/kvant/1971-08/figures/scan-0002.jpg)
+![Plato (khoảng 429–348 TCN). Chân dung trích từ bức bích họa của Raphael. Plato đứng ở trung tâm đời sống khoa học thời đại của mình. Ông hướng dẫn công trình nghiên cứu khoa học của nhiều nhà toán học xuất sắc.](/public/kvant/1971-08/figures/scan-0002.jpg)
 
 Số hoàn hảo tiếp theo mà người xưa biết đến là "28". Năm 1917, tại Rome, trong quá trình khai quật dưới lòng đất, người ta phát hiện một công trình kỳ lạ: xung quanh một đại sảnh trung tâm lớn có hai mươi tám phòng nhỏ. Đó là tòa nhà của viện hàn lâm khoa học tân Pythagoras. Viện có hai mươi tám thành viên. Cho đến thời gian gần đây, nhiều hội học thuật vẫn quy định đúng số lượng thành viên như vậy, thường chỉ theo phong tục mà lý do gốc rễ đã bị lãng quên từ lâu.
 
@@ -74,7 +74,7 @@ Các bạn hãy tự kiểm tra xem chúng có thực sự bằng tổng các ư
 
 Trong gần một nghìn năm trăm năm, nhân loại chỉ biết bốn số hoàn hảo, và không ai biết liệu có còn tồn tại thêm những số có thể biểu diễn dưới dạng Euclid hay không, cũng không ai có thể nói liệu có thể có những số hoàn hảo không thỏa mãn công thức Euclid hay không.
 
-![Euclid (365 – khoảng 300 TCN). Chân dung trên huy chương đồng. Tác giả bộ "Cơ sở", trong đó tập hợp toàn bộ toán học được giảng dạy tại trường phái Plato. Nhờ công trình này, thế giới đã học hình học trong suốt hàng thiên niên kỷ.](public/kvant/1971-08/figures/scan-0003.jpg)
+![Euclid (365 – khoảng 300 TCN). Chân dung trên huy chương đồng. Tác giả bộ "Cơ sở", trong đó tập hợp toàn bộ toán học được giảng dạy tại trường phái Plato. Nhờ công trình này, thế giới đã học hình học trong suốt hàng thiên niên kỷ.](/public/kvant/1971-08/figures/scan-0003.jpg)
 
 Câu đố chưa có lời giải về các số hoàn hảo, sự bất lực của lý trí trước bí ẩn của chúng, tính chất khó hiểu của chúng đã dẫn đến việc người ta công nhận tính chất thần thánh của những con số kỳ diệu này. Một trong những học giả xuất sắc nhất thời Trung cổ, bạn và thầy của Charlemagne, tu viện trưởng Alcuin, một trong những nhà khai sáng vĩ đại nhất, người tổ chức các trường học và tác giả các sách giáo khoa số học, đã tin chắc rằng loài người sở dĩ không hoàn hảo, và trong nhân loại ngự trị cái ác, đau khổ và bạo lực, chỉ vì nó bắt nguồn từ tám người sống sót trên con tàu của Noah sau trận đại hồng thủy, mà "8" là một con số không hoàn hảo. Loài người trước trận đại hồng thủy hoàn hảo hơn — họ bắt nguồn từ một mình Adam, và số một có thể được xếp vào loại số hoàn hảo: nó bằng chính nó — ước số duy nhất của nó. Alcuin sống vào thế kỷ thứ tám. Nhưng ngay cả vào thế kỷ thứ mười hai, giáo hội vẫn dạy rằng để cứu rỗi linh hồn thì chỉ cần nghiên cứu các số hoàn hảo là hoàn toàn đủ, và ai tìm ra một số hoàn hảo mới sẽ được hưởng phúc lạc vĩnh hằng.
 
@@ -90,11 +90,11 @@ $$33\,550\,336,$$
 
 Hai trăm năm sau nữa, người Pháp Marin Mersenne, nhà toán học và nhạc sĩ, một trong những người sáng lập Viện Hàn lâm Khoa học Paris, bạn của Descartes và Fermat, đã tuyên bố mà không kèm theo bất kỳ chứng minh nào rằng sáu số hoàn hảo tiếp theo cũng phải có dạng Euclid với các giá trị $$p$$ lần lượt bằng $$17, 19, 31, 67, 127, 257$$.
 
-![René Descartes (1596–1650). Nhà toán học, vật lý học, sinh lý học và triết học lỗi lạc người Pháp. Ông coi toán học là hình mẫu cho mọi ngành khoa học khác.](public/kvant/1971-08/figures/scan-0003.jpg)
+![René Descartes (1596–1650). Nhà toán học, vật lý học, sinh lý học và triết học lỗi lạc người Pháp. Ông coi toán học là hình mẫu cho mọi ngành khoa học khác.](/public/kvant/1971-08/figures/scan-0003.jpg)
 
 Những người cùng thời với Mersenne thấy hoàn toàn rõ ràng rằng bản thân Mersenne không thể nào tự kiểm chứng khẳng định của mình bằng cách tính toán trực tiếp, vì để làm điều đó ông sẽ phải chứng minh trước rằng các số $$2^{p} - 1$$ với các giá trị $$p$$ mà ông nêu ra thực sự là các số nguyên tố.
 
-![Pierre de Fermat (1601–1665). Nhà toán học người Pháp, nghề nghiệp là luật sư, làm toán "trong thời gian rảnh". Cùng với Descartes, ông là người sáng lập hình học giải tích. Một trong những người sáng lập lý thuyết số; ông nghiên cứu nhiều về số nguyên tố. Trong số những kết quả thú vị nhất của ông có "định lý nhỏ Fermat".](public/kvant/1971-08/figures/scan-0004.jpg)
+![Pierre de Fermat (1601–1665). Nhà toán học người Pháp, nghề nghiệp là luật sư, làm toán "trong thời gian rảnh". Cùng với Descartes, ông là người sáng lập hình học giải tích. Một trong những người sáng lập lý thuyết số; ông nghiên cứu nhiều về số nguyên tố. Trong số những kết quả thú vị nhất của ông có "định lý nhỏ Fermat".](/public/kvant/1971-08/figures/scan-0004.jpg)
 
 Tính giá trị của bất kỳ số nào trong số đó thì chẳng khó khăn gì, nhưng xác định xem tất cả các số ấy có phải là số nguyên tố hay không lại vượt quá xa khả năng của con người.
 
@@ -146,7 +146,7 @@ Số thứ mười hai cũng được tìm thấy vào năm 1914, nó gồm tớ
 
 $$2^{126} \cdot (2^{127} - 1).$$
 
-![Leonhard Euler (1707–1783). Nhà toán học tầm cỡ thế giới, nhà cơ học, địa lý học và vật lý học xuất sắc. Sinh tại Basel (Thụy Sĩ). Từ năm 1727 đến 1741 và từ 1766 đến cuối đời sống ở Nga. Làm việc tích cực tại Viện Hàn lâm Khoa học Saint Petersburg, ông đã đóng góp rất lớn cho sự phát triển của khoa học Nga và xứng đáng được coi là một nhà bác học Nga.](public/kvant/1971-08/figures/scan-0005.jpg)
+![Leonhard Euler (1707–1783). Nhà toán học tầm cỡ thế giới, nhà cơ học, địa lý học và vật lý học xuất sắc. Sinh tại Basel (Thụy Sĩ). Từ năm 1727 đến 1741 và từ 1766 đến cuối đời sống ở Nga. Làm việc tích cực tại Viện Hàn lâm Khoa học Saint Petersburg, ông đã đóng góp rất lớn cho sự phát triển của khoa học Nga và xứng đáng được coi là một nhà bác học Nga.](/public/kvant/1971-08/figures/scan-0005.jpg)
 
 Năm 1932, nhà toán học Lehmer quyết định đi tìm số hoàn hảo thứ mười ba. Để làm điều này, ông định xác định xem số cuối cùng có dạng $$2^{p} - 1$$ mà Mersenne cho là nguyên tố, cụ thể là số $$2^{257} - 1$$, có thực sự là số nguyên tố hay không.
 
@@ -234,7 +234,7 @@ Trong một trong những số sắp tới của tạp chí, chúng tôi sẽ gi
 
 *E. Rutherford (dịch từ tiếng Anh và biên tập: Yu. M. Tsipenyuk) · Kvant 1971 № 8 · Trang 8–16 · https://www.kvant.digital/issues/1971/8/rezerford-nekotoryie_kosmicheskie_aspektyi_radioaktivnosti-ac10b30f/*
 
-![Ernest Rutherford (1871–1937).](public/kvant/1971-08/figures/scan-0008.jpg)
+![Ernest Rutherford (1871–1937).](/public/kvant/1971-08/figures/scan-0008.jpg)
 
 Ngày 30 tháng 8 năm 1971 là kỷ niệm 100 năm ngày sinh của Ernest Rutherford. Khó có thể kể tên một người nào đã làm được nhiều hơn cho sự tiến bộ trong hiểu biết của chúng ta về cấu tạo nguyên tử hơn Ernest Rutherford — nhà thực nghiệm vĩ đại của thế kỷ XX.
 
@@ -284,9 +284,9 @@ Năm 1900, Geitel nhận thấy rằng không khí ngoài trời có tính chấ
 
 Elster và Geitel căng ngoài cửa sổ phòng thí nghiệm một sợi dây cách điện dài 20 hoặc $$30\text{ m}$$ (hình 1). Nhờ một máy phát điện tĩnh, sợi dây được tích điện đến điện thế âm vài nghìn vôn. Sau vài giờ, sợi dây nhanh chóng được tháo xuống, quấn quanh một khung nối với điện nghiệm như chỉ trên hình 2, và đo tốc độ phóng điện của điện nghiệm. Lá vàng khép xuống nhanh chóng. Độ lớn của hiệu ứng này không phụ thuộc vào vật liệu làm dây, và người ta đã chứng minh thuyết phục rằng nó hoàn toàn do sự có mặt của chất phóng xạ trên bề mặt sợi dây.
 
-![Hình 1. Sơ đồ thí nghiệm của Elster và Geitel: dây dẫn cách điện căng ngoài trời được tích điện âm đến -10000 V bằng máy phát điện.](public/kvant/1971-08/figures/scan-0013.jpg)
+![Hình 1. Sơ đồ thí nghiệm của Elster và Geitel: dây dẫn cách điện căng ngoài trời được tích điện âm đến -10000 V bằng máy phát điện.](/public/kvant/1971-08/figures/scan-0013.jpg)
 
-![Hình 2. Dây dẫn mang hoạt tính phóng xạ được quấn quanh khung nối với điện nghiệm.](public/kvant/1971-08/figures/scan-0013.jpg)
+![Hình 2. Dây dẫn mang hoạt tính phóng xạ được quấn quanh khung nối với điện nghiệm.](/public/kvant/1971-08/figures/scan-0013.jpg)
 
 Bây giờ chúng ta cần xem xét câu hỏi làm thế nào để xác định được chất phóng xạ nào đã tập trung trên sợi dây. Sự có mặt trong khí quyển của các hạt chất rắn như radium, uranium hoặc thorium là điều không thể. Tuy nhiên, êmanasi từ radium, thorium và actinium đều ở thể khí, và nếu trong lòng đất có chứa các chất này thì hoàn toàn hợp lý khi mong đợi rằng một lượng nhất định êmanasi do chúng giải phóng có thể đi vào khí quyển. Câu hỏi đó là loại êmanasi nào có thể được trả lời hoàn toàn dứt khoát. Nếu trong không khí chỉ có êmanasi của radium, lớp lắng đọng phóng xạ tích tụ trên sợi dây phải phân rã với tốc độ đặc trưng cho radium, tức là sau vài giờ hoạt độ giảm theo hàm mũ, giảm đi một nửa sau 28 phút. Hóa ra lớp lắng đọng phóng xạ từ không khí phân rã gần như đúng với tốc độ đó. Do vậy, có thể kết luận rằng trong khí quyển có mặt êmanasi của radium.
 
@@ -294,7 +294,7 @@ Các thí nghiệm sơ bộ cho thấy tính phóng xạ của khí quyển là 
 
 Từ những điều đã nói, chúng ta có thể rút ra kết luận rằng khí quyển trên bề mặt Trái Đất ở khắp mọi nơi đều chứa những lượng nhỏ êmanasi của radium và thorium, cũng như các chất phóng xạ sinh ra từ sự biến đổi của chúng ngay trong khí quyển. Tuy nhiên, độ lớn của sự ion hóa do chúng tạo ra là nhỏ, song có thể đo chính xác bằng thiết bị do Ebert thiết kế chuyên cho mục đích này. Nhờ một quạt gió chạy bằng động cơ, người ta thổi một dòng không khí không đổi đi qua khoảng giữa hai hình trụ đồng tâm. Hình trụ trong được cách điện, tích điện và nối với điện nghiệm (hình 3). Khi không khí bị ion hóa đi qua khoảng giữa hai hình trụ, các ion bám lên hình trụ trong và làm giảm điện tích của nó. Tốc độ phóng điện là thước đo số lượng ion trong mỗi centimét khối không khí bên ngoài. Trong một centimét khối không khí ngoài trời thường chứa khoảng 1500 ion; đại lượng này không cố định. So với số phân tử không bị ion hóa, số ion có mặt trong khí quyển cực kỳ nhỏ. Mỗi centimét khối không khí chứa khoảng $$4 \times 10^{19}$$ phân tử, nên tính trung bình tại cùng một thời điểm chỉ có một phần vô cùng nhỏ phân tử không khí bị ion hóa. Dù sự ion hóa này rất nhỏ và cần điện nghiệm nhạy để đo, nó vẫn đóng vai trò rất quan trọng đối với trạng thái điện của khí quyển.
 
-![Hình 3. Thiết bị của Ebert đo độ ion hóa của không khí gồm hai hình trụ đồng tâm và điện nghiệm.](public/kvant/1971-08/figures/scan-0014.jpg)
+![Hình 3. Thiết bị của Ebert đo độ ion hóa của không khí gồm hai hình trụ đồng tâm và điện nghiệm.](/public/kvant/1971-08/figures/scan-0014.jpg)
 
 ### Sự phân bố của chất phóng xạ trong vỏ Trái Đất
 
@@ -324,7 +324,7 @@ R. J. Strutt gần đây đã thực hiện một loạt quan sát có hệ th�
 
 Giả sử radium chứa trong lớp bề mặt có độ sâu $$70\text{ km}$$, ta có thể dễ dàng tính được nhiệt độ của Trái Đất. Kết quả tính toán được thể hiện trên hình 4.
 
-![Hình 4. Đồ thị sự phụ thuộc của nhiệt độ Trái Đất vào độ sâu: trong lớp vỏ đến khoảng 75 km nhiệt độ tăng dần tới gần 1500 độ C, sau đó trong lõi bên trong gần như không đổi.](public/kvant/1971-08/figures/scan-0016.jpg)
+![Hình 4. Đồ thị sự phụ thuộc của nhiệt độ Trái Đất vào độ sâu: trong lớp vỏ đến khoảng 75 km nhiệt độ tăng dần tới gần 1500 độ C, sau đó trong lõi bên trong gần như không đổi.](/public/kvant/1971-08/figures/scan-0016.jpg)
 
 Ở độ sâu $$70\text{ km}$$, nhiệt độ sẽ tăng lên khoảng $$1500^{\circ}\text{C}$$. Nhiệt độ của khối bên trong Trái Đất ở dưới độ sâu $$70\text{ km}$$ sẽ gần như không đổi và bằng $$1500^{\circ}\text{C}$$.
 
@@ -338,7 +338,7 @@ Tôi hy vọng rằng bây giờ các bạn đã hiểu việc nghiên cứu hi�
 
 Các nút lưới của một tờ giấy kẻ ô vuông tạo thành hình chữ thập như minh họa trên hình vẽ.
 
-![Các nút lưới được đánh dấu tạo thành hình chữ thập trên giấy kẻ ô vuông.](public/kvant/1971-08/figures/scan-0016.jpg)
+![Các nút lưới được đánh dấu tạo thành hình chữ thập trên giấy kẻ ô vuông.](/public/kvant/1971-08/figures/scan-0016.jpg)
 
 Có thể vẽ được bao nhiêu hình vuông có các đỉnh nằm ở những nút lưới đã được đánh dấu?
 
@@ -348,7 +348,7 @@ Có thể vẽ được bao nhiêu hình vuông có các đỉnh nằm ở nhữ
 
 Trên hình vẽ các bạn thấy một tờ giấy kẻ ô vuông hình vuông. Chúng ta hãy thử đếm xem có thể tạo thành bao nhiêu hình vuông có các đỉnh nằm ở các nút lưới của tờ giấy này và các cạnh song song với các cạnh của nó.
 
-![Lưới giấy kẻ ô vuông kích thước n × n.](public/kvant/1971-08/figures/scan-0016.jpg)
+![Lưới giấy kẻ ô vuông kích thước n × n.](/public/kvant/1971-08/figures/scan-0016.jpg)
 
 Rõ ràng, số lượng các hình vuông "đơn vị" bằng $$n^{2}$$. Số hình vuông kích thước $$2 \times 2$$ tìm được là $$(n - 1)^{2}$$. Thật vậy, góc trên bên trái của một hình vuông như vậy có thể nằm ở bất kỳ...
 
@@ -374,7 +374,7 @@ Rutherford rất thích kể về các thí nghiệm của mình, thích cho xem
 
 ... Tôi rất thích các bài giảng của Rutherford, tôi đã nghe trọn khóa vật lý mà ông giảng cho sinh viên trên cương vị giáo sư phòng thí nghiệm Cavendish. Tôi học được không nhiều điều mới về kiến thức vật lý từ khóa học này, vì lúc đó tôi đã biết vật lý khá vững, nhưng cách tiếp cận vật lý của Rutherford đã dạy tôi rất nhiều. Rutherford giảng rất say mê, ông hầu như không dùng toán học, thường mô tả các hiện tượng bằng sơ đồ và kèm theo những cử chỉ dứt khoát nhưng tiết chế, qua đó thấy rõ ông tư duy cụ thể và giàu hình ảnh đến nhường nào. Nhưng điều thú vị nhất đối với tôi trong các bài giảng của ông là ông khá thường xuyên đổi chủ đề. Theo kế hoạch, ông phải giảng về vấn đề này, nhưng rồi theo sự liên tưởng, mạch suy nghĩ của ông chuyển sang một hiện tượng khác, thường gắn với một thí nghiệm mới nào đó trong lĩnh vực phóng xạ, và ông say sưa bắt đầu kể về điều hiện đang cuốn hút mình. Trong những lúc ấy, người khổ nhất là trợ giảng của ông: Rutherford bất ngờ đề nghị anh ta thực hiện một thí nghiệm minh họa không hề có trong kế hoạch ban đầu của bài giảng..."
 
-![Rutherford đến thăm nhà Kapitsa. Từ phải sang trái: E. Rutherford, F. Aston, P. L. Kapitsa.](public/kvant/1971-08/figures/scan-0019.jpg)
+![Rutherford đến thăm nhà Kapitsa. Từ phải sang trái: E. Rutherford, F. Aston, P. L. Kapitsa.](/public/kvant/1971-08/figures/scan-0019.jpg)
 
 "... Phẩm chất tuyệt vời nhất của Rutherford với tư cách người thầy là khả năng định hướng công việc, ủng hộ sáng kiến của nhà khoa học và đánh giá đúng những kết quả đạt được.
 
@@ -395,7 +395,7 @@ Thực tế, ông chưa bao giờ đặt vấn đề gay gắt đến thế, mà
 
 ... Từ hình ảnh Rutherford mà tôi vừa phác họa trước các bạn, các bạn sẽ thấy ngay một con người mang khí chất lớn và mạnh mẽ. Khí chất đó bộc lộ trong mọi chuyện, đặc biệt là trong các nhận định. Rutherford không chịu nổi sự thiếu trung thực trong công việc và trong quan hệ giữa con người với nhau. Nếu một học trò nào đó biểu hiện dù chỉ một chút thiếu trung thực — dù là trình bày sai kết quả công việc của mình, hay không nêu nguồn gốc ý tưởng mà cố tình nhận công trình mình làm là của riêng trong khi thực chất lấy ý tưởng từ nơi khác — người như thế sẽ mất hết mọi sự quan tâm từ Rutherford..."
 
-![Góc làm việc của Rutherford tại Phòng thí nghiệm Cavendish.](public/kvant/1971-08/figures/scan-0020.jpg)
+![Góc làm việc của Rutherford tại Phòng thí nghiệm Cavendish.](/public/kvant/1971-08/figures/scan-0020.jpg)
 
 "... Ông đối xử với con người hết sức chu đáo, đặc biệt là với các học trò của mình. Khi đến làm việc trong phòng thí nghiệm của ông, tôi lập tức ấn tượng bởi sự chu đáo đó. Rutherford không cho phép làm việc quá 6 giờ chiều trong phòng thí nghiệm, còn vào các ngày nghỉ cuối tuần thì cấm làm việc hoàn toàn. Tôi phản đối, nhưng ông nói:
 — Làm việc đến 6 giờ là hoàn toàn đủ rồi, thời gian còn lại chúng ta phải suy nghĩ. Thật tệ cho những kẻ làm việc quá nhiều mà suy nghĩ quá ít...
@@ -408,7 +408,7 @@ Thực tế, ông chưa bao giờ đặt vấn đề gay gắt đến thế, mà
 
 Có thể coi ông không chỉ là người mở ra một chương mới trong khoa học, mà còn là người sáng lập cả một ngành khoa học hoàn toàn mới — vật lý hạt nhân..."
 
-![Huy hiệu của Huân tước Rutherford. Chữ thập trên khiên được tạo bởi các đường cong hàm mũ của sự phân rã phóng xạ. Phía trên là chim kiwi của New Zealand (Rutherford sinh ra tại New Zealand).](public/kvant/1971-08/figures/scan-0021.jpg)
+![Huy hiệu của Huân tước Rutherford. Chữ thập trên khiên được tạo bởi các đường cong hàm mũ của sự phân rã phóng xạ. Phía trên là chim kiwi của New Zealand (Rutherford sinh ra tại New Zealand).](/public/kvant/1971-08/figures/scan-0021.jpg)
 
 ## Kỳ thi Olympic Vật lý Toàn Liên bang lần thứ V {#bai-6}
 
@@ -440,7 +440,7 @@ Ban tổ chức kỳ thi, ban giám khảo, các cán bộ thuộc Phân viện 
 
 *A. P. Savin · Kvant 1971 № 8 · Trang 23–28 · https://www.kvant.digital/issues/1971/8/savin-inversiya_i_zadacha_apolloniya-71bd74cd/*
 
-![Minh họa vui: Làm thế nào để bắt một con sư tử trong sa mạc? Người quan sát đứng trong chiếc lồng tròn, con sư tử ở ngoài. Thực hiện phép nghịch đảo: con sư tử sẽ lọt vào trong lồng, còn người quan sát ra ngoài!](public/kvant/1971-08/figures/scan-0023.jpg)
+![Minh họa vui: Làm thế nào để bắt một con sư tử trong sa mạc? Người quan sát đứng trong chiếc lồng tròn, con sư tử ở ngoài. Thực hiện phép nghịch đảo: con sư tử sẽ lọt vào trong lồng, còn người quan sát ra ngoài!](/public/kvant/1971-08/figures/scan-0023.jpg)
 
 *LÀM THẾ NÀO ĐỂ BẮT SƯ TỬ TRONG SA MẠC?*
 *Một người quan sát ở sa mạc đứng trong chiếc lồng tròn. Con sư tử ở bên ngoài lồng. Thực hiện phép nghịch đảo. Khi đó con sư tử sẽ rơi vào trong lồng, còn người quan sát sẽ ở bên ngoài.*
@@ -487,7 +487,7 @@ Lưu ý rằng phép nghịch đảo chưa xác định xem điểm $$O$$ — t�
 
 $$OP \cdot OP' = r^{2}, \quad OM \cdot OM' = r^{2}$$
 
-![Hình 1. Đường thẳng không đi qua tâm nghịch đảo qua phép nghịch đảo biến thành đường tròn đi qua tâm nghịch đảo.](public/kvant/1971-08/figures/scan-0025.jpg)
+![Hình 1. Đường thẳng không đi qua tâm nghịch đảo qua phép nghịch đảo biến thành đường tròn đi qua tâm nghịch đảo.](/public/kvant/1971-08/figures/scan-0025.jpg)
 
 suy ra rằng
 
@@ -509,7 +509,7 @@ suy ra rằng
 
 $$\frac{OA}{OM} = \frac{OM'}{OA'}; \quad \frac{OB}{OM} = \frac{OM'}{OB'}.$$
 
-![Hình 2. Đường tròn không đi qua tâm nghịch đảo qua phép nghịch đảo biến thành một đường tròn.](public/kvant/1971-08/figures/scan-0025.jpg)
+![Hình 2. Đường tròn không đi qua tâm nghịch đảo qua phép nghịch đảo biến thành một đường tròn.](/public/kvant/1971-08/figures/scan-0025.jpg)
 
 Vậy hai tam giác $$OAM$$ và $$OA'M'$$, cũng như hai tam giác $$OBM$$ và $$OB'M'$$ đồng dạng (chung góc tại đỉnh $$O$$ và các cạnh kề tỷ lệ). Từ đó suy ra:
 
@@ -548,13 +548,13 @@ Từ những điều đã nói, rút ra trình tự dựng hình sau đây:
 > c) trên ba đường tròn ban đầu, đánh dấu các điểm có ảnh chính là các tiếp điểm vừa tìm được;
 > d) qua mỗi bộ ba điểm đó dựng lại các đường tròn cần tìm.
 
-![Hình 3. Ba đường tròn trên mặt phẳng có thể nằm theo rất nhiều cách khác nhau.](public/kvant/1971-08/figures/scan-0026.jpg)
+![Hình 3. Ba đường tròn trên mặt phẳng có thể nằm theo rất nhiều cách khác nhau.](/public/kvant/1971-08/figures/scan-0026.jpg)
 
 Như vậy, trường hợp hai đường tròn cho trước tiếp xúc nhau đã được giải quyết. Còn trong các trường hợp còn lại, bài toán được đưa về trường hợp đã giải hoặc vô nghiệm.
 
 Ý tưởng đưa các trường hợp còn lại về trường hợp đã xét sẽ được minh họa qua một ví dụ. Giả sử cho ba đường tròn không giao nhau $$S_{1}$$, $$S_{2}$$ và $$S_{3}$$ nằm như trên hình 4. Cần dựng đường tròn $$S$$ tiếp xúc ngoài với các đường tròn $$S_{1}$$ và $$S_{2}$$, và tiếp xúc trong với đường tròn $$S_{3}$$. Ta xét các đường tròn $$\overline{S}_{1}$$ và $$\overline{S}_{2}$$ đồng tâm với $$S_{1}$$ và $$S_{2}$$ nhưng có bán kính tăng thêm một lượng $$\dfrac{a - r_{1} - r_{2}}{2}$$ (ở đây $$a = O_{1}O_{2}$$), và các đường tròn $$\overline{S}_{3}$$ và $$\overline{S}$$ đồng tâm với $$S_{3}$$ và $$S$$ nhưng có bán kính giảm đi đúng lượng đó (trên hình vẽ chúng được vẽ bằng nét đứt). Dễ nhận thấy rằng nếu đường tròn $$S$$ tiếp xúc với $$S_{1}, S_{2}, S_{3}$$ thì đường tròn $$\overline{S}$$ sẽ tiếp xúc với $$\overline{S}_{1}, \overline{S}_{2}, \overline{S}_{3}$$. Nhưng hai đường tròn $$\overline{S}_{1}$$ và $$\overline{S}_{2}$$ lại tiếp xúc nhau, do đó dựa trên trường hợp trước ta biết cách dựng $$\overline{S}$$, và đường tròn cần tìm đồng tâm với nó, có bán kính lớn hơn một lượng $$\dfrac{a - r_{1} - r_{2}}{2}$$. Do đó ta cũng dựng được nó.
 
-![Hình 4. Đưa trường hợp các đường tròn không tiếp xúc nhau về trường hợp có hai đường tròn tiếp xúc.](public/kvant/1971-08/figures/scan-0027.jpg)
+![Hình 4. Đưa trường hợp các đường tròn không tiếp xúc nhau về trường hợp có hai đường tròn tiếp xúc.](/public/kvant/1971-08/figures/scan-0027.jpg)
 
 Còn một điểm cần lưu ý: nếu hai đường tròn $$S_{1}$$ và $$S_{2}$$ cắt nhau, ta phải giảm bán kính của các đường tròn đó. Có thể xảy ra trường hợp khi giảm bán kính, bán kính cần thiết bằng không hoặc thậm chí là số âm. Trong trường hợp thứ nhất, đường tròn suy biến thành một điểm và "tiếp xúc giữa đường tròn và điểm" cần được hiểu là "đường tròn đi qua điểm". Trong trường hợp thứ hai, ta dựng đường tròn có bán kính bằng giá trị tuyệt đối của số thu được, nhưng đồng thời tính chất tiếp xúc giữa các đường tròn sẽ thay đổi: nếu trước khi đổi bán kính chúng tiếp xúc ngoài thì sau khi đổi chúng sẽ tiếp xúc trong, và ngược lại.
 
@@ -578,13 +578,13 @@ Như vậy, chúng ta đã giải được 10 bài toán khác nhau, trong đó 
 
 Bây giờ hãy quay lại phép nghịch đảo. Cách chúng ta mô tả để dựng bằng compa và thước thẳng những đường tròn ảnh của các đường tròn cho trước qua phép nghịch đảo khá tốn công sức. Còn nếu ta muốn vẽ ảnh của một hình phức tạp hơn đường thẳng hay đường tròn thì sao? Giá mà có một dụng cụ có thể tự thực hiện phép nghịch đảo. Dụng cụ như vậy có tồn tại, và không chỉ có một. Người ta gọi chúng là *cơ cấu nghịch đảo* (inversor). Trên hình 5 vẽ cơ cấu nghịch đảo Peaucellier gồm sáu thanh nối bằng bản lề, trong đó $$OA = OB$$, $$AM = AM' = BM = BM'$$. Cơ cấu này hoạt động như sau: điểm $$O$$ được cố định; nếu điểm $$M$$ vạch ra một đường nào đó thì điểm $$M'$$ sẽ vạch ra đường thu được nhờ phép nghịch đảo từ đường ban đầu với tâm nghịch đảo tại $$O$$ và hệ số nghịch đảo bằng $$AO^{2} - AM^{2}$$. Tự tay làm một cơ cấu nghịch đảo như vậy chẳng hề khó, ngay cả đối với những học sinh không tham gia câu lạc bộ "bàn tay khéo léo". Nếu gắn thêm vào cơ cấu này thanh thứ bảy $$O'M$$ sao cho $$O'M = OO'$$ và cố định điểm $$O'$$, thì khi thanh $$O'M$$ quay, điểm $$M'$$ sẽ vạch ra một đường thẳng. Những cơ cấu nghịch đảo kiểu này được dùng trong kỹ thuật để biến chuyển động tròn thành chuyển động thẳng.
 
-![Hình 5. Cơ cấu nghịch đảo Peaucellier.](public/kvant/1971-08/figures/scan-0028.jpg)
+![Hình 5. Cơ cấu nghịch đảo Peaucellier.](/public/kvant/1971-08/figures/scan-0028.jpg)
 
 Cơ cấu nghịch đảo Hart còn đơn giản hơn nữa (hình 6). Nó chỉ gồm bốn thanh nối bằng bản lề. Hình mà các thanh này tạo thành gọi là *hình đối bình hành* (antiparallelogram). Tính chất đặc trưng của tứ giác này là điều kiện: $$AB = CD$$ và $$BC = AD$$. Nếu cố định một điểm $$O$$ nào đó trên đoạn $$AB$$ lên mặt phẳng, đánh dấu hai điểm $$M$$ và $$M'$$ trên hai thanh $$AD$$ và $$BC$$ nằm trên đường thẳng đi qua $$O$$ và song song với $$AC$$, thì khi điểm $$M$$ chuyển động dọc theo một hình nào đó, điểm $$M'$$ sẽ chuyển động dọc theo hình thu được từ hình ban đầu qua phép nghịch đảo tâm $$O$$ với hệ số bằng
 
 $$\frac{AO \cdot BO}{AB^{2}} (AD^{2} - DC^{2}).$$
 
-![Hình 6. Cơ cấu nghịch đảo Hart.](public/kvant/1971-08/figures/scan-0028.jpg)
+![Hình 6. Cơ cấu nghịch đảo Hart.](/public/kvant/1971-08/figures/scan-0028.jpg)
 
 Còn bây giờ, các bạn hãy thử giải một vài bài toán:
 
@@ -611,7 +611,7 @@ Ta sẽ làm một thí nghiệm đơn giản minh họa sự thích nghi của 
 
 Hãy lấy một tấm bìa cứng màu đen kích thước $$20 \times 25\text{ cm}$$. Ở hai bên cách tâm $$5\text{ cm}$$, dán lên tấm bìa một hình tròn trắng và một hình vuông trắng. Cầm tấm bìa giống như cầm sách khi đọc (hình 1).
 
-![Hình 1. Cách cầm tấm bìa đen có dán hình tròn và hình vuông trắng.](public/kvant/1971-08/figures/scan-0029.jpg)
+![Hình 1. Cách cầm tấm bìa đen có dán hình tròn và hình vuông trắng.](/public/kvant/1971-08/figures/scan-0029.jpg)
 
 Nhờ người cộng tác bất ngờ tắt đèn. Mắt bạn sẽ dần thích nghi với bóng tối, và bạn sẽ thấy hai đốm trắng (trên tấm bìa gần như vô hình). Hãy đếm xem mất bao nhiêu giây từ lúc tắt đèn cho đến khi bạn có thể phân biệt được hình tròn và hình vuông màu trắng. Hãy cầm tấm bìa (trước khi tắt đèn), nhưng quay mặt có hình ra xa bạn và xoay đi xoay lại để không biết hình tròn và hình vuông nằm ở đâu; khi tắt đèn, hãy quay mặt có hình về phía mình. Hãy chú ý — hình tròn nhìn rõ hơn nếu bạn không nhìn thẳng vào nó mà nhìn vào hình vuông. Bạn có thể giải thích vì sao không?
 
@@ -623,7 +623,7 @@ Số lượng hậu ảnh mà bạn có thể quan sát được là vô hạn. 
 
 Thú vị nhất là các hậu ảnh cảm ứng. Hiệu ứng cảm ứng được gây ra bởi một yếu tố phụ thêm vào kích thích chính, chẳng hạn như phông nền mà trên đó ta quan sát hậu ảnh; phông nền này có thể là một hoa văn, một mảng màu xám hoặc một mảng màu sắc. Ban đầu bao giờ cũng cho xem kích thích chính — hình vẽ hoặc màu sắc. Sau đó người quan sát nhìn sang một phông nền nào đó. Dễ phát hiện hậu ảnh cảm ứng nhất là trên phông nền xám trung tính. Trên hình 2 chỉ ra những hình giúp thu được các hậu ảnh rất tốt. Cần dán những hình này lên bìa cứng màu xám. Chỉ để trong tầm nhìn đúng một hình và nhìn chăm chú vào nó trong 30–60 giây. Sau đó chuyển ánh mắt sang phông nền xám. Ánh sáng trong phòng không được quá nhiều (ánh sáng mờ ảo). Bạn có thể thấy con chim đang bay trên trần nhà, trên tường, trên lòng bàn tay mình, vì mắt bạn chiếu hậu ảnh lên bất kỳ bề mặt nào bạn nhìn vào.
 
-![Hình 2. Hình tam giác và hình con chim màu đen để quan sát hậu ảnh.](public/kvant/1971-08/figures/scan-0030.jpg)
+![Hình 2. Hình tam giác và hình con chim màu đen để quan sát hậu ảnh.](/public/kvant/1971-08/figures/scan-0030.jpg)
 
 Hãy cắt bất kỳ hình ảnh nào từ giấy màu. Hãy thử nghiệm với các hình có màu sắc khác nhau. Sau khi nhìn vào một hình như vậy, hãy chuyển ánh mắt sang phông nền xám — bạn sẽ nhìn thấy hậu ảnh có màu bổ túc với màu ban đầu. Như vậy, bạn sẽ làm quen với một trong những nguyên lý cơ bản của sự hình thành hậu ảnh cảm ứng.
 
@@ -633,7 +633,7 @@ Vẫn giữ nguyên kích thích chính đó, nhưng đổi phông nền sang m�
 
 Hoa văn gồm các đường tròn đồng tâm (hình 3) là một kích thích rất mạnh, dễ gây ra hậu ảnh. Khi nhìn chăm chú vào nó, sẽ xuất hiện các hiệu ứng chuyển động và chao đảo. Những hiệu ứng tương tự cũng xuất hiện trong hậu ảnh nối tiếp của nó. Hãy làm một hình vẽ như vậy có đường kính $$30\text{–}50\text{ cm}$$. Đặt bên cạnh một màn chắn lớn màu xám để quan sát hậu ảnh. Nếu hình vẽ của bạn có màu sắc thì hiệu ứng sẽ đặc biệt ấn tượng.
 
-![Hình 3. Hoa văn các đường tròn đồng tâm tạo hiệu ứng hậu ảnh mạnh.](public/kvant/1971-08/figures/scan-0031.jpg)
+![Hình 3. Hoa văn các đường tròn đồng tâm tạo hiệu ứng hậu ảnh mạnh.](/public/kvant/1971-08/figures/scan-0031.jpg)
 
 ### Thí nghiệm 3. Quán tính thị giác
 
@@ -641,9 +641,9 @@ Con ngựa đang phi trên màn ảnh rạp chiếu phim tất nhiên chẳng h�
 
 Trên hình 4 vẽ *máy xoay ảo giác* (thaumatrope) — một dụng cụ khi quay sẽ minh họa quán tính của thị giác. Nếu quay thaumatrope đủ nhanh, hình vẽ ở mặt này sẽ chồng khớp lên hình vẽ ở mặt đối diện. Trên một mặt của miếng bìa vuông hãy dán hình con chim, còn mặt kia dán hình cái lồng (hình 5). Cắm một đầu chiếc kim vào mép miếng bìa vuông, đầu kia cắm vào chiếc bút chì. Xoay bút chì — và con chim sẽ nằm trong lồng!
 
-![Hình 4. Thaumatrope — dụng cụ minh họa quán tính thị giác.](public/kvant/1971-08/figures/scan-0031.jpg)
+![Hình 4. Thaumatrope — dụng cụ minh họa quán tính thị giác.](/public/kvant/1971-08/figures/scan-0031.jpg)
 
-![Hình 5. Hình con chim và chiếc lồng dán ở hai mặt của thaumatrope.](public/kvant/1971-08/figures/scan-0031.jpg)
+![Hình 5. Hình con chim và chiếc lồng dán ở hai mặt của thaumatrope.](/public/kvant/1971-08/figures/scan-0031.jpg)
 
 Nếu bạn có máy chiếu phim (hoặc máy chiếu phim slide), bạn có thể trình diễn khá ấn tượng hiện tượng quán tính thị giác. Đặt một tờ giấy nhỏ cách máy chiếu khoảng $$1\text{–}1,5\text{ m}$$. Màn chiếu lớn không dùng được — ta cần một bề mặt chỉ hứng được một phần hình ảnh. Lắp phim dương bản vào máy chiếu và điều chỉnh để hình ảnh chiếm trọn tờ giấy.
 
@@ -657,7 +657,7 @@ Hình ảnh trên tivi cũng được tạo ra theo cách tương tự. Chỉ kh
 
 Từ 12 sợi dây thép hoặc que tròn, hãy ghép một khung hình lập phương như chỉ trên hình 6. Hiệu ứng sẽ tốt hơn nếu sơn toàn bộ vật liệu bằng màu đen mờ. Trước hết làm hai mặt tứ giác của khung, sau đó nối chúng bằng bốn que. Gắn vào một trong các góc một que dài hơn để làm tay cầm. Có thể dán bằng keo rồi gia cố thêm bằng chỉ đen.
 
-![Hình 6. Thí nghiệm ảo giác khối lập phương bằng khung dây (ảo giác von Hornbostel).](public/kvant/1971-08/figures/scan-0032.jpg)
+![Hình 6. Thí nghiệm ảo giác khối lập phương bằng khung dây (ảo giác von Hornbostel).](/public/kvant/1971-08/figures/scan-0032.jpg)
 
 Giữ khối lập phương trước mặt sao cho góc xa của nó (trên hình 6 chỉ bằng mũi tên liền nét) nằm gần giữa một trong các mặt của hình lập phương (đường nhìn trên hình 6 chỉ bằng mũi tên nét đứt). Nhắm mắt kia lại.
 
@@ -689,7 +689,7 @@ Trong hình thang $$ABCD$$ với hai đáy $$AB = a$$ và $$CD = b$$, người t
 
 *A. L. Rozental*
 
-![Hình 1. Hình thang ABCD và các đoạn thẳng nối trung điểm hai đường chéo.](public/kvant/1971-08/figures/scan-0033.jpg)
+![Hình 1. Hình thang ABCD và các đoạn thẳng nối trung điểm hai đường chéo.](/public/kvant/1971-08/figures/scan-0033.jpg)
 
 ### М98
 
@@ -733,7 +733,7 @@ Trong một thí nghiệm, người ta xác định được rằng nhiệt đ�
 
 Nếu mắc một vôn kế song song với điện trở trên $$r_1$$ (Hình 2) thì nó chỉ $$6\text{ V}$$, nếu mắc song song với điện trở dưới $$r_2$$ thì nó chỉ $$4\text{ V}$$, còn nếu mắc vào hai điểm $$A$$ và $$B$$ thì nó chỉ $$12\text{ V}$$. Hỏi trên thực tế hiệu điện thế rơi trên mỗi điện trở là bao nhiêu?
 
-![Hình 2. Mạch điện mắc vôn kế song song với điện trở r1.](public/kvant/1971-08/figures/scan-0034.jpg)
+![Hình 2. Mạch điện mắc vôn kế song song với điện trở r1.](/public/kvant/1971-08/figures/scan-0034.jpg)
 
 ### Ф111
 
@@ -771,7 +771,7 @@ Ta sẽ cần tới mệnh đề gần như hiển nhiên sau đây (chứng min
 
 **Bổ đề.** Tổng của các vectơ tạo thành một hệ đều bằng không.
 
-![Hình 1. (a) Các hạt màu xâu trên dây xoắn ốc nhìn từ trên xuống; (b) sau khi kéo giãn thêm 2 vòng, góc giữa các vectơ kề nhau tăng gấp 3 lần.](public/kvant/1971-08/figures/scan-0036.jpg)
+![Hình 1. (a) Các hạt màu xâu trên dây xoắn ốc nhìn từ trên xuống; (b) sau khi kéo giãn thêm 2 vòng, góc giữa các vectơ kề nhau tăng gấp 3 lần.](/public/kvant/1971-08/figures/scan-0036.jpg)
 
 *Chú thích Hình 1:* Hãy tưởng tượng các điểm màu trên hình $$a$$ là những hạt cườm xâu trên sợi dây uốn thành đường xoắn ốc. Ta nhìn vào đường xoắn ốc này từ phía trên, do đó hai hạt đỏ ngoài cùng $$A'$$ và $$A''$$ chiếu xuống trùng vào một điểm $$A$$. Nếu bây giờ ta giữ cố định một hạt — $$A'$$, còn hạt $$A''$$ kéo trượt dọc dây thêm $$2$$ vòng nữa, ta sẽ thu được hình $$b$$, trên đó góc giữa các vectơ kề nhau đã tăng lên $$3$$ lần.
 
@@ -827,7 +827,7 @@ $$\frac{AE}{r} = \frac{AH}{r} - \frac{EH}{r} = \frac{a + b + c}{a} - \frac{b + c
 
 Một lời giải hình học khác cho bài toán này dựa trên bổ đề sau: nếu kéo dài bán kính $$PO$$ thành đường kính $$PQ$$ của đường tròn nội tiếp và kẻ đường thẳng $$AQ$$ cắt cạnh $$BC$$ tại điểm $$R$$, thì hai đoạn thẳng $$BP$$ và $$CR$$ bằng nhau. Chúng tôi dành việc chứng minh và áp dụng bổ đề này cho bạn đọc.
 
-![Hình 2. Tam giác ABC với đường tròn nội tiếp tâm O, đường cao AH và đường thẳng MO cắt AH tại E.](public/kvant/1971-08/figures/scan-0038.jpg)
+![Hình 2. Tam giác ABC với đường tròn nội tiếp tâm O, đường cao AH và đường thẳng MO cắt AH tại E.](/public/kvant/1971-08/figures/scan-0038.jpg)
 
 ### М54
 
@@ -835,7 +835,7 @@ Một lời giải hình học khác cho bài toán này dựa trên bổ đề 
 
 Gọi độ dài hai cạnh của hình chữ nhật là $$a$$ và $$b$$. Nhận xét rằng trên mỗi cạnh của mỗi hình chữ nhật có đúng hai giao điểm với hai cạnh kề nhau của hình chữ nhật kia. (Dễ chứng minh rằng nếu tổng số giao điểm là $$8$$ thì trên mỗi cạnh phải có không dưới hai điểm và một cạnh của hình chữ nhật này không thể cắt hai cạnh song song của hình chữ nhật kia.) Gọi $$A$$ và $$C$$ là các điểm tại đó các cạnh độ dài $$a$$ của hai hình chữ nhật khác nhau cắt nhau; $$B$$ và $$D$$ là các điểm tại đó các cạnh độ dài $$b$$ cắt nhau. Khi đó, rõ ràng đoạn $$AC$$ là đường phân giác của góc giữa các cạnh độ dài $$a$$ đi qua điểm $$A$$ (để chứng minh, chỉ cần hạ các đường vuông góc từ điểm $$C$$ xuống hai cạnh này và xét cặp tam giác bằng nhau tạo thành). Tương tự, $$BD$$ là đường phân giác của góc giữa các cạnh độ dài $$b$$ đi qua điểm $$B$$. Do đó $$AC \perp BD$$, và vì vậy diện tích của tứ giác lồi có hai đường chéo $$AC$$ và $$BD$$ bằng $$\frac{AC \cdot BD}{2}$$. Vì $$AC \geqslant b$$ và $$BD \geqslant a$$, ngay cả diện tích này (và hiển nhiên toàn bộ diện tích phần chung của hai hình chữ nhật) đều lớn hơn $$\frac{ab}{2}$$.
 
-![Hình 3. Hai hình chữ nhật bằng nhau có đường biên cắt nhau tại tám điểm.](public/kvant/1971-08/figures/scan-0038.jpg)
+![Hình 3. Hai hình chữ nhật bằng nhau có đường biên cắt nhau tại tám điểm.](/public/kvant/1971-08/figures/scan-0038.jpg)
 
 Như thư của bạn đọc cho thấy, điều khó nhất trong bài toán kiểu này là nghĩ ra một lập luận hoàn hảo đúng cho mọi trường hợp vị trí của hai hình mà không phụ thuộc vào đặc điểm riêng của hình vẽ. Vì vậy chúng tôi cố ý không viện dẫn Hình 3 trong lời giải để nhấn mạnh rằng tính đúng đắn của lời giải có thể kiểm tra về mặt hình thức mà không cần nhìn vào một hình vẽ cụ thể nào.
 
@@ -911,7 +911,7 @@ Thế điều gì xảy ra với các giá trị $$N$$ khác? Để làm rõ, ta
 
 Bây giờ giả sử $$N = 2^m L$$, trong đó $$L$$ là số lẻ. Ta theo dõi các thay đổi xảy ra sau mỗi $$T = 2^m$$ bước. Đối với mỗi bộ gồm $$L$$ chữ số cách nhau $$2^m$$ vị trí («ở các đỉnh của một $$L$$-giác đều»), các thay đổi này sẽ hoàn toàn giống như thể chỉ có $$L$$ chữ số đó nằm trên đường tròn và ta theo dõi từng bước biến đổi của chúng. Từ đó không khó thu được đáp án trong trường hợp tổng quát nhất: trạng thái «toàn số không» đạt được khi và chỉ khi dãy các số $$0$$ và $$1$$ ban đầu là dãy tuần hoàn với chu kỳ $$2^m$$ (xem Hình 4).
 
-![Hình 4. Các số 0 và 1 ở hình bên trái sau 8 bước sẽ biến thành toàn số 0.](public/kvant/1971-08/figures/scan-0041.jpg)
+![Hình 4. Các số 0 và 1 ở hình bên trái sau 8 bước sẽ biến thành toàn số 0.](/public/kvant/1971-08/figures/scan-0041.jpg)
 
 ### М57
 
@@ -935,9 +935,9 @@ $$\angle MOB = \angle OCB + \angle OBC = \frac{1}{2}(\angle ACB + \angle ABC) = 
 
 tức là $$\angle CAK = \frac{\pi}{2} - \alpha$$. Vì vậy, nếu cho trước các đường thẳng $$AK, BL, CM$$ và điểm $$A$$, thì bằng cách dựng về hai phía của tia $$AO$$ các góc bằng $$\varphi = \frac{\pi}{2} - \alpha$$, ta sẽ tìm được các đỉnh cần tìm $$B$$ và $$C$$ (với điều kiện $$\varphi > 0$$, $$\varphi < \beta$$ và $$\varphi < \gamma$$). Ta còn cần chứng minh rằng ở tam giác $$ABC$$ vừa dựng, các đường thẳng $$BL$$ và $$CM$$ đúng là các đường phân giác. Các góc $$ABL$$ và $$ACM$$ rất dễ tính — chúng lần lượt bằng $$\frac{\pi}{2} - \beta$$ và $$\frac{\pi}{2} - \gamma$$. Khó khăn chỉ nằm ở việc chứng minh $$\angle LBC = \frac{\pi}{2} - \beta$$ và $$\angle MCA = \frac{\pi}{2} - \gamma$$ (dù rõ ràng tổng của chúng bằng $$\alpha$$); ta có thể vượt qua điều này, chẳng hạn như sau: nếu $$\angle LBC < \angle ABL$$ thì đường phân giác của góc $$ABC$$ cắt đoạn $$AO$$, do đó đường phân giác của góc $$ACB$$ cũng cắt nó, và nghĩa là $$\angle MCB < \angle ACM$$, nên tổng $$\angle LBC + \angle MCB$$ nhỏ hơn $$\left(\frac{\pi}{2} - \beta\right) + \left(\frac{\pi}{2} - \gamma\right) = \alpha$$. Tương tự có thể chứng minh trường hợp $$\angle LBC > \angle ABL$$ là không thể.
 
-![Hình 5. Cách dựng tam giác thứ nhất từ ba đường phân giác đồng quy.](public/kvant/1971-08/figures/scan-0042.jpg)
+![Hình 5. Cách dựng tam giác thứ nhất từ ba đường phân giác đồng quy.](/public/kvant/1971-08/figures/scan-0042.jpg)
 
-![Hình 6. Cách dựng tam giác thứ hai bằng phép đối xứng qua các đường phân giác.](public/kvant/1971-08/figures/scan-0042.jpg)
+![Hình 6. Cách dựng tam giác thứ hai bằng phép đối xứng qua các đường phân giác.](/public/kvant/1971-08/figures/scan-0042.jpg)
 
 *Cách giải thứ hai.* Ta dựng các điểm $$A'$$ và $$A''$$ đối xứng với điểm $$A$$ đã cho qua hai đường phân giác không đi qua $$A$$. Rõ ràng cả hai điểm $$A'$$ và $$A''$$ phải nằm trên đường thẳng $$BC$$ — đường thẳng chứa cạnh của tam giác $$ABC$$ cần tìm (hoặc trên phần kéo dài của nó). Kẻ đường thẳng qua $$A'$$ và $$A''$$, ta sẽ tìm được ngay hai điểm cần tìm $$B$$ và $$C$$ (Hình 6).
 
@@ -953,7 +953,7 @@ Tính cần thiết của các điều kiện này là hiển nhiên, vì tổng
 
 Để chứng minh tính đủ, trước hết nhận xét rằng cách chia tồn tại với $$n = 5, 6, 8$$ và $$9$$ (điều này được minh họa trên Hình 7). Tất cả các giá trị $$n$$ còn lại đều thu được từ bốn giá trị này bằng cách cộng thêm một số lượng bội số của $$6$$, mà bất kỳ nhóm sáu số nguyên liên tiếp $$a + 1, \ldots, a + 6$$ nào cũng dễ dàng chia thành ba cặp có tổng bằng nhau: $$a + 1$$ và $$a + 6$$; $$a + 2$$ và $$a + 5$$; $$a + 3$$ và $$a + 4$$.
 
-![Hình 7. Cách chia các quả cân thành 3 đống bằng nhau với n = 5, 6, 8, 9.](public/kvant/1971-08/figures/scan-0043.jpg)
+![Hình 7. Cách chia các quả cân thành 3 đống bằng nhau với n = 5, 6, 8, 9.](/public/kvant/1971-08/figures/scan-0043.jpg)
 
 ### М60
 
@@ -980,7 +980,7 @@ Dưới đây là chứng minh do *S. Voronin* (Moskva) đề xuất.
 
 Rõ ràng trong chứng minh ta có thể xét tất cả các số «theo modulo $$p$$», tức là chỉ quan tâm xem mỗi số chia cho $$p$$ dư bao nhiêu trong các số dư $$0, 1, 2, \ldots, p - 1$$. Thật tiện lợi khi tưởng tượng rằng $$p$$ số dư đó được đặt trên một đường tròn (nhất là khi nói tới «phép cộng modulo $$p$$», xem Hình 8).
 
-![Hình 8. Biểu diễn phép cộng a + b theo modulo p = 11 trên đường tròn (ví dụ 8 + 8 = 5 mod 11).](public/kvant/1971-08/figures/scan-0044.jpg)
+![Hình 8. Biểu diễn phép cộng a + b theo modulo p = 11 trên đường tròn (ví dụ 8 + 8 = 5 mod 11).](/public/kvant/1971-08/figures/scan-0044.jpg)
 
 *Chú thích Hình 8:* Để tìm tổng $$a + b$$ theo modulo $$p$$, cần đếm từ $$a$$ ngược chiều kim đồng hồ $$b$$ đơn vị (trên hình vẽ ứng với $$p = 11$$ minh họa tổng $$8 + 8$$, theo modulo $$11$$ bằng $$5$$).
 
@@ -1020,7 +1020,7 @@ Trong số này chúng tôi đăng lời giải các bài toán **Ф66—Ф71**.
 
 *Đề bài:* Một ampe kế và một vôn kế được mắc nối tiếp vào một bộ pin có suất điện động $$9\text{ V}$$ và điện trở trong chưa biết (Hình 9). Điện trở của các dụng cụ đo cũng chưa biết. Nếu mắc song song với vôn kế một điện trở (giá trị cũng chưa biết), thì số chỉ của ampe kế tăng gấp đôi, còn số chỉ của vôn kế giảm đi một nửa. Hỏi số chỉ của vôn kế sau khi mắc điện trở đó bằng bao nhiêu?
 
-![Hình 9. Sơ đồ mắc ampe kế, vôn kế và điện trở song song với vôn kế.](public/kvant/1971-08/figures/scan-0045.jpg)
+![Hình 9. Sơ đồ mắc ampe kế, vôn kế và điện trở song song với vôn kế.](/public/kvant/1971-08/figures/scan-0045.jpg)
 
 Vôn kế chỉ độ giảm thế trên chính nó, còn ampe kế chỉ cường độ dòng điện chạy qua nó. Theo định luật Ohm cho toàn mạch, suất điện động của bộ pin bằng tổng các độ giảm thế trên các đoạn mạch: $$U$$ — trên vôn kế và $$U_1$$ — trên điện trở trong của nguồn và ampe kế:
 
@@ -1040,7 +1040,7 @@ $$U' = \frac{U}{2} = 3\text{ V}.$$
 
 *Đề bài:* Một thiết bị giảm chấn (Hình 10) gồm thanh $$A$$, lò xo $$B$$ lồng vào thanh, và ống lót dẫn hướng $$C$$. Ống lót có thể trượt trong một rãnh khoét sẵn trong bức tường lớn $$D$$. Khi ống lót chuyển động, giữa mặt ngoài của nó và tường có lực ma sát không đổi $$F_{\text{тр}}$$. Thanh trượt bên trong ống lót và lò xo trượt dọc theo thanh đều không có ma sát. Một quả cầu khối lượng $$m$$ bay tới va vào đầu thanh $$A$$ với vận tốc $$v_0$$ trước va chạm. Hỏi quả cầu sẽ bật ra với vận tốc bằng bao nhiêu? Bỏ qua khối lượng của thanh, lò xo và ống lót so với khối lượng quả cầu. Độ cứng của lò xo là $$k$$.
 
-![Hình 10. Thiết bị giảm chấn gồm thanh A, lò xo B, ống lót C và bức tường D.](public/kvant/1971-08/figures/scan-0045.jpg)
+![Hình 10. Thiết bị giảm chấn gồm thanh A, lò xo B, ống lót C và bức tường D.](/public/kvant/1971-08/figures/scan-0045.jpg)
 
 Khi quả cầu va chạm, thanh bắt đầu chuyển động, làm nén lò xo. Khi đó lò xo biến dạng tác dụng lên ống lót một lực $$F = kx$$, trong đó $$x$$ là độ biến dạng của lò xo. Nếu vận tốc ban đầu của quả cầu đủ lớn để độ biến dạng của lò xo đạt giá trị cực đại $$x_{\max}$$, tại đó lực lò xo tác dụng lên ống lót bằng lực ma sát của ống lót với tường, thì sau đó ống lót sẽ bắt đầu dịch chuyển; hơn nữa, trong suốt lúc ống lót chuyển động, lò xo không bị biến dạng thêm nữa: lực nén nó không đổi và bằng $$F_{\text{тр}}$$. Vì khi ống lót chuyển động có lực ma sát tác dụng nên động năng của hệ chuyển thành nhiệt, và sau một lúc quả cầu cùng thanh dừng lại. Sau đó lò xo bắt đầu giãn ra. Điều này dĩ nhiên không làm ống lót chuyển động — lực lò xo tác dụng lên nó nhỏ hơn $$F_{\text{тр}} = kx_{\max}$$, vì $$x < x_{\max}$$. Như vậy sẽ không còn tổn hao năng lượng nào nữa trong hệ. Khi lò xo giãn ra, thế năng đàn hồi $$W_{\text{п}} = \frac{kx_{\max}^2}{2}$$ của nó chuyển hoàn toàn thành động năng của quả cầu (khi đó thế năng của quả cầu bằng không).
 
@@ -1078,7 +1078,7 @@ Nếu nhiệt độ thành bình trùng với nhiệt độ khí, khi va vào th
 
 Nếu $$T_1 < T$$ *(nguyên bản in nhầm ký hiệu trên hình 11a và câu văn tiếp theo bị đảo ngược $$T_1 < T$$ và $$T_1 > T$$ so với đề bài: trong đoạn trước tác giả vừa nói khi $$T > T_1$$ thì khí nóng lên, độ biến thiên động lượng lớn hơn $$2p_0$$; ở câu tiếp theo nên đọc là «nếu $$T_1 > T$$ thì khí nguội đi»)*, khí bị làm lạnh, tức là các phân tử khí bật ra khỏi thành bình với động lượng nhỏ hơn lúc bay tới (Hình 11b). Rõ ràng trong trường hợp này độ biến thiên động lượng của phân tử nhỏ hơn trường hợp $$T > T_1$$. Vì theo định luật II Newton, độ biến thiên động lượng tỉ lệ với lực trung bình do thành bình tác dụng lên phân tử, và theo định luật III Newton, lực trung bình tác dụng lên phân tử có độ lớn bằng lực trung bình tác dụng lên thành bình, nên khi $$T_1 < T$$ (tức $$T > T_1$$, thành bình ấm hơn khí) áp suất của khí lên thành bình lớn hơn so với khi $$T_1 > T$$ (tức $$T < T_1$$, thành bình lạnh hơn khí).
 
-![Hình 11. Va chạm của phân tử khí với thành bình khi thành ấm hơn (a) và lạnh hơn (b).](public/kvant/1971-08/figures/scan-0047.jpg)
+![Hình 11. Va chạm của phân tử khí với thành bình khi thành ấm hơn (a) và lạnh hơn (b).](/public/kvant/1971-08/figures/scan-0047.jpg)
 
 *Các bạn sau đã gửi lời giải đúng: V. Chupin (Torzhok), N. Fedin (Omsk), V. Kalinichev (Moskva), S. Ivanov (Moskva).*
 
@@ -1114,7 +1114,7 @@ $$R = r \frac{\frac{4}{3} \pi \gamma R_3 \rho \Delta m}{\frac{4}{3} \pi \gamma r
 
 (vì $$\rho_1 \gg \rho_0$$). Thay các giá trị $$R_3 = 6{,}4 \cdot 10^6\text{ m}$$, $$\rho = 5{,}5\text{ g/cm}^3$$ và $$\rho_1 = 11{,}3\text{ g/cm}^3$$, ta tìm được $$R \approx 3{,}2 \cdot 10^6\text{ m}$$.
 
-![Hình 12. Phân tích lực tác dụng lên phần tử nước trên bề mặt phía trên quả cầu chì.](public/kvant/1971-08/figures/scan-0048.jpg)
+![Hình 12. Phân tích lực tác dụng lên phần tử nước trên bề mặt phía trên quả cầu chì.](/public/kvant/1971-08/figures/scan-0048.jpg)
 
 Giả sử chỗ phồng trải ra tới khoảng cách $$x = r$$ kể từ điểm $$A$$ (ước lượng này lớn hơn nhiều so với thực tế!), ta tính độ cao của nó:
 
@@ -1130,7 +1130,7 @@ Nếu bán kính quả cầu chì là $$1\text{ m}$$ thì $$h \approx 3 \cdot 10
 
 Lực mà người đi xe đạp có thể đạp lên bàn đạp không cố định mà phụ thuộc vào vận tốc của người đi xe đạp (Hình 13). Lực này cực đại khi $$v = 0$$ và giảm về không khi đạt tới vận tốc mà chu kỳ quay của bàn đạp ngang với tốc độ phản ứng của người đi xe. Sau đó vận tốc của người đi xe đạp không thể tăng thêm được nữa.
 
-![Hình 13. Đồ thị sự phụ thuộc của lực tác dụng lên bàn đạp F vào vận tốc v.](public/kvant/1971-08/figures/scan-0049.jpg)
+![Hình 13. Đồ thị sự phụ thuộc của lực tác dụng lên bàn đạp F vào vận tốc v.](/public/kvant/1971-08/figures/scan-0049.jpg)
 
 Nhiều bạn đọc đã lập luận như sau: công suất mà người đi xe đạp phát ra không thể vượt quá một giá trị cực đại nào đó. Vì $$N = F \cdot v$$, nên vận tốc người đi xe đạp không thể lớn hơn
 
@@ -1150,7 +1150,7 @@ Cường độ điện trường là một vectơ, mà trong bài toán của ch
 
 Vậy ta chỉ còn lại đường trung tuyến và đường phân giác. Vectơ cường độ điện trường $$\mathbf{E}$$ của đoạn thẳng bằng tổng các vectơ điện trường do các phần của nó tạo ra. Để vectơ $$\mathbf{E}$$ hướng dọc theo trung tuyến, các đoạn nhỏ bằng nhau $$\Delta x$$ nằm cách đều trung điểm đoạn thẳng phải tạo ra cùng một độ lớn điện trường tại $$C$$. Chỉ khi đó tổng các vectơ $$\Delta \mathbf{E}$$ mới hướng dọc theo đường trung tuyến của tam giác $$ABC$$. Tuy nhiên điều đó không thể xảy ra: các đoạn bằng nhau có cùng điện tích $$\Delta Q = \sigma \Delta x$$ ($$\sigma$$ là mật độ điện tích dài, tức điện tích trên một đơn vị chiều dài), nhưng khoảng cách tới điểm $$C$$ lại khác nhau.
 
-![Hình 14. Minh họa phép chia đoạn thẳng tích điện đều thành các phần tử nhìn dưới cùng góc Δα.](public/kvant/1971-08/figures/scan-0049.jpg)
+![Hình 14. Minh họa phép chia đoạn thẳng tích điện đều thành các phần tử nhìn dưới cùng góc Δα.](/public/kvant/1971-08/figures/scan-0049.jpg)
 
 Điều đó có nghĩa là vectơ $$\mathbf{E}$$ hướng dọc theo **đường phân giác** của tam giác $$ABC$$.
 
@@ -1178,7 +1178,7 @@ Cường độ điện trường của một đoạn thẳng nhìn từ điểm 
 
 Chữ thập trong bài toán có thể coi là việc bổ sung thêm các hàng nút vào ô trung tâm (vốn chỉ cho phép vẽ một hình vuông). Vậy chữ thập cho phép dựng $$10 \cdot 8 + 1 = 81$$ hình vuông khác nhau. *(Phần tiếp theo xem tr. 61.)*
 
-![Hình vẽ lời giải bài 1 trong mục Các bài toán trên giấy kẻ ô.](public/kvant/1971-08/figures/scan-0050.jpg)
+![Hình vẽ lời giải bài 1 trong mục Các bài toán trên giấy kẻ ô.](/public/kvant/1971-08/figures/scan-0050.jpg)
 
 ## Cái lạnh khủng khiếp của vũ trụ {#bai-11}
 
@@ -1220,7 +1220,7 @@ $$Q' = \frac{3 \cdot 10^3\ \frac{\text{kcal}}{\text{ngày đêm}} \cdot 10^3\ \f
 
 Tiếp theo ta ước lượng diện tích bề mặt $$S$$ của cơ thể. Làm thế nào? Có thể hình dung mình là một hình trụ có chiều cao $$h$$ bằng chiều cao cơ thể (với một học sinh lấy $$h = 1{,}5\text{ m}$$), và chọn bán kính $$r$$ sao cho thể tích hình trụ bằng thể tích cơ thể $$V$$ (Hình 1). Thể tích đó nếu tính bằng lít có giá trị bằng khối lượng cơ thể $$m$$ tính bằng kilôgam (nhớ rằng khi hít vào ta nổi, khi thở ra ta chìm, nghĩa là trọng lượng riêng của cơ thể gần bằng nước). Khi đó với $$m = 50\text{ kg}$$ ta thu được $$r = 0{,}1\text{ m}$$, $$S = 2\pi rh + 2\pi r^2 = 1\text{ m}^2$$. (Dĩ nhiên cơ thể người phức tạp hơn nhiều, nhưng để ước lượng vật lý thì thế này là đủ.)
 
-![Hình 1. Mô hình con người là một hình trụ nước có diện tích S = 1 m² bức xạ nhiệt trong vũ trụ.](public/kvant/1971-08/figures/scan-0052.jpg)
+![Hình 1. Mô hình con người là một hình trụ nước có diện tích S = 1 m² bức xạ nhiệt trong vũ trụ.](/public/kvant/1971-08/figures/scan-0052.jpg)
 
 Giả sử bây giờ «người mẫu» đó — một hình trụ nước có nhiệt độ bình thường $$T = 37^\circ\text{C} = (273 + 37)\text{ K} = 310\text{ K}$$ với công suất tỏa nhiệt không đổi $$Q' = 150\text{ W}$$ — bất ngờ bị đưa ra ngoài khoảng không vũ trụ rộng mở, hoàn toàn không nhận bức xạ từ sao, hành tinh hay vật nào khác (rõ ràng đây là trường hợp «lạnh nhất»). Anh ta sẽ nguội đi như thế nào? Mỗi giây từ bề mặt của anh ta bức xạ năng lượng $$Q = \sigma T^4 S = 525\text{ W}$$. Tổn thất này được bù đắp một phần nhờ nhiệt nội sinh $$Q'$$, nên tổng nhiệt lượng mất đi mỗi giây chỉ là $$Q - Q' = 525 - 150 = 375\text{ W}$$. Thật thú vị khi tính xem sau bao lâu $$\tau$$ thì nhiệt độ trung bình của anh ta giảm đi, chẳng hạn $$\Delta T = 2^\circ$$? Nhiệt dung của người — hình trụ nước — là $$mc = 50\text{ kg} \cdot 1\text{ kcal}/(\text{kg} \cdot \text{độ}) \approx 200\text{ kJ/độ}$$. Coi tốc độ mất nhiệt bức xạ là không đổi, ta có:
 
@@ -1238,7 +1238,7 @@ $$T_{\text{p}} = \sqrt[4]{\frac{1400 \cdot 0{,}5 + 150}{5{,}7 \cdot 10^{-8}}} = 
 
 Nhiệt độ này cao hơn nhiều so với mức các bác sĩ cho phép. Dĩ nhiên ta có thể làm cho nửa cơ thể quay về Mặt Trời bóng như gương (nhưng khi đó nó sẽ không bức xạ chút nào), còn nửa kia — nơi phải tỏa ra nhiệt lượng nội sinh $$Q'$$ — có màu đen tuyệt đối (Hình 2) *(Hãy tìm nhiệt độ trung bình xác lập của cơ thể trong trường hợp này khi $$\tau \to \infty$$)*, nhưng bộ trang phục kiểu chú hề hai màu này lại chứng tỏ nỗi sợ bị nướng chín hơn là sợ bị đóng băng trong «vương quốc lạnh giá vĩnh hằng» đáng sợ kia.
 
-![Hình 2. Mô hình hình trụ với nửa hướng về Mặt Trời tráng gương và nửa kia đen tuyệt đối.](public/kvant/1971-08/figures/scan-0053.jpg)
+![Hình 2. Mô hình hình trụ với nửa hướng về Mặt Trời tráng gương và nửa kia đen tuyệt đối.](/public/kvant/1971-08/figures/scan-0053.jpg)
 
 Ở đây cũng rất thích hợp để nhắc lại rằng một «mảnh vũ trụ» (dĩ nhiên chỉ là chân không tương đối) đang được dùng trong ruột chiếc phích nước thông thường như lớp cách nhiệt tốt nhất; thành của nó được tráng sáng bóng phản chiếu để không hấp thụ và không bức xạ gì. Như vậy, sự vắng mặt gần như hoàn toàn của vật chất trong chân không tự bản thân nó là chiếc áo lông ấm nhất.
 
@@ -1278,7 +1278,7 @@ Hãy thử chứng minh điều này.
 
 Trên một tờ giấy kẻ ô kích thước $$3 \times 3$$, người ta đánh dấu tất cả chín nút lưới. Mỗi nút có thể làm đỉnh của một tam giác không suy biến (tam giác có ba đỉnh không thẳng hàng). Trên hình vẽ chỉ ra bảy tam giác như vậy (a, b, v, g, d, e, zh), chúng đều không bằng nhau (không thể chồng khít lên nhau). Có còn tam giác không suy biến nào khác không bằng các tam giác này mà các đỉnh nằm tại các nút lưới trên tờ giấy của chúng ta hay không?
 
-![Hình vẽ bài 3 «Bao nhiêu tam giác?» với bảy tam giác trên lưới 3×3.](public/kvant/1971-08/figures/scan-0054.jpg)
+![Hình vẽ bài 3 «Bao nhiêu tam giác?» với bảy tam giác trên lưới 3×3.](/public/kvant/1971-08/figures/scan-0054.jpg)
 
 ## Ghi chép cờ vua — toán học {#bai-12}
 
@@ -1314,7 +1314,7 @@ Tự nhiên nhất là bắt đầu câu chuyện bằng việc xem xét các t�
 
 Chắc hẳn ai trong các bạn cũng từng nghe truyền thuyết nổi tiếng về nguồn gốc cờ vua. Nhà hiền triết sáng tạo ra cờ vua đã yêu cầu vị vua Ba Tư rất mê trò chơi này ban thưởng cho ông số hạt lúa mì đủ để phủ kín mọi ô bàn cờ nếu ô đầu tiên đặt $$1$$ hạt và mỗi ô tiếp theo đặt gấp đôi ô trước đó (Hình 1).
 
-![Hình 1. Bàn cờ vua với số hạt lúa mì nhân đôi theo từng ô (1, 2, 4, 8, 16, ...).](public/kvant/1971-08/figures/scan-0056.jpg)
+![Hình 1. Bàn cờ vua với số hạt lúa mì nhân đôi theo từng ô (1, 2, 4, 8, 16, ...).](/public/kvant/1971-08/figures/scan-0056.jpg)
 
 Hóa ra lượng lúa mì không chỉ trong kho của vua Ba Tư mà trong tất cả kho thóc trên toàn thế giới cũng không đủ. Nhà hiền triết chỉ khiêm tốn đòi:
 
@@ -1326,7 +1326,7 @@ Có lẽ tính chất thú vị nhất của bàn cờ vua là ở chỗ khoản
 
 Tính chất nêu trên thể hiện đặc biệt ấn tượng trong tàn cuộc nghiên cứu nổi tiếng của Réti (Hình 2).
 
-![Hình 2. R. Réti, năm 1921. Trắng đi trước hòa.](public/kvant/1971-08/figures/scan-0056.jpg)
+![Hình 2. R. Réti, năm 1921. Trắng đi trước hòa.](/public/kvant/1971-08/figures/scan-0056.jpg)
 
 Tưởng chừng hoàn toàn không thể tin nổi việc ở thế cờ này vua trắng lại có thể đuổi kịp tốt đen. Tuy nhiên điều đó trở thành hiện thực nếu vua trắng đuổi theo nó không phải theo đường thẳng...
 
@@ -1338,7 +1338,7 @@ Dĩ nhiên khi ngồi bên bàn cờ không ai bắt kỳ thủ phải giải b�
 
 Thế cờ ở Hình 3 xuất hiện trong ván thứ sáu của trận tranh chức vô địch thế giới giữa *M. Botvinnik* và *D. Bronstein* (năm 1951). Ở đây Bronstein (cầm quân Trắng) có thể dễ dàng thủ hòa bằng **1. Vd8 — e6+** và **2. Me6 — d4**, nhưng trước tiên ông quyết định kéo vua lại gần quân tốt nguy hiểm: **1. Vb3 — c2**. Dĩ nhiên đại kiện tướng đã thấy rõ khả năng vua đen tiến tới ô $$f2$$, nhưng ông chỉ xét **1... Vf4 — f3** và **2... Vf3 — f2** và nghĩ rằng khi đó vẫn kịp chơi **2. Vd8 — e6 e3 — e2 3. Me6 — d4+** và hòa. Vua của Botvinnik quả thực đi tới $$f2$$, nhưng không phải theo đường thẳng mà theo đường vòng. Sau nước **1... Vf4 — g3!!** Trắng buộc phải đầu hàng vì không thể cản tốt $$e3$$: nếu **2. Vd8 — e6** thì **2... e3 — e2**, và mã tiến vào $$d4$$ không kèm chiếu.
 
-![Hình 3. Thế cờ Botvinnik — Bronstein, ván 6 trận vô địch thế giới năm 1951.](public/kvant/1971-08/figures/scan-0057.jpg)
+![Hình 3. Thế cờ Botvinnik — Bronstein, ván 6 trận vô địch thế giới năm 1951.](/public/kvant/1971-08/figures/scan-0057.jpg)
 
 Bây giờ chúng ta xét một vài bài toán thuần toán học gắn với bàn cờ vua. Trong nhiều bài toán, cần xác định liệu có thể phủ kín bàn cờ cho trước bằng những hình hình học nào đó hay không. Đây là một ví dụ đẹp về chủ đề này.
 
@@ -1346,13 +1346,13 @@ Trên Hình 4a là một hình vuông $$8 \times 8$$ bị cắt bỏ hai góc. H
 
 Ta có thể huy động các phương trình đại số cồng kềnh, nhưng lời giải «cờ vua» ngắn gọn và tao nhã hơn nhiều. Ta tô màu đen trắng cho hình vuông bị cắt góc này như bàn cờ vua thông thường *(trên tất cả các hình vẽ của bài báo, các ô «đen» được tô màu xanh lam)* (Hình 4b). Bây giờ nhận xét rằng mỗi quân domino phủ đúng một ô trắng và một ô đen. Thế nhưng ta lại có ít hơn hai ô trắng so với ô đen, vì vậy cách phủ cần tìm không tồn tại!
 
-![Hình 4. (a) Bàn cờ 8×8 bị cắt hai góc đối diện; (b) tô màu đen trắng kiểu bàn cờ vua.](public/kvant/1971-08/figures/scan-0057.jpg)
+![Hình 4. (a) Bàn cờ 8×8 bị cắt hai góc đối diện; (b) tô màu đen trắng kiểu bàn cờ vua.](/public/kvant/1971-08/figures/scan-0057.jpg)
 
 Trong một số bài toán người ta yêu cầu cắt bàn cờ sao cho thỏa mãn những điều kiện nhất định. Hiện tại chúng tôi sẽ không dừng lại ở các bài toán đó.
 
 Đôi khi thay vì bàn cờ thường, người ta xét các biến thể khác nhau gắn với phép biến đổi mặt bàn cờ, mà những phép biến đổi đó mang tính chất hoàn toàn toán học. Những nhà sáng tác bài toán cờ vua thường làm việc này nhất. Trong *Kvant* (xem số 5, năm 1970) đã từng nói tới cờ vua hình trụ và cờ vua hình xuyến. Thật thú vị khi xét một bàn cờ hình trụ bị cắt bỏ một cột dọc (Hình 5a). Trên bàn cờ như vậy, quân tượng trở thành «tắc kè hoa»: biến từ tượng ô trắng thành tượng ô đen và ngược lại! Dĩ nhiên hình trụ và hình xuyến (Hình 5b) còn lâu mới là những mặt phẳng duy nhất có thể dán từ bàn cờ vua. Cờ vua hình nón cũng ẩn chứa nhiều điều mẹo mực thú vị (Hình 5c).
 
-![Hình 5. (a) Bàn cờ hình trụ khuyết cột c; (b) bàn cờ hình xuyến; (c) bàn cờ hình nón tạo thành bằng cách dán cột a vào hàng 8.](public/kvant/1971-08/figures/scan-0058.jpg)
+![Hình 5. (a) Bàn cờ hình trụ khuyết cột c; (b) bàn cờ hình xuyến; (c) bàn cờ hình nón tạo thành bằng cách dán cột a vào hàng 8.](/public/kvant/1971-08/figures/scan-0058.jpg)
 
 *Chú thích Hình 5:*
 a) Bàn cờ hình trụ bỏ cột $$c$$.
@@ -1361,13 +1361,13 @@ c) Bàn cờ hình nón thu được bằng cách dán cột $$a$$ vào hàng th
 
 Dễ dàng nêu các ví dụ về những bài toán cờ vua giải được trên một trong các bàn cờ nêu trên nhưng lại không giải được trên các bàn cờ khác. Chẳng hạn, yêu cầu «chiếu hết trong một nước» ở Hình 6 trông thật vô lý. Thế nhưng trên bàn cờ hình trụ thu được bằng cách dán cột $$a$$ với cột $$h$$, điều đó hoàn toàn thực hiện được: **1. h3 — h4 chiếu hết!** Các ô $$b4$$ và $$b6$$ do mã khống chế, $$a6$$ và $$b5$$ do tượng khống chế, còn vua trắng không cho vua đen sang cột $$h$$. Lưu ý rằng nếu tốt trắng ở $$h2$$ thì không còn chiếu hết nữa, vì sau **1. h2 — h4** Đen có thể bắt tốt qua đường *(bắt tốt qua đường: việc bắt một quân tốt địch — giả sử tốt đen — vừa tiến hai ô từ vị trí ban đầu và đứng cạnh một tốt trắng theo hàng ngang; khi đó tốt địch bị nhấc ra như thể nó chỉ tiến một ô)*: **1... a4 : h3**.
 
-![Hình 6. Chiếu hết trong một nước trên bàn cờ hình trụ.](public/kvant/1971-08/figures/scan-0058.jpg)
+![Hình 6. Chiếu hết trong một nước trên bàn cờ hình trụ.](/public/kvant/1971-08/figures/scan-0058.jpg)
 
 Tuy nhiên ngay cả trên bàn cờ hình trụ cũng không làm được mọi thứ như trên bàn cờ thường. Ví dụ, để chiếu hết một vua đơn độc bằng vua và xe, không đủ để ép nó vào cột $$a$$ hay $$h$$, mà còn phải dồn nó vào hàng $$1$$ hoặc hàng $$8$$ — điều không thể thực hiện trên bàn cờ hình trụ. Trên bàn cờ hình xuyến, không khó nhận thấy ngay cả quân hậu cũng không thể hạ gục được vua đơn độc.
 
 Và đây là một ví dụ vui nữa (Hình 7). Ở đây chiếu hết trong hai nước thực hiện được cả trên bàn cờ thường lẫn bàn cờ hình trụ, nhưng mỗi nơi một kiểu.
 
-![Hình 7. Chiếu hết trong hai nước trên bàn cờ thường và hình trụ.](public/kvant/1971-08/figures/scan-0059.jpg)
+![Hình 7. Chiếu hết trong hai nước trên bàn cờ thường và hình trụ.](/public/kvant/1971-08/figures/scan-0059.jpg)
 
 Trên bàn cờ thường thì rất đơn giản: **1. Xa5 : a6 Vb1 — c1 2. Xa6 — a1 chiếu hết.**
 
@@ -1377,7 +1377,7 @@ Chúng tôi mời các bạn tự nghĩ ra những ví dụ tương tự trên b
 
 Trong giới sáng tác cờ vua Nam Tư phổ biến loại cờ xạ ảnh trên bàn cờ vô hạn có thêm bốn ô phụ. Trên bàn cờ thường thêm một ô phụ, ta thu được cờ vua hình cầu (Hình 8). Tuy nhiên việc nghiên cứu sâu hơn cờ vua trên các bàn cờ đó không nằm trong kế hoạch của chúng tôi.
 
-![Hình 8. Bàn cờ hình cầu có ô phụ màu đỏ bao quanh toàn bộ bàn cờ.](public/kvant/1971-08/figures/scan-0059.jpg)
+![Hình 8. Bàn cờ hình cầu có ô phụ màu đỏ bao quanh toàn bộ bàn cờ.](/public/kvant/1971-08/figures/scan-0059.jpg)
 
 *Chú thích Hình 8:* Bàn cờ hình cầu. Từ ô phụ bên ngoài (màu đỏ) bao quanh toàn bộ bàn cờ, có thể đi vào bàn cờ ở bất kỳ vị trí nào và theo bất kỳ hướng nào (cột dọc, hàng ngang hoặc đường chéo). Ví dụ, một quân xe trên bàn cờ trống chỉ bằng một nước đi có thể đi qua tất cả các ô (đi qua ô ngoài $$7$$ lần).
 
@@ -1389,7 +1389,7 @@ Trong giới sáng tác cờ vua Nam Tư phổ biến loại cờ xạ ảnh tr�
 
 **3.** Từ một bàn cờ kích thước $$8 \times 9$$, người ta cắt bỏ $$12$$ ô (Hình 11). Chứng minh rằng phần còn lại không thể phủ kín bằng các mảnh «trimino».
 
-![Hình 9, 10, 11. Mảnh chữ T (Hình 9), thanh trimino 1×3 (Hình 10) và bàn cờ 8×9 cắt bỏ 12 ô (Hình 11).](public/kvant/1971-08/figures/scan-0059.jpg)
+![Hình 9, 10, 11. Mảnh chữ T (Hình 9), thanh trimino 1×3 (Hình 10) và bàn cờ 8×9 cắt bỏ 12 ô (Hình 11).](/public/kvant/1971-08/figures/scan-0059.jpg)
 
 **4.** Giả sử một bàn cờ có số ô lẻ (ví dụ kích thước $$7 \times 9$$). Hai ô có chung cạnh gọi là hai ô kề nhau. Ta đặt lên mỗi ô bàn cờ một quân tốt, sau đó gom hết các quân tốt lại rồi xếp chúng lại lên bàn cờ (mỗi ô một quân).
 a) Có thể nào lúc này mọi quân tốt đều nằm ở một ô kề với ô nó từng đứng ở lần xếp đầu tiên hay không?
@@ -1399,7 +1399,7 @@ b) Giả sử ở lần xếp thứ hai, các quân tốt từng đứng ở hai
 
 *V. A. Leshkovtsev · Chuyên mục «Đánh giá sách. Thư mục» · Trang 60–61 · Tạp chí Kvant số 8, năm 1971*
 
-![Bìa cuốn sách «Các thí nghiệm về thị giác» của James Gregg.](public/kvant/1971-08/figures/scan-0060.jpg)
+![Bìa cuốn sách «Các thí nghiệm về thị giác» của James Gregg.](/public/kvant/1971-08/figures/scan-0060.jpg)
 
 Trong chuyên mục «Phòng thí nghiệm của Kvant» ở số 10 và 11 tạp chí của chúng tôi năm 1970, chúng tôi đã kể về một số thí nghiệm với thị giác. Mục đích của chúng là giúp bạn đọc hiểu rằng không phải mọi cảm giác thị giác đều phải coi là hiện thực vật lý. Mắt người là một khí cụ vật lý độc đáo, sở hữu độ nhạy và độ chính xác đáng kinh ngạc trong việc cảm nhận thế giới xung quanh. Nhưng trong những điều kiện nhất định, nó cũng có thể mắc sai lầm.
 
@@ -1446,7 +1446,7 @@ $$(1 + 2 + 3 + \ldots + n)(1 + 2 + 3 + \ldots + n).$$
 
 **3.** Còn tìm thêm được **một** tam giác nữa.
 
-![Hình vẽ lời giải bài 3 trong mục Các bài toán trên giấy kẻ ô: tam giác thứ tám.](public/kvant/1971-08/figures/scan-0061.jpg)
+![Hình vẽ lời giải bài 3 trong mục Các bài toán trên giấy kẻ ô: tam giác thứ tám.](/public/kvant/1971-08/figures/scan-0061.jpg)
 
 Thật vậy, có thể chọn ba đỉnh từ chín nút theo $$C_9^3 = 84$$ cách. Trong đó có $$8$$ tam giác suy biến, $$4$$ tam giác bằng tam giác ở hình 3a (trong đề bài), $$16$$ tam giác loại 3b, $$4$$ loại 3v, $$8$$ loại 3g, $$4$$ loại 3d, $$16$$ loại 3e, $$8$$ loại 3zh. Cuối cùng, có $$16$$ tam giác bằng tam giác nêu trong đáp án này. Như vậy đã vét cạn đủ $$84$$ khả năng.
 
@@ -1454,7 +1454,7 @@ Thật vậy, có thể chọn ba đỉnh từ chín nút theo $$C_9^3 = 84$$ c�
 
 *A. V. Altykis · Chuyên mục «Góc nhà sưu tập» · Trang 62 · Tạp chí Kvant số 8, năm 1971*
 
-![Bộ tem bưu chính vinh danh các nhà sáng lập vật lý hạt nhân (Thụy Điển, Paraguay, Đan Mạch, Liên Xô, Ý, Hungary).](public/kvant/1971-08/figures/scan-0062.jpg)
+![Bộ tem bưu chính vinh danh các nhà sáng lập vật lý hạt nhân (Thụy Điển, Paraguay, Đan Mạch, Liên Xô, Ý, Hungary).](/public/kvant/1971-08/figures/scan-0062.jpg)
 
 Trong số báo này, chúng ta kỷ niệm tròn một trăm năm ngày sinh của nhà vật lý xuất sắc người Anh Ernest Rutherford, một trong những người đặt nền móng cho vật lý hạt nhân nguyên tử. Năm 1908, ông được trao giải Nobel nhờ các nghiên cứu về phóng xạ. Trên con tem Thụy Điển phát hành năm 1968 nhân vinh danh các nhà đoạt giải Nobel năm 1908, người đứng đầu bên phải là Rutherford. Ở hàng thứ hai và thứ ba là bác sĩ nổi tiếng người Đức Paul Ehrlich và nhà sinh học lỗi lạc người Nga Ilya Ilyich Mechnikov.
 
@@ -1524,7 +1524,7 @@ v) Hãy dựng một vài «đường đi» từ ô $$1$$ tới ô $$81$$.
 
 **3.** Giả sử $$A$$ và $$B$$ là hai điểm đã cho, còn đường tròn cần tìm tiếp xúc với đường thẳng đã cho tại điểm $$X$$. Kẻ cát tuyến của đường tròn qua hai điểm $$A$$ và $$B$$ cắt đường thẳng đã cho tại điểm $$C$$ (Hình 1). Khi đó theo định lý quen thuộc $$CX^2 = CA \cdot CB$$. Nhưng hai đoạn $$CA$$ và $$CB$$ coi như đã biết, suy ra có thể dựng được đoạn $$CX$$, sau đó qua ba điểm $$A, B, X$$ xác định được đường tròn cần tìm.
 
-![Hình 1. Dựng tiếp điểm X bằng định lý phương tích CX² = CA·CB.](public/kvant/1971-08/figures/scan-0064.jpg)
+![Hình 1. Dựng tiếp điểm X bằng định lý phương tích CX² = CA·CB.](/public/kvant/1971-08/figures/scan-0064.jpg)
 
 **4.** Cơ cấu nghịch đảo Peaucellier. Kẻ các đoạn thẳng $$OM'$$ và $$AB$$, gọi $$N$$ là giao điểm của chúng (Hình 2). Ký hiệu $$x$$ là đoạn $$MN$$. Vì $$AM'BM$$ là hình thoi, theo định lý Pythagoras ta tìm được:
 
@@ -1540,7 +1540,7 @@ $$OM \cdot OM' = \left(\sqrt{OA^2 - AM^2 + x^2} - x\right)\left(\sqrt{OA^2 - AM^
 
 điều phải chứng minh.
 
-![Hình 2. Cơ cấu nghịch đảo Peaucellier.](public/kvant/1971-08/figures/scan-0064.jpg)
+![Hình 2. Cơ cấu nghịch đảo Peaucellier.](/public/kvant/1971-08/figures/scan-0064.jpg)
 
 ## Thêm vài bài toán của Vasya Smekalkin {#bai-16}
 
