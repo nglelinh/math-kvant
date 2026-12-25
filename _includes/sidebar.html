@@ -43,22 +43,38 @@
       <a class="sidebar-nav-item{% if page.url == '/kvant/' %} active{% endif %}" href="{{ '/kvant/' | relative_url }}">
         <span class="sidebar-nav-label">{% if current_lang == 'en' %}All issues{% else %}Tất cả các số{% endif %}</span>
       </a>
-      {% assign kvant_all = site.data.kvant_sidebar.all %}
       {% assign page_kvant_key = page.issue_slug | append: "" %}
-      {% assign kvant_pos = site.data.kvant_sidebar.offsets[page_kvant_key] %}
-      {% if kvant_all == nil %}
+      {% assign current_kvant_year = "" %}
+      {% if page.url contains '/kvant/' and page_kvant_key != "" %}
+        {% assign current_kvant_year = page_kvant_key | slice: 0, 4 %}
+      {% endif %}
+      {% assign kvant_years = site.data.kvant_sidebar_years %}
+      {% if kvant_years %}
+        {% for yg in kvant_years %}
+          {% assign yg_year = yg.year | append: "" %}
+          {% if current_kvant_year != "" and yg_year == current_kvant_year %}
+    <details class="sidebar-year-group is-current-year" data-year="{{ yg_year }}" open>
+      <summary class="sidebar-year-summary"><span class="sidebar-year-caret" aria-hidden="true"></span><span class="sidebar-year-label">{{ yg_year }}</span></summary>
+      <div class="sidebar-year-issues">
+            {% for issue in yg.issues %}
+              {% assign issue_key = issue.slug | append: "" %}
+              {% assign in_issue = false %}
+              {% if page_kvant_key == issue_key %}{% assign in_issue = true %}{% endif %}
+              {% include sidebar-kvant-issue.html issue=issue in_issue=in_issue %}
+            {% endfor %}
+      </div>
+    </details>
+          {% else %}
+        {{ yg.closed_html }}
+          {% endif %}
+        {% endfor %}
+      {% else %}
         {% for issue in site.data.kvant_issues.issues %}
           {% assign issue_key = issue.slug | append: "" %}
           {% assign in_issue = false %}
           {% if page.url contains '/kvant/' and page_kvant_key == issue_key %}{% assign in_issue = true %}{% endif %}
           {% include sidebar-kvant-issue.html issue=issue in_issue=in_issue %}
         {% endfor %}
-      {% elsif page.url contains '/kvant/' and kvant_pos %}
-        {% assign kvant_issue = site.data.kvant_issues_by_issue[page_kvant_key] %}
-        {% assign kvant_end = kvant_pos[0] | plus: kvant_pos[1] %}
-        {{ kvant_all | slice: 0, kvant_pos[0] }}{% include sidebar-kvant-issue.html issue=kvant_issue in_issue=true %}{{ kvant_all | slice: kvant_end, 1000000000 }}
-      {% else %}
-        {{ kvant_all }}
       {% endif %}
     </div>
     {% endif %}

@@ -81,9 +81,51 @@ module Jekyll
 
     private
 
+    # Every Kvant issue page present on the site (kvant/YYYY-MM/index.md, layout kvant_issue),
+    # merged with the metadata in _data/kvant_issues.yml (which may lag behind newly added issues).
+    # Issues missing from the data file get their metadata from the page front matter, and the
+    # cover scan (figures/scan-0001.jpg) when no cover SVG exists. Sorted by year, then issue.
+    def collect_kvant_issues(site)
+      listed = site.data.dig("kvant_issues", "issues")
+      listed = [] unless listed.is_a?(Array)
+      by_slug = {}
+      listed.each do |issue|
+        slug = issue["slug"].to_s
+        by_slug[slug] ||= issue.dup
+      end
+      site.pages.each do |page|
+        m = page.url.to_s.match(%r{\A/kvant/(\d{4})-(\d{1,2})/?\z})
+        next unless m
+        next unless page.data["layout"].to_s == "kvant_issue"
+        slug = format("%s-%02d", m[1], m[2].to_i)
+        next if by_slug.key?(slug)
+        year = (page.data["year"] || m[1]).to_i
+        num = (page.data["issue"] || m[2]).to_i
+        svg = "public/kvant/covers/#{slug}.svg"
+        scan = "public/kvant/#{slug}/figures/scan-0001.jpg"
+        cover = if File.exist?(site.in_source_dir(svg))
+                  "/#{svg}"
+                elsif File.exist?(site.in_source_dir(scan))
+                  "/#{scan}"
+                end
+        by_slug[slug] = {
+          "slug" => slug,
+          "year" => year,
+          "issue" => num,
+          "label" => (page.data["label"] || "#{year} № #{num}").to_s,
+          "title" => (page.data["title"] || "Kvant #{year} № #{num}").to_s,
+          "pages" => page.data["pages"],
+          "url" => "/kvant/#{slug}/",
+          "cover" => cover,
+          "articles" => []
+        }
+      end
+      by_slug.values.sort_by { |i| [i["year"].to_i, i["issue"].to_i, i["slug"].to_s] }
+    end
+
     def build_kvant_indexes(site)
-      issues = site.data.dig("kvant_issues", "issues")
-      issues = [] unless issues.is_a?(Array)
+      issues = collect_kvant_issues(site)
+      site.data["kvant_issues"] = { "issues" => issues }
       by_issue = {}
       issues.each { |issue| by_issue[issue["slug"].to_s] ||= issue }
       site.data["kvant_issues_by_issue"] = by_issue
@@ -96,6 +138,23 @@ module Jekyll
         all << html
       end
       site.data["kvant_sidebar"] = { "all" => all, "offsets" => offsets } unless blocks.empty?
+      site.data["kvant_sidebar_years"] = build_kvant_year_groups(site, issues, blocks)
+    end
+
+    # Sidebar grouped by year: one <details> per year. Each group is pre-rendered collapsed, with
+    # every issue row collapsed; the template renders the year of the issue being viewed itself
+    # (opened, current issue marked) and uses these blocks for the other years.
+    def build_kvant_year_groups(site, issues, blocks)
+      groups = []
+      issues.group_by { |i| i["year"].to_i }.sort.each do |year, list|
+        rows = list.map { |i| blocks[i["slug"].to_s].to_s }.join("\n")
+        html = +"<details class=\"sidebar-year-group\" data-year=\"#{year}\">\n"
+        html << "<summary class=\"sidebar-year-summary\"><span class=\"sidebar-year-caret\" aria-hidden=\"true\"></span>"
+        html << "<span class=\"sidebar-year-label\">#{year}</span></summary>\n"
+        html << "<div class=\"sidebar-year-issues\">\n#{rows}\n</div>\n</details>\n"
+        groups << { "year" => year, "issues" => list, "closed_html" => html }
+      end
+      groups
     end
 
     def render_kvant_sidebar_blocks(site, issues)

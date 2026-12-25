@@ -574,3 +574,78 @@ html[lang="en"] .textbook-figure-caption::before { content: "Figure "; }
 .interactive-frame iframe { display: block; width: 100%; border: 0; background: #fff; }
 .interactive-frame-foot { padding: 0.75rem 1rem; border-top: 1px solid #e5e7eb; background: #fcfcfd; font-size: 0.92rem; }
 .interactive-demo { margin: 1.25rem 0; }
+
+/* Kvant sidebar: issues grouped by year (collapsible <details>) */
+.sidebar-year-group {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-year-summary {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.55rem 1rem;
+    cursor: pointer;
+    list-style: none;
+    font-family: var(--course-sans, inherit);
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: rgba(255, 255, 255, 0.88);
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+.sidebar-year-summary::-webkit-details-marker {
+    display: none;
+}
+
+.sidebar-year-summary::marker {
+    content: "";
+}
+
+.sidebar-year-summary:hover,
+.sidebar-year-summary:focus-visible {
+    background-color: rgba(255, 255, 255, 0.09);
+    color: #fff;
+    outline: none;
+}
+
+.sidebar-year-caret {
+    flex: 0 0 auto;
+    width: 0;
+    height: 0;
+    border-top: 0.28rem solid transparent;
+    border-bottom: 0.28rem solid transparent;
+    border-left: 0.38rem solid rgba(255, 255, 255, 0.8);
+    transition: transform 0.15s ease;
+}
+
+.sidebar-year-group[open] > .sidebar-year-summary .sidebar-year-caret {
+    transform: rotate(90deg);
+}
+
+.sidebar-year-group.is-current-year > .sidebar-year-summary {
+    color: #fff;
+}
+
+.sidebar-year-issues {
+    margin: 0 0 0.3rem 1.35rem;
+    border-left: 2px solid rgba(38, 139, 210, 0.45);
+}
+
+.sidebar-year-issues .sidebar-chapter-head {
+    border-top-color: rgba(255, 255, 255, 0.06);
+}
+
+.sidebar-year-issues a.sidebar-chapter-link.sidebar-nav-item {
+    padding-top: 0.42rem;
+    padding-bottom: 0.42rem;
+    padding-left: 0.8rem;
+}
+
+@media (max-width: 30em) {
+    .sidebar-year-summary {
+        padding-top: 0.7rem;
+        padding-bottom: 0.7rem;
+    }
+}

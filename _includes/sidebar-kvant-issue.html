@@ -9,7 +9,7 @@
   {% endif %}
   <div class="sidebar-chapter-head">
     <a class="sidebar-nav-item sidebar-chapter-link{% if page.url == issue.url %} active{% endif %}" href="{{ issue.url | relative_url }}">
-      <span class="sidebar-chapter-titles"><span class="sidebar-nav-label">{{ issue.label }} ({{ issue.year }})</span></span>
+      <span class="sidebar-chapter-titles"><span class="sidebar-nav-label">{% if current_lang == 'en' %}Issue{% else %}Số{% endif %} {{ issue.issue }}</span></span>
     </a>
     {% if issue.articles.size > 0 %}
     <label class="sidebar-chapter-toggle" for="{{ pi_id }}"><span class="sidebar-chapter-caret" aria-hidden="true"></span></label>
