@@ -6,7 +6,7 @@ issue: 3
 year: 1983
 label: "1983 № 3"
 date_label: "Tháng 3/1983"
-summary: "Bản dịch tiếng Việt trọn bộ 27 chuyên mục của Tạp chí Toán – Lý Kvant số 3 năm 1983 (Bìa trước: Kvant số 3 năm 1983, Mục lục, Vật lý và tiến bộ khoa học – kỹ thuật, Rudolf Mössbauer trả lời các câu hỏi của ban biên tập tạp chí «Kvant», Hiệu ứng Mössbauer hay sự hấp thụ hạt nhân cộng hưởng các lượng tử $$\gamma$$ trong tinh thể, Tin tức khoa học: Sao Diêm Vương bí ẩn, Phương pháp lặp, Phòng thí nghiệm của «Kvant»: Kính vạn hoa ngày Cá tháng Tư, Trang bìa của chúng ta: Phóng điện trong phòng thí nghiệm, Câu lạc bộ toán học: Chuyển động đều, Hiệu ứng Mössbauer (Phần kết thúc), Trường học trong «Kvant»: Mặt cầu dẫn điện trong các bài toán tĩnh điện, ...)."
+summary: "Bản dịch tiếng Việt trọn bộ 27 chuyên mục của Tạp chí Toán – Lý Kvant số 3 năm 1983 (Bìa trước: Kvant số 3 năm 1983, Mục lục, Vật lý và tiến bộ khoa học – kỹ thuật, Rudolf Mössbauer trả lời các câu hỏi của ban biên tập tạp chí «Kvant», Hiệu ứng Mössbauer hay sự hấp thụ hạt nhân cộng hưởng các lượng tử $$\\gamma$$ trong tinh thể, Tin tức khoa học: Sao Diêm Vương bí ẩn, Phương pháp lặp, Phòng thí nghiệm của «Kvant»: Kính vạn hoa ngày Cá tháng Tư, Trang bìa của chúng ta: Phóng điện trong phòng thí nghiệm, Câu lạc bộ toán học: Chuyển động đều, Hiệu ứng Mössbauer (Phần kết thúc), Trường học trong «Kvant»: Mặt cầu dẫn điện trong các bài toán tĩnh điện, ...)."
 permalink: /kvant/1983-03/
 ---
 

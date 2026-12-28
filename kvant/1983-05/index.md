@@ -6,7 +6,7 @@ issue: 5
 year: 1983
 label: "1983 № 5"
 date_label: "Tháng 5/1983"
-summary: "Bản dịch tiếng Việt trọn bộ 26 chuyên mục của Tạp chí Toán – Lý Kvant số 5 năm 1983 (Bìa tạp chí Kvant số 5 năm 1983, Mục lục, Vật lý và tiến bộ khoa học - kỹ thuật, Những sóng vô tuyến khác nhau đó, Phác thảo về phân số liên tục, Trang bìa của chúng tôi, Các bài toán của P. L. Kapitsa, Điểm sách, thư mục, Lừa dối hay nhầm lẫn? (Về một cách tính số $$\pi$$), Điểm sách, thư mục (tiếp), Phòng thí nghiệm của 'Kvant': Từ những thí nghiệm cũ, Tạp ghi: Bài toán, ...)."
+summary: "Bản dịch tiếng Việt trọn bộ 26 chuyên mục của Tạp chí Toán – Lý Kvant số 5 năm 1983 (Bìa tạp chí Kvant số 5 năm 1983, Mục lục, Vật lý và tiến bộ khoa học - kỹ thuật, Những sóng vô tuyến khác nhau đó, Phác thảo về phân số liên tục, Trang bìa của chúng tôi, Các bài toán của P. L. Kapitsa, Điểm sách, thư mục, Lừa dối hay nhầm lẫn? (Về một cách tính số $$\\pi$$), Điểm sách, thư mục (tiếp), Phòng thí nghiệm của 'Kvant': Từ những thí nghiệm cũ, Tạp ghi: Bài toán, ...)."
 permalink: /kvant/1983-05/
 ---
 

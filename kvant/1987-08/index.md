@@ -6,7 +6,7 @@ issue: 8
 year: 1987
 label: "1987 № 8"
 date_label: "Tháng 8/1987"
-summary: "Bản dịch tiếng Việt trọn bộ 26 chuyên mục của Tạp chí Toán – Lý Kvant số 8 năm 1987 (Bìa và Mục lục (Kvant 1987 · № 8), Các hình lục giác của Pascal và đường cong bậc ba, Khi ấm nước chưa sôi..., Sóng trên mặt nước, Tập bài tập 'Kvant' · Đề bài M1056–M1060, Ф1068–Ф1072, Tập bài tập 'Kvant' · Lời giải các bài toán M1036–M1040, Ф1048–Ф1052, Con lắc trong từ trường và nguyên lý chồng chất, Kính vạn hoa 'Kvant' · Những con số kỳ diệu $$\sqrt{2}$$ và $$e$$, Mục bài tập của 'Kvant' (tiếp theo từ trang 31), Một quả dưa giá bao nhiêu?, 'Kvant' dành cho học sinh nhỏ tuổi, Phanh Mặt Trăng, ...)."
+summary: "Bản dịch tiếng Việt trọn bộ 26 chuyên mục của Tạp chí Toán – Lý Kvant số 8 năm 1987 (Bìa và Mục lục (Kvant 1987 · № 8), Các hình lục giác của Pascal và đường cong bậc ba, Khi ấm nước chưa sôi..., Sóng trên mặt nước, Tập bài tập 'Kvant' · Đề bài M1056–M1060, Ф1068–Ф1072, Tập bài tập 'Kvant' · Lời giải các bài toán M1036–M1040, Ф1048–Ф1052, Con lắc trong từ trường và nguyên lý chồng chất, Kính vạn hoa 'Kvant' · Những con số kỳ diệu $$\\sqrt{2}$$ và $$e$$, Mục bài tập của 'Kvant' (tiếp theo từ trang 31), Một quả dưa giá bao nhiêu?, 'Kvant' dành cho học sinh nhỏ tuổi, Phanh Mặt Trăng, ...)."
 permalink: /kvant/1987-08/
 ---
 

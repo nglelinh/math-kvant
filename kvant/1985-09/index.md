@@ -1872,7 +1872,7 @@ $$v_1 = \frac{\sqrt{3} + 1}{4} \sqrt{\frac{q^2}{\pi \varepsilon_0 m r}}, \quad v
 $$
 \begin{array}{r}
 12345678 \\
-- 12325551 \\
+{}- 12325551 \\
 \hline
 20127
 \end{array}

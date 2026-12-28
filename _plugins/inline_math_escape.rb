@@ -9,6 +9,12 @@
 # so the source can keep the plain `$...$` convention from AGENTS.md.
 # Raw <details> blocks are skipped: kramdown does not parse them, so their
 # math already reaches MathJax unchanged.
+#
+# Liquid runs before kramdown, so TeX such as `m_{{}^3\mathrm{He}}` or
+# `{{x'}^2}` inside math is read as a Liquid variable and breaks the build
+# ("Variable '{{}' was not properly terminated"). Inside math spans, `{{`
+# is split: a space is inserted between the two braces (`{ {`), which TeX ignores in
+# math mode, so Liquid leaves the span alone and MathJax renders the same TeX.
 module InlineMathEscape
   ESCAPABLE = "\\.*_+-`()[]{}#!:|\"'$=<>".freeze
   PROTECT = "_*'\"[]|".freeze
@@ -34,6 +40,13 @@ module InlineMathEscape
       end
     end
     out
+  end
+
+  # Break `{{` inside a math span so Liquid does not read it as a variable.
+  # TeX ignores spaces in math mode, so `{ {` renders exactly like `{{`.
+  def shield_liquid(math)
+    return math unless math.include?("{{")
+    math.gsub("{{", "{ {")
   end
 
   def process(text)
@@ -81,7 +94,7 @@ module InlineMathEscape
       elsif c == "$" && text[i + 1] == "$"
         j = text.index("$$", i + 2)
         stop = j ? j + 2 : len
-        out << text[i...stop]
+        out << shield_liquid(text[i...stop])
         i = stop
         at_line_start = false
         next
@@ -93,7 +106,7 @@ module InlineMathEscape
           j += 1
         end
         if j < len && text[j] == "$"
-          out << "$" << escape_math(text[(i + 1)...j]) << "$"
+          out << "$" << escape_math(shield_liquid(text[(i + 1)...j])) << "$"
           i = j + 1
           at_line_start = false
           next

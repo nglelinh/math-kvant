@@ -1469,9 +1469,9 @@ và bất đẳng thức này, như ta đã chứng minh ở trên, đúng với
 *(Ghi chú bên lề trang 42:)*
 $$\begin{aligned}
 xy^3 + yz^3 + zx^3 &\quad 2 \\
-+ zy^3 - xz^3 - &\quad 0 \\
-- x^2y^2 - y^2z^2 + 2z^2x^2 - &\quad 0 \\
-- 2x^2yz + y^2xz - z^2xy &\quad -2
+{}+ zy^3 - xz^3 - &\quad 0 \\
+{}- x^2y^2 - y^2z^2 + 2z^2x^2 - &\quad 0 \\
+{}- 2x^2yz + y^2xz - z^2xy &\quad -2
 \end{aligned}$$
 
 phép đổi vòng quanh $$a \to b, b \to c, c \to a$$. Ứng với nó là phép đổi vòng quanh tương tự $$R$$ của các biến $$x, y, z$$: $$x \to y, y \to z, z \to x$$; vì vậy các đơn thức thu được sau khi mở ngoặc trong biểu thức

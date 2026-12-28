@@ -6,7 +6,7 @@ issue: 2
 year: 1996
 label: "1996 № 2"
 date_label: "Tháng 3–4/1996"
-summary: "Bản dịch tiếng Việt trọn bộ 27 chuyên mục của Tạp chí Toán – Lý Kvant số 2 năm 1996 (Bìa tạp chí Kvant số 2 năm 1996 (Tháng 3–4/1996), Thông tin tòa soạn, Lev Genrikhovich Shnirelman, Xung quanh viên bi, Zadachnik «Kvant» — Các bài toán Toán học và Vật lý, Về góc $$\pi/7$$ và $$\sqrt{7}$$, Vũ trụ học thế kỷ XX qua các chân dung, Thế giới toán học: Mang tên Lobachevsky, «Kvant» dành cho học sinh nhỏ tuổi, Ngôi nhà có ma, Ô chữ: Chỉ về cơ học, Kính vạn hoa «Kvant»: Những điều bất ngờ hình học, ...)."
+summary: "Bản dịch tiếng Việt trọn bộ 27 chuyên mục của Tạp chí Toán – Lý Kvant số 2 năm 1996 (Bìa tạp chí Kvant số 2 năm 1996 (Tháng 3–4/1996), Thông tin tòa soạn, Lev Genrikhovich Shnirelman, Xung quanh viên bi, Zadachnik «Kvant» — Các bài toán Toán học và Vật lý, Về góc $$\\pi/7$$ và $$\\sqrt{7}$$, Vũ trụ học thế kỷ XX qua các chân dung, Thế giới toán học: Mang tên Lobachevsky, «Kvant» dành cho học sinh nhỏ tuổi, Ngôi nhà có ma, Ô chữ: Chỉ về cơ học, Kính vạn hoa «Kvant»: Những điều bất ngờ hình học, ...)."
 permalink: /kvant/1996-02/
 ---
 
